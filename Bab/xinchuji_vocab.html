@@ -1,0 +1,1701 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xin Chuji Shang Vocab Book · 新初级上生词本 (Kosakata Lesson 1 – 8)</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📙</text></svg>" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    :root {
+      --primary:      #92400e; /* Amber Bronze Xin Chuji Shang Sesi 1 */
+      --primary-dark: #78350f;
+      --primary-soft: rgba(146, 64, 14, 0.08);
+      --gold:         #d97706;
+      --bg:           #f4f6f9;
+      --card-bg:      #ffffff;
+      --text:         #2d3436;
+      --sub:          #636e72;
+      --border:       #e2e8f0;
+      --radius:       16px;
+      --shadow:       0 4px 20px rgba(0, 0, 0, 0.06);
+      --font-pinyin:  'Poppins', sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 5.5rem;
+    }
+
+    /* ── HEADER RESMI ── */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, #451a03 100%);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '新初';
+      position: absolute;
+      font-size: 11rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.06);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      user-select: none;
+      line-height: 1;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      position: relative;
+    }
+    header p {
+      margin-top: 0.35rem;
+      font-size: 0.88rem;
+      opacity: 0.92;
+      position: relative;
+    }
+    header .bab {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      border-radius: 20px;
+      padding: 0.2rem 0.95rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-top: 0.65rem;
+      position: relative;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* ── MODERN STICKY NAVBAR ── */
+    .nav-bar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: grid !important;
+      grid-template-columns: 1fr auto 1fr !important;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .nav-side-left { display: flex; justify-content: flex-start; align-items: center; }
+    .nav-center { display: flex; justify-content: center; align-items: center; }
+    .nav-side-right { display: flex; justify-content: flex-end; align-items: center; }
+    .nav-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 0.45rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .nav-home-btn:hover { background: #e2e8f0; color: #0f172a; }
+    .nav-pager-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+    .nav-pager-btn.prev {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid var(--border);
+    }
+    .nav-pager-btn.prev:hover { background: #e2e8f0; color: #0f172a; transform: translateX(-2px); }
+    .nav-pager-btn.next {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    .nav-pager-btn.next:hover { background: var(--primary-dark); transform: translateX(2px); }
+
+    /* ── LAYOUT WRAP ── */
+    .wrap {
+      max-width: 860px;
+      margin: 1.5rem auto 0;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+
+    .section-title {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    /* ── CLASSROOM BOX ── */
+    .classroom-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      border-left: 5px solid var(--primary);
+    }
+    .classroom-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+      padding-bottom: 0.85rem;
+      flex-wrap: wrap;
+    }
+    .classroom-header-left {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      flex: 1;
+      min-width: 220px;
+    }
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+      font-family: 'Noto Sans SC', sans-serif;
+    }
+    .av-vocab  { background: linear-gradient(135deg, #92400e, #451a03); }
+    .av-l1     { background: linear-gradient(135deg, #d97706, #b45309); }
+    .av-l2     { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+    .av-l3     { background: linear-gradient(135deg, #0d9488, #0f766e); }
+    .av-l4     { background: linear-gradient(135deg, #e11d48, #9f1239); }
+    .av-l5     { background: linear-gradient(135deg, #7c3aed, #5b21b6); }
+    .av-l6     { background: linear-gradient(135deg, #059669, #047857); }
+    .av-l7     { background: linear-gradient(135deg, #ea580c, #c2410c); }
+    .av-l8     { background: linear-gradient(135deg, #0284c7, #0369a1); }
+
+    .classroom-intro { display: flex; flex-direction: column; gap: 0.2rem; }
+    .classroom-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: #fffbeb;
+      color: #92400e;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.65rem;
+      border-radius: 6px;
+      align-self: flex-start;
+      letter-spacing: 0.3px;
+      border: 1px solid #fde68a;
+    }
+    .classroom-desc {
+      font-size: 0.85rem;
+      color: var(--sub);
+      line-height: 1.5;
+    }
+
+    /* ── SEARCH & FILTER TOOLBAR ── */
+    .filter-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .search-row {
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .search-input-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+    }
+    .search-input-wrap span.search-icon {
+      position: absolute;
+      left: 0.85rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.95rem;
+      pointer-events: none;
+    }
+    .search-input {
+      width: 100%;
+      padding: 0.65rem 2.3rem 0.65rem 2.45rem;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.86rem;
+      color: var(--text);
+      background: #f8fafc;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+    .search-input:focus {
+      background: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(146, 64, 14, 0.14);
+    }
+    .search-clear {
+      position: absolute;
+      right: 0.65rem;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: #e2e8f0;
+      color: #475569;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+    .search-clear.visible { display: inline-flex; }
+
+    .drill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: #fffbeb;
+      color: #92400e;
+      border: 1.5px solid #fcd34d;
+      border-radius: 12px;
+      padding: 0.6rem 0.95rem;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .drill-btn:hover { background: #fef3c7; }
+    .drill-btn.active {
+      background: #1e293b;
+      color: #fff;
+      border-color: #0f172a;
+    }
+
+    .lesson-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .lesson-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.42rem 0.8rem;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: #f8fafc;
+      color: #475569;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.79rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .lesson-tab:hover {
+      border-color: #fcd34d;
+      background: #fffbeb;
+      color: var(--primary-dark);
+    }
+    .lesson-tab.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 2px 8px rgba(146, 64, 14, 0.22);
+    }
+    .lesson-tab .tab-count {
+      font-size: 0.7rem;
+      padding: 0.08rem 0.4rem;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.08);
+    }
+    .lesson-tab.active .tab-count {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .search-meta {
+      font-size: 0.8rem;
+      color: var(--sub);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    /* ── FLASHCARD MINI TRAINER ── */
+    .flashcard-panel {
+      display: none;
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      border: 1.5px solid #fcd34d;
+      border-radius: 14px;
+      padding: 1.15rem;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .flashcard-panel.open { display: flex; }
+    .flash-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #92400e;
+    }
+    .flash-stage {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 1.25rem 1rem;
+      text-align: center;
+      border: 1.5px solid #fde68a;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.45rem;
+      transition: transform 0.15s ease;
+    }
+    .flash-stage:hover { transform: translateY(-2px); }
+    .flash-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.25;
+    }
+    .flash-answer {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      transition: opacity 0.2s ease;
+    }
+    .flash-stage.hidden-ans .flash-answer {
+      filter: blur(8px);
+      opacity: 0.25;
+      user-select: none;
+    }
+    .flash-py { font-size: 1rem; font-weight: 600; color: var(--primary); }
+    .flash-id { font-size: 0.92rem; font-weight: 600; color: #334155; }
+    .flash-ex { font-size: 0.8rem; color: #64748b; margin-top: 0.25rem; }
+    .flash-actions {
+      display: flex;
+      justify-content: center;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+    }
+    .flash-btn {
+      border: 1.5px solid #e2e8f0;
+      background: #fff;
+      color: #334155;
+      border-radius: 10px;
+      padding: 0.42rem 0.85rem;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .flash-btn:hover { background: #f8fafc; border-color: #94a3b8; }
+    .flash-btn.primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .flash-btn.primary:hover { background: var(--primary-dark); }
+
+    /* ── VOCAB ENTRY CARDS ── */
+    .vocab-book-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.95rem;
+    }
+    .vocab-entry {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--lesson-accent, var(--primary));
+      border-radius: 14px;
+      padding: 0.95rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+    .vocab-entry:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+      background: #ffffff;
+    }
+    .vocab-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.65rem;
+      cursor: pointer;
+    }
+    .vocab-head-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+    .vocab-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: var(--lesson-accent, var(--primary));
+      color: #fff;
+      font-size: 0.74rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.25rem;
+    }
+    .word-main {
+      display: flex;
+      flex-direction: column;
+      gap: 0.12rem;
+    }
+    .word-char-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .word-char {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .word-pinyin-wrap {
+      display: inline-flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .word-pinyin {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--primary);
+      font-style: normal !important;
+    }
+    .word-pinyin-alt {
+      font-size: 0.75rem;
+      color: #64748b;
+      font-weight: 500;
+      background: #e2e8f0;
+      padding: 0.05rem 0.4rem;
+      border-radius: 6px;
+    }
+    .word-arti {
+      font-size: 0.84rem;
+      color: #334155;
+      font-weight: 500;
+      line-height: 1.4;
+      margin-top: 0.15rem;
+    }
+    .audio-chip {
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #475569;
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.86rem;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+    .audio-chip:hover {
+      background: var(--lesson-accent, var(--primary));
+      color: #fff;
+      border-color: var(--lesson-accent, var(--primary));
+    }
+
+    /* ── EXAMPLE SENTENCE BOX ── */
+    .ex-box {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid var(--lesson-accent, var(--primary));
+      border-radius: 10px;
+      padding: 0.65rem 0.8rem;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 0.18rem;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .ex-box:hover {
+      background: #f1f5f9;
+      border-color: #cbd5e1;
+    }
+    .ex-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #64748b;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .ex-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.45;
+    }
+    .ex-py {
+      font-size: 0.81rem;
+      font-weight: 600;
+      color: #475569;
+      font-style: normal !important;
+      line-height: 1.4;
+    }
+    .ex-id {
+      font-size: 0.79rem;
+      color: #475569;
+      line-height: 1.4;
+      margin-top: 0.12rem;
+      padding-top: 0.18rem;
+      border-top: 1px dashed #e2e8f0;
+    }
+
+    .lesson-play-all {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 0.38rem 0.75rem;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .lesson-play-all:hover { background: #e2e8f0; color: #0f172a; }
+    .lesson-play-all.playing {
+      background: #dc2626;
+      color: #fff;
+      border-color: #b91c1c;
+    }
+
+    .empty-state {
+      display: none;
+      text-align: center;
+      background: #fff;
+      border-radius: 16px;
+      padding: 2.5rem 1.5rem;
+      border: 1.5px dashed #cbd5e1;
+      color: var(--sub);
+      font-size: 0.92rem;
+    }
+    .empty-state.visible { display: block; }
+
+    /* ── DIALOG TOOLBAR (FIXED FLOATING DOCK) ── */
+    .dialog-toolbar {
+      position: fixed;
+      bottom: 1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 2rem);
+      max-width: 720px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.04);
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      border: 1px solid rgba(226, 232, 240, 0.95);
+    }
+    .toolbar-title {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .toolbar-buttons {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex: 1;
+      justify-content: flex-end;
+    }
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.45rem 0.75rem;
+      border-radius: 12px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+    .toggle-switch-btn:hover { background: #e2e8f0; color: #0f172a; border-color: #94a3b8; transform: translateY(-1px); }
+    .toggle-switch-btn.active { background: #ecfdf5; color: #047857; border-color: #10b981; box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25); }
+    .toggle-switch-btn#btnColor.active { background: #fef3c7; color: #b45309; border-color: #f59e0b; box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3); }
+
+    /* ── VISIBILITY TOGGLES ── */
+    body:not(.show-pinyin) .word-pinyin,
+    body:not(.show-pinyin) .word-pinyin-alt,
+    body:not(.show-pinyin) .ex-py,
+    body:not(.show-pinyin) .flash-py { display: none !important; }
+
+    body:not(.show-arti) .word-arti,
+    body:not(.show-arti) .ex-id,
+    body:not(.show-arti) .flash-id { display: none !important; }
+
+    body:not(.show-vocab) .ex-box,
+    body:not(.show-vocab) .flash-ex { display: none !important; }
+
+    .word-pinyin, .ex-py, .flash-py { font-style: normal !important; }
+
+    @media (max-width: 640px) {
+      header h1 { font-size: 1.4rem; }
+      .wrap { margin: 1.2rem auto 0; padding: 0 0.8rem; gap: 1.35rem; }
+      .vocab-book-grid { grid-template-columns: 1fr; }
+      .dialog-toolbar { bottom: 0.8rem; width: calc(100% - 1.2rem); padding: 0.5rem 0.6rem; }
+      .toolbar-title { display: none; }
+      .toolbar-buttons { width: 100%; justify-content: space-between; gap: 0.35rem; }
+      .toggle-switch-btn { flex: 1; padding: 0.45rem 0.35rem; font-size: 1.05rem; }
+    }
+  </style>
+</head>
+<body class="show-pinyin show-arti show-vocab">
+
+  <!-- ══ HEADER RESMI ══ -->
+  <header>
+    <h1>📙 Xin Chuji Shang Vocab Book · 新初级上生词本</h1>
+    <p>Kumpulan Kosakata &amp; Contoh Kalimat HSK 2 (Xin Chuji Shang Intensif Sesi 1 · Lesson 1 – 8)</p>
+    <div class="bab">CETTA MANDARIN · 122 Kosakata Lengkap + Audio TTS</div>
+    <div style="margin-top:0.55rem;">
+      <a href="Bab16.html" style="display:inline-flex;align-items:center;gap:0.35rem;background:rgba(255,255,255,0.22);color:#fff;text-decoration:none;padding:0.3rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:600;border:1px solid rgba(255,255,255,0.4);transition:all 0.2s ease;">
+        📖 Lanjut ke Buku Teks Bab 16 →
+      </a>
+    </div>
+  </header>
+
+  <!-- ══ STICKY NAVBAR ══ -->
+  <nav class="nav-bar">
+    <div class="nav">
+      <div class="nav-side-left">
+        <a href="jichu_review.html" class="nav-pager-btn prev" title="Kembali ke Jichu Review">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          <span>Jichu Review</span>
+        </a>
+      </div>
+      <div class="nav-center">
+        <a href="../index.html" class="nav-home-btn" title="Kembali ke Menu Utama">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          <span class="label">Menu Utama</span>
+        </a>
+      </div>
+      <div class="nav-side-right">
+        <a href="Bab16.html" class="nav-pager-btn next" title="Lanjut ke Bab 16">
+          <span>Bab 16</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <!-- ══ CONTROL PANEL: SEARCH, FILTER & FLASHCARD DRILL ══ -->
+    <div class="classroom-box">
+      <div class="classroom-header">
+        <div class="classroom-header-left">
+          <div class="avatar av-vocab">词</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">新初级上生词本 · Panduan &amp; Pencarian Cepat</div>
+            <div class="classroom-desc">Klik kosakata atau kotak contoh kalimat untuk mendengarkan pelafalan Mandarin. Gunakan filter pelajaran, pencarian kata, atau <strong>Mode Flashcard</strong> untuk latihan hafalan.</div>
+          </div>
+        </div>
+        <button id="btnFlashToggle" class="drill-btn" type="button">🧠 Mode Flashcard Acak</button>
+      </div>
+
+      <div id="flashcardPanel" class="flashcard-panel">
+        <div class="flash-top">
+          <span id="flashBadge">Kartu Latihan · Klik kartu untuk buka/tutup jawaban</span>
+          <span id="flashCounter">1 / 122</span>
+        </div>
+        <div id="flashStage" class="flash-stage hidden-ans">
+          <div id="flashHz" class="flash-hz">就</div>
+          <div class="flash-answer">
+            <div id="flashPy" class="flash-py">jiù</div>
+            <div id="flashId" class="flash-id">memang</div>
+            <div id="flashEx" class="flash-ex">我就喜欢这个颜色。 (Wǒ jiù xǐhuan zhège yánsè.)</div>
+          </div>
+        </div>
+        <div class="flash-actions">
+          <button id="flashAudioBtn" class="flash-btn" type="button">🔊 Dengarkan Kata</button>
+          <button id="flashRevealBtn" class="flash-btn" type="button">👁️ Lihat / Sembunyikan</button>
+          <button id="flashNextBtn" class="flash-btn primary" type="button">🎲 Kartu Berikutnya →</button>
+        </div>
+      </div>
+
+      <div class="filter-controls">
+        <div class="search-row">
+          <div class="search-input-wrap">
+            <span class="search-icon">🔍</span>
+            <input id="searchInput" class="search-input" type="text" placeholder="Cari Hanzi, Pinyin (cth: luyou / yanse), atau arti (cth: liburan, warna)..." />
+            <button id="searchClear" class="search-clear" type="button" title="Bersihkan pencarian">✕</button>
+          </div>
+        </div>
+        <div id="lessonTabs" class="lesson-tabs"></div>
+        <div class="search-meta">
+          <span id="resultStats">Menampilkan 122 dari 122 kosakata (Lesson 1 – 8)</span>
+          <span>Tips: Gunakan dok bawah untuk sembunyikan Pinyin (🔤), Arti (🇮🇩), Contoh (📖), atau Warna (🎨).</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="lessonsContainer" style="display:flex; flex-direction:column; gap:1.8rem;"></div>
+
+    <div id="emptyState" class="empty-state">
+      Tidak ditemukan kosakata yang cocok dengan pencarianmu. Coba kata kunci lain atau pilih tab <strong>Semua</strong>.
+    </div>
+  </div>
+
+  <!-- ══ TOGGLE CONTROLS (FLOATING BOTTOM DOCK) ── -->
+  <div class="dialog-toolbar">
+    <div class="toolbar-title">
+      <span class="icon">⚙️</span>
+      <span>Bantuan:</span>
+    </div>
+    <div class="toolbar-buttons">
+      <button id="btnPinyin" class="toggle-switch-btn active" onclick="togglePinyin()" title="Tampilkan / Sembunyikan Pinyin">🔤</button>
+      <button id="btnArti" class="toggle-switch-btn active" onclick="toggleArti()" title="Tampilkan / Sembunyikan Arti Indonesia">🇮🇩</button>
+      <button id="btnVocab" class="toggle-switch-btn active" onclick="toggleVocab()" title="Tampilkan / Sembunyikan Contoh Kalimat">📖</button>
+      <button id="btnColor" class="toggle-switch-btn active" onclick="toggleColor()" title="Warna-warni Hanzi &amp; Pinyin">🎨</button>
+    </div>
+  </div>
+
+  <script>
+    const LESSONS = [
+      {
+        id: 1,
+        cn: '第一课',
+        title: 'Lesson 1 · Wisata, Menjemput, Membantu & Pengenalan',
+        desc: 'Penekanan 就, kata kerja memberi/meminta/menjemput (给, 让, 接), pengalaman & frekuensi (次, 旅游, 已经, 有时), serta ungkapan sopan & perkenalan (帮忙, 不好意思, 介绍, 懂, 意思).',
+        color: '#d97706',
+        avClass: 'av-l1',
+        items: [
+          { hz: '就', py: 'jiù', id: 'memang', exHz: '我就喜欢这个颜色。', exPy: 'Wǒ jiù xǐhuan zhège yánsè.', exId: 'Aku (memang) suka warna ini.' },
+          { hz: '给', py: 'gěi', id: 'untuk, kepada', exHz: '我给妈妈买了一件衣服。', exPy: 'Wǒ gěi māma mǎi le yí jiàn yīfu.', exId: 'Aku membelikan sebuah baju untuk mama.' },
+          { hz: '让', py: 'ràng', id: 'menyuruh/meminta', exHz: '老师让我回答问题。', exPy: 'Lǎoshī ràng wǒ huídá wèntí.', exId: 'Guru meminta aku menjawab pertanyaan.' },
+          { hz: '接', py: 'jiē', id: 'menjemput/menerima', exHz: '爸爸去机场接我。', exPy: 'Bàba qù jīchǎng jiē wǒ.', exId: 'Papa pergi ke bandara untuk menjemput aku.' },
+          { hz: '次', py: 'cì', id: 'kali', exHz: '我们是第一次来北京。', exPy: 'Wǒmen shì dì yī cì lái Běijīng.', exId: 'Kami (adalah) pertama kali datang ke Beijing.' },
+          { hz: '旅游', py: 'lǚyóu', id: 'liburan', exHz: '弟弟想去上海旅游。', exPy: 'Dìdi xiǎng qù Shànghǎi lǚyóu.', exId: 'Adik laki-laki ingin pergi liburan ke Shanghai.' },
+          { hz: '帮忙', py: 'bāngmáng', id: 'membantu', exHz: '你可以帮忙吗？', exPy: 'Nǐ kěyǐ bāngmáng ma?', exId: 'Kamu bisa bantu kah?' },
+          { hz: '不好意思', py: 'bù hǎoyisi', id: 'maaf (tidak enak hati)', exHz: '不好意思，我今天没时间去帮你。', exPy: 'Bù hǎoyisi, wǒ jīntiān méi shíjiān qù bāng nǐ.', exId: 'Maaf, aku hari ini tidak ada waktu untuk (pergi) membantumu.' },
+          { hz: '已经', py: 'yǐjīng', id: 'sudah', exHz: '我已经到北京了。', exPy: 'Wǒ yǐjīng dào Běijīng le.', exId: 'Aku sudah sampai di Beijing.' },
+          { hz: '那', py: 'nà', id: 'kalau begitu', exHz: '那我们在学校见吧！', exPy: 'Nà wǒmen zài xuéxiào jiàn ba!', exId: 'Kalau begitu, kita bertemu di sekolah ya.' },
+          { hz: '介绍', py: 'jièshào', id: 'memperkenalkan', exHz: '白家月给我们介绍了她的男朋友。', exPy: 'Bái Jiāyuè gěi wǒmen jièshào le tā de nánpéngyou.', exId: 'Bai Jiayue memperkenalkan pacarnya (L) kepada kami.' },
+          { hz: '有时', py: 'yǒushí', id: 'terkadang', exHz: '我有时不喜欢吃中国菜。', exPy: 'Wǒ yǒushí bù xǐhuan chī Zhōngguó cài.', exId: 'Aku terkadang tidak suka makan makanan Tiongkok.' },
+          { hz: '懂', py: 'dǒng', id: 'mengerti', exHz: '不好意思，我不太懂你在说什么。', exPy: 'Bù hǎoyisi, wǒ bú tài dǒng nǐ zài shuō shénme.', exId: 'Maaf, aku tidak terlalu mengerti kamu sedang membicarakan apa.' },
+          { hz: '意思', py: 'yìsi', id: 'arti', exHz: '这个字是什么意思？', exPy: 'Zhège zì shì shénme yìsi?', exId: 'Karakter ini apa artinya?' }
+        ]
+      },
+      {
+        id: 2,
+        cn: '第二课',
+        title: 'Lesson 2 · Transportasi, Tiket, Kelas & Saran',
+        desc: 'Naik bus & taksi (公交车, 车站, 远, 打车, 票), penghubung & saran (但, 还是, 啊, 别), bilangan & satuan (万, 名, 间), serta tempat & arah (网上, 外国, 教室, 过来).',
+        color: '#2563eb',
+        avClass: 'av-l2',
+        items: [
+          { hz: '公交车', py: 'gōngjiāochē', id: 'bus', exHz: '我坐公交车去学校。', exPy: 'Wǒ zuò gōngjiāochē qù xuéxiào.', exId: 'Aku naik bus pergi ke sekolah.' },
+          { hz: '但', py: 'dàn', id: 'tetapi', exHz: '我很想去，但今天没有时间。', exPy: 'Wǒ hěn xiǎng qù, dàn jīntiān méiyǒu shíjiān.', exId: 'Aku sangat ingin pergi, tetapi hari ini tidak ada waktu.' },
+          { hz: '车站', py: 'chēzhàn', id: 'stasiun bus', exHz: '我们在车站见面吧！', exPy: 'Wǒmen zài chēzhàn jiànmiàn ba!', exId: 'Kita bertemu di stasiun bus ya!' },
+          { hz: '远', py: 'yuǎn', id: 'jauh', exHz: '车站有点儿远。', exPy: 'Chēzhàn yǒu diǎnr yuǎn.', exId: 'Stasiun busnya agak jauh.' },
+          { hz: '打车', py: 'dǎchē', id: 'naik taksi', exHz: '下雨了，我们打车回家吧。', exPy: 'Xiàyǔ le, wǒmen dǎchē huí jiā ba.', exId: 'Turun hujan, kita naik taksi pulangnya ya.' },
+          { hz: '还是', py: 'háishi', id: 'lebih baik/mendingan', exHz: '我们还是不要去吧。', exPy: 'Wǒmen háishi bú yào qù ba.', exId: 'Kita lebih baik jangan pergi.' },
+          { hz: '啊', py: 'a', id: 'partikel seru', exHz: '学校里人真多啊！', exPy: 'Xuéxiào li rén zhēn duō a!', exId: 'Di dalam sekolah (ada) orangnya sungguh banyak!' },
+          { hz: '万', py: 'wàn', id: 'sepuluh ribu', exHz: '这辆车十万元。', exPy: 'Zhè liàng chē shí wàn yuán.', exId: 'Mobil ini 100 ribu yuan.' },
+          { hz: '名', py: 'míng', id: 'kata satuan orang', exHz: '教室里有二十名学生。', exPy: 'Jiàoshì li yǒu èrshí míng xuéshēng.', exId: 'Di dalam kelas ada 20 (orang) siswa.' },
+          { hz: '网上', py: 'wǎngshang', id: 'di internet', exHz: '我在网上买了一本书。', exPy: 'Wǒ zài wǎngshang mǎi le yì běn shū.', exId: 'Aku membeli sebuah buku di internet.' },
+          { hz: '外国', py: 'wàiguó', id: 'luar negeri', exHz: '他想去外国工作。', exPy: 'Tā xiǎng qù wàiguó gōngzuò.', exId: 'Dia ingin pergi ke luar negeri untuk bekerja.' },
+          { hz: '间', py: 'jiān', id: 'kata satuan ruangan', exHz: '我们有一间大教室。', exPy: 'Wǒmen yǒu yì jiān dà jiàoshì.', exId: 'Kami memiliki sebuah ruang kelas besar.' },
+          { hz: '教室', py: 'jiàoshì', id: 'ruang kelas', exHz: '学生都在教室里。', exPy: 'Xuéshēng dōu zài jiàoshì li.', exId: 'Siswa semuanya berada di dalam ruang kelas.' },
+          { hz: '票', py: 'piào', id: 'tiket', exHz: '我买了电影票。', exPy: 'Wǒ mǎi le diànyǐng piào.', exId: 'Aku sudah membeli tiket bioskop.' },
+          { hz: '别', py: 'bié', id: 'jangan', exHz: '你还是别看手机了。', exPy: 'Nǐ háishi bié kàn shǒujī le.', exId: 'Kamu lebih baik jangan lihat ponselmu lagi.' },
+          { hz: '过来', py: 'guòlái', id: 'datang ke sini', exHz: '我让他过来帮我。', exPy: 'Wǒ ràng tā guòlái bāng wǒ.', exId: 'Aku meminta dia datang ke sini untuk membantuku.' }
+        ]
+      },
+      {
+        id: 3,
+        cn: '第三课',
+        title: 'Lesson 3 · Keseharian, Arah Gerak & Alasan',
+        desc: 'Pelengkap arah (回来, 出去, 回去), aktivitas harian (完, 一起, 洗, 自己, 拿, 手, 送), serta kata tanya/keterangan (这么, 为什么, 不错, 每, 累).',
+        color: '#0d9488',
+        avClass: 'av-l3',
+        items: [
+          { hz: '回来', py: 'huílái', id: 'kembali (mendekati pembicara)', exHz: '哥哥昨天回来了。', exPy: 'Gēge zuótiān huílái le.', exId: 'Kakak (L) kemarin sudah kembali.' },
+          { hz: '这么', py: 'zhème', id: 'begini/sangat', exHz: '我做的饺子这么好吃，你不想吃吗？', exPy: 'Wǒ zuò de jiǎozi zhème hǎochī, nǐ bùxiǎng chī ma?', exId: 'Pangsit yang aku buat sangat enak, kamu tidak ingin memakannya kah?' },
+          { hz: '完', py: 'wán', id: 'selesai', exHz: '等一下，我还没吃完。', exPy: 'Děng yíxià, wǒ hái méi chī wán.', exId: 'Tunggu sebentar, aku masih belum selesai makan.' },
+          { hz: '一起', py: 'yìqǐ', id: 'bersama-sama', exHz: '我们一起学习汉语。', exPy: 'Wǒmen yìqǐ xuéxí Hànyǔ.', exId: 'Kami bersama-sama belajar bahasa Mandarin.' },
+          { hz: '出去', py: 'chūqù', id: 'pergi (keluar)', exHz: '周末我想出去玩。', exPy: 'Zhōumò wǒ xiǎng chūqù wán.', exId: 'Akhir pekan aku ingin pergi bermain.' },
+          { hz: '洗', py: 'xǐ', id: 'mencuci', exHz: '我每天都洗衣服。', exPy: 'Wǒ měitiān dōu xǐ yīfu.', exId: 'Aku setiap hari (semuanya) mencuci pakaian.' },
+          { hz: '自己', py: 'zìjǐ', id: 'sendiri', exHz: '苹果就在桌子上，你自己拿吧。', exPy: 'Píngguǒ jiù zài zhuōzi shàng, nǐ zìjǐ ná ba.', exId: 'Apel (tepat) ada di atas meja, kamu ambil sendiri ya.' },
+          { hz: '拿', py: 'ná', id: 'mengambil', exHz: '请帮我拿一下书。', exPy: 'Qǐng bāng wǒ ná yíxià shū.', exId: 'Tolong bantu aku mengambil (sebentar) buku.' },
+          { hz: '手', py: 'shǒu', id: 'tangan', exHz: '洗手后再吃饭。', exPy: 'Xǐ shǒu hòu zài chīfàn.', exId: 'Setelah cuci tangan baru makan.' },
+          { hz: '为什么', py: 'wèishénme', id: 'kenapa', exHz: '你为什么迟到了？', exPy: 'Nǐ wèishénme chídào le?', exId: 'Kamu kenapa terlambat?' },
+          { hz: '不错', py: 'búcuò', id: 'lumayan bagus', exHz: '这家饭店不错。', exPy: 'Zhè jiā fàndiàn búcuò.', exId: 'Restoran ini lumayan bagus.' },
+          { hz: '送', py: 'sòng', id: 'mengantar, memberi hadiah', exHz: '刘明开车送孩子去学校。', exPy: 'Liú Míng kāichē sòng háizi qù xuéxiào.', exId: 'Liu Ming menyetir mobil antar anak ke sekolah.' },
+          { hz: '回去', py: 'huíqù', id: 'kembali (menjauhi pembicara)', exHz: '你几点回去？你妈妈找你了。', exPy: 'Nǐ jǐ diǎn huíqù? Nǐ māma zhǎo nǐ le.', exId: 'Kamu jam berapa kembali? Mamamu sudah mencarimu.' },
+          { hz: '每', py: 'měi', id: 'setiap', exHz: '我每天都喝牛奶。', exPy: 'Wǒ měitiān dōu hē niúnǎi.', exId: 'Aku setiap hari (semuanya) minum susu (sapi).' },
+          { hz: '累', py: 'lèi', id: 'lelah', exHz: '他这个月每天都很累。', exPy: 'Tā zhège yuè měitiān dōu hěn lèi.', exId: 'Dia bulan ini setiap hari (semuanya) sangat lelah.' }
+        ]
+      },
+      {
+        id: 4,
+        cn: '第四课',
+        title: 'Lesson 4 · Belanja di Mal, Warna & Sebab-Akibat',
+        desc: 'Pengalaman 过, belanja baju/tas (商场, 进去, 条, 裤子, 试, 书包, 过去), ragam warna (白色, 红色, 绿色, 黑色, 颜色), perbandingan 更, serta konjungsi 因为……所以…….',
+        color: '#e11d48',
+        avClass: 'av-l4',
+        items: [
+          { hz: '过', py: 'guo', id: 'pernah', exHz: '我去过北京。', exPy: 'Wǒ qù guo Běijīng.', exId: 'Aku pernah pergi ke Beijing.' },
+          { hz: '商场', py: 'shāngchǎng', id: 'mal', exHz: '这家商场是新的。', exPy: 'Zhè jiā shāngchǎng shì xīn de.', exId: 'Mal ini (adalah) baru.' },
+          { hz: '进去', py: 'jìnqù', id: 'masuk (menjauhi pembicara)', exHz: '我们进去看看吧！', exPy: 'Wǒmen jìnqù kànkan ba!', exId: 'Kita masuk ke sana lihat-lihat yuk!' },
+          { hz: '条', py: 'tiáo', id: 'kata satuan utk benda yg panjang & sempit', exHz: '我买了一条裤子。', exPy: 'Wǒ mǎi le yì tiáo kùzi.', exId: 'Aku sudah membeli sebuah celana.' },
+          { hz: '裤子', py: 'kùzi', id: 'celana', exHz: '这条裤子很漂亮。', exPy: 'Zhè tiáo kùzi hěn piàoliang.', exId: 'Celana ini sangat cantik.' },
+          { hz: '白色', py: 'báisè', id: 'warna putih', exHz: '我喜欢白色的衣服。', exPy: 'Wǒ xǐhuan báisè de yīfu.', exId: 'Aku suka baju yang berwarna putih.' },
+          { hz: '因为', py: 'yīnwèi', id: 'karena', exHz: 'A: 你为什么还在家？ B: 因为下雨了。', exPy: 'A: Nǐ wèishénme hái zài jiā? B: Yīnwèi xiàyǔ le.', exId: 'A: Kamu kenapa masih di rumah? B: Karena sudah turun hujan.' },
+          { hz: '试', py: 'shì', id: 'mencoba', exHz: '我想试一下这件衣服。', exPy: 'Wǒ xiǎng shì yíxià zhè jiàn yīfu.', exId: 'Aku ingin mencoba (sebentar) baju ini.' },
+          { hz: '红色', py: 'hóngsè', id: 'warna merah', exHz: '那件红色的好漂亮。', exPy: 'Nà jiàn hóngsè de hǎo piàoliang.', exId: '(Baju) Yang berwarna merah itu sangat cantik.' },
+          { hz: '所以', py: 'suǒyǐ', id: 'jadi/oleh karena itu', exHz: '我很累，所以想睡觉。', exPy: 'Wǒ hěn lèi, suǒyǐ xiǎng shuìjiào.', exId: 'Aku sangat lelah, jadi ingin tidur.' },
+          { hz: '书包', py: 'shūbāo', id: 'tas (sekolah)', exHz: '我的书包在桌子上。', exPy: 'Wǒ de shūbāo zài zhuōzi shàng.', exId: 'Tas (sekolah) aku berada di atas meja.' },
+          { hz: '过去', py: 'guòqù', id: 'pergi ke sana', exHz: '你过去看一下吧！', exPy: 'Nǐ guòqù kàn yíxià ba!', exId: 'Kamu pergi ke sana lihat (sebentar) ya.' },
+          { hz: '绿色', py: 'lǜsè', id: 'warna hijau', exHz: '我的书包是绿色的。', exPy: 'Wǒ de shūbāo shì lǜsè de.', exId: 'Tas sekolah aku (adalah) yang warna hijau.' },
+          { hz: '黑色', py: 'hēisè', id: 'warna hitam', exHz: '你为什么喜欢黑色？', exPy: 'Nǐ wèishénme xǐhuan hēisè?', exId: 'Kamu kenapa suka warna hitam?' },
+          { hz: '更', py: 'gèng', id: 'lebih', exHz: '我觉得黑色的更好看。', exPy: 'Wǒ juéde hēisè de gèng hǎokàn.', exId: 'Menurut aku yang warna hitam lebih bagus.' },
+          { hz: '颜色', py: 'yánsè', id: 'warna', exHz: '你喜欢什么颜色？', exPy: 'Nǐ xǐhuan shénme yánsè?', exId: 'Kamu suka warna apa?' }
+        ]
+      },
+      {
+        id: 5,
+        cn: '第五课',
+        title: 'Lesson 5 · Arah Naik-Turun, Keluarga & Hadiah',
+        desc: 'Pelengkap arah (下来, 上来, 上去, 下去, 进来, 下面, 面), waktu (快, 等, 一会儿), keluarga besar (爷爷, 奶奶), hadiah & minuman (礼物, 准备, 奶茶), serta 跟, 走, 酒店.',
+        color: '#7c3aed',
+        avClass: 'av-l5',
+        items: [
+          { hz: '快', py: 'kuài', id: 'cepat', exHz: '快一点儿，我们要走了。', exPy: 'Kuài yìdiǎnr, wǒmen yào zǒu le.', exId: 'Cepat sedikit, kita sudah mau jalan.' },
+          { hz: '下来', py: 'xiàlái', id: 'turun (mendekati pembicara)', exHz: '我到了，你快下来吧。', exPy: 'Wǒ dào le, nǐ kuài xiàlái ba.', exId: 'Aku sudah sampai, kamu cepat turun ke sini.' },
+          { hz: '上来', py: 'shànglái', id: 'naik (mendekati pembicara)', exHz: '你可以上来一下吗？', exPy: 'Nǐ kěyǐ shànglái yíxià ma?', exId: 'Kamu bisa naik ke sini sebentar kah?' },
+          { hz: '上去', py: 'shàngqù', id: 'naik (menjauhi pembicara)', exHz: '他已经上去找你了。', exPy: 'Tā yǐjīng shàngqù zhǎo nǐ le.', exId: 'Dia sudah naik ke sana untuk mencarimu.' },
+          { hz: '下面', py: 'xiàmiàn', id: 'di bawah', exHz: '我的书在桌子下面。', exPy: 'Wǒ de shū zài zhuōzi xiàmiàn.', exId: 'Buku aku berada di bawah meja.' },
+          { hz: '面', py: 'miàn', id: 'sisi/permukaan', exHz: '学校前面有一家商店。', exPy: 'Xuéxiào qiánmiàn yǒu yì jiā shāngdiàn.', exId: 'Di depan sekolah ada sebuah toko.' },
+          { hz: '等', py: 'děng', id: 'tunggu', exHz: '请等我五分钟。', exPy: 'Qǐng děng wǒ wǔ fēnzhōng.', exId: 'Tolong tunggu aku lima menit.' },
+          { hz: '一会儿', py: 'yíhuìr', id: 'nanti, sebentar lagi', exHz: '我们一会儿一起吃饭吧。', exPy: 'Wǒmen yíhuìr yìqǐ chīfàn ba.', exId: 'Kita sebentar lagi bareng-bareng makan ya.' },
+          { hz: '下去', py: 'xiàqù', id: 'turun (menjauhi pembicara)', exHz: '你弟弟下去玩儿了。', exPy: 'Nǐ dìdi xiàqù wánr le.', exId: 'Adik (L) kamu turun ke sana untuk bermain.' },
+          { hz: '进来', py: 'jìnlái', id: 'masuk (mendekati pembicara)', exHz: '你们快进来吧，外面很冷。', exPy: 'Nǐmen kuài jìnlái ba, wàimiàn hěn lěng.', exId: 'Kalian cepat masuk ke sini yuk, di luar sangat dingin.' },
+          { hz: '爷爷', py: 'yéye', id: 'kakek (pihak ayah)', exHz: '我爷爷今年七十岁了。', exPy: 'Wǒ yéye jīnnián qīshí suì le.', exId: 'Kakek aku tahun ini sudah berusia 70 tahun.' },
+          { hz: '奶奶', py: 'nǎinai', id: 'nenek (pihak ayah)', exHz: '奶奶很喜欢喝茶。', exPy: 'Nǎinai hěn xǐhuan hē chá.', exId: 'Nenek sangat suka minum teh.' },
+          { hz: '礼物', py: 'lǐwù', id: 'hadiah', exHz: '这是我送给你的礼物。', exPy: 'Zhè shì wǒ sòng gěi nǐ de lǐwù.', exId: 'Ini adalah hadiah yang aku berikan untukmu.' },
+          { hz: '准备', py: 'zhǔnbèi', id: 'mempersiapkan', exHz: '我在准备礼物呢。', exPy: 'Wǒ zài zhǔnbèi lǐwù ne.', exId: 'Aku sedang mempersiapkan hadiah nih.' },
+          { hz: '奶茶', py: 'nǎichá', id: 'bubble tea', exHz: '我还没喝过这么好喝的奶茶。', exPy: 'Wǒ hái méi hēguo zhème hǎohē de nǎichá.', exId: 'Aku belum pernah minum <em>bubble tea</em> yang seenak ini.' },
+          { hz: '跟', py: 'gēn', id: 'dengan, bersama', exHz: '我想跟朋友一起去旅游。', exPy: 'Wǒ xiǎng gēn péngyou yìqǐ qù lǚyóu.', exId: 'Aku ingin dengan teman bareng-bareng pergi berlibur.' },
+          { hz: '走', py: 'zǒu', id: 'jalan/pergi', exHz: '我们现在走吧。', exPy: 'Wǒmen xiànzài zǒu ba.', exId: 'Kita sekarang jalan yuk.' },
+          { hz: '酒店', py: 'jiǔdiàn', id: 'hotel', exHz: '你住在哪个酒店？', exPy: 'Nǐ zhù zài nǎge jiǔdiàn?', exId: 'Kamu tinggal di hotel yang mana?' }
+        ]
+      },
+      {
+        id: 6,
+        cn: '第六课',
+        title: 'Lesson 6 · Ulang Tahun, Perayaan & Rumah',
+        desc: 'Perayaan ulang tahun & hari raya (生日, 忘, 蛋糕, 快乐, 打开, 过), hobi & sifat (画, 画笔, 长), makanan (鱼, 肉), partikel 地, serta kamar nyaman (床, 舒服).',
+        color: '#059669',
+        avClass: 'av-l6',
+        items: [
+          { hz: '生日', py: 'shēngrì', id: 'ulang tahun', exHz: '今天是我的生日。', exPy: 'Jīntiān shì wǒ de shēngrì.', exId: 'Hari ini adalah hari ulang tahun aku.' },
+          { hz: '忘', py: 'wàng', id: 'lupa', exHz: '你是不是忘了拿手机？', exPy: 'Nǐ shì bu shì wàng le ná shǒujī?', exId: 'Kamu jangan-jangan lupa membawa ponsel?' },
+          { hz: '画', py: 'huà', id: 'menggambar/lukisan', exHz: '妹妹喜欢画小猫。', exPy: 'Mèimei xǐhuan huà xiǎo māo.', exId: 'Adik (P) suka menggambar kucing kecil.' },
+          { hz: '画笔', py: 'huàbǐ', id: 'kuas gambar', exHz: '她很喜欢画画，所以我想送她画笔。', exPy: 'Tā hěn xǐhuan huà huà, suǒyǐ wǒ xiǎng sòng tā huàbǐ.', exId: 'Dia (P) sangat suka menggambar, jadi aku ingin memberinya kuas gambar.' },
+          { hz: '蛋糕', py: 'dàngāo', id: 'kue', exHz: '妈妈给我买了个生日蛋糕。', exPy: 'Māma gěi wǒ mǎi le gè shēngrì dàngāo.', exId: 'Mama telah membelikan aku sebuah kue ulang tahun.' },
+          { hz: '快乐', py: 'kuàilè', id: 'selamat..., senang', exHz: '生日快乐！', exPy: 'Shēngrì kuàilè!', exId: 'Selamat ulang tahun!' },
+          { hz: '打开', py: 'dǎkāi', id: 'membuka', exHz: '这是我送你的生日礼物，你打开看看吧！', exPy: 'Zhè shì wǒ sòng nǐ de shēngrì lǐwù, nǐ dǎkāi kàn kan ba!', exId: 'Ini adalah hadiah ulang tahun yang aku berikan (dari aku), kamu buka (untuk) coba lihat ya!' },
+          { hz: '长', py: 'cháng', id: 'panjang', exHz: '你的头发好长，好漂亮啊！', exPy: 'Nǐ de tóufa hǎo cháng, hǎo piàoliang a!', exId: 'Rambutmu sangat panjang, benar-benar cantik!' },
+          { hz: '鱼', py: 'yú', id: 'ikan', exHz: '我今天不太想吃鱼。', exPy: 'Wǒ jīntiān bú tài xiǎng chī yú.', exId: 'Aku hari ini tidak terlalu ingin makan ikan.' },
+          { hz: '肉', py: 'ròu', id: 'daging', exHz: '妈妈今天做了你爱吃的肉。', exPy: 'Māma jīntiān zuò le nǐ ài chī de ròu.', exId: 'Mama hari ini masak daging yang kamu suka makan.' },
+          { hz: '过', py: 'guò', id: 'merayakan', exHz: '我想和家人一起过春节。', exPy: 'Wǒ xiǎng hé jiārén yìqǐ guò Chūnjié.', exId: 'Aku ingin dengan keluarga bersama-sama merayakan Imlek.' },
+          { hz: '地', py: 'de', id: 'kata sifat + 地 + kata kerja', exHz: '他高兴地笑了。', exPy: 'Tā gāoxìng de xiào le.', exId: 'Dia tersenyum dengan bahagia.' },
+          { hz: '床', py: 'chuáng', id: 'kasur', exHz: '我的床很大。', exPy: 'Wǒ de chuáng hěn dà.', exId: 'Kasur aku sangat besar.' },
+          { hz: '舒服', py: 'shūfu', id: 'nyaman', exHz: '这个沙发很舒服。', exPy: 'Zhège shāfā hěn shūfu.', exId: 'Sofa ini sangat nyaman.' }
+        ]
+      },
+      {
+        id: 7,
+        cn: '第七课',
+        title: 'Lesson 7 · Arah, Olahraga & Hobi',
+        desc: 'Preposisi arah (从, 往), beragam olahraga (跑, 打, 篮球, 运动, 踢, 足球, 球, 跑步, 游泳, 游), pelengkap tingkat 得, serta 爱好 & 开始.',
+        color: '#ea580c',
+        avClass: 'av-l7',
+        items: [
+          { hz: '从', py: 'cóng', id: 'dari', exHz: '我从家走到学校。', exPy: 'Wǒ cóng jiā zǒu dào xuéxiào.', exId: 'Aku dari rumah jalan ke sekolah.' },
+          { hz: '往', py: 'wǎng', id: 'menuju/ke arah', exHz: '往前走', exPy: 'Wǎng qián zǒu', exId: 'Ke arah depan berjalan (jalan ke depan).' },
+          { hz: '跑', py: 'pǎo', id: 'berlari', exHz: '你别跑，等我！', exPy: 'Nǐ bié pǎo, děng wǒ!', exId: 'Kamu jangan lari, tunggu aku!' },
+          { hz: '打', py: 'dǎ', id: 'bermain (olahraga yg pakai tangan)', exHz: '我喜欢打篮球。', exPy: 'Wǒ xǐhuan dǎ lánqiú.', exId: 'Aku suka bermain bola basket.' },
+          { hz: '篮球', py: 'lánqiú', id: 'bola basket', exHz: '下午我要跟朋友一起打篮球。', exPy: 'Xiàwǔ wǒ yào gēn péngyou yìqǐ dǎ lánqiú.', exId: 'Sore ini aku mau dengan teman bersama-sama bermain bola basket.' },
+          { hz: '运动', py: 'yùndòng', id: 'olahraga', exHz: '你喜欢什么运动？', exPy: 'Nǐ xǐhuan shénme yùndòng?', exId: 'Kamu suka olahraga apa?' },
+          { hz: '踢', py: 'tī', id: 'bermain (olahraga yg pakai kaki)', exHz: '弟弟喜欢踢足球。', exPy: 'Dìdi xǐhuan tī zúqiú.', exId: 'Adik (L) suka bermain sepak bola.' },
+          { hz: '足球', py: 'zúqiú', id: 'sepak bola', exHz: '你喜欢踢足球吗？', exPy: 'Nǐ xǐhuan tī zúqiú ma?', exId: 'Kamu suka bermain sepak bola kah?' },
+          { hz: '球', py: 'qiú', id: 'bola', exHz: '这个球是谁的？', exPy: 'Zhège qiú shì shéi de?', exId: 'Bola ini milik siapa?' },
+          { hz: '得', py: 'de', id: '[kata kerja]-nya [kata sifat]', exHz: '白家月跑得不快。', exPy: 'Bái Jiāyuè pǎo de bú kuài.', exId: 'Bai Jiayue larinya tidak cepat.' },
+          { hz: '跑步', py: 'pǎobù', id: 'lari', exHz: '我每天晚上去跑步。', exPy: 'Wǒ měitiān wǎnshang qù pǎobù.', exId: 'Aku setiap malam pergi lari.' },
+          { hz: '游泳', py: 'yóuyǒng', id: 'berenang', exHz: '安妮喜欢游泳。', exPy: 'Ānnī xǐhuan yóuyǒng.', exId: 'Anni suka berenang.' },
+          { hz: '游', py: 'yóu', id: 'berenang', exHz: '安妮游得不快。', exPy: 'Ānnī yóu de búkuài.', exId: 'Anni berenangnya tidak cepat.' },
+          { hz: '爱好', py: 'àihào', id: 'hobi', exHz: '我的爱好是运动。', exPy: 'Wǒ de àihào shì yùndòng.', exId: 'Hobi aku adalah olahraga.' },
+          { hz: '开始', py: 'kāishǐ', id: 'mulai', exHz: '我从小学开始打篮球了。', exPy: 'Wǒ cóng xiǎoxué kāishǐ dǎ lánqiú le.', exId: 'Aku sejak SD sudah mulai bermain bola basket.' }
+        ]
+      },
+      {
+        id: 8,
+        cn: '第八课',
+        title: 'Lesson 8 · Perbandingan, Keluarga & Restoran',
+        desc: 'Perbandingan 比, posisi (左边, 右边), hiburan & memesan makanan (爱情片, 有意思, 点, 饭馆), pengeluaran 花, pasangan (妻子, 丈夫), serta konjungsi 虽然……但是…….',
+        color: '#0284c7',
+        avClass: 'av-l8',
+        items: [
+          { hz: '手表', py: 'shǒubiǎo', id: 'jam tangan', exHz: '这块手表是爸爸送给我的。', exPy: 'Zhè kuài shǒubiǎo shì bàba sòng gěi wǒ de.', exId: 'Jam tangan (adalah) papa yang memberikannya untuk aku.' },
+          { hz: '左（边）', py: 'zuǒ (bian)', id: 'sebelah kiri', exHz: '银行在学校的左边。', exPy: 'Yínháng zài xuéxiào de zuǒbian.', exId: 'Bank berada di sebelah kiri sekolah.' },
+          { hz: '比', py: 'bǐ', id: 'lebih... daripada...', exHz: '哥哥比我高。', exPy: 'Gēge bǐ wǒ gāo.', exId: 'Kakak (L) dibanding aku lebih tinggi {Kakak (L) lebih tinggi daripada aku.}' },
+          { hz: '右（边）', py: 'yòu (bian)', id: 'sebelah kanan', exHz: '你右边那个人是谁？', exPy: 'Nǐ yòubian nàge rén shì shéi?', exId: 'Orang itu yang di sebelah kanan kamu (adalah) siapa?' },
+          { hz: '记得', py: 'jìde', id: 'ingat', exHz: '我不记得他跟我说什么了。', exPy: 'Wǒ bú jìde tā gēn wǒ shuō shénme le.', exId: 'Aku sudah tidak ingat dia bilang apa kepadaku.' },
+          { hz: '爱情片', py: 'àiqíngpiàn', id: 'film romantis', exHz: '姐姐喜欢看爱情片。', exPy: 'Jiějie xǐhuan kàn àiqíngpiàn.', exId: 'Kakak (P) suka menonton film romantis.' },
+          { hz: '有意思', py: 'yǒuyìsi', id: 'menarik', exHz: '这本书很有意思。', exPy: 'Zhè běn shū hěn yǒuyìsi.', exId: 'Buku ini sangat menarik.' },
+          { hz: '点', py: 'diǎn', id: 'memesan', exHz: '你想点什么菜？', exPy: 'Nǐ xiǎng diǎn shénme cài?', exId: 'Kamu ingin memesan makanan apa?' },
+          { hz: '虽然', py: 'suīrán', id: 'meskipun', exHz: '虽然很累，但是我还要学习。', exPy: 'Suīrán hěn lèi, dànshì wǒ hái yào xuéxí.', exId: 'Meskipun sangat lelah, tetapi aku masih harus belajar.' },
+          { hz: '但是', py: 'dànshì', id: 'tetapi', exHz: '虽然你忘了，但是我记得。', exPy: 'Suīrán nǐ wàng le, dànshì wǒ jìde.', exId: 'Meskipun kamu sudah lupa, tetapi aku ingat.' },
+          { hz: '花', py: 'huā', id: 'mengeluarkan (uang, waktu)', exHz: '他今天花了很多钱。', exPy: 'Tā jīntiān huā le hěn duō qián.', exId: 'Dia hari ini mengeluarkan (sangat) banyak uang.' },
+          { hz: '妻子', py: 'qīzi', id: 'istri', exHz: '他妻子是老师。', exPy: 'Tā qīzi shì lǎoshī.', exId: 'Istri dia adalah guru.' },
+          { hz: '丈夫', py: 'zhàngfu', id: 'suami', exHz: '她丈夫在医院工作。', exPy: 'Tā zhàngfu zài yīyuàn gōngzuò.', exId: 'Suami dia (P) bekerja di rumah sakit.' },
+          { hz: '饭馆', py: 'fànguǎn', id: 'restoran', exHz: '这家饭馆的菜很好吃。', exPy: 'Zhè jiā fànguǎn de cài hěn hǎochī.', exId: 'Masakan restoran ini sangat enak.' }
+        ]
+      }
+    ];
+
+    const FLAT_ITEMS = [];
+    LESSONS.forEach(lesson => {
+      lesson.items.forEach((item, idx) => {
+        FLAT_ITEMS.push({ lessonId: lesson.id, num: idx + 1, ...item });
+      });
+    });
+
+    function normalizeSearch(str) {
+      return (str || '')
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/<[^>]+>/g, '');
+    }
+
+    let activeLesson = 'all';
+    let playQueueToken = 0;
+
+    function buildTabs() {
+      const tabsEl = document.getElementById('lessonTabs');
+      const total = FLAT_ITEMS.length;
+      const allBtn = document.createElement('button');
+      allBtn.type = 'button';
+      allBtn.className = 'lesson-tab active';
+      allBtn.dataset.lesson = 'all';
+      allBtn.innerHTML = 'Semua <span class="tab-count">' + total + '</span>';
+      allBtn.addEventListener('click', () => setActiveLesson('all'));
+      tabsEl.appendChild(allBtn);
+
+      LESSONS.forEach(lesson => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'lesson-tab';
+        btn.dataset.lesson = String(lesson.id);
+        btn.innerHTML = 'Lesson ' + lesson.id + ' <span class="tab-count">' + lesson.items.length + '</span>';
+        btn.addEventListener('click', () => setActiveLesson(lesson.id));
+        tabsEl.appendChild(btn);
+      });
+    }
+
+    function setActiveLesson(lessonId) {
+      activeLesson = lessonId;
+      document.querySelectorAll('.lesson-tab').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lesson === String(lessonId));
+      });
+      filterLessons();
+    }
+
+    function renderLessons() {
+      const container = document.getElementById('lessonsContainer');
+      container.innerHTML = '';
+
+      LESSONS.forEach(lesson => {
+        const sec = document.createElement('section');
+        sec.className = 'lesson-section';
+        sec.id = 'lesson-' + lesson.id;
+        sec.dataset.lesson = String(lesson.id);
+
+        const titleBar = document.createElement('div');
+        titleBar.className = 'section-title';
+        const titleLeft = document.createElement('span');
+        titleLeft.textContent = '📚 ' + lesson.cn + ' · ' + lesson.title;
+        const titleCount = document.createElement('span');
+        titleCount.className = 'lesson-visible-count';
+        titleCount.textContent = lesson.items.length + ' Kosakata';
+        titleBar.appendChild(titleLeft);
+        titleBar.appendChild(titleCount);
+        sec.appendChild(titleBar);
+
+        const box = document.createElement('div');
+        box.className = 'classroom-box';
+        box.style.borderLeftColor = lesson.color;
+        box.style.setProperty('--lesson-accent', lesson.color);
+
+        const hdr = document.createElement('div');
+        hdr.className = 'classroom-header';
+
+        const hdrLeft = document.createElement('div');
+        hdrLeft.className = 'classroom-header-left';
+
+        const av = document.createElement('div');
+        av.className = 'avatar ' + lesson.avClass;
+        av.textContent = 'L' + lesson.id;
+
+        const intro = document.createElement('div');
+        intro.className = 'classroom-intro';
+        const badge = document.createElement('div');
+        badge.className = 'classroom-badge';
+        badge.textContent = lesson.cn + ' · ' + lesson.items.length + ' 生词';
+        const desc = document.createElement('div');
+        desc.className = 'classroom-desc';
+        desc.textContent = lesson.desc;
+
+        intro.appendChild(badge);
+        intro.appendChild(desc);
+        hdrLeft.appendChild(av);
+        hdrLeft.appendChild(intro);
+
+        const playAllBtn = document.createElement('button');
+        playAllBtn.type = 'button';
+        playAllBtn.className = 'lesson-play-all';
+        playAllBtn.textContent = '🔊 Putar Lesson ' + lesson.id;
+        playAllBtn.addEventListener('click', () => togglePlayLesson(lesson, playAllBtn));
+
+        hdr.appendChild(hdrLeft);
+        hdr.appendChild(playAllBtn);
+        box.appendChild(hdr);
+
+        const grid = document.createElement('div');
+        grid.className = 'vocab-book-grid';
+
+        lesson.items.forEach((item, idx) => {
+          const card = document.createElement('div');
+          card.className = 'vocab-entry';
+          card.dataset.search = normalizeSearch(
+            item.hz + ' ' + item.py + ' ' + (item.altPy || '') + ' ' + item.id + ' ' + item.exHz + ' ' + item.exPy + ' ' + item.exId
+          );
+
+          const head = document.createElement('div');
+          head.className = 'vocab-head';
+          head.addEventListener('click', () => playWord(item.hz, item.py));
+
+          const headLeft = document.createElement('div');
+          headLeft.className = 'vocab-head-left';
+
+          const numEl = document.createElement('div');
+          numEl.className = 'vocab-num';
+          numEl.textContent = String(idx + 1);
+
+          const mainEl = document.createElement('div');
+          mainEl.className = 'word-main';
+
+          const charRow = document.createElement('div');
+          charRow.className = 'word-char-row';
+
+          const hzEl = document.createElement('span');
+          hzEl.className = 'word-char';
+          hzEl.textContent = item.hz;
+
+          const pyWrap = document.createElement('span');
+          pyWrap.className = 'word-pinyin-wrap';
+
+          const pyEl = document.createElement('span');
+          pyEl.className = 'word-pinyin';
+          pyEl.textContent = item.py;
+          pyWrap.appendChild(pyEl);
+
+          if (item.altPy) {
+            const altEl = document.createElement('span');
+            altEl.className = 'word-pinyin-alt';
+            altEl.textContent = item.altPy;
+            pyWrap.appendChild(altEl);
+          }
+
+          charRow.appendChild(hzEl);
+          charRow.appendChild(pyWrap);
+
+          const idEl = document.createElement('div');
+          idEl.className = 'word-arti';
+          idEl.innerHTML = item.id;
+
+          mainEl.appendChild(charRow);
+          mainEl.appendChild(idEl);
+
+          headLeft.appendChild(numEl);
+          headLeft.appendChild(mainEl);
+
+          const spkBtn = document.createElement('button');
+          spkBtn.type = 'button';
+          spkBtn.className = 'audio-chip';
+          spkBtn.title = 'Dengarkan ' + item.hz;
+          spkBtn.textContent = '🔊';
+          spkBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            playWord(item.hz, item.py);
+          });
+
+          head.appendChild(headLeft);
+          head.appendChild(spkBtn);
+          card.appendChild(head);
+
+          const exBox = document.createElement('div');
+          exBox.className = 'ex-box';
+          exBox.addEventListener('click', () => playWord(item.exHz, item.exPy));
+
+          const exLbl = document.createElement('div');
+          exLbl.className = 'ex-label';
+          exLbl.innerHTML = '<span>Contoh Kalimat</span><span>🔊</span>';
+
+          const exHzEl = document.createElement('div');
+          exHzEl.className = 'ex-hz';
+          exHzEl.textContent = item.exHz;
+
+          const exPyEl = document.createElement('div');
+          exPyEl.className = 'ex-py';
+          exPyEl.textContent = item.exPy;
+
+          const exIdEl = document.createElement('div');
+          exIdEl.className = 'ex-id';
+          exIdEl.innerHTML = item.exId;
+
+          exBox.appendChild(exLbl);
+          exBox.appendChild(exHzEl);
+          exBox.appendChild(exPyEl);
+          exBox.appendChild(exIdEl);
+
+          card.appendChild(exBox);
+          grid.appendChild(card);
+        });
+
+        box.appendChild(grid);
+        sec.appendChild(box);
+        container.appendChild(sec);
+      });
+    }
+
+    function filterLessons() {
+      const q = normalizeSearch(document.getElementById('searchInput').value.trim());
+      document.getElementById('searchClear').classList.toggle('visible', q.length > 0);
+
+      let visibleTotal = 0;
+      document.querySelectorAll('.lesson-section').forEach(sec => {
+        const lid = sec.dataset.lesson;
+        const lessonMatches = activeLesson === 'all' || lid === String(activeLesson);
+        let lessonVisibleCount = 0;
+
+        sec.querySelectorAll('.vocab-entry').forEach(card => {
+          const textMatches = !q || card.dataset.search.includes(q);
+          const show = lessonMatches && textMatches;
+          card.style.display = show ? '' : 'none';
+          if (show) {
+            lessonVisibleCount++;
+            visibleTotal++;
+          }
+        });
+
+        sec.style.display = lessonVisibleCount > 0 ? '' : 'none';
+        const cntEl = sec.querySelector('.lesson-visible-count');
+        const origCount = LESSONS.find(l => String(l.id) === lid).items.length;
+        if (cntEl) {
+          cntEl.textContent = lessonVisibleCount === origCount
+            ? origCount + ' Kosakata'
+            : lessonVisibleCount + ' / ' + origCount + ' Cocok';
+        }
+      });
+
+      document.getElementById('resultStats').textContent =
+        'Menampilkan ' + visibleTotal + ' dari ' + FLAT_ITEMS.length + ' kosakata' +
+        (activeLesson === 'all' ? ' (Lesson 1 – 8)' : ' (Lesson ' + activeLesson + ')');
+
+      document.getElementById('emptyState').classList.toggle('visible', visibleTotal === 0);
+    }
+
+    // ── FLASHCARD MODE ──
+    let flashDeck = [...FLAT_ITEMS];
+    let flashIndex = 0;
+
+    function shuffleDeck() {
+      const pool = activeLesson === 'all'
+        ? [...FLAT_ITEMS]
+        : FLAT_ITEMS.filter(it => String(it.lessonId) === String(activeLesson));
+      flashDeck = pool.length ? pool : [...FLAT_ITEMS];
+      for (let i = flashDeck.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [flashDeck[i], flashDeck[j]] = [flashDeck[j], flashDeck[i]];
+      }
+      flashIndex = 0;
+    }
+
+    function showFlashCard() {
+      if (!flashDeck.length) shuffleDeck();
+      const item = flashDeck[flashIndex];
+      document.getElementById('flashStage').classList.add('hidden-ans');
+      document.getElementById('flashBadge').textContent = 'Lesson ' + item.lessonId + ' · No. ' + item.num + ' · Klik kartu untuk buka/tutup';
+      document.getElementById('flashCounter').textContent = (flashIndex + 1) + ' / ' + flashDeck.length;
+      document.getElementById('flashHz').textContent = item.hz;
+      document.getElementById('flashPy').textContent = item.py + (item.altPy ? ' (' + item.altPy + ')' : '');
+      document.getElementById('flashId').innerHTML = item.id;
+      document.getElementById('flashEx').textContent = item.exHz + ' (' + item.exPy + ')';
+    }
+
+    function initFlashcards() {
+      const toggleBtn = document.getElementById('btnFlashToggle');
+      const panel = document.getElementById('flashcardPanel');
+      const stage = document.getElementById('flashStage');
+
+      toggleBtn.addEventListener('click', () => {
+        const isOpen = panel.classList.toggle('open');
+        toggleBtn.classList.toggle('active', isOpen);
+        if (isOpen) {
+          shuffleDeck();
+          showFlashCard();
+        }
+      });
+
+      stage.addEventListener('click', () => {
+        stage.classList.toggle('hidden-ans');
+      });
+
+      document.getElementById('flashRevealBtn').addEventListener('click', () => {
+        stage.classList.toggle('hidden-ans');
+      });
+
+      document.getElementById('flashAudioBtn').addEventListener('click', () => {
+        const item = flashDeck[flashIndex];
+        if (item) playWord(item.hz, item.py);
+      });
+
+      document.getElementById('flashNextBtn').addEventListener('click', () => {
+        flashIndex++;
+        if (flashIndex >= flashDeck.length) shuffleDeck();
+        showFlashCard();
+      });
+    }
+
+    function togglePlayLesson(lesson, btn) {
+      if (!('speechSynthesis' in window)) return;
+      if (btn.classList.contains('playing')) {
+        playQueueToken++;
+        window.speechSynthesis.cancel();
+        btn.classList.remove('playing');
+        btn.textContent = '🔊 Putar Lesson ' + lesson.id;
+        return;
+      }
+      document.querySelectorAll('.lesson-play-all.playing').forEach(b => {
+        const lid = b.closest('.lesson-section').dataset.lesson;
+        b.classList.remove('playing');
+        b.textContent = '🔊 Putar Lesson ' + lid;
+      });
+      window.speechSynthesis.cancel();
+      const myToken = ++playQueueToken;
+      btn.classList.add('playing');
+      btn.textContent = '⏹️ Hentikan';
+
+      let idx = 0;
+      const speakNext = () => {
+        if (myToken !== playQueueToken || idx >= lesson.items.length) {
+          btn.classList.remove('playing');
+          btn.textContent = '🔊 Putar Lesson ' + lesson.id;
+          return;
+        }
+        const u = new SpeechSynthesisUtterance(lesson.items[idx].hz.replace(/[（）()]/g, ''));
+        u.lang = 'zh-CN';
+        u.rate = 0.78;
+        const v = getChineseVoice();
+        if (v) u.voice = v;
+        u.onend = () => {
+          idx++;
+          setTimeout(speakNext, 260);
+        };
+        u.onerror = () => {
+          btn.classList.remove('playing');
+          btn.textContent = '🔊 Putar Lesson ' + lesson.id;
+        };
+        window.speechSynthesis.speak(u);
+      };
+      speakNext();
+    }
+
+    // ── COLORIZE PAIR ENGINE (IDENTICAL TO BAB / REVIEW) ──
+    function isHanziChar(ch) {
+      return /[\u3007\u4e00-\u9fa5]/.test(ch);
+    }
+
+    const _A = '[aāáǎàĀÁǍÀ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+    const _finals = [
+      _I+_A+'ng', _I+_O+'ng', _U+_A+'ng', _U+_E+'ng',
+      _I+_A+'n', _I+_A+_O, _I+'ng', _U+_A+'i', _U+_A+'n', _U+_E+'n',
+      _A+'ng', _E+'ng', _O+'ng',
+      _A+'i', _E+'i', _A+_O, _O+'u', _A+'n', _E+'n',
+      _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
+      _V+_E, 'er',
+      _A, _O, _E, _I, _U, _V
+    ].join('|');
+    const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')r?', 'i');
+
+    const COLOR_PALETTE = [
+      '#e11d48', '#16a34a', '#2563eb', '#ea580c', '#7c3aed', '#0891b2',
+      '#c026d3', '#ca8a04', '#059669', '#4f46e5', '#d97706', '#db2777'
+    ];
+
+    function colorizePair(hanziStr, pinyinStr, charColorMap) {
+      const cleanHanzi = hanziStr.replace(/<[^>]+>/g, '');
+      const hanziChars = [];
+      for (const ch of cleanHanzi) {
+        if (isHanziChar(ch)) hanziChars.push(ch);
+      }
+      if (!hanziChars.length) return { hanzi: hanziStr, pinyin: pinyinStr };
+
+      const hzItems = [];
+      let prevColor = null;
+      for (let i = 0; i < cleanHanzi.length; i++) {
+        const ch = cleanHanzi[i];
+        if (isHanziChar(ch)) {
+          let chosenColor;
+          if (charColorMap && charColorMap[ch] && charColorMap[ch] !== prevColor) {
+            chosenColor = charColorMap[ch];
+          } else {
+            let baseIdx = Object.keys(charColorMap || {}).length + i;
+            let candidate = COLOR_PALETTE[baseIdx % COLOR_PALETTE.length];
+            let offset = 0;
+            while (candidate === prevColor && offset < COLOR_PALETTE.length) {
+              offset++;
+              candidate = COLOR_PALETTE[(baseIdx + offset) % COLOR_PALETTE.length];
+            }
+            chosenColor = candidate;
+            if (charColorMap && !charColorMap[ch]) {
+              charColorMap[ch] = chosenColor;
+            }
+          }
+          hzItems.push({ ch, color: chosenColor });
+          prevColor = chosenColor;
+        }
+      }
+
+      let outHz = '';
+      let hzAssignIdx = 0;
+      let inTag = false;
+      for (let i = 0; i < hanziStr.length; i++) {
+        const ch = hanziStr[i];
+        if (ch === '<') { inTag = true; outHz += ch; continue; }
+        if (inTag) { outHz += ch; if (ch === '>') inTag = false; continue; }
+        if (isHanziChar(ch)) {
+          const item = hzItems[hzAssignIdx++];
+          outHz += '<span style="color:' + item.color + ';font-weight:700;">' + ch + '</span>';
+        } else {
+          outHz += ch;
+        }
+      }
+
+      let outPy = '';
+      let hzIdx = 0;
+      let remaining = pinyinStr;
+      while (remaining.length > 0) {
+        const tagMatch = remaining.match(/^<[^>]+>/);
+        if (tagMatch) {
+          outPy += tagMatch[0];
+          remaining = remaining.substring(tagMatch[0].length);
+          continue;
+        }
+        const entityMatch = remaining.match(/^&[a-zA-Z0-9#]+;/);
+        if (entityMatch) {
+          outPy += entityMatch[0];
+          remaining = remaining.substring(entityMatch[0].length);
+          continue;
+        }
+        const labelMatch = remaining.match(/^(?:\d+\.\s*|[A-Z]\s*[:：]\s*)/);
+        if (labelMatch) {
+          outPy += labelMatch[0];
+          remaining = remaining.substring(labelMatch[0].length);
+          continue;
+        }
+        const acronymMatch = remaining.match(/^KTV(?![a-zA-Z])/);
+        if (acronymMatch) {
+          outPy += acronymMatch[0];
+          remaining = remaining.substring(acronymMatch[0].length);
+          continue;
+        }
+        const nonLetterMatch = remaining.match(/^[^a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv<&]+/);
+        if (nonLetterMatch) {
+          outPy += nonLetterMatch[0];
+          remaining = remaining.substring(nonLetterMatch[0].length);
+          continue;
+        }
+        const match = remaining.match(PINYIN_SYLL_RE);
+        if (match) {
+          const syll = match[0];
+          const isErhua = /r$/i.test(syll) &&
+                          !/^[eēéěè]r$/i.test(syll) &&
+                          hzIdx + 1 < hzItems.length &&
+                          hzItems[hzIdx + 1].ch === '儿';
+          if (isErhua) {
+            const rootSyll = syll.slice(0, -1);
+            const rootItem = hzItems[hzIdx];
+            const erItem = hzItems[hzIdx + 1];
+            outPy += '<span style="color:' + rootItem.color + ';font-weight:700;">' + rootSyll + '</span>' +
+                     '<span style="color:' + erItem.color + ';font-weight:700;">r</span>';
+            hzIdx += 2;
+          } else {
+            const item = hzItems[hzIdx];
+            if (item) {
+              outPy += '<span style="color:' + item.color + ';font-weight:700;">' + syll + '</span>';
+            } else {
+              outPy += syll;
+            }
+            hzIdx++;
+          }
+          remaining = remaining.substring(syll.length);
+        } else {
+          outPy += remaining[0];
+          remaining = remaining.substring(1);
+        }
+      }
+      return { hanzi: outHz, pinyin: outPy };
+    }
+
+    function applyPairGroup(hzEl, pyEl, charColorMap) {
+      if (!hzEl || !pyEl) return;
+      if (hzEl.dataset.origHtml === undefined) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (pyEl.dataset.origHtml === undefined) pyEl.dataset.origHtml = pyEl.innerHTML;
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    }
+
+    function applyColors() {
+      const charColorMap = {};
+      document.querySelectorAll('.vocab-entry').forEach(card => {
+        applyPairGroup(card.querySelector('.word-char'), card.querySelector('.word-pinyin'), charColorMap);
+        applyPairGroup(card.querySelector('.ex-hz'), card.querySelector('.ex-py'), charColorMap);
+      });
+    }
+
+    function removeColors() {
+      document.querySelectorAll('.word-char, .word-pinyin, .ex-hz, .ex-py').forEach(el => {
+        if (el.dataset.origHtml !== undefined) {
+          el.innerHTML = el.dataset.origHtml;
+        }
+        el.style.color = '';
+        el.style.fontWeight = '';
+      });
+    }
+
+    function updateToggleUI() {
+      const s = cl => document.body.classList.contains(cl);
+      const set = (id, cls) => {
+        const b = document.getElementById(id);
+        if (b) b.classList.toggle('active', s(cls));
+      };
+      set('btnPinyin', 'show-pinyin');
+      set('btnArti', 'show-arti');
+      set('btnVocab', 'show-vocab');
+      set('btnColor', 'show-color');
+    }
+
+    function togglePinyin() {
+      document.body.classList.toggle('show-pinyin');
+      localStorage.setItem('mandarin_show_pinyin', document.body.classList.contains('show-pinyin') ? '1' : '0');
+      updateToggleUI();
+    }
+
+    function toggleArti() {
+      document.body.classList.toggle('show-arti');
+      localStorage.setItem('mandarin_show_arti', document.body.classList.contains('show-arti') ? '1' : '0');
+      updateToggleUI();
+    }
+
+    function toggleVocab() {
+      const anchor = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 3);
+      const viewportOffset = anchor ? anchor.getBoundingClientRect().top : 0;
+      document.body.classList.toggle('show-vocab');
+      localStorage.setItem('mandarin_show_vocab', document.body.classList.contains('show-vocab') ? '1' : '0');
+      updateToggleUI();
+      if (anchor) {
+        const docOffsetAfter = anchor.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({ top: docOffsetAfter - viewportOffset, behavior: 'instant' });
+      }
+    }
+
+    function toggleColor() {
+      document.body.classList.toggle('show-color');
+      const on = document.body.classList.contains('show-color');
+      localStorage.setItem('mandarin_show_color', on ? '1' : '0');
+      on ? applyColors() : removeColors();
+      updateToggleUI();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      buildTabs();
+      renderLessons();
+      initFlashcards();
+
+      document.getElementById('searchInput').addEventListener('input', filterLessons);
+      document.getElementById('searchClear').addEventListener('click', () => {
+        const inp = document.getElementById('searchInput');
+        inp.value = '';
+        filterLessons();
+        inp.focus();
+      });
+
+      if (localStorage.getItem('mandarin_show_pinyin') === '1' || localStorage.getItem('mandarin_show_pinyin') === null) {
+        document.body.classList.add('show-pinyin');
+      } else {
+        document.body.classList.remove('show-pinyin');
+      }
+      if (localStorage.getItem('mandarin_show_arti') === '1' || localStorage.getItem('mandarin_show_arti') === null) {
+        document.body.classList.add('show-arti');
+      } else {
+        document.body.classList.remove('show-arti');
+      }
+      if (localStorage.getItem('mandarin_show_vocab') !== '0') {
+        document.body.classList.add('show-vocab');
+      } else {
+        document.body.classList.remove('show-vocab');
+      }
+      if (localStorage.getItem('mandarin_show_color') === '1' || localStorage.getItem('mandarin_show_color') === null) {
+        document.body.classList.add('show-color');
+        applyColors();
+      }
+      updateToggleUI();
+    });
+
+    // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+    let chineseVoice = null;
+    function getChineseVoice() {
+      if (!('speechSynthesis' in window)) return null;
+      if (chineseVoice) return chineseVoice;
+      const voices = window.speechSynthesis.getVoices();
+      const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+      chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                  || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                  || voices.find(v => isMainland(v))
+                  || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+      return chineseVoice;
+    }
+
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = () => {
+        chineseVoice = null;
+        getChineseVoice();
+      };
+    }
+
+    function playWord(hanzi, pinyin) {
+      if (!('speechSynthesis' in window)) return;
+      playQueueToken++;
+      document.querySelectorAll('.lesson-play-all.playing').forEach(b => {
+        const lid = b.closest('.lesson-section').dataset.lesson;
+        b.classList.remove('playing');
+        b.textContent = '🔊 Putar Lesson ' + lid;
+      });
+      window.speechSynthesis.cancel();
+      const textToSpeak = (hanzi || pinyin || '').replace(/[（）()]/g, '');
+      if (!textToSpeak) return;
+      const u = new SpeechSynthesisUtterance(textToSpeak);
+      u.lang = 'zh-CN';
+      u.rate = 0.78;
+      const v = getChineseVoice();
+      if (v) u.voice = v;
+      window.speechSynthesis.speak(u);
+    }
+  </script>
+</body>
+</html>

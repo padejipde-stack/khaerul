@@ -1,0 +1,2994 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jichu Review · 基础复习 (Review Menyeluruh HSK 1: Bab 1 – 15)</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🈶</text></svg>" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    :root {
+      --primary:      #b91c1c; /* Imperial Crimson Review */
+      --primary-dark: #7f1d1d;
+      --primary-soft: rgba(185, 28, 28, 0.08);
+      --gold:         #d97706;
+      --bg:           #f4f6f9;
+      --card-bg:      #ffffff;
+      --text:         #2d3436;
+      --sub:          #636e72;
+      --border:       #e2e8f0;
+      --radius:       16px;
+      --shadow:       0 4px 20px rgba(0, 0, 0, 0.06);
+      --font-pinyin:  'Poppins', sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 3.5rem;
+    }
+
+    /* ── HEADER RESMI ── */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '复习';
+      position: absolute;
+      font-size: 11rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.06);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      user-select: none;
+      line-height: 1;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      position: relative;
+    }
+    header p {
+      margin-top: 0.35rem;
+      font-size: 0.88rem;
+      opacity: 0.92;
+      position: relative;
+    }
+    header .bab {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      border-radius: 20px;
+      padding: 0.2rem 0.95rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-top: 0.65rem;
+      position: relative;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* ── MODERN STICKY NAVBAR ── */
+    .nav-bar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: grid !important;
+      grid-template-columns: 1fr auto 1fr !important;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .nav-side-left { display: flex; justify-content: flex-start; align-items: center; }
+    .nav-center { display: flex; justify-content: center; align-items: center; }
+    .nav-side-right { display: flex; justify-content: flex-end; align-items: center; }
+    .nav-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 0.45rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .nav-home-btn:hover { background: #e2e8f0; color: #0f172a; }
+    .nav-pager-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+    .nav-pager-btn.prev {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid var(--border);
+    }
+    .nav-pager-btn.prev:hover { background: #e2e8f0; color: #0f172a; transform: translateX(-2px); }
+    .nav-pager-btn.next {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    .nav-pager-btn.next:hover { background: var(--primary-dark); transform: translateX(2px); }
+
+    /* ── LAYOUT WRAP ── */
+    .wrap {
+      max-width: 860px;
+      margin: 1.5rem auto 2.5rem;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+
+    .section-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* ── CLASSROOM BOX ── */
+    .classroom-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      border-left: 5px solid var(--primary);
+    }
+    .classroom-header {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+      padding-bottom: 0.85rem;
+    }
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+      font-family: 'Noto Sans SC', sans-serif;
+    }
+    .av-review { background: linear-gradient(135deg, #b91c1c, #7f1d1d); }
+    .av-gold   { background: linear-gradient(135deg, #d97706, #92400e); }
+    .av-teal   { background: linear-gradient(135deg, #0d9488, #115e59); }
+    .av-blue   { background: linear-gradient(135deg, #0284c7, #0369a1); }
+    .av-purple { background: linear-gradient(135deg, #7c3aed, #5b21b6); }
+    .av-green  { background: linear-gradient(135deg, #15803d, #14532d); }
+
+    .classroom-intro { display: flex; flex-direction: column; gap: 0.2rem; }
+    .classroom-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: #fef2f2;
+      color: #991b1b;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.65rem;
+      border-radius: 6px;
+      align-self: flex-start;
+      letter-spacing: 0.3px;
+      border: 1px solid #fecaca;
+    }
+    .classroom-desc {
+      font-size: 0.85rem;
+      color: var(--sub);
+      line-height: 1.5;
+    }
+    .classroom-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+    .classroom-item {
+      background: #f8fafc;
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      border: 1.5px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .classroom-item:hover {
+      border-color: #cbd5e1;
+      transform: translateX(3px);
+    }
+    .item-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .item-number {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .item-body {
+      font-size: 0.85rem;
+      color: #475569;
+      line-height: 1.55;
+    }
+
+    /* ── QUICK JUMP NAV GRID ── */
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 0.6rem;
+    }
+    .toc-pill {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #ffffff;
+      border: 1px solid #fecaca;
+      border-radius: 10px;
+      padding: 0.55rem 0.75rem;
+      text-decoration: none;
+      color: #1e293b;
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .toc-pill:hover {
+      background: #fef2f2;
+      border-color: var(--primary);
+      transform: translateY(-2px);
+      box-shadow: 0 3px 10px rgba(185, 28, 28, 0.12);
+    }
+    .toc-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.74rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* ── RULE BANNER & CONTRAST BOX ── */
+    .rule-banner {
+      background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+      border: 1.5px solid #fdba74;
+      border-radius: 12px;
+      padding: 0.95rem 1.15rem;
+      font-size: 0.86rem;
+      color: #7c2d12;
+      line-height: 1.6;
+    }
+    .rule-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+    }
+    .rule-card {
+      background: #fff;
+      border: 1.5px solid #e2e8f0;
+      border-top: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+      font-size: 0.84rem;
+      line-height: 1.55;
+    }
+    .rule-card.alt { border-top-color: var(--gold); }
+
+    /* ── SELECTION BOX & CARDS ── */
+    .selection-box {
+      background: #fffbeb;
+      border: 1.5px dashed #fcd34d;
+      border-radius: 14px;
+      padding: 1rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+    .selection-box-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #92400e;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .selection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.7rem;
+    }
+    .selection-item {
+      background: #ffffff;
+      padding: 0.65rem 0.9rem;
+      border-radius: 10px;
+      border: 1.5px solid #fde68a;
+      font-size: 0.86rem;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .selection-item:hover {
+      border-color: #d97706;
+      background: #fffbeb;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(217, 119, 6, 0.12);
+    }
+    .selection-letter {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: #fef3c7;
+      color: #92400e;
+      font-weight: 800;
+      font-size: 0.8rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* ── PICTURE MATCH & DESCRIBE CARDS ── */
+    .pic-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+    }
+    .pic-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.55rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .pic-card:hover {
+      border-color: var(--primary);
+      box-shadow: 0 6px 16px rgba(185, 28, 28, 0.1);
+      transform: translateY(-2px);
+    }
+    .pic-emoji-scene {
+      width: 100%;
+      min-height: 76px;
+      background: linear-gradient(135deg, #fff7ed 0%, #fef2f2 100%);
+      border: 1px solid #fed7aa;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0.6rem;
+      gap: 0.2rem;
+    }
+    .pic-emoji-main { font-size: 2.1rem; line-height: 1.1; }
+    .pic-scene-caption { font-size: 0.74rem; color: #7c2d12; font-weight: 600; }
+
+    /* ── WORKBOOK CLOZE & PAIRING STYLES ── */
+    .cloze-box-card {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 1.05rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+    }
+    .cloze-sentence-display {
+      text-align: center;
+      padding: 0.9rem 0.75rem;
+      background: #fef2f2;
+      border-radius: 10px;
+      border: 1.5px solid #fecaca;
+      margin-bottom: 0.75rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .cloze-sentence-display:hover {
+      background: #fee2e2;
+      border-color: #f87171;
+      transform: translateY(-1px);
+    }
+    .cloze-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.45;
+    }
+    .cloze-py {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-top: 0.2rem;
+    }
+    .cloze-arti {
+      font-size: 0.82rem;
+      color: #475569;
+      margin-top: 0.35rem;
+      border-top: 1px dashed #fca5a5;
+      padding-top: 0.35rem;
+    }
+    .cloze-blank-tag {
+      color: #15803d;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      font-weight: 700;
+      padding: 0 0.2rem;
+      border-radius: 4px;
+      background: rgba(22, 163, 74, 0.08);
+      transition: all 0.2s ease;
+    }
+    body.quiz-hide .cloze-blank-tag {
+      color: transparent !important;
+      background: #e2e8f0 !important;
+      border-bottom: 2px solid #64748b;
+      text-decoration: none;
+      user-select: none;
+    }
+    body.quiz-hide .cloze-blank-tag * { color: transparent !important; }
+    body.quiz-hide .quiz-reveal-box { filter: blur(6px); user-select: none; }
+
+    .soal-pembahasan {
+      font-size: 0.82rem;
+      color: #334155;
+      background: #f8fafc;
+      border-left: 3.5px solid #10b981;
+      border-radius: 0 8px 8px 0;
+      padding: 0.55rem 0.85rem;
+      margin-top: 0.55rem;
+      line-height: 1.55;
+    }
+    .vocab-pills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.65rem;
+      padding-top: 0.55rem;
+      border-top: 1px dashed #e2e8f0;
+    }
+    .vocab-pill {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 0.25rem 0.55rem;
+      font-size: 0.78rem;
+      color: #334155;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .vocab-pill:hover { background: #e2e8f0; border-color: #94a3b8; }
+    .vocab-pill strong { font-family: 'Noto Sans SC', sans-serif; font-weight: 700; color: #0f172a; }
+    .vocab-pill .vocab-py { color: var(--primary); font-weight: 600; }
+
+    /* ── MATCHING / PAIRING CARDS ── */
+    .pair-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 0.75rem;
+    }
+    .pair-box-card {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 0.95rem 1rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .pair-box-card:hover {
+      border-color: var(--primary);
+      background: #fef2f2;
+      transform: translateY(-2px);
+    }
+    .pair-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .pair-prompt-badge {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 8px;
+    }
+    .pair-ans-badge {
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #86efac;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 0.18rem 0.55rem;
+      border-radius: 6px;
+    }
+    .pair-box-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #1e293b;
+    }
+    .pair-box-py {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    /* ── TONGUE TWISTER ── */
+    .twister-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .twister-line {
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 0.9rem 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+    .twister-line:hover {
+      background: #fef2f2;
+      border-color: #fca5a5;
+      transform: translateY(-1px);
+    }
+    .tw-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.55;
+    }
+    .tw-py {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--primary);
+      line-height: 1.45;
+    }
+    .tw-id {
+      font-size: 0.81rem;
+      color: #475569;
+      margin-top: 0.2rem;
+      padding-top: 0.25rem;
+      border-top: 1px dashed #e2e8f0;
+    }
+
+    /* ── MOTIVATIONAL CLOSING CARD ── */
+    .closing-hero {
+      background: linear-gradient(135deg, #b91c1c 0%, #7f1d1d 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 2rem 1.4rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      border: 2px solid #f59e0b;
+      box-shadow: 0 8px 24px rgba(185, 28, 28, 0.22);
+      transition: transform 0.2s ease;
+    }
+    .closing-hero:hover { transform: translateY(-2px); }
+    .closing-hero-main {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 0.4rem;
+    }
+    .closing-hero-sub {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: #fef3c7;
+    }
+    .closing-hero-py {
+      font-size: 0.92rem;
+      color: #fde68a;
+      margin-top: 0.35rem;
+      font-weight: 500;
+    }
+
+    /* ── HANZI CHOICE PAIR ── */
+    .hanzi-choice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+    }
+    .hanzi-choice-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+    .choice-vs-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .choice-chip-ok {
+      background: #ecfdf5;
+      border: 2px solid #10b981;
+      color: #065f46;
+      border-radius: 10px;
+      padding: 0.4rem 0.85rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .choice-chip-no {
+      background: #fef2f2;
+      border: 1.5px dashed #fca5a5;
+      color: #991b1b;
+      border-radius: 10px;
+      padding: 0.4rem 0.85rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      text-decoration: line-through;
+      opacity: 0.78;
+    }
+
+    /* ── TYPOGRAPHY & COLOR PAIRS ── */
+    .bubble-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.45;
+    }
+    .bubble-pinyin {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--primary);
+      line-height: 1.35;
+    }
+    .bubble-arti {
+      font-size: 0.82rem;
+      color: #475569;
+      margin-top: 0.25rem;
+      line-height: 1.45;
+    }
+    .obj-hz { font-family: 'Noto Sans SC', sans-serif; font-weight: 700; }
+    .obj-py { font-size: 0.88em; color: #64748b; font-weight: 600; }
+    body.show-pinyin .obj-py::before { content: "("; font-style: normal; }
+    body.show-pinyin .obj-py::after { content: ")"; font-style: normal; }
+
+    /* ── WORD CARD GRID ── */
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+      gap: 0.85rem;
+    }
+    .word-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 0.9rem 0.75rem;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .word-card:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); background: #ffffff; }
+    .word-char { font-family: 'Noto Sans SC', sans-serif; font-size: 1.6rem; font-weight: 700; color: var(--primary-dark); line-height: 1.2; }
+    .word-pinyin { font-size: 0.78rem; color: #64748b; font-weight: 600; margin-top: 0.25rem; }
+    .word-arti { font-size: 0.78rem; color: var(--text); margin-top: 0.3rem; line-height: 1.35; }
+
+    /* ── DESCRIBE PICTURE ROW ── */
+    .describe-row {
+      display: grid;
+      grid-template-columns: 125px 1fr;
+      gap: 1rem;
+      align-items: center;
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem;
+    }
+    .describe-art {
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      border: 1px solid #fde68a;
+      border-radius: 12px;
+      padding: 0.75rem 0.5rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .describe-art .big-icon { font-size: 2.3rem; line-height: 1.1; }
+    .describe-art .art-label { font-size: 0.72rem; font-weight: 700; color: #92400e; }
+
+    /* ── DRILL MODE BUTTON ── */
+    .drill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: #fef2f2;
+      color: #991b1b;
+      border: 1.5px solid #fca5a5;
+      border-radius: 10px;
+      padding: 0.5rem 0.9rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .drill-btn:hover { background: #fee2e2; }
+    .drill-btn.active {
+      background: #1e293b;
+      color: #fff;
+      border-color: #0f172a;
+    }
+
+    /* ── DIALOG TOOLBAR (FIXED FLOATING DOCK) ── */
+    .dialog-toolbar {
+      position: fixed;
+      bottom: 1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 2rem);
+      max-width: 720px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.04);
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      border: 1px solid rgba(226, 232, 240, 0.95);
+    }
+    .toolbar-title {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .toolbar-buttons {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex: 1;
+      justify-content: flex-end;
+    }
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.45rem 0.75rem;
+      border-radius: 12px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+    .toggle-switch-btn:hover { background: #e2e8f0; color: #0f172a; border-color: #94a3b8; transform: translateY(-1px); }
+    .toggle-switch-btn.active { background: #ecfdf5; color: #047857; border-color: #10b981; box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25); }
+    .toggle-switch-btn#btnColor.active { background: #fef3c7; color: #b45309; border-color: #f59e0b; box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3); }
+
+    /* ── VISIBILITY TOGGLES ── */
+    body:not(.show-pinyin) .bubble-pinyin,
+    body:not(.show-pinyin) .cloze-py,
+    body:not(.show-pinyin) .pair-box-py,
+    body:not(.show-pinyin) .word-pinyin,
+    body:not(.show-pinyin) .obj-py,
+    body:not(.show-pinyin) .vocab-py,
+    body:not(.show-pinyin) .tw-py,
+    body:not(.show-pinyin) .closing-hero-py,
+    body:not(.show-pinyin) .inline-pinyin { display: none !important; }
+
+    body:not(.show-arti) .bubble-arti,
+    body:not(.show-arti) .cloze-arti,
+    body:not(.show-arti) .word-arti,
+    body:not(.show-arti) .opt-arti,
+    body:not(.show-arti) .tw-id,
+    body:not(.show-arti) .inline-arti { display: none !important; }
+
+    body:not(.show-vocab) .soal-pembahasan,
+    body:not(.show-vocab) .vocab-pills-list,
+    body:not(.show-vocab) .sub-breakdown { display: none !important; }
+
+    .bubble-pinyin, .cloze-py, .pair-box-py, .word-pinyin, .obj-py, .vocab-py, .tw-py, .inline-pinyin { font-style: normal !important; }
+
+    @media (max-width: 640px) {
+      header h1 { font-size: 1.4rem; }
+      .wrap { margin: 1.2rem auto 2rem; gap: 1.35rem; }
+      .rule-grid-2, .pic-grid-4, .hanzi-choice-grid, .selection-grid, .pair-grid { grid-template-columns: 1fr !important; }
+      .describe-row { grid-template-columns: 1fr; }
+      .dialog-toolbar { bottom: 0.8rem; width: calc(100% - 1.2rem); padding: 0.5rem 0.6rem; }
+      .toolbar-title { display: none; }
+      .toolbar-buttons { width: 100%; justify-content: space-between; gap: 0.35rem; }
+      .toggle-switch-btn { flex: 1; padding: 0.45rem 0.35rem; font-size: 1.05rem; }
+    }
+  </style>
+</head>
+<body class="show-pinyin show-arti show-vocab">
+
+  <!-- ══ HEADER RESMI ══ -->
+  <header>
+    <h1>🎯 Jichu Review · 基础复习</h1>
+    <p>Evaluasi &amp; Rangkuman Terpadu HSK 1 (Bab 1 – Bab 15) · Persiapan Menuju HSK 2</p>
+    <div class="bab">Jichu Review — 24 Topik Inti Tata Bahasa, Aksara, Satuan, Bacaan, Dialog &amp; Latihan Gambar</div>
+    <div style="margin-top:0.55rem;">
+      <a href="jichu_vocab2.html" style="display:inline-flex;align-items:center;gap:0.35rem;background:rgba(255,255,255,0.22);color:#fff;text-decoration:none;padding:0.3rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:600;border:1px solid rgba(255,255,255,0.4);transition:all 0.2s ease;">
+        📖 Buka Vocab Book 2 (Lesson 8 – 15) →
+      </a>
+    </div>
+  </header>
+
+  <!-- ══ MODERN STICKY NAVBAR ══ -->
+  <nav class="nav-bar">
+    <div class="nav">
+      <div class="nav-side-left">
+        <a href="Bab15.html" class="nav-pager-btn prev" title="Kembali ke Bab 15">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          <span>Bab 15</span>
+        </a>
+      </div>
+
+      <div class="nav-center">
+        <a href="../index.html" class="nav-home-btn" title="Kembali ke Menu Utama">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          <span class="label">Menu Utama</span>
+        </a>
+      </div>
+
+      <div class="nav-side-right">
+        <a href="xinchuji_vocab.html" class="nav-pager-btn next" title="Lanjut ke Xin Chuji Vocab Book">
+          <span>Xin Chuji Vocab</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ KONTEN UTAMA ══ -->
+  <div class="wrap">
+
+    <!-- ── PENGANTAR & PETA MATERI ── -->
+    <div>
+      <div class="section-title">🗺️ Pengantar &amp; Peta 24 Materi Review · 基础复习大纲</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="classroom-header">
+          <div class="avatar av-gold">语</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">小语讲堂 · Jīchǔ Review (Bab 1 – 15)</div>
+            <div class="classroom-desc">
+              Halaman ini merangkum <strong>24 topik penting tingkat dasar (基础 Jīchǔ)</strong> mulai dari sapaan, perpisahan, ketepatan Hanzi, pola tata bahasa kunci, penanggalan &amp; jam, kata satuan, bacaan nyaring, tanya jawab, <em>tongue twister</em>, hingga melengkapi dialog. Klik kotak mana saja untuk mendengarkan audio Mandarin.
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem;">
+          <div style="font-size:0.83rem; color:#475569;">
+            💡 Gunakan tombol dock di bawah untuk menyembunyikan/menampilkan Pinyin (🔤), Arti (🇮🇩), Pembahasan (📖), atau Warna Kontras (🎨).
+          </div>
+          <button id="btnQuizHide" type="button" class="drill-btn" onclick="toggleQuizHide()">
+            <span>👁️</span>
+            <span id="quizHideLabel">Mode Uji Diri: Sembunyikan Isian</span>
+          </button>
+        </div>
+
+        <div class="toc-grid">
+          <a href="#sec-1" class="toc-pill"><span class="toc-num">1</span> Match the Picture (Sapaan)</a>
+          <a href="#sec-2" class="toc-pill"><span class="toc-num">2</span> Saying Goodbye (……见)</a>
+          <a href="#sec-3" class="toc-pill"><span class="toc-num">3</span> Choose the Right Hanzi</a>
+          <a href="#sec-4" class="toc-pill"><span class="toc-num">4</span> Kepemilikan 的</a>
+          <a href="#sec-5" class="toc-pill"><span class="toc-num">5</span> 几岁 vs 多大 (Usia)</a>
+          <a href="#sec-6" class="toc-pill"><span class="toc-num">6</span> 会 vs 能 (Bisa)</a>
+          <a href="#sec-7" class="toc-pill"><span class="toc-num">7</span> 怎么 + Verb</a>
+          <a href="#sec-8" class="toc-pill"><span class="toc-num">8</span> 日期表达 (Tanggal)</a>
+          <a href="#sec-9" class="toc-pill"><span class="toc-num">9</span> 在/去 + 地方 + 做什么</a>
+          <a href="#sec-10" class="toc-pill"><span class="toc-num">10</span> 几 vs 多少 (Jumlah)</a>
+          <a href="#sec-11" class="toc-pill"><span class="toc-num">11</span> Describe Pictures 1</a>
+          <a href="#sec-12" class="toc-pill"><span class="toc-num">12</span> 有 &amp; 在</a>
+          <a href="#sec-13" class="toc-pill"><span class="toc-num">13</span> 时间表达 (Jam)</a>
+          <a href="#sec-14" class="toc-pill"><span class="toc-num">14</span> 前 &amp; 后 (Sebelum/Sesudah)</a>
+          <a href="#sec-15" class="toc-pill"><span class="toc-num">15</span> Describe Pictures 2</a>
+          <a href="#sec-16" class="toc-pill"><span class="toc-num">16</span> Latihan Tata Bahasa</a>
+          <a href="#sec-17" class="toc-pill"><span class="toc-num">17</span> Susun Kalimat (2)</a>
+          <a href="#sec-18" class="toc-pill"><span class="toc-num">18</span> 3 Magic Words (请·谢谢·对不起)</a>
+          <a href="#sec-19" class="toc-pill"><span class="toc-num">19</span> 个 vs 口 &amp; Kata Satuan</a>
+          <a href="#sec-20" class="toc-pill"><span class="toc-num">20</span> Read Aloud (Bacaan)</a>
+          <a href="#sec-21" class="toc-pill"><span class="toc-num">21</span> 回答问题 (Tanya Jawab)</a>
+          <a href="#sec-22" class="toc-pill"><span class="toc-num">22</span> Tongue Twister (绕口令)</a>
+          <a href="#sec-23" class="toc-pill"><span class="toc-num">23</span> Complete the Dialogues</a>
+          <a href="#sec-24" class="toc-pill"><span class="toc-num">24</span> Penutup Motivasi (加油!)</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 1: MATCH THE PICTURE (SAPAAN) ══ -->
+    <div id="sec-1">
+      <div class="section-title">🖼️ 1. Match the Picture! · 问候语 (Ungkapan Sapaan)</div>
+      <div class="classroom-box">
+        <div class="classroom-header">
+          <div class="avatar av-review">1</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">Bagian 1 · Mencocokkan Gambar Sapaan</div>
+            <div class="classroom-desc">Pasangkan situasi gambar berikut dengan sapaan bahasa Mandarin yang paling tepat.</div>
+          </div>
+        </div>
+
+        <div class="pic-grid-4">
+          <div class="pic-card" onclick="playWord('您好！', 'Nín hǎo!')">
+            <div class="pic-emoji-scene">
+              <div class="pic-emoji-main">👵🏼🦽</div>
+              <div class="pic-scene-caption">Gambar 1 · Menyapa orang tua / lansia dengan sopan</div>
+            </div>
+            <div class="bubble-pinyin">Nín hǎo</div>
+            <div class="bubble-hanzi"><span class="cloze-blank-tag">您好</span></div>
+            <div class="bubble-arti"><strong>Pilihan D</strong> · Halo (sopan / untuk orang lebih tua)</div>
+          </div>
+
+          <div class="pic-card" onclick="playWord('大家好！', 'Dàjiā hǎo!')">
+            <div class="pic-emoji-scene">
+              <div class="pic-emoji-main">👥💬</div>
+              <div class="pic-scene-caption">Gambar 2 · Menyapa sekelompok orang / audiens</div>
+            </div>
+            <div class="bubble-pinyin">Dàjiā hǎo</div>
+            <div class="bubble-hanzi"><span class="cloze-blank-tag">大家好</span></div>
+            <div class="bubble-arti"><strong>Pilihan A</strong> · Halo semua</div>
+          </div>
+
+          <div class="pic-card" onclick="playWord('你们好！', 'Nǐmen hǎo!')">
+            <div class="pic-emoji-scene">
+              <div class="pic-emoji-main">🧑🏻👩🏻🎁</div>
+              <div class="pic-scene-caption">Gambar 3 · Menyapa beberapa teman (jamak)</div>
+            </div>
+            <div class="bubble-pinyin">Nǐmen hǎo</div>
+            <div class="bubble-hanzi"><span class="cloze-blank-tag">你们好</span></div>
+            <div class="bubble-arti"><strong>Pilihan C</strong> · Halo (kalian)</div>
+          </div>
+
+          <div class="pic-card" onclick="playWord('老师好！', 'Lǎoshī hǎo!')">
+            <div class="pic-emoji-scene">
+              <div class="pic-emoji-main">👩🏻‍🏫📘</div>
+              <div class="pic-scene-caption">Gambar 4 · Menyapa ibu/bapak guru di kelas</div>
+            </div>
+            <div class="bubble-pinyin">Lǎoshī hǎo</div>
+            <div class="bubble-hanzi"><span class="cloze-blank-tag">老师好</span></div>
+            <div class="bubble-arti"><strong>Pilihan B</strong> · Halo (guru)</div>
+          </div>
+        </div>
+
+        <div class="selection-box">
+          <div class="selection-box-title">📚 Bank Pilihan Sapaan (A – D) · Klik untuk mendengarkan:</div>
+          <div class="selection-grid">
+            <div class="selection-item" onclick="playWord('大家好', 'Dàjiā hǎo')">
+              <span class="selection-letter">A</span>
+              <div><span class="color-pair"><strong class="obj-hz">大家好</strong> <span class="obj-py">Dàjiā hǎo</span></span> <span class="opt-arti">= halo semua</span></div>
+            </div>
+            <div class="selection-item" onclick="playWord('老师好', 'Lǎoshī hǎo')">
+              <span class="selection-letter">B</span>
+              <div><span class="color-pair"><strong class="obj-hz">老师好</strong> <span class="obj-py">Lǎoshī hǎo</span></span> <span class="opt-arti">= halo (guru)</span></div>
+            </div>
+            <div class="selection-item" onclick="playWord('你们好', 'Nǐmen hǎo')">
+              <span class="selection-letter">C</span>
+              <div><span class="color-pair"><strong class="obj-hz">你们好</strong> <span class="obj-py">Nǐmen hǎo</span></span> <span class="opt-arti">= halo (kalian)</span></div>
+            </div>
+            <div class="selection-item" onclick="playWord('您好', 'Nín hǎo')">
+              <span class="selection-letter">D</span>
+              <div><span class="color-pair"><strong class="obj-hz">您好</strong> <span class="obj-py">Nín hǎo</span></span> <span class="opt-arti">= halo (sopan / u/ orang lebih tua)</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 2: SAYING GOODBYE ══ -->
+    <div id="sec-2">
+      <div class="section-title">👋 2. Saying Goodbye... · 再见 &amp; Keterangan Waktu + 见</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="classroom-header">
+          <div class="avatar av-gold">2</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">Bagian 2 · Pola Perpisahan</div>
+            <div class="classroom-desc">Lengkapi ungkapan sampai jumpa menggunakan pola <strong>Keterangan Waktu + 见</strong>.</div>
+          </div>
+        </div>
+
+        <div class="rule-banner" style="cursor:pointer;" onclick="playWord('再见，明天见！', 'Zàijiàn, míngtiān jiàn!')">
+          📌 <strong>Rumus Baku:</strong> <span class="color-pair"><strong class="obj-hz">再见</strong> <span class="obj-py">zàijiàn</span></span> = sampai jumpa.<br/>
+          👉 Pola janji bertemu lagi: <strong>Keterangan Waktu + <span class="color-pair"><strong class="obj-hz">见</strong> <span class="obj-py">jiàn</span></span></strong> · Contoh: <span class="color-pair"><strong class="obj-hz">明天见</strong> <span class="obj-py">míngtiān jiàn</span></span> (sampai jumpa besok).
+        </div>
+
+        <div class="classroom-list">
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('后天见！', 'Hòutiān jiàn!')">
+              <div class="cloze-py">1. Hòutiān jiàn!</div>
+              <div class="cloze-hz">1. <span class="cloze-blank-tag">后天</span> 见！</div>
+              <div class="cloze-arti">Sampai jumpa <strong>lusa</strong>!</div>
+            </div>
+            <div class="soal-pembahasan">💡 <strong>后天</strong> (hòutiān) = lusa (2 hari setelah hari ini). Bandingkan dengan <strong>明天</strong> (míngtiān = besok).</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('八点见！', 'Bā diǎn jiàn!')">
+              <div class="cloze-py">2. Bā diǎn jiàn!</div>
+              <div class="cloze-hz">2. <span class="cloze-blank-tag">八点</span> 见！</div>
+              <div class="cloze-arti">Sampai jumpa <strong>jam delapan</strong>!</div>
+            </div>
+            <div class="soal-pembahasan">💡 <strong>八点</strong> (bā diǎn) = pukul 8.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('下个星期见！', 'Xià gè xīngqī jiàn!')">
+              <div class="cloze-py">3. Xià gè xīngqī jiàn!</div>
+              <div class="cloze-hz">3. <span class="cloze-blank-tag">下个星期</span> 见！</div>
+              <div class="cloze-arti">Sampai jumpa <strong>minggu depan</strong>!</div>
+            </div>
+            <div class="soal-pembahasan">💡 <strong>下个星期</strong> (xià gè xīngqī) = minggu depan (dapat juga ditulis 下星期).</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('星期一见！', 'Xīngqīyī jiàn!')">
+              <div class="cloze-py">4. Xīngqīyī jiàn!</div>
+              <div class="cloze-hz">4. <span class="cloze-blank-tag">星期一</span> 见！</div>
+              <div class="cloze-arti">Sampai jumpa <strong>hari Senin</strong>!</div>
+            </div>
+            <div class="soal-pembahasan">💡 <strong>星期一</strong> (xīngqīyī) = hari Senin (星期 + angka 一 sampai 六, dan Minggu = 星期天/日).</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('晚上见！', 'Wǎnshang jiàn!')">
+              <div class="cloze-py">5. Wǎnshang jiàn!</div>
+              <div class="cloze-hz">5. <span class="cloze-blank-tag">晚上</span> 见！</div>
+              <div class="cloze-arti">Sampai jumpa <strong>nanti malam</strong>!</div>
+            </div>
+            <div class="soal-pembahasan">💡 <strong>晚上</strong> (wǎnshang) = malam hari.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 3: CHOOSE THE RIGHT HANZI ══ -->
+    <div id="sec-3">
+      <div class="section-title">✍️ 3. Choose the Right Hanzi · 辨别汉字 (Membedakan Aksara Mirip)</div>
+      <div class="classroom-box" style="border-left: 5px solid #0d9488;">
+        <div class="classroom-header">
+          <div class="avatar av-teal">3</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#ccfbf1; color:#115e59; border-color:#99f6e4;">Bagian 3 · Ketelitian Aksara Hanzi</div>
+            <div class="classroom-desc">Pilih penulisan Hanzi yang benar dan kenali karakter pengecoh yang bentuknya mirip.</div>
+          </div>
+        </div>
+
+        <div class="hanzi-choice-grid">
+          <div class="hanzi-choice-card">
+            <div style="font-size:0.82rem; font-weight:700; color:#475569; text-align:center;">🧱 Gambar 1 · NAME (Nama)</div>
+            <div class="choice-vs-row">
+              <span class="choice-chip-ok" onclick="playWord('名字', 'míngzi')">名字 ✓</span>
+              <span class="choice-chip-no">名子</span>
+            </div>
+            <div class="bubble-pinyin" style="text-align:center;">míngzi</div>
+            <div class="soal-pembahasan">✅ Benar: <span class="color-pair"><strong class="obj-hz">名字</strong> <span class="obj-py">míngzi</span></span>. Jangan tertukar <strong>字</strong> (zì = huruf/aksara) dengan <strong>子</strong> (zi).</div>
+          </div>
+
+          <div class="hanzi-choice-card">
+            <div style="font-size:0.82rem; font-weight:700; color:#475569; text-align:center;">🧍🧍🧍 Gambar 2 · Orang</div>
+            <div class="choice-vs-row">
+              <span class="choice-chip-ok" onclick="playWord('人', 'rén')">人 ✓</span>
+              <span class="choice-chip-no" onclick="playWord('入', 'rù')" style="cursor:pointer;">入</span>
+            </div>
+            <div class="bubble-pinyin" style="text-align:center;">rén (orang) vs rù (masuk)</div>
+            <div class="soal-pembahasan">✅ Benar: <span class="color-pair"><strong class="obj-hz">人</strong> <span class="obj-py">rén</span></span> = orang. Karakter <span class="color-pair"><strong class="obj-hz">入</strong> <span class="obj-py">rù</span></span> berarti "masuk".</div>
+          </div>
+
+          <div class="hanzi-choice-card">
+            <div style="font-size:0.82rem; font-weight:700; color:#475569; text-align:center;">🎒 Gambar 3 · Siswa / Murid</div>
+            <div class="choice-vs-row">
+              <span class="choice-chip-ok" onclick="playWord('学生', 'xuésheng')">学生 ✓</span>
+              <span class="choice-chip-no">学尘</span>
+            </div>
+            <div class="bubble-pinyin" style="text-align:center;">xuésheng</div>
+            <div class="soal-pembahasan">✅ Benar: <span class="color-pair"><strong class="obj-hz">学生</strong> <span class="obj-py">xuésheng</span></span>. Jangan tertukar <strong>生</strong> (shēng) dengan <strong>尘</strong> (chén = debu).</div>
+          </div>
+
+          <div class="hanzi-choice-card">
+            <div style="font-size:0.82rem; font-weight:700; color:#475569; text-align:center;">👩🏻‍🏫 Gambar 4 · Guru</div>
+            <div class="choice-vs-row">
+              <span class="choice-chip-no">老市</span>
+              <span class="choice-chip-ok" onclick="playWord('老师', 'lǎoshī')">老师 ✓</span>
+            </div>
+            <div class="bubble-pinyin" style="text-align:center;">lǎoshī</div>
+            <div class="soal-pembahasan">✅ Benar: <span class="color-pair"><strong class="obj-hz">老师</strong> <span class="obj-py">lǎoshī</span></span>. Jangan tertukar <strong>师</strong> (shī = guru) dengan <strong>市</strong> (shì = kota/pasar).</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 4: KEPEMILIKAN 的 ══ -->
+    <div id="sec-4">
+      <div class="section-title">🏷️ 4. Kepemilikan 的 (de) · Partikel Kepunyaan</div>
+      <div class="classroom-box" style="border-left: 5px solid #7c3aed;">
+        <div class="classroom-header">
+          <div class="avatar av-purple">4</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#f3e8ff; color:#6b21a8; border-color:#d8b4fe;">Bagian 4 · Lengkapi Menggunakan 的</div>
+            <div class="classroom-desc">Pola kepemilikan <strong>Subjek + 的 + Objek</strong> serta aturan penghilangan <strong>的</strong> untuk hubungan orang terdekat.</div>
+          </div>
+        </div>
+
+        <div class="rule-banner">
+          📌 <strong>Kaidah Penting Partikel <span class="color-pair"><strong class="obj-hz">的</strong> <span class="obj-py">de</span></span>:</strong><br/>
+          1. <strong>S + 的 + Objek</strong> menyatakan kepemilikan / kepunyaan.<br/>
+          2. Jika objeknya berupa <strong>orang / hubungan dekat</strong> (keluarga, teman, pacar, guru), partikel <strong>的 boleh dihilangkan</strong> (contoh: 我妈妈, 我同学).<br/>
+          3. Kosakata kunci: <span class="color-pair"><strong class="obj-hz">刘小明</strong> <span class="obj-py">Liú Xiǎomíng</span></span>, <span class="color-pair"><strong class="obj-hz">英语</strong> <span class="obj-py">Yīngyǔ</span></span> (bahasa Inggris).
+        </div>
+
+        <div class="classroom-list">
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('他是我的同学。', 'Tā shì wǒ de tóngxué.')">
+              <div class="cloze-py">1. Tā shì wǒ (de) tóngxué.</div>
+              <div class="cloze-hz">1. 他是 <span class="cloze-blank-tag">我(的)同学</span>。</div>
+              <div class="cloze-arti">Dia adalah <strong>teman kelas saya</strong>.</div>
+            </div>
+            <div class="soal-pembahasan">💡 同学 (teman kelas) adalah orang, sehingga boleh ditulis <strong>我的同学</strong> maupun <strong>我同学</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('刘小明是我哥哥的汉语老师。', 'Liú Xiǎomíng shì wǒ gēge de Hànyǔ lǎoshī.')">
+              <div class="cloze-py">2. Liú Xiǎomíng shì wǒ gēge de Hànyǔ lǎoshī.</div>
+              <div class="cloze-hz">2. 刘小明是我哥哥 <span class="cloze-blank-tag">(的)汉语老师</span>。</div>
+              <div class="cloze-arti">Liu Xiaoming adalah <strong>guru bahasa Mandarin</strong> kakak laki-laki saya.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Pada hubungan bertingkat ("guru Mandarin milik kakak saya"), penggunaan <strong>的</strong> memperjelas kepemilikan 哥哥 + 的 + 汉语老师.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('我的妈妈很漂亮。', 'Wǒ de māma hěn piàoliang.')">
+              <div class="cloze-py">3. Wǒ (de) māma hěn piàoliang.</div>
+              <div class="cloze-hz">3. <span class="cloze-blank-tag">我(的)妈妈</span> 很漂亮。</div>
+              <div class="cloze-arti"><strong>Ibu saya</strong> sangat cantik.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Untuk anggota keluarga inti seperti 妈妈, 爸爸, 哥哥, bentuk tanpa 的 (<strong>我妈妈</strong>) sangat lazim digunakan dalam percakapan sehari-hari.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('这是我的英语书。', 'Zhè shì wǒ de Yīngyǔ shū.')">
+              <div class="cloze-py">4. Zhè shì wǒ de Yīngyǔ shū.</div>
+              <div class="cloze-hz">4. 这是 <span class="cloze-blank-tag">我的英语书</span>。</div>
+              <div class="cloze-arti">Ini adalah <strong>buku Bahasa Inggris saya</strong>.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Karena 英语书 adalah <strong>benda mati</strong> (bukan orang/keluarga), partikel <strong>的 wajib dipakai</strong>: 我的英语书.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('这不是我的，是大卫的。', 'Zhè bú shì wǒ de, shì Dàwèi de.')">
+              <div class="cloze-py">5. Zhè bú shì wǒ de, shì Dàwèi de.</div>
+              <div class="cloze-hz">5. 这不是我的，是 <span class="cloze-blank-tag">大卫的</span>。</div>
+              <div class="cloze-arti">Ini bukan punya saya, ini <strong>punya David</strong>.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Pola <strong>Pemilik + 的</strong> berdiri di akhir kalimat untuk menggantikan kata benda yang sudah disebut ("milik David").</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('白家月是我的美国朋友。', 'Bái Jiāyuè shì wǒ de Měiguó péngyou.')">
+              <div class="cloze-py">6. Bái Jiāyuè shì wǒ (de) Měiguó péngyou.</div>
+              <div class="cloze-hz">6. 白家月是 <span class="cloze-blank-tag">我(的)美国朋友</span>。</div>
+              <div class="cloze-arti">Bai Jiayue adalah <strong>teman Amerika saya</strong>.</div>
+            </div>
+            <div class="soal-pembahasan">💡 美国 (Amerika) + 朋友 (teman) → 美国朋友. Dengan 的 menjadi <strong>我的美国朋友</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('她不是我的朋友，她是我的女朋友。', 'Tā bú shì wǒ de péngyou, tā shì wǒ de nǚpéngyou.')">
+              <div class="cloze-py">7. Tā bú shì wǒ de péngyou, tā shì wǒ (de) nǚpéngyou.</div>
+              <div class="cloze-hz">7. 她不是我的朋友，她是 <span class="cloze-blank-tag">我(的)女朋友</span>。</div>
+              <div class="cloze-arti">Dia bukan teman saya, dia adalah <strong>pacar saya</strong>.</div>
+            </div>
+            <div class="soal-pembahasan">💡 <strong>女朋友</strong> (nǚpéngyou) = pacar perempuan, sedangkan 朋友 (péngyou) = teman biasa.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 5: 几岁 vs 多大 ══ -->
+    <div id="sec-5">
+      <div class="section-title">🎂 5. 几岁 vs 多大 · Menanyakan Usia</div>
+      <div class="classroom-box" style="border-left: 5px solid #0284c7;">
+        <div class="classroom-header">
+          <div class="avatar av-blue">5</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#e0f2fe; color:#0369a1; border-color:#bae6fd;">Bagian 5 · Perbandingan 几岁 dan 多大</div>
+            <div class="classroom-desc">Isi bagian yang kosong dengan <strong>几岁</strong> atau <strong>多大</strong> sesuai usia subjek yang ditanyakan.</div>
+          </div>
+        </div>
+
+        <div class="rule-grid-2">
+          <div class="rule-card" style="border-top-color:#0284c7;">
+            <div class="bubble-pinyin">jǐ suì (&lt; 10 tahun)</div>
+            <div class="bubble-hanzi">几岁</div>
+            <div class="bubble-arti">Digunakan untuk menanyakan usia <strong>anak kecil</strong> (umumnya di bawah 10 tahun).</div>
+          </div>
+          <div class="rule-card alt">
+            <div class="bubble-pinyin">duō dà (&gt; 10 tahun)</div>
+            <div class="bubble-hanzi">多大</div>
+            <div class="bubble-arti">Digunakan untuk menanyakan usia <strong>remaja, orang dewasa, atau orang yang lebih tua</strong> (lebih dari 10 tahun).</div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('你妈妈今年多大了？', 'Nǐ māma jīnnián duō dà le?')">
+              <div class="cloze-py">1. Nǐ māma jīnnián duō dà le?</div>
+              <div class="cloze-hz">1. 你妈妈今年（<span class="cloze-blank-tag">多大</span>）了？</div>
+              <div class="cloze-arti">Ibu kamu tahun ini umur berapa?</div>
+            </div>
+            <div class="soal-pembahasan">💡 Ibu (妈妈) adalah orang dewasa (&gt; 10 tahun), maka wajib menggunakan <strong>多大</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('李老师的儿子今年几岁了？', 'Lǐ lǎoshī de érzi jīnnián jǐ suì le?')">
+              <div class="cloze-py">2. Lǐ lǎoshī de érzi jīnnián jǐ suì le?</div>
+              <div class="cloze-hz">2. 李老师的儿子今年（<span class="cloze-blank-tag">几岁</span>）了？</div>
+              <div class="cloze-arti">Putra Guru Li tahun ini umur berapa?</div>
+            </div>
+            <div class="soal-pembahasan">💡 Konteks anak kecil/putra yang masih belia (&lt; 10 tahun) → gunakan <strong>几岁</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('你妹妹今年几岁了？', 'Nǐ mèimei jīnnián jǐ suì le?')">
+              <div class="cloze-py">3. Nǐ mèimei jīnnián jǐ suì le?</div>
+              <div class="cloze-hz">3. 你妹妹今年（<span class="cloze-blank-tag">几岁</span>）了？</div>
+              <div class="cloze-arti">Adik perempuan kamu tahun ini umur berapa?</div>
+            </div>
+            <div class="soal-pembahasan">💡 Adik perempuan kecil (妹妹 &lt; 10 tahun) → gunakan <strong>几岁</strong>. (Jika sudah remaja/dewasa dapat memakai 多大).</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('她女儿今年几岁了？', 'Tā nǚér jīnnián jǐ suì le?')">
+              <div class="cloze-py">4. Tā nǚ'ér jīnnián jǐ suì le?</div>
+              <div class="cloze-hz">4. 她女儿今年（<span class="cloze-blank-tag">几岁</span>）了？</div>
+              <div class="cloze-arti">Putri dia tahun ini umur berapa?</div>
+            </div>
+            <div class="soal-pembahasan">💡 Jika putrinya anak kecil (&lt; 10 tahun) pakai <strong>几岁</strong>; jika sudah remaja/dewasa (&gt; 10 tahun) pakai <strong>多大</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('你姐姐今年多大了？', 'Nǐ jiějie jīnnián duō dà le?')">
+              <div class="cloze-py">5. Nǐ jiějie jīnnián duō dà le?</div>
+              <div class="cloze-hz">5. 你姐姐今年（<span class="cloze-blank-tag">多大</span>）了？</div>
+              <div class="cloze-arti">Kakak perempuan kamu tahun ini umur berapa?</div>
+            </div>
+            <div class="soal-pembahasan">💡 Kakak perempuan (姐姐) berusia &gt; 10 tahun → gunakan <strong>多大</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('他的爷爷今年多大了？', 'Tā de yéye jīnnián duō dà le?')">
+              <div class="cloze-py">6. Tā de yéye jīnnián duō dà le?</div>
+              <div class="cloze-hz">6. 他的爷爷今年（<span class="cloze-blank-tag">多大</span>）了？</div>
+              <div class="cloze-arti">Kakeknya tahun ini umur berapa?</div>
+            </div>
+            <div class="soal-pembahasan">💡 Kakek (爷爷) sudah lanjut usia → gunakan <strong>多大</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('您今年多大年纪了？', 'Nín jīnnián duō dà niánjì le?')">
+              <div class="cloze-py">7. Nín jīnnián duō dà niánjì le?</div>
+              <div class="cloze-hz">7. 您今年（<span class="cloze-blank-tag">多大</span>）年纪了？</div>
+              <div class="cloze-arti">Anda tahun ini usianya berapa? (Sopan untuk orang tua/lansia)</div>
+            </div>
+            <div class="soal-pembahasan">💡 Pola hormat lengkap: <strong>您今年多大年纪了？</strong> (年纪 niánjì = usia).</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 6: 会 vs 能 ══ -->
+    <div id="sec-6">
+      <div class="section-title">⚡ 6. 会 vs 能 · Bisa (Keahlian vs Kondisi)</div>
+      <div class="classroom-box" style="border-left: 5px solid #15803d;">
+        <div class="classroom-header">
+          <div class="avatar av-green">6</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#dcfce7; color:#166534; border-color:#86efac;">Bagian 6 · Membedakan Kata Bantu Modal 会 dan 能</div>
+            <div class="classroom-desc">Isi bagian yang kosong dengan <strong>会</strong> (keahlian/skill) atau <strong>能</strong> (kondisi/kemungkinan).</div>
+          </div>
+        </div>
+
+        <div class="rule-grid-2">
+          <div class="rule-card" style="border-top-color:#15803d;">
+            <div class="bubble-pinyin">huì · bisa (skill)</div>
+            <div class="bubble-hanzi">会</div>
+            <div class="bubble-arti">Kemampuan atau keahlian yang diperoleh lewat belajar/berlatih (bahasa, memasak, menyetir, menulis Hanzi).</div>
+          </div>
+          <div class="rule-card alt">
+            <div class="bubble-pinyin">néng · bisa (kondisi)</div>
+            <div class="bubble-hanzi">能</div>
+            <div class="bubble-arti">Kesanggupan atau izin karena situasi, waktu, kesehatan, atau aturan (misal tidak sibuk, tidak mabuk).</div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('我今天很忙，不能做饭。', 'Wǒ jīntiān hěn máng, bù néng zuòfàn.')">
+              <div class="cloze-py">1. Wǒ jīntiān hěn máng, bù néng zuòfàn.</div>
+              <div class="cloze-hz">1. 我今天很忙，不（<span class="cloze-blank-tag">能</span>）做饭。</div>
+              <div class="cloze-arti">Hari ini saya sangat sibuk, tidak <strong>bisa</strong> memasak.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Bukan tidak punya keahlian memasak, melainkan <strong>kondisi hari ini sedang sibuk</strong> → pakai <strong>能</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('我会说英语。', 'Wǒ huì shuō Yīngyǔ.')">
+              <div class="cloze-py">2. Wǒ huì shuō Yīngyǔ.</div>
+              <div class="cloze-hz">2. 我（<span class="cloze-blank-tag">会</span>）说英语。</div>
+              <div class="cloze-arti">Saya <strong>bisa</strong> berbicara bahasa Inggris.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Kemampuan berbahasa adalah <strong>keahlian (skill)</strong> yang dipelajari → pakai <strong>会</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('妈妈不会做中国菜。', 'Māma bú huì zuò Zhōngguó cài.')">
+              <div class="cloze-py">3. Māma bú huì zuò Zhōngguó cài.</div>
+              <div class="cloze-hz">3. 妈妈不（<span class="cloze-blank-tag">会</span>）做中国菜。</div>
+              <div class="cloze-arti">Ibu tidak <strong>bisa</strong> memasak masakan Tionghoa.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Belum menguasai keterampilan memasak masakan Tionghoa → pakai <strong>会</strong> (ingat tone sandhi: bú huì).</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('我喝酒了，不能开车。', 'Wǒ hē jiǔ le, bù néng kāichē.')">
+              <div class="cloze-py">4. Wǒ hē jiǔ le, bù néng kāichē.</div>
+              <div class="cloze-hz">4. 我喝酒了，不（<span class="cloze-blank-tag">能</span>）开车。</div>
+              <div class="cloze-arti">Saya sudah minum alkohol (<span class="color-pair"><strong class="obj-hz">酒</strong> <span class="obj-py">jiǔ</span></span>), tidak <strong>boleh/bisa</strong> menyetir.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Karena kondisi habis minum alkohol &amp; aturan keselamatan melarang → pakai <strong>能</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('刘小明会写汉字。', 'Liú Xiǎomíng huì xiě Hànzì.')">
+              <div class="cloze-py">5. Liú Xiǎomíng huì xiě Hànzì.</div>
+              <div class="cloze-hz">5. 刘小明（<span class="cloze-blank-tag">会</span>）写汉字。</div>
+              <div class="cloze-arti">Liu Xiaoming <strong>bisa</strong> menulis huruf Hanzi.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Menulis Hanzi adalah keahlian hasil belajar → pakai <strong>会</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('哥哥会开车。', 'Gēge huì kāichē.')">
+              <div class="cloze-py">6. Gēge huì kāichē.</div>
+              <div class="cloze-hz">6. 哥哥（<span class="cloze-blank-tag">会</span>）开车。</div>
+              <div class="cloze-arti">Kakak laki-laki <strong>bisa</strong> menyetir mobil.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Menyatakan kemampuan/skill menyetir secara umum → pakai <strong>会</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('我不会写我的名字。', 'Wǒ bú huì xiě wǒ de míngzi.')">
+              <div class="cloze-py">7. Wǒ bú huì xiě wǒ de míngzi.</div>
+              <div class="cloze-hz">7. 我不（<span class="cloze-blank-tag">会</span>）写我的名字。</div>
+              <div class="cloze-arti">Saya tidak <strong>bisa</strong> menulis nama saya.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Tidak tahu/belum bisa cara menuliskan namanya → pakai <strong>会</strong>.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 7: 怎么 ══ -->
+    <div id="sec-7">
+      <div class="section-title">❓ 7. 怎么 (zěnme) · Bagaimana Cara Melakukan Sesuatu</div>
+      <div class="classroom-box">
+        <div class="classroom-header">
+          <div class="avatar av-review">7</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">Bagian 7 · Pola 怎么 + Kata Kerja</div>
+            <div class="classroom-desc">Lengkapi kalimat tanya cara melakukan sesuatu menggunakan <strong>怎么 + Verb</strong>.</div>
+          </div>
+        </div>
+
+        <div class="rule-banner">
+          📌 <strong>Pola Kalimat:</strong> <span class="color-pair"><strong class="obj-hz">怎么</strong> <span class="obj-py">zěnme</span></span> + <strong>Verb</strong> → <em>"Bagaimana (cara) melakukan verb tersebut?"</em>
+        </div>
+
+        <div class="classroom-list">
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('你的中文名字怎么写？', 'Nǐ de Zhōngwén míngzi zěnme xiě?')">
+              <div class="cloze-py">1. Nǐ de Zhōngwén míngzi zěnme xiě?</div>
+              <div class="cloze-hz">1. 你的中文名字 <span class="cloze-blank-tag">怎么写</span>？</div>
+              <div class="cloze-arti">Nama Mandarin kamu <strong>bagaimana menulisnya</strong>?</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('中国菜怎么做？', 'Zhōngguó cài zěnme zuò?')">
+              <div class="cloze-py">2. Zhōngguó cài zěnme zuò?</div>
+              <div class="cloze-hz">2. 中国菜 <span class="cloze-blank-tag">怎么做</span>？</div>
+              <div class="cloze-arti">Masakan Tionghoa <strong>bagaimana membuatnya</strong>?</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('这个字怎么读？', 'Zhège zì zěnme dú?')">
+              <div class="cloze-py">3. Zhège zì zěnme dú?</div>
+              <div class="cloze-hz">3. 这个字 <span class="cloze-blank-tag">怎么读</span>？</div>
+              <div class="cloze-arti">Karakter ini <strong>bagaimana membacanya</strong>?</div>
+            </div>
+            <div class="soal-pembahasan">💡 Kata kerja "membaca" dapat menggunakan <span class="color-pair"><strong class="obj-hz">读</strong> <span class="obj-py">dú</span></span> atau <span class="color-pair"><strong class="obj-hz">念</strong> <span class="obj-py">niàn</span></span> (怎么读 / 怎么念).</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('你怎么去学校？', 'Nǐ zěnme qù xuéxiào?')">
+              <div class="cloze-py">4. Nǐ zěnme qù xuéxiào?</div>
+              <div class="cloze-hz">4. 你 <span class="cloze-blank-tag">怎么去学校</span>？</div>
+              <div class="cloze-arti">Kamu <strong>bagaimana pergi ke sekolah</strong>? (naik transportasi apa)</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('这本书怎么买？', 'Zhè běn shū zěnme mǎi?')">
+              <div class="cloze-py">5. Zhè běn shū zěnme mǎi?</div>
+              <div class="cloze-hz">5. 这本书 <span class="cloze-blank-tag">怎么买</span>？</div>
+              <div class="cloze-arti">Buku ini <strong>bagaimana membelinya</strong>?</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 8: 日期表达 (TANGGAL) ══ -->
+    <div id="sec-8">
+      <div class="section-title">📅 8. 日期表达 (Rìqī Biǎodá) · Menyatakan Tanggal</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="classroom-header">
+          <div class="avatar av-gold">8</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">Bagian 8 · Pencocokan Tanggal (Tahun → Bulan → Hari)</div>
+            <div class="classroom-desc">Cocokkan tanggal Masehi dengan penulisan Hanzi berurutan dari besar ke kecil: <strong>年 (Tahun) + 月 (Bulan) + 日 (Tanggal)</strong>.</div>
+          </div>
+        </div>
+
+        <div class="pair-grid">
+          <div class="pair-box-card" onclick="playWord('一九四五年八月十八日', 'Yī jiǔ sì wǔ nián bā yuè shíbā rì')">
+            <div class="pair-top-row">
+              <span class="pair-prompt-badge">📆 18 Agustus 1945</span>
+              <span class="pair-ans-badge">Pasangan: ( B ) ✓</span>
+            </div>
+            <div class="pair-box-hz">一九四五年八月十八日</div>
+            <div class="pair-box-py">yī jiǔ sì wǔ nián bā yuè shíbā rì</div>
+          </div>
+
+          <div class="pair-box-card" onclick="playWord('二零零五年五月三日', 'Èr líng líng wǔ nián wǔ yuè sān rì')">
+            <div class="pair-top-row">
+              <span class="pair-prompt-badge">📆 3 Mei 2005</span>
+              <span class="pair-ans-badge">Pasangan: ( D ) ✓</span>
+            </div>
+            <div class="pair-box-hz">二零零五年五月三日</div>
+            <div class="pair-box-py">èr líng líng wǔ nián wǔ yuè sān rì</div>
+          </div>
+
+          <div class="pair-box-card" onclick="playWord('二零二三年十二月二十五日', 'Èr líng èr sān nián shíèr yuè èrshíwǔ rì')">
+            <div class="pair-top-row">
+              <span class="pair-prompt-badge">📆 25 Desember 2023</span>
+              <span class="pair-ans-badge">Pasangan: ( E ) ✓</span>
+            </div>
+            <div class="pair-box-hz">二零二三年十二月二十五日</div>
+            <div class="pair-box-py">èr líng èr sān nián shí'èr yuè èrshíwǔ rì</div>
+          </div>
+
+          <div class="pair-box-card" onclick="playWord('一九九七年一月一日', 'Yī jiǔ jiǔ qī nián yī yuè yī rì')">
+            <div class="pair-top-row">
+              <span class="pair-prompt-badge">📆 1 Januari 1997</span>
+              <span class="pair-ans-badge">Pasangan: ( A ) ✓</span>
+            </div>
+            <div class="pair-box-hz">一九九七年一月一日</div>
+            <div class="pair-box-py">yī jiǔ jiǔ qī nián yī yuè yī rì</div>
+          </div>
+
+          <div class="pair-box-card" onclick="playWord('二零零零年九月十六日', 'Èr líng líng líng nián jiǔ yuè shíliù rì')">
+            <div class="pair-top-row">
+              <span class="pair-prompt-badge">📆 16 September 2000</span>
+              <span class="pair-ans-badge">Pasangan: ( C ) ✓</span>
+            </div>
+            <div class="pair-box-hz">二零零零年九月十六日</div>
+            <div class="pair-box-py">èr líng líng líng nián jiǔ yuè shíliù rì</div>
+          </div>
+        </div>
+
+        <div class="soal-pembahasan">
+          💡 <strong>Catatan Tahun:</strong> Angka tahun dalam bahasa Mandarin selalu dibaca <strong>digit demi digit</strong> diikuti <span class="color-pair"><strong class="obj-hz">年</strong> <span class="obj-py">nián</span></span> (contoh: 2000 → 二零零零年, 1997 → 一九九七年). Angka 0 adalah <span class="color-pair"><strong class="obj-hz">零</strong> <span class="obj-py">líng</span></span>.
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 9: 在/去 + 地方 + 做什么 ══ -->
+    <div id="sec-9">
+      <div class="section-title">🧩 9. 在/去 + 地方 + 做什么 · Menyusun Kalimat (连词成句)</div>
+      <div class="classroom-box" style="border-left: 5px solid #0d9488;">
+        <div class="classroom-header">
+          <div class="avatar av-teal">9</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#ccfbf1; color:#115e59; border-color:#99f6e4;">Bagian 9 · Urutan Kata Baku (Word Order)</div>
+            <div class="classroom-desc">Susun kata-kata acak menjadi kalimat bahasa Mandarin yang benar sesuai rumus urutan waktu dan tempat.</div>
+          </div>
+        </div>
+
+        <div class="rule-banner">
+          📌 <strong>Rumus Baku Kalimat Mandarin:</strong><br/>
+          <strong>Subjek (S) + Keterangan Waktu + 在/去 + Tempat + Aktivitas</strong><br/>
+          Kosakata penting: <span class="color-pair"><strong class="obj-hz">售货员</strong> <span class="obj-py">shòuhuòyuán</span></span> = pramuniaga / penjaga toko.
+        </div>
+
+        <div class="classroom-list">
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>1. Kata Acak:</strong> 我 － 去 － 学校 － 明天</div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('我明天去学校。', 'Wǒ míngtiān qù xuéxiào.')">
+              <div class="cloze-py">Wǒ míngtiān qù xuéxiào.</div>
+              <div class="cloze-hz">我明天去学校。</div>
+              <div class="cloze-arti">Saya besok pergi ke sekolah.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Keterangan waktu (明天) diletakkan sebelum kata kerja/tujuan (去学校).</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>2. Kata Acak:</strong> 钱 － 售货员 － 爸爸 － 给 － 一些</div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('爸爸给售货员一些钱。', 'Bàba gěi shòuhuòyuán yìxiē qián.')">
+              <div class="cloze-py">Bàba gěi shòuhuòyuán yìxiē qián.</div>
+              <div class="cloze-hz">爸爸给售货员一些钱。</div>
+              <div class="cloze-arti">Ayah memberi pramuniaga sejumlah uang.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Struktur dua objek dengan 给: <strong>Subjek (爸爸) + 给 + Penerima (售货员) + Benda (一些钱)</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>3. Kata Acak:</strong> 和朋友 － 我 － 去 － 吃饭 － 西安 － 饭店 － 吧</div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('我和朋友去西安饭店吃饭吧。', 'Wǒ hé péngyou qù Xiān Fàndiàn chīfàn ba.')">
+              <div class="cloze-py">Wǒ hé péngyou qù Xī'ān Fàndiàn chīfàn ba.</div>
+              <div class="cloze-hz">我和朋友去西安饭店吃饭吧。</div>
+              <div class="cloze-arti">Saya dan teman pergi ke Restoran Xi'an makan yuk!</div>
+            </div>
+            <div class="soal-pembahasan">💡 Subjek gabungan (我和朋友) + 去 + tempat (西安饭店) + aktivitas (吃饭) + partikel ajakan 吧.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>4. Kata Acak:</strong> 在 － 学校 － 我 － 看书</div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('我在学校看书。', 'Wǒ zài xuéxiào kànshū.')">
+              <div class="cloze-py">Wǒ zài xuéxiào kànshū.</div>
+              <div class="cloze-hz">我在学校看书。</div>
+              <div class="cloze-arti">Saya membaca buku di sekolah.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Dalam Mandarin, lokasi (在学校) selalu mendahului aktivitas (看书), bukan di akhir kalimat.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>5. Kata Acak:</strong> 商店 － 妹妹 － 买 － 在 － 水果</div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('妹妹在商店买水果。', 'Mèimei zài shāngdiàn mǎi shuǐguǒ.')">
+              <div class="cloze-py">Mèimei zài shāngdiàn mǎi shuǐguǒ.</div>
+              <div class="cloze-hz">妹妹在商店买水果。</div>
+              <div class="cloze-arti">Adik perempuan membeli buah di toko.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Subjek (妹妹) + 在 + tempat (商店) + kata kerja &amp; objek (买水果).</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 10: 几 vs 多少 ══ -->
+    <div id="sec-10">
+      <div class="section-title">🔢 10. 几 vs 多少 · Menanyakan Jumlah &amp; Harga</div>
+      <div class="classroom-box" style="border-left: 5px solid #0284c7;">
+        <div class="classroom-header">
+          <div class="avatar av-blue">10</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#e0f2fe; color:#0369a1; border-color:#bae6fd;">Bagian 10 · Penggunaan 几 dan 多少</div>
+            <div class="classroom-desc">Isi bagian yang kosong dengan <strong>几</strong> atau <strong>多少</strong> sesuai jumlah perkiraan dan kehadiran kata satuan.</div>
+          </div>
+        </div>
+
+        <div class="rule-grid-2">
+          <div class="rule-card" style="border-top-color:#0284c7;">
+            <div class="bubble-pinyin">jǐ · berapa (&lt; 10)</div>
+            <div class="bubble-hanzi">几</div>
+            <div class="bubble-arti">Perkiraan jumlah sedikit (&lt; 10), dan <strong>WAJIB diikuti kata satuan (量词)</strong> seperti <span class="color-pair"><strong class="obj-hz">几个</strong> <span class="obj-py">jǐ gè</span></span>.</div>
+          </div>
+          <div class="rule-card alt">
+            <div class="bubble-pinyin">duōshao · berapa (&gt; 10)</div>
+            <div class="bubble-hanzi">多少</div>
+            <div class="bubble-arti">Perkiraan jumlah banyak (&gt; 10) atau menanyakan harga (<span class="color-pair"><strong class="obj-hz">多少钱</strong> <span class="obj-py">duōshao qián</span></span>), <strong>boleh tanpa kata satuan</strong>.</div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('你有几个汉语老师？三个汉语老师。', 'Nǐ yǒu jǐ gè Hànyǔ lǎoshī? Sān gè Hànyǔ lǎoshī.')">
+              <div class="cloze-py">1. A: Nǐ yǒu jǐ gè Hànyǔ lǎoshī? · B: Sān gè Hànyǔ lǎoshī.</div>
+              <div class="cloze-hz">1. A: 你有（<span class="cloze-blank-tag">几</span>）个汉语老师？ B: 三个汉语老师。</div>
+              <div class="cloze-arti">A: Kamu punya <strong>berapa</strong> guru Mandarin? · B: Tiga guru Mandarin.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Jawaban adalah 3 (&lt; 10) dan diikuti kata satuan <strong>个</strong> → gunakan <strong>几</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('你的手机多少钱？一万块钱。', 'Nǐ de shǒujī duōshao qián? Yí wàn kuài qián.')">
+              <div class="cloze-py">2. A: Nǐ de shǒujī duōshao qián? · B: Yí wàn kuài qián.</div>
+              <div class="cloze-hz">2. A: 你的手机（<span class="cloze-blank-tag">多少</span>）钱？ B: 一万块钱。</div>
+              <div class="cloze-arti">A: Ponsel kamu <strong>berapa</strong> harganya? · B: Sepuluh ribu yuan (<span class="color-pair"><strong class="obj-hz">万</strong> <span class="obj-py">wàn</span></span> = puluh ribu).</div>
+            </div>
+            <div class="soal-pembahasan">💡 Menanyakan harga selalu menggunakan <strong>多少钱</strong> (duōshao qián), tanpa kata satuan 个 di antaranya.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('你们学校有多少学生？三十二个学生。', 'Nǐmen xuéxiào yǒu duōshao xuésheng? Sānshíèr gè xuésheng.')">
+              <div class="cloze-py">3. A: Nǐmen xuéxiào yǒu duōshao xuésheng? · B: Sānshí'èr gè xuésheng.</div>
+              <div class="cloze-hz">3. A: 你们学校有（<span class="cloze-blank-tag">多少</span>）学生？ B: 三十二个学生。</div>
+              <div class="cloze-arti">A: Sekolah kalian ada <strong>berapa</strong> siswa? · B: Tiga puluh dua siswa.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Tidak ada kata satuan sebelum 学生 dan jumlahnya 32 (&gt; 10) → gunakan <strong>多少</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('你有几个哥哥？一个哥哥。', 'Nǐ yǒu jǐ gè gēge? Yí gè gēge.')">
+              <div class="cloze-py">4. A: Nǐ yǒu jǐ gè gēge? · B: Yí gè gēge.</div>
+              <div class="cloze-hz">4. A: 你有（<span class="cloze-blank-tag">几</span>）个哥哥？ B: 一个哥哥。</div>
+              <div class="cloze-arti">A: Kamu punya <strong>berapa</strong> kakak laki-laki? · B: Satu kakak laki-laki.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Diikuti kata satuan <strong>个</strong> dan jumlahnya kecil (1) → gunakan <strong>几</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('这个很便宜，没有多少钱。', 'Zhège hěn piányi, méiyǒu duōshao qián.')">
+              <div class="cloze-py">5. A: Zhège hěn piányi, méiyǒu duōshao qián.</div>
+              <div class="cloze-hz">5. 这个很便宜，没有（<span class="cloze-blank-tag">多少</span>）钱。</div>
+              <div class="cloze-arti">Yang ini sangat murah, tidak <strong>seberapa/banyak</strong> harganya.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Pola <strong>没有多少钱</strong> berarti "harganya tidak seberapa / tidak mahal".</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 11: DESCRIBE THE PICTURES (BAGIAN 1) ══ -->
+    <div id="sec-11">
+      <div class="section-title">🏫 11. Describe the Pictures (1) · 看图填空 1</div>
+      <div class="classroom-box" style="border-left: 5px solid #7c3aed;">
+        <div class="classroom-header">
+          <div class="avatar av-purple">11</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#f3e8ff; color:#6b21a8; border-color:#d8b4fe;">Bagian 11 · Mendeskripsikan Gambar (1)</div>
+            <div class="classroom-desc">Lengkapi kalimat berdasarkan ilustrasi gambar sekolah, dokter, dan buku di atas meja.</div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="describe-row">
+            <div class="describe-art">
+              <div class="big-icon">🏫</div>
+              <div class="art-label">Gedung Sekolah (SCHOOL)</div>
+            </div>
+            <div>
+              <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal:</strong> 我想 ___ 学校 ___ 书。</div>
+              <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('我想去学校读书。', 'Wǒ xiǎng qù xuéxiào dúshū.')">
+                <div class="cloze-py">Wǒ xiǎng qù xuéxiào dúshū.</div>
+                <div class="cloze-hz">我想 <span class="cloze-blank-tag">去</span> 学校 <span class="cloze-blank-tag">读</span> 书。</div>
+                <div class="cloze-arti">Saya ingin pergi ke sekolah membaca/belajar buku.</div>
+              </div>
+              <div class="soal-pembahasan">💡 Kata kerja kedua juga bisa diisi <span class="color-pair"><strong class="obj-hz">看</strong> <span class="obj-py">kàn</span></span> (看书 = membaca buku) atau <span class="color-pair"><strong class="obj-hz">买</strong> <span class="obj-py">mǎi</span></span> (买书 = membeli buku).</div>
+            </div>
+          </div>
+
+          <div class="describe-row">
+            <div class="describe-art">
+              <div class="big-icon">👩🏻‍⚕️</div>
+              <div class="art-label">Dokter Wanita + Stetoskop</div>
+            </div>
+            <div>
+              <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal:</strong> 我妈妈在医院工作，她 __________。</div>
+              <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('我妈妈在医院工作，她是医生。', 'Wǒ māma zài yīyuàn gōngzuò, tā shì yīshēng.')">
+                <div class="cloze-py">Wǒ māma zài yīyuàn gōngzuò, tā shì yīshēng.</div>
+                <div class="cloze-hz">我妈妈在医院工作，她 <span class="cloze-blank-tag">是医生</span>。</div>
+                <div class="cloze-arti">Ibu saya bekerja di rumah sakit, dia adalah dokter.</div>
+              </div>
+              <div class="soal-pembahasan">💡 Profesi dokter: <span class="color-pair"><strong class="obj-hz">医生</strong> <span class="obj-py">yīshēng</span></span>; rumah sakit: <span class="color-pair"><strong class="obj-hz">医院</strong> <span class="obj-py">yīyuàn</span></span>.</div>
+            </div>
+          </div>
+
+          <div class="describe-row">
+            <div class="describe-art">
+              <div class="big-icon">📘<br/><span style="font-size:1.3rem;">🪑</span></div>
+              <div class="art-label">1 Buku Biru di Atas Meja</div>
+            </div>
+            <div>
+              <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal:</strong> 桌子 ___ 有 _____。</div>
+              <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('桌子上有一本书。', 'Zhuōzi shàng yǒu yì běn shū.')">
+                <div class="cloze-py">Zhuōzi shàng yǒu yì běn shū.</div>
+                <div class="cloze-hz">桌子 <span class="cloze-blank-tag">上</span> 有 <span class="cloze-blank-tag">一本书</span>。</div>
+                <div class="cloze-arti">Di atas meja ada sebuah buku.</div>
+              </div>
+              <div class="soal-pembahasan">💡 Kata satuan untuk buku adalah <span class="color-pair"><strong class="obj-hz">本</strong> <span class="obj-py">běn</span></span>. Posisi atas: <strong>上</strong> (shàng) atau <strong>上面</strong> (shàngmian).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 12: 有 & 在 ══ -->
+    <div id="sec-12">
+      <div class="section-title">📍 12. 有 (Ada/Punya) &amp; 在 (Sedang/Di)</div>
+      <div class="classroom-box" style="border-left: 5px solid #15803d;">
+        <div class="classroom-header">
+          <div class="avatar av-green">12</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#dcfce7; color:#166534; border-color:#86efac;">Bagian 12 · Lengkapi Kalimat Menggunakan 有 &amp; 在</div>
+            <div class="classroom-desc">Bentuk positif &amp; negatif untuk keberadaan (<span class="obj-hz">有</span> / <span class="obj-hz">没有</span>) dan kegiatan sedang berlangsung (<span class="obj-hz">在</span> / <span class="obj-hz">没在</span>).</div>
+          </div>
+        </div>
+
+        <div class="rule-grid-2">
+          <div class="rule-card" style="border-top-color:#b91c1c;">
+            <div class="bubble-pinyin">yǒu · ada / punya (negatif: méiyǒu)</div>
+            <div class="bubble-hanzi">有 / 没有</div>
+            <div class="bubble-arti">Ingat: negasi <strong>有</strong> selalu memakai <strong>没</strong> (没有), tidak pernah 不有!</div>
+          </div>
+          <div class="rule-card alt">
+            <div class="bubble-pinyin">zài · sedang / di (negatif: méi zài)</div>
+            <div class="bubble-hanzi">在 / 没在</div>
+            <div class="bubble-arti">Menyatakan kegiatan yang <strong>sedang dilakukan</strong> (sering diakhiri partikel <strong>呢</strong>).</div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div style="font-size:0.86rem; font-weight:700; color:#991b1b;">🟥 Bagian A · Lengkapi dengan 有 (yǒu):</div>
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('房间里没有书。', 'Fángjiān lǐ méiyǒu shū.')">
+              <div class="cloze-py">1. Fángjiān lǐ méiyǒu shū.</div>
+              <div class="cloze-hz">1. 房间里 <span class="cloze-blank-tag">没有书</span>。</div>
+              <div class="cloze-arti">Di dalam kamar <strong>tidak ada buku</strong>.</div>
+            </div>
+          </div>
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('桌子上面有两个杯子。', 'Zhuōzi shàngmian yǒu liǎng gè bēizi.')">
+              <div class="cloze-py">2. Zhuōzi shàngmian yǒu liǎng gè bēizi.</div>
+              <div class="cloze-hz">2. 桌子上面 <span class="cloze-blank-tag">有两个杯子</span>。</div>
+              <div class="cloze-arti">Di atas meja <strong>ada dua gelas</strong>.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Jumlah "2" sebelum kata satuan (个) wajib memakai <span class="color-pair"><strong class="obj-hz">两</strong> <span class="obj-py">liǎng</span></span>, bukan 二.</div>
+          </div>
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('我家里有很多人。', 'Wǒ jiā lǐ yǒu hěn duō rén.')">
+              <div class="cloze-py">3. Wǒ jiā lǐ yǒu hěn duō rén.</div>
+              <div class="cloze-hz">3. 我家里 <span class="cloze-blank-tag">有很多人</span>。</div>
+              <div class="cloze-arti">Di rumah saya <strong>ada banyak orang</strong>.</div>
+            </div>
+          </div>
+
+          <div style="font-size:0.86rem; font-weight:700; color:#991b1b; margin-top:0.35rem;">🟥 Bagian B · Lengkapi dengan 在 (zài):</div>
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('他们没在睡觉。', 'Tāmen méi zài shuìjiào.')">
+              <div class="cloze-py">1. Tāmen méi zài shuìjiào.</div>
+              <div class="cloze-hz">1. 他们 <span class="cloze-blank-tag">没在睡觉</span>。</div>
+              <div class="cloze-arti">Mereka <strong>tidak sedang tidur</strong>.</div>
+            </div>
+          </div>
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('妹妹没在看书，在睡觉呢。', 'Mèimei méi zài kànshū, zài shuìjiào ne.')">
+              <div class="cloze-py">2. Mèimei méi zài kànshū, zài shuìjiào ne.</div>
+              <div class="cloze-hz">2. 妹妹 <span class="cloze-blank-tag">没在看书</span>，在睡觉呢。</div>
+              <div class="cloze-arti">Adik perempuan <strong>tidak sedang baca buku</strong>, (dia) sedang tidur.</div>
+            </div>
+          </div>
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('李老师在打电话。', 'Lǐ lǎoshī zài dǎ diànhuà.')">
+              <div class="cloze-py">3. Lǐ lǎoshī zài dǎ diànhuà.</div>
+              <div class="cloze-hz">3. 李老师 <span class="cloze-blank-tag">在打电话</span>。</div>
+              <div class="cloze-arti">Guru Li <strong>sedang menelepon</strong>.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 13: 时间表达 (JAM) ══ -->
+    <div id="sec-13">
+      <div class="section-title">⏰ 13. 时间表达 (Shíjiān Biǎodá) · Menyatakan Waktu / Jam</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="classroom-header">
+          <div class="avatar av-gold">13</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">Bagian 13 · Pencocokan Jam (点 · 分 · 刻 · 差)</div>
+            <div class="classroom-desc">Cocokkan jam digital dengan ungkapan waktu Mandarin beserta penggunaan <strong>刻</strong> (15 menit) dan <strong>差</strong> (kurang).</div>
+          </div>
+        </div>
+
+        <div class="pair-grid">
+          <div class="pair-box-card" onclick="playWord('晚上九点四十五分', 'wǎnshang jiǔ diǎn sìshíwǔ fēn')">
+            <div class="pair-top-row">
+              <span class="pair-prompt-badge">🕒 21:45</span>
+              <span class="pair-ans-badge">Pasangan: ( C ) ✓</span>
+            </div>
+            <div class="pair-box-hz">晚上九点四十五分</div>
+            <div class="pair-box-py">wǎnshang jiǔ diǎn sìshíwǔ fēn</div>
+          </div>
+
+          <div class="pair-box-card" onclick="playWord('中午十二点零五分', 'zhōngwǔ shíèr diǎn líng wǔ fēn')">
+            <div class="pair-top-row">
+              <span class="pair-prompt-badge">🕛 12:05</span>
+              <span class="pair-ans-badge">Pasangan: ( B ) ✓</span>
+            </div>
+            <div class="pair-box-hz">中午十二点零五分</div>
+            <div class="pair-box-py">zhōngwǔ shí'èr diǎn líng wǔ fēn</div>
+          </div>
+
+          <div class="pair-box-card" onclick="playWord('下午两点一刻', 'xiàwǔ liǎng diǎn yí kè')">
+            <div class="pair-top-row">
+              <span class="pair-prompt-badge">🕑 14:15</span>
+              <span class="pair-ans-badge">Pasangan: ( D ) ✓</span>
+            </div>
+            <div class="pair-box-hz">下午两点一刻</div>
+            <div class="pair-box-py">xiàwǔ liǎng diǎn yí kè</div>
+          </div>
+
+          <div class="pair-box-card" onclick="playWord('上午九点三刻', 'shàngwǔ jiǔ diǎn sān kè')">
+            <div class="pair-top-row">
+              <span class="pair-prompt-badge">🕘 09:45</span>
+              <span class="pair-ans-badge">Pasangan: ( A ) ✓</span>
+            </div>
+            <div class="pair-box-hz">上午九点三刻</div>
+            <div class="pair-box-py">shàngwǔ jiǔ diǎn sān kè</div>
+          </div>
+
+          <div class="pair-box-card" onclick="playWord('差十分八点', 'chà shí fēn bā diǎn')">
+            <div class="pair-top-row">
+              <span class="pair-prompt-badge">🕗 07:50</span>
+              <span class="pair-ans-badge">Pasangan: ( E ) ✓</span>
+            </div>
+            <div class="pair-box-hz">差十分八点</div>
+            <div class="pair-box-py">chà shí fēn bā diǎn</div>
+          </div>
+        </div>
+
+        <div class="rule-banner" style="cursor:pointer;" onclick="playWord('差五分十点。十点差五分。', 'Chà wǔ fēn shí diǎn. Shí diǎn chà wǔ fēn.')">
+          💡 <strong>Catatan Ekstra Jam Kurang (差 chà):</strong><br/>
+          • <span class="color-pair"><strong class="obj-hz">刻</strong> <span class="obj-py">kè</span></span> = 15 menit (一刻 = 15 menit, 三刻 = 45 menit).<br/>
+          • Contoh <strong>"jam 10 kurang 5 menit" (09:55)</strong> bisa disebut dengan dua cara:<br/>
+          &nbsp;&nbsp;1. <span class="color-pair"><strong class="obj-hz">差五分十点</strong> <span class="obj-py">chà wǔ fēn shí diǎn</span></span><br/>
+          &nbsp;&nbsp;2. <span class="color-pair"><strong class="obj-hz">十点差五分</strong> <span class="obj-py">shí diǎn chà wǔ fēn</span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 14: 前 & 后 ══ -->
+    <div id="sec-14">
+      <div class="section-title">⏳ 14. 前 &amp; 后 · Sebelum &amp; Setelah</div>
+      <div class="classroom-box" style="border-left: 5px solid #0d9488;">
+        <div class="classroom-header">
+          <div class="avatar av-teal">14</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#ccfbf1; color:#115e59; border-color:#99f6e4;">Bagian 14 · Pola Verb / Ket. Waktu + 前 / 后</div>
+            <div class="classroom-desc">Lengkapi kalimat menggunakan <strong>前</strong> (qián = sebelum) atau <strong>后</strong> (hòu = setelah).</div>
+          </div>
+        </div>
+
+        <div class="rule-banner">
+          📌 <strong>Rumus Penting:</strong> <strong>Verb / Keterangan Waktu + <span class="color-pair"><strong class="obj-hz">前</strong> <span class="obj-py">qián</span></span> (sebelum) / <span class="color-pair"><strong class="obj-hz">后</strong> <span class="obj-py">hòu</span></span> (setelah)</strong>.<br/>
+          ⚠️ Berbeda dengan bahasa Indonesia yang menaruh "sebelum/setelah" di depan, Mandarin menaruh <strong>前/后 di belakang</strong> kata waktu atau aktivitasnya.
+        </div>
+
+        <div class="classroom-list">
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('今天下午四点前我去上班。', 'Jīntiān xiàwǔ sì diǎn qián wǒ qù shàngbān.')">
+              <div class="cloze-py">1. Jīntiān xiàwǔ sì diǎn qián wǒ qù shàngbān.</div>
+              <div class="cloze-hz">1. 今天下午 <span class="cloze-blank-tag">四点前</span> 我去上班。</div>
+              <div class="cloze-arti">Hari ini <strong>sebelum jam empat sore</strong> saya pergi bekerja.</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('中午吃饭后你要去公司。', 'Zhōngwǔ chīfàn hòu nǐ yào qù gōngsī.')">
+              <div class="cloze-py">2. Zhōngwǔ chīfàn hòu nǐ yào qù gōngsī.</div>
+              <div class="cloze-hz">2. 中午 <span class="cloze-blank-tag">吃饭后</span> 你要去公司。</div>
+              <div class="cloze-arti">Siang hari <strong>setelah makan</strong> kamu harus/mau pergi ke kantor.</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('下个星期一前我回印尼。', 'Xià gè xīngqīyī qián wǒ huí Yìnní.')">
+              <div class="cloze-py">3. Xià gè xīngqīyī qián wǒ huí Yìnní.</div>
+              <div class="cloze-hz">3. <span class="cloze-blank-tag">下个星期一前</span> 我回印尼。</div>
+              <div class="cloze-arti"><strong>Sebelum Senin depan</strong> saya pulang ke Indonesia.</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('我妈妈晚上十点后回家。', 'Wǒ māma wǎnshang shí diǎn hòu huíjiā.')">
+              <div class="cloze-py">4. Wǒ māma wǎnshang shí diǎn hòu huíjiā.</div>
+              <div class="cloze-hz">4. 我妈妈 <span class="cloze-blank-tag">晚上十点后</span> 回家。</div>
+              <div class="cloze-arti">Ibu saya pulang ke rumah <strong>setelah jam sepuluh malam</strong>.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 15: DESCRIBE THE PICTURES (BAGIAN 2) ══ -->
+    <div id="sec-15">
+      <div class="section-title">🍎 15. Describe the Pictures (2) · 看图填空 2</div>
+      <div class="classroom-box">
+        <div class="classroom-header">
+          <div class="avatar av-review">15</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">Bagian 15 · Mendeskripsikan Gambar (2)</div>
+            <div class="classroom-desc">Lengkapi kalimat sesuai ilustrasi apel merah, belajar menyetir mobil, dan berbelanja pakaian di toko.</div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="describe-row">
+            <div class="describe-art">
+              <div class="big-icon">🍎</div>
+              <div class="art-label">Buah Apel Merah</div>
+            </div>
+            <div>
+              <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal:</strong> 我妈妈不想吃面条，她 _____ 吃 _____。</div>
+              <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('我妈妈不想吃面条，她想吃苹果。', 'Wǒ māma bù xiǎng chī miàntiáo, tā xiǎng chī píngguǒ.')">
+                <div class="cloze-py">Wǒ māma bù xiǎng chī miàntiáo, tā xiǎng chī píngguǒ.</div>
+                <div class="cloze-hz">我妈妈不想吃面条，她 <span class="cloze-blank-tag">想</span> 吃 <span class="cloze-blank-tag">苹果</span>。</div>
+                <div class="cloze-arti">Ibu saya tidak ingin makan mi, dia ingin makan apel.</div>
+              </div>
+              <div class="soal-pembahasan">💡 Kosakata: <span class="color-pair"><strong class="obj-hz">想</strong> <span class="obj-py">xiǎng</span></span> (ingin), <span class="color-pair"><strong class="obj-hz">苹果</strong> <span class="obj-py">píngguǒ</span></span> (apel).</div>
+            </div>
+          </div>
+
+          <div class="describe-row">
+            <div class="describe-art">
+              <div class="big-icon">👩🏻‍💼🚗</div>
+              <div class="art-label">Wanita Menyetir Mobil</div>
+            </div>
+            <div>
+              <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal:</strong> 姐姐去学 ___________ 了，半个小时后回家。</div>
+              <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('姐姐去学开车了，半个小时后回家。', 'Jiějie qù xué kāichē le, bàn gè xiǎoshí hòu huíjiā.')">
+                <div class="cloze-py">Jiějie qù xué kāichē le, bàn gè xiǎoshí hòu huíjiā.</div>
+                <div class="cloze-hz">姐姐去学 <span class="cloze-blank-tag">开车</span> 了，半个小时后回家。</div>
+                <div class="cloze-arti">Kakak perempuan pergi belajar menyetir mobil, setengah jam kemudian pulang ke rumah.</div>
+              </div>
+              <div class="soal-pembahasan">💡 Kosakata: <span class="color-pair"><strong class="obj-hz">开车</strong> <span class="obj-py">kāichē</span></span> (menyetir mobil); <span class="color-pair"><strong class="obj-hz">半个小时后</strong> <span class="obj-py">bàn gè xiǎoshí hòu</span></span> (setengah jam kemudian).</div>
+            </div>
+          </div>
+
+          <div class="describe-row">
+            <div class="describe-art">
+              <div class="big-icon">🛍️👗</div>
+              <div class="art-label">Memilih Baju di Toko</div>
+            </div>
+            <div>
+              <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal:</strong> 我和我妈妈 ____ 商店 _____ 衣服。</div>
+              <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('我和我妈妈去商店买衣服。', 'Wǒ hé wǒ māma qù shāngdiàn mǎi yīfu.')">
+                <div class="cloze-py">Wǒ hé wǒ māma qù shāngdiàn mǎi yīfu.</div>
+                <div class="cloze-hz">我和我妈妈 <span class="cloze-blank-tag">去</span> 商店 <span class="cloze-blank-tag">买</span> 衣服。</div>
+                <div class="cloze-arti">Saya dan ibu saya pergi ke toko membeli pakaian.</div>
+              </div>
+              <div class="soal-pembahasan">💡 Menggunakan pola Bab 6 &amp; Bab 9: <strong>去 + Tempat (商店) + Aktivitas (买衣服)</strong>.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 16: LATIHAN TATA BAHASA ══ -->
+    <div id="sec-16">
+      <div class="section-title">⚖️ 16. Latihan Tata Bahasa · 语法选择题 (Pilih Jawaban Tepat)</div>
+      <div class="classroom-box" style="border-left: 5px solid #0284c7;">
+        <div class="classroom-header">
+          <div class="avatar av-blue">16</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#e0f2fe; color:#0369a1; border-color:#bae6fd;">Bagian 16 · Pilihan Tata Bahasa Kunci</div>
+            <div class="classroom-desc">Pilih bentuk tata bahasa yang paling tepat untuk setiap konteks kalimat berikut.</div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <!-- Soal 1 -->
+          <div class="cloze-box-card">
+            <div style="font-size:0.82rem; color:#64748b; margin-bottom:0.4rem;"><strong>Pilihan:</strong> (<span class="color-pair"><strong class="obj-hz">上课中文</strong> <span class="obj-py">shàngkè Zhōngwén</span></span> / <span class="color-pair"><strong class="obj-hz">上中文课</strong> <span class="obj-py">shàng Zhōngwén kè</span></span> ✓)</div>
+            <div class="cloze-sentence-display" onclick="playWord('他在中国读大学，明天他上中文课。', 'Tā zài Zhōngguó dú dàxué, míngtiān tā shàng Zhōngwén kè.')">
+              <div class="cloze-py">1. Tā zài Zhōngguó dú dàxué, míngtiān tā shàng Zhōngwén kè.</div>
+              <div class="cloze-hz">1. 他在中国读大学，明天他 <span class="cloze-blank-tag">上中文课</span>。</div>
+              <div class="cloze-arti">Dia kuliah di Tiongkok, besok dia <strong>mengikuti kelas bahasa Mandarin</strong>.</div>
+            </div>
+            <div class="soal-pembahasan">💡 <strong>上课</strong> adalah kata kerja terpisah (离合词): objek keterangan mata pelajaran (<strong>中文</strong>) wajib disisipkan di antara 上 dan 课 → <strong>上中文课</strong>.</div>
+          </div>
+
+          <!-- Soal 2 -->
+          <div class="cloze-box-card">
+            <div style="font-size:0.82rem; color:#64748b; margin-bottom:0.4rem;"><strong>Pilihan:</strong> (<span class="color-pair"><strong class="obj-hz">去没去</strong> <span class="obj-py">qù méi qù</span></span> ✓ / <span class="color-pair"><strong class="obj-hz">去不去</strong> <span class="obj-py">qù bu qù</span></span>)</div>
+            <div class="cloze-sentence-display" onclick="playWord('你昨天去没去学校？', 'Nǐ zuótiān qù méi qù xuéxiào?')">
+              <div class="cloze-py">2. Nǐ zuótiān qù méi qù xuéxiào?</div>
+              <div class="cloze-hz">2. 你昨天 <span class="cloze-blank-tag">去没去</span> 学校？</div>
+              <div class="cloze-arti">Apakah kamu kemarin <strong>pergi atau tidak</strong> ke sekolah?</div>
+            </div>
+            <div class="soal-pembahasan">💡 Karena ada keterangan waktu lampau <strong>昨天</strong> (kemarin / sudah terjadi), kalimat tanya positif-negatif wajib memakai <strong>没</strong> (去没去), sedangkan 去不去 dipakai untuk hal yang belum/akan terjadi ("mau pergi nggak?").</div>
+          </div>
+
+          <!-- Soal 3 -->
+          <div class="cloze-box-card">
+            <div style="font-size:0.82rem; color:#64748b; margin-bottom:0.4rem;"><strong>Pilihan:</strong> (<span class="color-pair"><strong class="obj-hz">听不见</strong> <span class="obj-py">tīng bu jiàn</span></span> ✓ / <span class="color-pair"><strong class="obj-hz">不听见</strong> <span class="obj-py">bù tīngjiàn</span></span>)</div>
+            <div class="cloze-sentence-display" onclick="playWord('我不知道老师说什么，我听不见。', 'Wǒ bù zhīdào lǎoshī shuō shénme, wǒ tīng bu jiàn.')">
+              <div class="cloze-py">3. Wǒ bù zhīdào lǎoshī shuō shénme, wǒ tīng bu jiàn.</div>
+              <div class="cloze-hz">3. 我不知道老师说什么，我 <span class="cloze-blank-tag">听不见</span>。</div>
+              <div class="cloze-arti">Saya tidak tahu guru berbicara apa, saya <strong>tidak bisa mendengar</strong>.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Pelengkap potensial negatif (<em>tidak dapat terdengar</em>) menaruh <strong>不</strong> di tengah kata kerja + hasil: <strong>听 + 不 + 见 = 听不见</strong>.</div>
+          </div>
+
+          <!-- Soal 4 -->
+          <div class="cloze-box-card">
+            <div style="font-size:0.82rem; color:#64748b; margin-bottom:0.4rem;"><strong>Pilihan:</strong> (<span class="color-pair"><strong class="obj-hz">多喝</strong> <span class="obj-py">duō hē</span></span> ✓ / <span class="color-pair"><strong class="obj-hz">喝多</strong> <span class="obj-py">hē duō</span></span> = mabuk alkohol)</div>
+            <div class="cloze-sentence-display" onclick="playWord('医生说你病了，要多喝一点热水。', 'Yīshēng shuō nǐ bìng le, yào duō hē yìdiǎn rè shuǐ.')">
+              <div class="cloze-py">4. Yīshēng shuō nǐ bìng le, yào duō hē yìdiǎn rè shuǐ.</div>
+              <div class="cloze-hz">4. 医生说你病了，要 <span class="cloze-blank-tag">多喝</span> 一点热水。</div>
+              <div class="cloze-arti">Dokter bilang kamu sakit (<span class="color-pair"><strong class="obj-hz">病</strong> <span class="obj-py">bìng</span></span>), harus <strong>banyak minum</strong> air hangat.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Pola anjuran: <strong>多 + Verb</strong> (banyakin verb-nya, misal 多喝) dan <strong>少 + Verb</strong> (kurangin verb-nya). Sebaliknya, 喝多 (hē duō) berarti "kebanyakan minum / mabuk alkohol".</div>
+          </div>
+
+          <!-- Soal 5 -->
+          <div class="cloze-box-card">
+            <div style="font-size:0.82rem; color:#64748b; margin-bottom:0.4rem;"><strong>Pilihan:</strong> (<span class="color-pair"><strong class="obj-hz">元</strong> <span class="obj-py">yuán</span></span>, <span class="color-pair"><strong class="obj-hz">分</strong> <span class="obj-py">fēn</span></span> / <span class="color-pair"><strong class="obj-hz">块</strong> <span class="obj-py">kuài</span></span>, <span class="color-pair"><strong class="obj-hz">毛</strong> <span class="obj-py">máo</span></span> ✓)</div>
+            <div class="cloze-sentence-display" onclick="playWord('这本书二十块五毛。', 'Zhè běn shū èrshí kuài wǔ máo.')">
+              <div class="cloze-py">5. Zhè běn shū èrshí kuài wǔ máo.</div>
+              <div class="cloze-hz">5. 这本书二十 <span class="cloze-blank-tag">块</span> 五 <span class="cloze-blank-tag">毛</span>。</div>
+              <div class="cloze-arti">Buku ini harganya <strong>20 yuan 5 jiao</strong> (20,5 yuan).</div>
+            </div>
+            <div class="soal-pembahasan">💡 Urutan satuan uang lisan: <strong>块</strong> (satuan utama yuan) → <strong>毛</strong> (persepuluh / 0,1 yuan) → <strong>分</strong> (perseratus / 0,01 yuan). Jadi 20,5 adalah <strong>二十块五毛</strong>.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 17: SUSUN KALIMAT (2) ══ -->
+    <div id="sec-17">
+      <div class="section-title">🧱 17. Susun Kalimat · 连词成句 (Latihan Lanjutan)</div>
+      <div class="classroom-box" style="border-left: 5px solid #0d9488;">
+        <div class="classroom-header">
+          <div class="avatar av-teal">17</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#ccfbf1; color:#115e59; border-color:#99f6e4;">Bagian 17 · Menyusun 6 Kalimat Lengkap</div>
+            <div class="classroom-desc">Susun kata-kata acak berikut menjadi kalimat bahasa Mandarin yang berterima dan alami.</div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>1. Kata Acak:</strong> 衣服 － 觉得 － 件 － 你 － 怎么样 － 这</div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('你觉得这件衣服怎么样？', 'Nǐ juéde zhè jiàn yīfu zěnmeyàng?')">
+              <div class="cloze-py">Nǐ juéde zhè jiàn yīfu zěnmeyàng?</div>
+              <div class="cloze-hz">你觉得这件衣服怎么样？</div>
+              <div class="cloze-arti">Menurut kamu baju ini bagaimana?</div>
+            </div>
+            <div class="soal-pembahasan">💡 Kata satuan pakaian adalah <strong>件</strong> (jiàn): 这件衣服 = baju ini.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>2. Kata Acak:</strong> 下午 － 我 － 上课 － 呢 － 还 － 明天 － 两点</div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('明天下午两点我还上课呢。', 'Míngtiān xiàwǔ liǎng diǎn wǒ hái shàngkè ne.')">
+              <div class="cloze-py">Míngtiān xiàwǔ liǎng diǎn wǒ hái shàngkè ne.</div>
+              <div class="cloze-hz">明天下午两点我还上课呢。</div>
+              <div class="cloze-arti">Besok jam 2 siang saya masih ada kelas.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Urutan keterangan waktu dari besar ke kecil: <strong>明天</strong> (besok) → <strong>下午</strong> (siang) → <strong>两点</strong> (jam 2).</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>3. Kata Acak:</strong> 下 － 椅子 － 一只 － 猫 － 有</div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('椅子下有一只猫。', 'Yǐzi xià yǒu yì zhī māo.')">
+              <div class="cloze-py">Yǐzi xià yǒu yì zhī māo.</div>
+              <div class="cloze-hz">椅子下有一只猫。</div>
+              <div class="cloze-arti">Di bawah kursi ada seekor kucing.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Pola keberadaan lokasi: <strong>Tempat (椅子下) + 有 + Benda/Hewan (一只猫)</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>4. Kata Acak:</strong> 去 － 吃饭 － 外面 － 吧 － 我们</div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('我们去外面吃饭吧。', 'Wǒmen qù wàimiàn chīfàn ba.')">
+              <div class="cloze-py">Wǒmen qù wàimiàn chīfàn ba.</div>
+              <div class="cloze-hz">我们去外面吃饭吧。</div>
+              <div class="cloze-arti">Ayo kita pergi makan di luar!</div>
+            </div>
+            <div class="soal-pembahasan">💡 Pola ajakan: <strong>Subjek + 去 + Tempat + Aktivitas + 吧</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>5. Kata Acak:</strong> 今天 － 太 － 她 － 了 － 高兴</div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('她今天太高兴了。', 'Tā jīntiān tài gāoxìng le.')">
+              <div class="cloze-py">Tā jīntiān tài gāoxìng le.</div>
+              <div class="cloze-hz">她今天太高兴了。</div>
+              <div class="cloze-arti">Hari ini dia senang sekali!</div>
+            </div>
+            <div class="soal-pembahasan">💡 Pola seru derajat tinggi: <strong>太 + Adjektiva (高兴) + 了</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>6. Kata Acak:</strong> 可以 － 问 － 再 － 一下 － 老师 － 你</div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('你可以再问一下老师。', 'Nǐ kěyǐ zài wèn yíxià lǎoshī.')">
+              <div class="cloze-py">Nǐ kěyǐ zài wèn yíxià lǎoshī.</div>
+              <div class="cloze-hz">你可以再问一下老师。</div>
+              <div class="cloze-arti">Kamu boleh bertanya lagi sebentar kepada guru.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Kata keterangan <strong>再</strong> (lagi) diletakkan sebelum kata kerja <strong>问</strong>, diikuti <strong>一下</strong> (sebentar) agar terdengar lebih sopan.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 18: 3 MAGIC WORDS ══ -->
+    <div id="sec-18">
+      <div class="section-title">✨ 18. 3 Magic Words · 请 · 谢谢 · 对不起</div>
+      <div class="classroom-box" style="border-left: 5px solid #7c3aed;">
+        <div class="classroom-header">
+          <div class="avatar av-purple">18</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#f3e8ff; color:#6b21a8; border-color:#d8b4fe;">Bagian 18 · Tiga Kata Ajaib Kesopanan</div>
+            <div class="classroom-desc">Lengkapi kalimat dengan ungkapan sopan: <strong>请</strong> (tolong/silakan), <strong>对不起</strong> (maaf), atau <strong>谢谢</strong> (terima kasih).</div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="describe-row">
+            <div class="describe-art">
+              <div class="big-icon">🙏</div>
+              <div class="art-label">Please · 请</div>
+            </div>
+            <div>
+              <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal:</strong> ___ 给我一本汉语书。</div>
+              <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('请给我一本汉语书。', 'Qǐng gěi wǒ yì běn Hànyǔ shū.')">
+                <div class="cloze-py">Qǐng gěi wǒ yì běn Hànyǔ shū.</div>
+                <div class="cloze-hz"><span class="cloze-blank-tag">请</span> 给我一本汉语书。</div>
+                <div class="cloze-arti"><strong>Tolong</strong> beri saya sebuah buku bahasa Mandarin.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="describe-row">
+            <div class="describe-art">
+              <div class="big-icon">🐶🪧</div>
+              <div class="art-label">SORRY · 对不起</div>
+            </div>
+            <div>
+              <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal:</strong> ___，我的英文不好。</div>
+              <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('对不起，我的英文不好。', 'Duìbuqǐ, wǒ de Yīngwén bù hǎo.')">
+                <div class="cloze-py">Duìbuqǐ, wǒ de Yīngwén bù hǎo.</div>
+                <div class="cloze-hz"><span class="cloze-blank-tag">对不起</span>，我的英文不好。</div>
+                <div class="cloze-arti"><strong>Maaf</strong>, bahasa Inggris saya kurang bagus. (<span class="color-pair"><strong class="obj-hz">英语</strong> <span class="obj-py">Yīngyǔ</span></span> / 英文 = bahasa Inggris)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="describe-row">
+            <div class="describe-art">
+              <div class="big-icon">🐱🎀</div>
+              <div class="art-label">THANKS · 谢谢</div>
+            </div>
+            <div>
+              <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal:</strong> ___ 你的帮助。</div>
+              <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('谢谢你的帮助。', 'Xièxie nǐ de bāngzhù.')">
+                <div class="cloze-py">Xièxie nǐ de bāngzhù.</div>
+                <div class="cloze-hz"><span class="cloze-blank-tag">谢谢</span> 你的帮助。</div>
+                <div class="cloze-arti"><strong>Terima kasih</strong> atas bantuanmu. (<span class="color-pair"><strong class="obj-hz">帮助</strong> <span class="obj-py">bāngzhù</span></span> = bantuan)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 19: 个 vs 口 & KATA SATUAN ══ -->
+    <div id="sec-19">
+      <div class="section-title">📏 19. 个 vs 口 &amp; Daftar Kata Satuan (量词)</div>
+      <div class="classroom-box" style="border-left: 5px solid #15803d;">
+        <div class="classroom-header">
+          <div class="avatar av-green">19</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#dcfce7; color:#166534; border-color:#86efac;">Bagian 19 · Satuan 个 vs 口 &amp; Kata Satuan Penting</div>
+            <div class="classroom-desc">Lengkapi kalimat menggunakan <strong>个</strong> (umum untuk orang/benda) atau <strong>口</strong> (khusus jumlah anggota keluarga), lalu pelajari 9 kata satuan (量词) utama.</div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('你家有几口人？', 'Nǐ jiā yǒu jǐ kǒu rén?')">
+              <div class="cloze-py">1. Nǐ jiā yǒu jǐ kǒu rén?</div>
+              <div class="cloze-hz">1. 你家有几 <span class="cloze-blank-tag">口</span> 人？</div>
+              <div class="cloze-arti">Keluarga kamu ada berapa orang?</div>
+            </div>
+            <div class="soal-pembahasan">💡 Menanyakan jumlah anggota <strong>keluarga (家)</strong> secara khusus memakai kata satuan <strong>口</strong>.</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal Asli:</strong> 我们学校有 100 ___ 学生</div>
+            <div class="cloze-sentence-display" onclick="playWord('我们学校有一百个学生。', 'Wǒmen xuéxiào yǒu yìbǎi gè xuésheng.')">
+              <div class="cloze-py">2. Wǒmen xuéxiào yǒu yìbǎi gè xuésheng.</div>
+              <div class="cloze-hz">2. 我们学校有一百 <span class="cloze-blank-tag">个</span> 学生。</div>
+              <div class="cloze-arti">Sekolah kami ada 100 siswa.</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal Asli:</strong> 王老师有 2 ___ 儿子和 1 ___ 女儿</div>
+            <div class="cloze-sentence-display" onclick="playWord('王老师有两个儿子和一个女儿。', 'Wáng lǎoshī yǒu liǎng gè érzi hé yí gè nǚér.')">
+              <div class="cloze-py">3. Wáng lǎoshī yǒu liǎng gè érzi hé yí gè nǚ'ér.</div>
+              <div class="cloze-hz">3. 王老师有两 <span class="cloze-blank-tag">个</span> 儿子和一 <span class="cloze-blank-tag">个</span> 女儿。</div>
+              <div class="cloze-arti">Guru Wang mempunyai 2 putra dan 1 putri.</div>
+            </div>
+            <div class="soal-pembahasan">💡 Saat menyebutkan rincian individu anak (儿子 / 女儿), gunakan satuan umum <strong>个</strong> (dan angka 2 menjadi <strong>两</strong>).</div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.8rem; color:#64748b; margin-bottom:0.35rem;"><strong>Soal Asli:</strong> 我家有 3 ___ 人，爸爸、妈妈和我。</div>
+            <div class="cloze-sentence-display" onclick="playWord('我家有三口人，爸爸、妈妈和我。', 'Wǒ jiā yǒu sān kǒu rén, bàba, māma hé wǒ.')">
+              <div class="cloze-py">4. Wǒ jiā yǒu sān kǒu rén, bàba, māma hé wǒ.</div>
+              <div class="cloze-hz">4. 我家有三 <span class="cloze-blank-tag">口</span> 人，爸爸、妈妈和我。</div>
+              <div class="cloze-arti">Keluarga saya ada 3 orang: ayah, ibu, dan saya.</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div class="cloze-sentence-display" onclick="playWord('李文有几个妹妹？', 'Lǐ Wén yǒu jǐ gè mèimei?')">
+              <div class="cloze-py">5. Lǐ Wén yǒu jǐ gè mèimei?</div>
+              <div class="cloze-hz">5. 李文有几 <span class="cloze-blank-tag">个</span> 妹妹？</div>
+              <div class="cloze-arti">Li Wen mempunyai berapa adik perempuan?</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-breakdown" style="margin-top:0.4rem;">
+          <div style="font-size:0.88rem; font-weight:700; color:var(--primary-dark); margin-bottom:0.75rem;">📚 Catatan Kata Satuan Penting (量词 Liàngcí):</div>
+          <div class="breakdown-grid">
+            <div class="word-card" onclick="playWord('本', 'běn')">
+              <div class="word-char">本</div>
+              <div class="word-pinyin">běn</div>
+              <div class="word-arti">satuan buku</div>
+            </div>
+            <div class="word-card" onclick="playWord('只', 'zhī')">
+              <div class="word-char">只</div>
+              <div class="word-pinyin">zhī</div>
+              <div class="word-arti">satuan hewan kecil</div>
+            </div>
+            <div class="word-card" onclick="playWord('头', 'tóu')">
+              <div class="word-char">头</div>
+              <div class="word-pinyin">tóu</div>
+              <div class="word-arti">satuan hewan besar</div>
+            </div>
+            <div class="word-card" onclick="playWord('件', 'jiàn')">
+              <div class="word-char">件</div>
+              <div class="word-pinyin">jiàn</div>
+              <div class="word-arti">satuan baju/pakaian</div>
+            </div>
+            <div class="word-card" onclick="playWord('杯', 'bēi')">
+              <div class="word-char">杯</div>
+              <div class="word-pinyin">bēi</div>
+              <div class="word-arti">segelas / secangkir</div>
+            </div>
+            <div class="word-card" onclick="playWord('张', 'zhāng')">
+              <div class="word-char">张</div>
+              <div class="word-pinyin">zhāng</div>
+              <div class="word-arti">benda lebar &amp; tipis</div>
+            </div>
+            <div class="word-card" onclick="playWord('家', 'jiā')">
+              <div class="word-char">家</div>
+              <div class="word-pinyin">jiā</div>
+              <div class="word-arti">gedung / toko / usaha</div>
+            </div>
+            <div class="word-card" onclick="playWord('把', 'bǎ')">
+              <div class="word-char">把</div>
+              <div class="word-pinyin">bǎ</div>
+              <div class="word-arti">kursi / benda digenggam</div>
+            </div>
+            <div class="word-card" onclick="playWord('支', 'zhī')">
+              <div class="word-char">支</div>
+              <div class="word-pinyin">zhī</div>
+              <div class="word-arti">pena / pensil / spidol</div>
+            </div>
+            <div class="word-card" onclick="playWord('一把伞', 'yì bǎ sǎn')">
+              <div class="word-char">一把伞</div>
+              <div class="word-pinyin">yì bǎ sǎn</div>
+              <div class="word-arti">1 payung (contoh 把)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 20: READ ALOUD ══ -->
+    <div id="sec-20">
+      <div class="section-title">🗣️ 20. Read Aloud · 朗读短文 (Membaca Nyaring)</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="classroom-header">
+          <div class="avatar av-gold">20</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">Bagian 20 · Latihan Membaca Paragraf</div>
+            <div class="classroom-desc">Klik kotak bacaan di bawah ini untuk mendengarkan pelafalan paragraf lengkap, lalu tirukan dengan lantang (teks asli soal memakai angka <strong>6点</strong>).</div>
+          </div>
+        </div>
+
+        <div class="cloze-box-card">
+          <div class="cloze-sentence-display" style="text-align:left; padding:1.15rem 1.25rem;" onclick="playWord('明天我要和朋友一起去北京玩儿。我们坐飞机去北京，到北京要九个小时。在北京我有一个中国朋友，如果她有时间可以到机场接我们，我们也可以住她家。明天早上六点就出发。', 'Míngtiān wǒ yào hé péngyou yìqǐ qù Běijīng wánr.')">
+            <div class="cloze-py" style="line-height:1.65;">Míngtiān wǒ yào hé péngyou yìqǐ qù Běijīng wánr. Wǒmen zuò fēijī qù Běijīng, dào Běijīng yào jiǔ gè xiǎoshí. Zài Běijīng wǒ yǒu yí gè Zhōngguó péngyou, rúguǒ tā yǒu shíjiān kěyǐ dào jīchǎng jiē wǒmen, wǒmen yě kěyǐ zhù tā jiā. Míngtiān zǎoshang liù diǎn jiù chūfā.</div>
+            <div class="cloze-hz" style="font-size:1.25rem; line-height:1.75; margin-top:0.35rem;">明天我要和朋友一起去北京玩儿。我们坐飞机去北京，到北京要九个小时。在北京我有一个中国朋友，如果她有时间可以到机场接我们，我们也可以住她家。明天早上六点就出发。</div>
+            <div class="cloze-arti" style="line-height:1.6;">
+              <strong>Arti:</strong> Besok saya mau pergi bermain ke Beijing bersama teman. Kami naik pesawat ke Beijing; sampai di Beijing membutuhkan waktu 9 jam. Di Beijing saya punya seorang teman Tiongkok; jika dia punya waktu, dia bisa menjemput kami di bandara, dan kami juga bisa menginap di rumahnya. Besok pagi jam 6 kami langsung berangkat.
+            </div>
+          </div>
+
+          <div class="vocab-pills-list">
+            <span class="vocab-pill" onclick="playWord('玩儿', 'wánr')"><span class="color-pair"><strong class="obj-hz">玩儿</strong> <span class="obj-py">wánr</span></span> <span class="opt-arti">bermain</span></span>
+            <span class="vocab-pill" onclick="playWord('小时', 'xiǎoshí')"><span class="color-pair"><strong class="obj-hz">小时</strong> <span class="obj-py">xiǎoshí</span></span> <span class="opt-arti">jam (durasi)</span></span>
+            <span class="vocab-pill" onclick="playWord('如果', 'rúguǒ')"><span class="color-pair"><strong class="obj-hz">如果</strong> <span class="obj-py">rúguǒ</span></span> <span class="opt-arti">jika / kalau</span></span>
+            <span class="vocab-pill" onclick="playWord('接', 'jiē')"><span class="color-pair"><strong class="obj-hz">接</strong> <span class="obj-py">jiē</span></span> <span class="opt-arti">menjemput</span></span>
+            <span class="vocab-pill" onclick="playWord('住', 'zhù')"><span class="color-pair"><strong class="obj-hz">住</strong> <span class="obj-py">zhù</span></span> <span class="opt-arti">tinggal / menginap</span></span>
+            <span class="vocab-pill" onclick="playWord('出发', 'chūfā')"><span class="color-pair"><strong class="obj-hz">出发</strong> <span class="obj-py">chūfā</span></span> <span class="opt-arti">berangkat</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 21: 回答问题 (JAWAB PERTANYAAN) ══ -->
+    <div id="sec-21">
+      <div class="section-title">💬 21. 回答问题 (Huídá Wèntí) · Jawab Pertanyaan Berikut</div>
+      <div class="classroom-box" style="border-left: 5px solid #0284c7;">
+        <div class="classroom-header">
+          <div class="avatar av-blue">21</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#e0f2fe; color:#0369a1; border-color:#bae6fd;">Bagian 21 · Tanya Jawab Mandiri</div>
+            <div class="classroom-desc">Latih kemampuan merespons pertanyaan sehari-hari dalam bahasa Mandarin.</div>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; font-weight:700; color:#1e293b; margin-bottom:0.45rem; cursor:pointer;" onclick="playWord('你的手机号码是多少？', 'Nǐ de shǒujī hàomǎ shì duōshao?')">
+              1. <span class="color-pair"><strong class="obj-hz">你的手机号码是多少？</strong> <span class="obj-py">Nǐ de shǒujī hàomǎ shì duōshao?</span></span> <span class="opt-arti">— Berapa nomor HP-mu?</span>
+            </div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('我的手机号码是零八一三一一五八三六六一四五。', 'Wǒ de shǒujī hàomǎ shì líng bā yāo sān yāo yāo wǔ bā sān liù liù yāo sì wǔ.')">
+              <div class="cloze-py">Wǒ de shǒujī hàomǎ shì líng bā yāo sān yāo yāo wǔ bā sān liù liù yāo sì wǔ.</div>
+              <div class="cloze-hz">我的手机号码是零八一三一一五八三六六一四五。</div>
+              <div class="cloze-arti">Nomor HP saya adalah <strong>08131158366145</strong>. (Angka 1 pada nomor telepon dibaca <strong>yāo</strong>).</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; font-weight:700; color:#1e293b; margin-bottom:0.45rem; cursor:pointer;" onclick="playWord('今天晚上我在家吃饭，你呢？', 'Jīntiān wǎnshang wǒ zài jiā chīfàn, nǐ ne?')">
+              2. <span class="color-pair"><strong class="obj-hz">今天晚上我在家吃饭，你呢？</strong> <span class="obj-py">Jīntiān wǎnshang wǒ zài jiā chīfàn, nǐ ne?</span></span> <span class="opt-arti">— Malam ini saya makan di rumah, kamu?</span>
+            </div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('今天晚上我也在家吃饭。', 'Jīntiān wǎnshang wǒ yě zài jiā chīfàn.')">
+              <div class="cloze-py">Jīntiān wǎnshang wǒ yě zài jiā chīfàn.</div>
+              <div class="cloze-hz">今天晚上我也在家吃饭。</div>
+              <div class="cloze-arti">Malam ini saya juga makan di rumah.</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; font-weight:700; color:#1e293b; margin-bottom:0.45rem; cursor:pointer;" onclick="playWord('这本汉语书多少钱买的？', 'Zhè běn Hànyǔ shū duōshao qián mǎi de?')">
+              3. <span class="color-pair"><strong class="obj-hz">这本汉语书多少钱买的？</strong> <span class="obj-py">Zhè běn Hànyǔ shū duōshao qián mǎi de?</span></span> <span class="opt-arti">— Buku Mandarin ini dibeli berapa harganya?</span>
+            </div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('这本汉语书是六十块钱。', 'Zhè běn Hànyǔ shū shì liùshí kuài qián.')">
+              <div class="cloze-py">Zhè běn Hànyǔ shū shì liùshí kuài qián.</div>
+              <div class="cloze-hz">这本汉语书是六十块钱。</div>
+              <div class="cloze-arti">Buku Mandarin ini harganya <strong>60</strong> yuan.</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; font-weight:700; color:#1e293b; margin-bottom:0.45rem; cursor:pointer;" onclick="playWord('你的桌子上面有什么？', 'Nǐ de zhuōzi shàngmian yǒu shénme?')">
+              4. <span class="color-pair"><strong class="obj-hz">你的桌子上面有什么？</strong> <span class="obj-py">Nǐ de zhuōzi shàngmian yǒu shénme?</span></span> <span class="opt-arti">— Di atas mejamu ada apa?</span>
+            </div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('我的桌子上面有一本书。', 'Wǒ de zhuōzi shàngmian yǒu yì běn shū.')">
+              <div class="cloze-py">Wǒ de zhuōzi shàngmian yǒu yì běn shū.</div>
+              <div class="cloze-hz">我的桌子上面有一本书。</div>
+              <div class="cloze-arti">Di atas meja saya ada sebuah buku.</div>
+            </div>
+          </div>
+
+          <div class="cloze-box-card">
+            <div style="font-size:0.86rem; font-weight:700; color:#1e293b; margin-bottom:0.45rem; cursor:pointer;" onclick="playWord('这次是你第一次来中国吗？', 'Zhè cì shì nǐ dìyī cì lái Zhōngguó ma?')">
+              5. <span class="color-pair"><strong class="obj-hz">这次是你第一次来中国吗？</strong> <span class="obj-py">Zhè cì shì nǐ dì-yī cì lái Zhōngguó ma?</span></span> <span class="opt-arti">— Apakah ini pertama kalinya kamu datang ke Tiongkok?</span>
+            </div>
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('是的，这是我第一次来中国。', 'Shì de, zhè shì wǒ dìyī cì lái Zhōngguó.')">
+              <div class="cloze-py">Shì de, zhè shì wǒ dì-yī cì lái Zhōngguó.</div>
+              <div class="cloze-hz">是的，这是我第一次来中国。</div>
+              <div class="cloze-arti">Ya, ini adalah pertama kalinya saya datang ke Tiongkok.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 22: SHADOW THE TONGUE TWISTER ══ -->
+    <div id="sec-22">
+      <div class="section-title">👅 22. Shadow the Tongue Twister · 绕口令 (Latihan Nada &amp; Artikulasi)</div>
+      <div class="classroom-box">
+        <div class="classroom-header">
+          <div class="avatar av-review">22</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">Bagian 22 · Tiga Ràokǒulìng Klasik</div>
+            <div class="classroom-desc">Klik setiap kartu untuk mendengarkan audio lalu tirukan (*shadowing*) secara cepat dan jelas untuk melatih 4 nada serta bunyi retrofleks/aspirasi.</div>
+          </div>
+        </div>
+
+        <div class="twister-lines">
+          <div class="twister-line" onclick="playWord('妈妈骑马，马慢，妈妈骂马。', 'Māma qí mǎ, mǎ màn, māma mà mǎ.')">
+            <div class="tw-hz">妈妈骑马，马慢，妈妈骂马。</div>
+            <div class="tw-py">Māma qí mǎ, mǎ màn, māma mà mǎ.</div>
+            <div class="tw-id">Ibu menunggang kuda, kudanya lambat, ibu memarahi kuda.</div>
+          </div>
+
+          <div class="twister-line" onclick="playWord('吃葡萄不吐葡萄皮，不吃葡萄倒吐葡萄皮。', 'Chī pútao bù tǔ pútao pí, bù chī pútao dào tǔ pútao pí.')">
+            <div class="tw-hz">吃葡萄不吐葡萄皮，不吃葡萄倒吐葡萄皮。</div>
+            <div class="tw-py">Chī pútao bù tǔ pútao pí, bù chī pútao dào tǔ pútao pí.</div>
+            <div class="tw-id">Makan anggur tidak melepeh kulit anggur, tidak makan anggur malah melepeh kulit anggur.</div>
+          </div>
+
+          <div class="twister-line" onclick="playWord('四是四，十是十，十四不是四十，四十不是十四。', 'Sì shì sì, shí shì shí, shísì bú shì sìshí, sìshí bú shì shísì.')">
+            <div class="tw-hz">四是四，十是十，十四不是四十，四十不是十四。</div>
+            <div class="tw-py">Sì shì sì, shí shì shí, shísì bú shì sìshí, sìshí bú shì shísì.</div>
+            <div class="tw-id">Empat adalah empat, sepuluh adalah sepuluh, empat belas bukan empat puluh, empat puluh bukan empat belas.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 23: COMPLETE THE DIALOGUES ══ -->
+    <div id="sec-23">
+      <div class="section-title">🎭 23. Complete the Dialogues · 补全对话 (Melengkapi Dialog)</div>
+      <div class="classroom-box" style="border-left: 5px solid #7c3aed;">
+        <div class="classroom-header">
+          <div class="avatar av-purple">23</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background:#f3e8ff; color:#6b21a8; border-color:#d8b4fe;">Bagian 23 · Lengkapi 3 Dialog dengan Bank Kata</div>
+            <div class="classroom-desc">Gunakan ketujuh kosakata dari bank kata di bawah ini untuk melengkapi dialog 1, 2, dan 3.</div>
+          </div>
+        </div>
+
+        <div class="selection-box">
+          <div class="selection-box-title">📚 Bank Kosakata (7 Kata Pilihan):</div>
+          <div class="vocab-pills-list" style="margin-top:0; padding-top:0; border-top:none;">
+            <span class="vocab-pill" onclick="playWord('都', 'dōu')"><span class="color-pair"><strong class="obj-hz">都</strong> <span class="obj-py">dōu</span></span> <span class="opt-arti">= semua</span></span>
+            <span class="vocab-pill" onclick="playWord('杯', 'bēi')"><span class="color-pair"><strong class="obj-hz">杯</strong> <span class="obj-py">bēi</span></span> <span class="opt-arti">= gelas/cangkir</span></span>
+            <span class="vocab-pill" onclick="playWord('一下', 'yíxià')"><span class="color-pair"><strong class="obj-hz">一下</strong> <span class="obj-py">yíxià</span></span> <span class="opt-arti">= sebentar</span></span>
+            <span class="vocab-pill" onclick="playWord('看', 'kàn')"><span class="color-pair"><strong class="obj-hz">看</strong> <span class="obj-py">kàn</span></span> <span class="opt-arti">= melihat/membaca</span></span>
+            <span class="vocab-pill" onclick="playWord('要', 'yào')"><span class="color-pair"><strong class="obj-hz">要</strong> <span class="obj-py">yào</span></span> <span class="opt-arti">= mau / akan</span></span>
+            <span class="vocab-pill" onclick="playWord('也', 'yě')"><span class="color-pair"><strong class="obj-hz">也</strong> <span class="obj-py">yě</span></span> <span class="opt-arti">= juga</span></span>
+            <span class="vocab-pill" onclick="playWord('那边', 'nàbiān')"><span class="color-pair"><strong class="obj-hz">那边</strong> <span class="obj-py">nàbiān</span></span> <span class="opt-arti">= di sebelah sana</span></span>
+          </div>
+        </div>
+
+        <div class="classroom-list">
+          <!-- Dialog 1 -->
+          <div class="cloze-box-card">
+            <div style="font-size:0.84rem; font-weight:700; color:#6b21a8; margin-bottom:0.55rem;">💬 Dialog 1 · Kemampuan Berbahasa</div>
+            <div class="cloze-sentence-display" style="margin-bottom:0.5rem; text-align:left; padding:0.75rem 1rem;" onclick="playWord('你们会说汉语了，也会写汉字了吗？', 'Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?')">
+              <div class="cloze-py">A: Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?</div>
+              <div class="cloze-hz">A: 你们会说汉语了，<span class="cloze-blank-tag">也</span> 会写汉字了吗？</div>
+              <div class="cloze-arti">Kalian sudah bisa bicara bahasa Mandarin, apakah <strong>juga</strong> sudah bisa menulis huruf Hanzi?</div>
+            </div>
+            <div class="cloze-sentence-display" style="margin-bottom:0; text-align:left; padding:0.75rem 1rem;" onclick="playWord('我们都会写了。', 'Wǒmen dōu huì xiě le.')">
+              <div class="cloze-py">B: Wǒmen dōu huì xiě le.</div>
+              <div class="cloze-hz">B: 我们 <span class="cloze-blank-tag">都</span> 会写了。</div>
+              <div class="cloze-arti">Kami <strong>semuanya</strong> sudah bisa menulis.</div>
+            </div>
+          </div>
+
+          <!-- Dialog 2 -->
+          <div class="cloze-box-card">
+            <div style="font-size:0.84rem; font-weight:700; color:#6b21a8; margin-bottom:0.55rem;">💬 Dialog 2 · Memesan Minuman di Kafe</div>
+            <div class="cloze-sentence-display" style="margin-bottom:0.5rem; text-align:left; padding:0.75rem 1rem;" onclick="playWord('您好，您想喝什么？', 'Nín hǎo, nín xiǎng hē shénme?')">
+              <div class="cloze-py">A: Nín hǎo, nín xiǎng hē shénme?</div>
+              <div class="cloze-hz">A: 您好，您想喝什么？</div>
+              <div class="cloze-arti">Halo, Anda ingin minum apa?</div>
+            </div>
+            <div class="cloze-sentence-display" style="margin-bottom:0; text-align:left; padding:0.75rem 1rem;" onclick="playWord('我看一下，请给我一杯咖啡。', 'Wǒ kàn yíxià, qǐng gěi wǒ yì bēi kāfēi.')">
+              <div class="cloze-py">B: Wǒ kàn yíxià, qǐng gěi wǒ yì bēi kāfēi.</div>
+              <div class="cloze-hz">B: 我看 <span class="cloze-blank-tag">一下</span>，请给我一 <span class="cloze-blank-tag">杯</span> 咖啡。</div>
+              <div class="cloze-arti">Saya lihat <strong>sebentar</strong> ya, tolong beri saya se<strong>cangkir</strong> kopi.</div>
+            </div>
+          </div>
+
+          <!-- Dialog 3 -->
+          <div class="cloze-box-card">
+            <div style="font-size:0.84rem; font-weight:700; color:#6b21a8; margin-bottom:0.55rem;">💬 Dialog 3 · Rencana Kegiatan</div>
+            <div class="cloze-sentence-display" style="margin-bottom:0.5rem; text-align:left; padding:0.75rem 1rem;" onclick="playWord('我们去那边玩儿吧，好吗？', 'Wǒmen qù nàbiān wánr ba, hǎo ma?')">
+              <div class="cloze-py">A: Wǒmen qù nàbiān wánr ba, hǎo ma?</div>
+              <div class="cloze-hz">A: 我们去 <span class="cloze-blank-tag">那边</span> 玩儿吧，好吗？</div>
+              <div class="cloze-arti">Kita pergi main ke <strong>sebelah sana</strong> yuk, mau tidak?</div>
+            </div>
+            <div class="cloze-sentence-display" style="margin-bottom:0; text-align:left; padding:0.75rem 1rem;" onclick="playWord('我不去，我要在家里看书。', 'Wǒ bú qù, wǒ yào zài jiā lǐ kàn shū.')">
+              <div class="cloze-py">B: Wǒ bú qù, wǒ yào zài jiā lǐ kàn shū.</div>
+              <div class="cloze-hz">B: 我不去，我 <span class="cloze-blank-tag">要</span> 在家里 <span class="cloze-blank-tag">看</span> 书。</div>
+              <div class="cloze-arti">Saya tidak ikut pergi, saya <strong>mau</strong> membaca buku di rumah.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ SECTION 24: PENUTUP MOTIVASI (加油!) ══ -->
+    <div id="sec-24">
+      <div class="section-title">🏆 24. Penutup &amp; Motivasi · 加油！</div>
+      <div class="closing-hero" onclick="playWord('加油！祝大家汉语越来越好！', 'Jiāyóu! Zhù dàjiā Hànyǔ yuèláiyuè hǎo!')" title="Klik untuk mendengarkan ucapan penyemangat">
+        <div class="closing-hero-main">加油！</div>
+        <div class="closing-hero-sub">祝大家汉语越来越好！</div>
+        <div class="closing-hero-py">Jiāyóu! Zhù dàjiā Hànyǔ yuèláiyuè hǎo!</div>
+        <div class="bubble-arti" style="color:#fffbeb; margin-top:0.65rem; font-size:0.9rem;">
+          Semangat! Semoga bahasa Mandarin kalian <strong>semakin baik</strong> (<span style="color:#fde68a; font-weight:700;">越来越好</span> yuèláiyuè hǎo = semakin baik)! 🔊
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ RINGKASAN KOSAKATA KUNCI JICHU REVIEW ══ -->
+    <div>
+      <div class="section-title">📖 Ringkasan Kosakata Kunci Review · 重点词汇</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="sub-breakdown" style="margin-top:0; padding-top:0; border-top:none;">
+          <div class="breakdown-grid">
+            <div class="word-card" onclick="playWord('您好', 'Nín hǎo')">
+              <div class="word-char">您好</div>
+              <div class="word-pinyin">nín hǎo</div>
+              <div class="word-arti">halo (sopan)</div>
+            </div>
+            <div class="word-card" onclick="playWord('后天', 'hòutiān')">
+              <div class="word-char">后天</div>
+              <div class="word-pinyin">hòu tiān</div>
+              <div class="word-arti">lusa</div>
+            </div>
+            <div class="word-card" onclick="playWord('名字', 'míngzi')">
+              <div class="word-char">名字</div>
+              <div class="word-pinyin">míng zi</div>
+              <div class="word-arti">nama</div>
+            </div>
+            <div class="word-card" onclick="playWord('英语', 'Yīngyǔ')">
+              <div class="word-char">英语</div>
+              <div class="word-pinyin">Yīng yǔ</div>
+              <div class="word-arti">bahasa Inggris</div>
+            </div>
+            <div class="word-card" onclick="playWord('多大', 'duō dà')">
+              <div class="word-char">多大</div>
+              <div class="word-pinyin">duō dà</div>
+              <div class="word-arti">berapa umur (&gt;10)</div>
+            </div>
+            <div class="word-card" onclick="playWord('售货员', 'shòuhuòyuán')">
+              <div class="word-char">售货员</div>
+              <div class="word-pinyin">shòu huò yuán</div>
+              <div class="word-arti">pramuniaga</div>
+            </div>
+            <div class="word-card" onclick="playWord('医院', 'yīyuàn')">
+              <div class="word-char">医院</div>
+              <div class="word-pinyin">yī yuàn</div>
+              <div class="word-arti">rumah sakit</div>
+            </div>
+            <div class="word-card" onclick="playWord('医生', 'yīshēng')">
+              <div class="word-char">医生</div>
+              <div class="word-pinyin">yī shēng</div>
+              <div class="word-arti">dokter</div>
+            </div>
+            <div class="word-card" onclick="playWord('一刻', 'yí kè')">
+              <div class="word-char">一刻</div>
+              <div class="word-pinyin">yí kè</div>
+              <div class="word-arti">15 menit (seperempat)</div>
+            </div>
+            <div class="word-card" onclick="playWord('开车', 'kāichē')">
+              <div class="word-char">开车</div>
+              <div class="word-pinyin">kāi chē</div>
+              <div class="word-arti">menyetir mobil</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ══ TOGGLE CONTROLS (FLOATING BOTTOM DOCK) ══ -->
+  <div class="dialog-toolbar">
+    <div class="toolbar-title">
+      <span class="icon">⚙️</span>
+      <span>Bantuan:</span>
+    </div>
+    <div class="toolbar-buttons">
+      <button id="btnPinyin" class="toggle-switch-btn active" onclick="togglePinyin()" title="Tampilkan / Sembunyikan Pinyin">🔤</button>
+      <button id="btnArti" class="toggle-switch-btn active" onclick="toggleArti()" title="Tampilkan / Sembunyikan Arti Kalimat">🇮🇩</button>
+      <button id="btnVocab" class="toggle-switch-btn active" onclick="toggleVocab()" title="Tampilkan / Sembunyikan Kosakata &amp; Pembahasan">📖</button>
+      <button id="btnColor" class="toggle-switch-btn active" onclick="toggleColor()" title="Warna-warni Hanzi &amp; Pinyin">🎨</button>
+    </div>
+  </div>
+
+  <script>
+    function isHanziChar(ch) {
+      return /[\u3007\u4e00-\u9fa5]/.test(ch);
+    }
+
+    const _A = '[aāáǎàĀÁǍÀ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+    const _finals = [
+      _I+_A+'ng', _I+_O+'ng', _U+_A+'ng', _U+_E+'ng',
+      _I+_A+'n', _I+_A+_O, _I+'ng', _U+_A+'i', _U+_A+'n', _U+_E+'n',
+      _A+'ng', _E+'ng', _O+'ng',
+      _A+'i', _E+'i', _A+_O, _O+_U, _A+'n', _E+'n',
+      _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
+      _V+_E, 'er',
+      _A, _O, _E, _I, _U, _V
+    ].join('|');
+    const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')r?', 'i');
+
+    const COLOR_PALETTE = [
+      '#e11d48', '#16a34a', '#2563eb', '#ea580c', '#7c3aed', '#0891b2',
+      '#c026d3', '#ca8a04', '#059669', '#4f46e5', '#d97706', '#db2777'
+    ];
+
+    function colorizePair(hanziStr, pinyinStr, charColorMap) {
+      const cleanHanzi = hanziStr.replace(/<[^>]+>/g, '');
+      const hanziChars = [];
+      for (const ch of cleanHanzi) {
+        if (isHanziChar(ch)) hanziChars.push(ch);
+      }
+      if (!hanziChars.length) return { hanzi: hanziStr, pinyin: pinyinStr };
+
+      const hzItems = [];
+      let prevColor = null;
+      for (let i = 0; i < cleanHanzi.length; i++) {
+        const ch = cleanHanzi[i];
+        if (isHanziChar(ch)) {
+          let chosenColor;
+          if (charColorMap && charColorMap[ch] && charColorMap[ch] !== prevColor) {
+            chosenColor = charColorMap[ch];
+          } else {
+            let baseIdx = Object.keys(charColorMap || {}).length + i;
+            let candidate = COLOR_PALETTE[baseIdx % COLOR_PALETTE.length];
+            let offset = 0;
+            while (candidate === prevColor && offset < COLOR_PALETTE.length) {
+              offset++;
+              candidate = COLOR_PALETTE[(baseIdx + offset) % COLOR_PALETTE.length];
+            }
+            chosenColor = candidate;
+            if (charColorMap && !charColorMap[ch]) {
+              charColorMap[ch] = chosenColor;
+            }
+          }
+          hzItems.push({ ch, color: chosenColor });
+          prevColor = chosenColor;
+        }
+      }
+
+      let outHz = '';
+      let hzAssignIdx = 0;
+      let inTag = false;
+      for (let i = 0; i < hanziStr.length; i++) {
+        const ch = hanziStr[i];
+        if (ch === '<') { inTag = true; outHz += ch; continue; }
+        if (inTag) { outHz += ch; if (ch === '>') inTag = false; continue; }
+        if (isHanziChar(ch)) {
+          const item = hzItems[hzAssignIdx++];
+          outHz += '<span style="color:' + item.color + ';font-weight:700;">' + ch + '</span>';
+        } else {
+          outHz += ch;
+        }
+      }
+
+      let outPy = '';
+      let hzIdx = 0;
+      let remaining = pinyinStr;
+      while (remaining.length > 0) {
+        const tagMatch = remaining.match(/^<[^>]+>/);
+        if (tagMatch) {
+          outPy += tagMatch[0];
+          remaining = remaining.substring(tagMatch[0].length);
+          continue;
+        }
+        const entityMatch = remaining.match(/^&[a-zA-Z0-9#]+;/);
+        if (entityMatch) {
+          outPy += entityMatch[0];
+          remaining = remaining.substring(entityMatch[0].length);
+          continue;
+        }
+        const labelMatch = remaining.match(/^(?:\d+\.\s*|[A-Z]\s*[:：]\s*)/);
+        if (labelMatch) {
+          outPy += labelMatch[0];
+          remaining = remaining.substring(labelMatch[0].length);
+          continue;
+        }
+        const nonLetterMatch = remaining.match(/^[^a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv<&]+/);
+        if (nonLetterMatch) {
+          outPy += nonLetterMatch[0];
+          remaining = remaining.substring(nonLetterMatch[0].length);
+          continue;
+        }
+        const match = remaining.match(PINYIN_SYLL_RE);
+        if (match) {
+          const syll = match[0];
+          const isErhua = /r$/i.test(syll) &&
+                          !/^[eēéěè]r$/i.test(syll) &&
+                          hzIdx + 1 < hzItems.length &&
+                          hzItems[hzIdx + 1].ch === '儿';
+          if (isErhua) {
+            const rootSyll = syll.slice(0, -1);
+            const rootItem = hzItems[hzIdx];
+            const erItem = hzItems[hzIdx + 1];
+            outPy += '<span style="color:' + rootItem.color + ';font-weight:700;">' + rootSyll + '</span>' +
+                     '<span style="color:' + erItem.color + ';font-weight:700;">r</span>';
+            hzIdx += 2;
+          } else {
+            const item = hzItems[hzIdx];
+            if (item) {
+              outPy += '<span style="color:' + item.color + ';font-weight:700;">' + syll + '</span>';
+            } else {
+              outPy += syll;
+            }
+            hzIdx++;
+          }
+          remaining = remaining.substring(syll.length);
+        } else {
+          outPy += remaining[0];
+          remaining = remaining.substring(1);
+        }
+      }
+
+      return { hanzi: outHz, pinyin: outPy };
+    }
+
+    function applyPairGroup(hzEl, pyEl, charColorMap) {
+      if (!hzEl || !pyEl) return;
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    }
+
+    function applyColors() {
+      const charColorMap = {};
+
+      document.querySelectorAll('.word-card').forEach(card => {
+        applyPairGroup(card.querySelector('.word-char'), card.querySelector('.word-pinyin'), charColorMap);
+      });
+
+      document.querySelectorAll('.cloze-sentence-display').forEach(box => {
+        applyPairGroup(box.querySelector('.cloze-hz'), box.querySelector('.cloze-py'), charColorMap);
+      });
+
+      document.querySelectorAll('.pair-box-card').forEach(card => {
+        applyPairGroup(card.querySelector('.pair-box-hz'), card.querySelector('.pair-box-py'), charColorMap);
+      });
+
+      document.querySelectorAll('.pic-card, .rule-card').forEach(card => {
+        applyPairGroup(card.querySelector('.bubble-hanzi'), card.querySelector('.bubble-pinyin'), charColorMap);
+      });
+
+      document.querySelectorAll('.twister-line').forEach(line => {
+        applyPairGroup(line.querySelector('.tw-hz'), line.querySelector('.tw-py'), charColorMap);
+      });
+
+      document.querySelectorAll('.obj-hz').forEach(hzEl => {
+        const parent = hzEl.closest('.color-pair') || hzEl.parentElement;
+        const pyEl = parent ? parent.querySelector('.obj-py') : null;
+        applyPairGroup(hzEl, pyEl, charColorMap);
+      });
+    }
+
+    function removeColors() {
+      const selector = '.word-char, .word-pinyin, .cloze-hz, .cloze-py, .pair-box-hz, .pair-box-py, .bubble-hanzi, .bubble-pinyin, .tw-hz, .tw-py, .obj-hz, .obj-py';
+      document.querySelectorAll(selector).forEach(el => {
+        if (el.dataset.origHtml !== undefined) {
+          el.innerHTML = el.dataset.origHtml;
+        }
+        el.style.color = '';
+        el.style.fontWeight = '';
+      });
+    }
+
+    function toggleQuizHide() {
+      document.body.classList.toggle('quiz-hide');
+      const hidden = document.body.classList.contains('quiz-hide');
+      const btn = document.getElementById('btnQuizHide');
+      const lbl = document.getElementById('quizHideLabel');
+      if (btn) btn.classList.toggle('active', hidden);
+      if (lbl) lbl.textContent = hidden ? 'Mode Uji Diri: Tampilkan Jawaban' : 'Mode Uji Diri: Sembunyikan Isian';
+    }
+
+    function updateToggleUI() {
+      const s = cl => document.body.classList.contains(cl);
+      const set = (id, cls) => {
+        const b = document.getElementById(id);
+        if (b) b.classList.toggle('active', s(cls));
+      };
+      set('btnPinyin', 'show-pinyin');
+      set('btnArti', 'show-arti');
+      set('btnVocab', 'show-vocab');
+      set('btnColor', 'show-color');
+    }
+
+    function togglePinyin() {
+      document.body.classList.toggle('show-pinyin');
+      localStorage.setItem('mandarin_show_pinyin', document.body.classList.contains('show-pinyin') ? '1' : '0');
+      updateToggleUI();
+    }
+
+    function toggleArti() {
+      document.body.classList.toggle('show-arti');
+      localStorage.setItem('mandarin_show_arti', document.body.classList.contains('show-arti') ? '1' : '0');
+      updateToggleUI();
+    }
+
+    function toggleVocab() {
+      const anchor = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 3);
+      const viewportOffset = anchor ? anchor.getBoundingClientRect().top : 0;
+      document.body.classList.toggle('show-vocab');
+      localStorage.setItem('mandarin_show_vocab', document.body.classList.contains('show-vocab') ? '1' : '0');
+      updateToggleUI();
+      if (anchor) {
+        const docOffsetAfter = anchor.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({ top: docOffsetAfter - viewportOffset, behavior: 'instant' });
+      }
+    }
+
+    function toggleColor() {
+      document.body.classList.toggle('show-color');
+      const on = document.body.classList.contains('show-color');
+      localStorage.setItem('mandarin_show_color', on ? '1' : '0');
+      on ? applyColors() : removeColors();
+      updateToggleUI();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (localStorage.getItem('mandarin_show_pinyin') === '1' || localStorage.getItem('mandarin_show_pinyin') === null) {
+        document.body.classList.add('show-pinyin');
+      } else {
+        document.body.classList.remove('show-pinyin');
+      }
+      if (localStorage.getItem('mandarin_show_arti') === '1' || localStorage.getItem('mandarin_show_arti') === null) {
+        document.body.classList.add('show-arti');
+      } else {
+        document.body.classList.remove('show-arti');
+      }
+      if (localStorage.getItem('mandarin_show_vocab') !== '0') {
+        document.body.classList.add('show-vocab');
+      } else {
+        document.body.classList.remove('show-vocab');
+      }
+      if (localStorage.getItem('mandarin_show_color') === '1' || localStorage.getItem('mandarin_show_color') === null) {
+        document.body.classList.add('show-color');
+        applyColors();
+      }
+      updateToggleUI();
+    });
+
+    // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+    let chineseVoice = null;
+    function getChineseVoice() {
+      if (!('speechSynthesis' in window)) return null;
+      if (chineseVoice) return chineseVoice;
+      const voices = window.speechSynthesis.getVoices();
+      const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+      chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                  || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                  || voices.find(v => isMainland(v))
+                  || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+      return chineseVoice;
+    }
+
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = () => {
+        chineseVoice = null;
+        getChineseVoice();
+      };
+    }
+
+    function playWord(hanzi, pinyin) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const textToSpeak = hanzi || pinyin;
+      if (!textToSpeak) return;
+      const u = new SpeechSynthesisUtterance(textToSpeak);
+      u.lang = 'zh-CN';
+      u.rate = 0.78;
+      const v = getChineseVoice();
+      if (v) u.voice = v;
+      window.speechSynthesis.speak(u);
+    }
+
+    function playPinyin(text) {
+      playWord(text, text);
+    }
+  </script>
+</body>
+</html>

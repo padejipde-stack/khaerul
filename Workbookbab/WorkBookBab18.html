@@ -1125,6 +1125,113 @@
       transform: translateY(-2px);
     }
 
+    /* ── TIANZIGE INTERACTIVE TRACE BOARD ── */
+    .stroke-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.5rem;
+    }
+    .stroke-pill {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #0f766e;
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      padding: 0.16rem 0.55rem;
+      border-radius: 999px;
+    }
+    .tianzige-pad-wrap {
+      margin-top: 0.65rem;
+      background: #f8fafc;
+      border: 1.5px dashed #99f6e4;
+      border-radius: 12px;
+      padding: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+    .tianzige-box {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      background: #fff;
+      border: 2px solid #0d9488;
+      border-radius: 8px;
+      flex-shrink: 0;
+      overflow: hidden;
+      touch-action: none;
+    }
+    .tianzige-box::before,
+    .tianzige-box::after {
+      content: '';
+      position: absolute;
+      pointer-events: none;
+      border-color: rgba(13, 148, 136, 0.22);
+    }
+    .tianzige-box::before {
+      top: 50%; left: 0; right: 0; height: 0;
+      border-top: 1px dashed rgba(13, 148, 136, 0.3);
+    }
+    .tianzige-box::after {
+      left: 50%; top: 0; bottom: 0; width: 0;
+      border-left: 1px dashed rgba(13, 148, 136, 0.3);
+    }
+    .tianzige-ghost {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 4.5rem;
+      font-weight: 400;
+      color: rgba(13, 148, 136, 0.16);
+      pointer-events: none;
+      user-select: none;
+      line-height: 1;
+    }
+    .tianzige-canvas {
+      position: relative;
+      z-index: 2;
+      width: 112px;
+      height: 112px;
+      display: block;
+      cursor: crosshair;
+    }
+    .tianzige-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      flex: 1;
+      min-width: 180px;
+    }
+    .tianzige-hint {
+      font-size: 0.78rem;
+      color: #475569;
+      line-height: 1.45;
+    }
+    .tianzige-btn-row {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+    .tz-btn {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: #334155;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tz-btn:hover { background: #f0fdfa; border-color: #0d9488; color: #0f766e; }
+
     /* ── VISIBILITY TOGGLES (CSS CONTROLLED) ── */
     body:not(.show-pinyin) .word-pinyin,
     body:not(.show-pinyin) .bubble-pinyin,
@@ -1355,6 +1462,7 @@
                 </td>
                 <td>
                   <span class="radical-char-big">氵</span>
+                  <div class="match-arti" style="font-size:0.72rem; color:#64748b; margin-top:0.25rem;">3 goresan: 丶 · 丶 · ㇀</div>
                 </td>
                 <td>
                   <div class="radical-ex-chip" onclick="playWord('汉', 'hàn')" title="Klik dengar: 汉 (hàn)">
@@ -1383,6 +1491,7 @@
                 </td>
                 <td>
                   <span class="radical-char-big">宀</span>
+                  <div class="match-arti" style="font-size:0.72rem; color:#64748b; margin-top:0.25rem;">3 goresan: 丶 · 丶 · 乛</div>
                 </td>
                 <td>
                   <div class="radical-ex-chip" onclick="playWord('家', 'jiā')" title="Klik dengar: 家 (jiā)">
@@ -1433,10 +1542,27 @@
                     <span class="color-py" style="font-weight:600; color:#0f766e;">(hànzì)</span>
                   </div>
                 </div>
+                <div class="stroke-meta-row">
+                  <span class="stroke-pill">5 画 (5 goresan)</span>
+                  <span class="stroke-pill">Struktur Kiri–Kanan: 氵 (3) + 又 (2)</span>
+                </div>
                 <div class="dialog-line-row" style="background:#f0fdfa; border-left:4px solid #0d9488;" onclick="playWord('我每天都会写写汉字。', 'Wǒ měitiān dōu huì xiěxie Hànzì.')">
                   <div class="dialog-hz">我每天都会写写汉字。</div>
                   <div class="dialog-py" style="color:#0f766e;">Wǒ měitiān dōu huì xiěxie Hànzì.</div>
                   <div class="dialog-arti">Setiap hari saya selalu menulis-nulis aksara Mandarin.</div>
+                </div>
+                <div class="tianzige-pad-wrap">
+                  <div class="tianzige-box">
+                    <div class="tianzige-ghost">汉</div>
+                    <canvas class="tianzige-canvas" width="224" height="224" data-char="汉"></canvas>
+                  </div>
+                  <div class="tianzige-controls">
+                    <div class="tianzige-hint"><strong>Latihan Tiánzìgé (汉):</strong> Urutan goresan: 1. 丶 → 2. 丶 → 3. ㇀ → 4. ㇇ → 5. ㇏. Coba tebalkan aksara langsung di kotak sebelah!</div>
+                    <div class="tianzige-btn-row">
+                      <button type="button" class="tz-btn" onclick="clearTianzige(this)">🧹 Hapus Coretan</button>
+                      <button type="button" class="tz-btn" onclick="toggleGhost(this)">👁️ Sembunyikan Panduan</button>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1456,10 +1582,27 @@
                     <span class="color-py" style="font-weight:600; color:#0f766e;">(xǐshǒu)</span>
                   </div>
                 </div>
+                <div class="stroke-meta-row">
+                  <span class="stroke-pill">9 画 (9 goresan)</span>
+                  <span class="stroke-pill">Struktur Kiri–Kanan: 氵 (3) + 先 (6)</span>
+                </div>
                 <div class="dialog-line-row" style="background:#f0fdfa; border-left:4px solid #0d9488;" onclick="playWord('饭前要洗洗手。', 'Fàn qián yào xǐxi shǒu.')">
                   <div class="dialog-hz">饭前要洗洗手。</div>
                   <div class="dialog-py" style="color:#0f766e;">Fàn qián yào xǐxi shǒu.</div>
                   <div class="dialog-arti">Sebelum makan harus mencuci tangan terlebih dahulu.</div>
+                </div>
+                <div class="tianzige-pad-wrap">
+                  <div class="tianzige-box">
+                    <div class="tianzige-ghost">洗</div>
+                    <canvas class="tianzige-canvas" width="224" height="224" data-char="洗"></canvas>
+                  </div>
+                  <div class="tianzige-controls">
+                    <div class="tianzige-hint"><strong>Latihan Tiánzìgé (洗):</strong> Kiri radikal 氵 (3 goresan), lalu kanan 先: 丿 → 一 → 丨 → 一 → 丿 → 乚.</div>
+                    <div class="tianzige-btn-row">
+                      <button type="button" class="tz-btn" onclick="clearTianzige(this)">🧹 Hapus Coretan</button>
+                      <button type="button" class="tz-btn" onclick="toggleGhost(this)">👁️ Sembunyikan Panduan</button>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1479,10 +1622,27 @@
                     <span class="color-py" style="font-weight:600; color:#0f766e;">(zài jiā)</span>
                   </div>
                 </div>
+                <div class="stroke-meta-row">
+                  <span class="stroke-pill">10 画 (10 goresan)</span>
+                  <span class="stroke-pill">Struktur Atas–Bawah: 宀 (3) + 豕 (7)</span>
+                </div>
                 <div class="dialog-line-row" style="background:#f0fdfa; border-left:4px solid #0d9488;" onclick="playWord('你在家休息休息吧。', 'Nǐ zài jiā xiūxi xiūxi ba.')">
                   <div class="dialog-hz">你在家休息休息吧。</div>
                   <div class="dialog-py" style="color:#0f766e;">Nǐ zài jiā xiūxi xiūxi ba.</div>
                   <div class="dialog-arti">Kamu di rumah beristirahatlah sebentar.</div>
+                </div>
+                <div class="tianzige-pad-wrap">
+                  <div class="tianzige-box">
+                    <div class="tianzige-ghost">家</div>
+                    <canvas class="tianzige-canvas" width="224" height="224" data-char="家"></canvas>
+                  </div>
+                  <div class="tianzige-controls">
+                    <div class="tianzige-hint"><strong>Latihan Tiánzìgé (家):</strong> Atas radikal 宀 (3 goresan), lalu bawah 豕 (7 goresan: 一 → 丿 → ㇁ → 丿 → 丿 → 丿 → ㇏).</div>
+                    <div class="tianzige-btn-row">
+                      <button type="button" class="tz-btn" onclick="clearTianzige(this)">🧹 Hapus Coretan</button>
+                      <button type="button" class="tz-btn" onclick="toggleGhost(this)">👁️ Sembunyikan Panduan</button>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1502,10 +1662,27 @@
                     <span class="color-py" style="font-weight:600; color:#0f766e;">(zuòwán)</span>
                   </div>
                 </div>
+                <div class="stroke-meta-row">
+                  <span class="stroke-pill">7 画 (7 goresan)</span>
+                  <span class="stroke-pill">Struktur Atas–Bawah: 宀 (3) + 元 (4)</span>
+                </div>
                 <div class="dialog-line-row" style="background:#f0fdfa; border-left:4px solid #0d9488;" onclick="playWord('我的工作做完了。', 'Wǒ de gōngzuò zuòwán le.')">
                   <div class="dialog-hz">我的工作做完了。</div>
                   <div class="dialog-py" style="color:#0f766e;">Wǒ de gōngzuò zuòwán le.</div>
                   <div class="dialog-arti">Pekerjaan saya sudah selesai dikerjakan.</div>
+                </div>
+                <div class="tianzige-pad-wrap">
+                  <div class="tianzige-box">
+                    <div class="tianzige-ghost">完</div>
+                    <canvas class="tianzige-canvas" width="224" height="224" data-char="完"></canvas>
+                  </div>
+                  <div class="tianzige-controls">
+                    <div class="tianzige-hint"><strong>Latihan Tiánzìgé (完):</strong> Atas radikal 宀 (3 goresan), lalu bawah 元 (4 goresan: 一 → 一 → 丿 → 乚).</div>
+                    <div class="tianzige-btn-row">
+                      <button type="button" class="tz-btn" onclick="clearTianzige(this)">🧹 Hapus Coretan</button>
+                      <button type="button" class="tz-btn" onclick="toggleGhost(this)">👁️ Sembunyikan Panduan</button>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -2083,7 +2260,7 @@
                 <span style="font-size:0.95rem; font-weight:700; color:#0f766e;">Soal No. 6: Menyiapkan Makan di Rumah</span>
                 <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
                   <span class="match-pic-badge" style="background:#f0fdfa; border-color:#99f6e4; color:#0f766e;">🍳 Kunci Latihan: Gambar A ✓</span>
-                  <button type="button" class="audio-btn-pill" onclick="playWord('你的菜做好了吗？快做好了，让孩子洗洗手准备吃饭吧。', 'Nǐ de cài zuòhǎo le ma? Kuài zuòhǎo le, ràng háizi xǐxi shǒu zhǔnbèi chī fàn ba.')">🔊 Putar Dialog 6</button>
+                  <button type="button" class="audio-btn-pill" onclick="playWord('你的菜做好了吗？快做好了，让孩子洗洗手吃饭吧。', 'Nǐ de cài zuòhǎo le ma? Kuài zuòhǎo le, ràng háizi xǐxi shǒu chī fàn ba.')">🔊 Putar Dialog 6</button>
                 </div>
               </div>
               <div style="display:flex; flex-direction:column; gap:0.5rem;">
@@ -3119,7 +3296,7 @@
       _A+'ng', _E+'ng', _O+'ng',
       _A+'i', _E+'i', _A+_O, _O+_U, _A+'n', _E+'n',
       _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
-      '[üÜv]'+_E, 'er',
+      '[üÜv]'+_E, _E+'r',
       _A, _O, _E, _I, _U, _V
     ].join('|');
     const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')(?:r(?![a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛ]))?', 'i');
@@ -3384,7 +3561,66 @@
       updateToggleUI();
     }
 
+    function clearTianzige(btn) {
+      const wrap = btn.closest('.tianzige-pad-wrap');
+      const canvas = wrap && wrap.querySelector('.tianzige-canvas');
+      if (canvas) {
+        const ctx = canvas.getContext('2d');
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+
+    function toggleGhost(btn) {
+      const wrap = btn.closest('.tianzige-pad-wrap');
+      const ghost = wrap && wrap.querySelector('.tianzige-ghost');
+      if (!ghost) return;
+      const hidden = ghost.style.opacity === '0';
+      ghost.style.opacity = hidden ? '' : '0';
+      btn.textContent = hidden ? '👁️ Sembunyikan Panduan' : '👁️ Tampilkan Panduan';
+    }
+
+    function initTianzigePads() {
+      document.querySelectorAll('.tianzige-canvas').forEach(canvas => {
+        const ctx = canvas.getContext('2d');
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = 10;
+        ctx.strokeStyle = '#0f172a';
+        let drawing = false;
+
+        const getPos = (e) => {
+          const rect = canvas.getBoundingClientRect();
+          const pt = e.touches ? e.touches[0] : e;
+          return {
+            x: (pt.clientX - rect.left) * (canvas.width / rect.width),
+            y: (pt.clientY - rect.top) * (canvas.height / rect.height)
+          };
+        };
+        const start = (e) => {
+          e.preventDefault();
+          drawing = true;
+          const p = getPos(e);
+          ctx.beginPath();
+          ctx.moveTo(p.x, p.y);
+        };
+        const move = (e) => {
+          if (!drawing) return;
+          e.preventDefault();
+          const p = getPos(e);
+          ctx.lineTo(p.x, p.y);
+          ctx.stroke();
+        };
+        const stop = () => { drawing = false; };
+
+        canvas.addEventListener('pointerdown', start);
+        canvas.addEventListener('pointermove', move);
+        window.addEventListener('pointerup', stop);
+        canvas.addEventListener('pointercancel', stop);
+      });
+    }
+
     window.addEventListener('DOMContentLoaded', () => {
+      initTianzigePads();
       if (localStorage.getItem('wb18_show_pinyin') === '0') document.body.classList.remove('show-pinyin');
       if (localStorage.getItem('wb18_show_arti') === '0') document.body.classList.remove('show-arti');
       if (localStorage.getItem('wb18_show_vocab') === '0') document.body.classList.remove('show-vocab');
