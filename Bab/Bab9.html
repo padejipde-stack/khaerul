@@ -1,0 +1,4054 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dialog Bahasa Mandarin - Bab 9: 我明天上午在学校学习 (Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí)</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🈶</text></svg>" />
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+    :root {
+      --primary:      #4f46e5;
+      --primary-dark: #3730a3;
+      --primary-soft: rgba(79, 70, 229, 0.08);
+      --gold:         #d97706;
+      --bg:           #f4f6f9;
+      --card-bg:      #ffffff;
+      --text:         #2d3436;
+      --sub:          #636e72;
+      --border:       #e2e8f0;
+      --radius:       16px;
+      --shadow:       0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 3rem;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '对话';
+      position: absolute;
+      font-size: 11rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.05);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      position: relative;
+    }
+    header p {
+      margin-top: 0.35rem;
+      font-size: 0.88rem;
+      opacity: 0.88;
+      position: relative;
+    }
+    header .bab {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      border-radius: 20px;
+      padding: 0.2rem 0.95rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-top: 0.65rem;
+      position: relative;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    /* ── MODERN STICKY NAVBAR ── */
+    .nav-bar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: grid !important;
+      grid-template-columns: 1fr auto 1fr !important;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .nav-side-left {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+    .nav-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .nav-side-right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+    .nav-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 0.45rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .nav-home-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .nav-tabs {
+      display: inline-flex;
+      background: #f1f5f9;
+      padding: 0.25rem;
+      border-radius: 10px;
+      gap: 0.25rem;
+      border: 1px solid var(--border);
+    }
+    .nav-tab {
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.38rem 0.9rem;
+      border-radius: 8px;
+      color: #64748b;
+      transition: all 0.2s ease;
+    }
+    .nav-tab:hover {
+      color: #1e293b;
+    }
+    .nav-tab.active {
+      background: #ffffff;
+      color: var(--primary);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+    }
+    .nav-pager-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+    .nav-pager-btn.next {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    .nav-pager-btn.next:hover {
+      background: var(--primary-dark);
+      transform: translateX(2px);
+    }
+    .nav-pager-btn.prev {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid var(--border);
+    }
+    .nav-pager-btn.prev:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      transform: translateX(-2px);
+    }
+
+    /* ── WRAPPER ── */
+    .wrap {
+      max-width: 860px;
+      margin: 1.5rem auto 2.5rem;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+
+    /* ── SECTION TITLE ── */
+    .section-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* ── DIALOG BOX ── */
+
+    .dialog-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1.5px dashed var(--border);
+      padding-bottom: 0.85rem;
+      margin-bottom: 0.2rem;
+    }
+    .dialog-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .dialog-body {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .dialog-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+
+    /* ── DIALOG LINE ── */
+    .dialog-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.9rem;
+    }
+    .dialog-line.right { flex-direction: row-reverse; }
+
+    /* ── AVATARS ── */
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    }
+    .av-xue    { background: linear-gradient(135deg, #27ae60, #1e8449); }
+    .av-liu    { background: linear-gradient(135deg, #1e3799, #0c2461); }
+    .av-yang   { background: linear-gradient(135deg, #6c5ce7, #4834d4); }
+    .av-wang   { background: linear-gradient(135deg, #c0392b, #8e1a12); }
+    .av-chen   { background: linear-gradient(135deg, #8e44ad, #5b2c6f); }
+    .av-bai    { background: linear-gradient(135deg, #16a085, #0e6655); }
+    .av-li     { background: linear-gradient(135deg, #e67e22, #d35400); }
+    .av-anni   { background: linear-gradient(135deg, #e84393, #fd79a8); }
+    .av-xiaoyu { background: linear-gradient(135deg, #f39c12, #d68910); }
+    .av-hu     { background: linear-gradient(135deg, #0284c7, #0369a1); }
+    .av-stu    { background: linear-gradient(135deg, #2980b9, #1a5276); }
+
+    .bubble-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      max-width: 82%;
+    }
+    .dialog-line.right .bubble-wrap { align-items: flex-end; }
+
+    .speaker-name {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--sub);
+      padding: 0 0.3rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .speaker-pinyin {
+      display: none;
+      font-weight: 500;
+      color: #64748b;
+    }
+    body.show-pinyin .speaker-pinyin { display: inline; }
+
+    /* ── BUBBLES ── */
+    .bubble {
+      padding: 0.75rem 1.05rem;
+      border-radius: 0 16px 16px 16px;
+      position: relative;
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+    }
+    .dialog-line.right .bubble {
+      border-radius: 16px 0 16px 16px;
+      border-color: transparent;
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    }
+    .dialog-line.anni .bubble { background: linear-gradient(135deg, #e84393, #c2185b); }
+    .dialog-line.bai .bubble  { background: linear-gradient(135deg, #16a085, #0e6655); }
+    .dialog-line.yang .bubble { background: linear-gradient(135deg, #6c5ce7, #4834d4); }
+    .dialog-line.liu .bubble  { background: linear-gradient(135deg, #1e3799, #0c2461); }
+    .dialog-line.chen .bubble { background: linear-gradient(135deg, #8e44ad, #5b2c6f); }
+    .dialog-line.hu .bubble   { background: linear-gradient(135deg, #0284c7, #0369a1); }
+    .dialog-line.li .bubble   { background: linear-gradient(135deg, #e67e22, #d35400); }
+
+    .bubble-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.28rem;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+    .bubble-pinyin {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #64748b;
+      margin-top: 0.3rem;
+      display: none;
+    }
+    .bubble-arti {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: #475569;
+      margin-top: 0.35rem;
+      padding-top: 0.35rem;
+      border-top: 1px dashed rgba(0, 0, 0, 0.12);
+      display: none;
+    }
+    .dialog-line.right .bubble .bubble-pinyin { color: rgba(255, 255, 255, 0.85); }
+    .dialog-line.right .bubble .bubble-arti {
+      color: rgba(255, 255, 255, 0.95);
+      border-top-color: rgba(255, 255, 255, 0.25);
+    }
+
+    body.show-pinyin .bubble-pinyin { display: block; }
+    body.show-arti   .bubble-arti   { display: block; }
+
+    /* ── SUB-BREAKDOWN ── */
+    .sub-breakdown {
+      margin-top: 1.2rem;
+      padding-top: 1.2rem;
+      border-top: 1.5px dashed var(--border);
+      display: none;
+    }
+    body:not(.show-pinyin) .inline-py { display: none !important; }
+    body:not(.show-arti) .inline-arti { display: none !important; }
+    body.show-pinyin .inline-py::before { content: "("; font-style: normal; }
+    body.show-pinyin:not(.show-arti) .inline-py::after { content: ")"; font-style: normal; }
+    body.show-pinyin.show-arti .inline-arti::before { content: " = "; }
+    body:not(.show-pinyin).show-arti .inline-arti::before { content: "("; }
+    body.show-arti .inline-arti::after { content: ")"; }
+    body.show-vocab .sub-breakdown { display: block; }
+    .sub-title,
+    .sub-breakdown-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+      gap: 0.85rem;
+    }
+    .word-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 0.95rem 0.75rem;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .word-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      background: #ffffff;
+    }
+    .word-char {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.2;
+    }
+    .word-pinyin {
+      font-size: 0.76rem;
+      color: #64748b;
+      font-weight: 600;
+      margin-top: 0.25rem;
+      display: none;
+    }
+    body.show-pinyin .word-pinyin { display: block; }
+    .word-arti {
+      font-size: 0.8rem;
+      color: var(--text);
+      margin-top: 0.35rem;
+      line-height: 1.35;
+      display: none;
+    }
+    body.show-arti .word-arti { display: block; }
+
+    /* ── XIAOYU'S CLASSROOM BREAKDOWN (ARTI PER KATA) ── */
+    .char-breakdown {
+      display: none;
+      margin-top: 0.85rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--border);
+    }
+    body.show-vocab .char-breakdown {
+      display: block;
+    }
+    .char-breakdown-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.55rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .char-breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+      gap: 0.55rem;
+    }
+    .char-breakdown-grid .word-card {
+      background: #ffffff;
+      padding: 0.65rem 0.5rem;
+      border-top: 3px solid var(--primary);
+      border-radius: 10px;
+    }
+    .char-breakdown-grid .word-char { font-size: 1.35rem; }
+    .char-breakdown-grid .word-pinyin { font-size: 0.75rem; }
+    .char-breakdown-grid .word-arti { font-size: 0.75rem; }
+
+    /* ── XIAOYU'S CLASSROOM ── */
+    .classroom-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      border-left: 5px solid var(--gold);
+    }
+    .classroom-header {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+    }
+    .classroom-intro { display: flex; flex-direction: column; gap: 0.2rem; }
+    .classroom-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #b7791f;
+      background: #fefcbf;
+      padding: 0.2rem 0.65rem;
+      border-radius: 12px;
+      margin-bottom: 0.25rem;
+    }
+    .classroom-desc {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .classroom-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .classroom-group-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 0.35rem;
+      padding-bottom: 0.25rem;
+      border-bottom: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .classroom-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 0.85rem 1.1rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .classroom-item:hover {
+      border-color: #cbd5e1;
+      transform: translateX(3px);
+    }
+    .classroom-box .bubble-pinyin { display: none; }
+    body.show-pinyin .classroom-box .bubble-pinyin { display: block; }
+    body:not(.show-pinyin) .badge-py,
+    body:not(.show-pinyin) .badge-sep,
+    body:not(.show-pinyin) .quiz-options em { display: none !important; }
+    body:not(.show-arti) .breakdown-id,
+    body:not(.show-arti) .grammar-banner-arti,
+    body:not(.show-arti) .badge-arti,
+    body:not(.show-arti) .badge-sep,
+    body:not(.show-arti) .quiz-options .opt-arti { display: none !important; }
+    body:not(.show-pinyin):not(.show-arti) .comp-quiz-badge em { display: none !important; }
+    .classroom-box .bubble-hanzi  { color: var(--primary-dark); }
+    body.show-color .classroom-box .bubble-hanzi { color: var(--text); }
+    body.show-color .classroom-box .bubble-pinyin { color: var(--sub); }
+
+    /* ── SPOK / GRAMMAR FORMULA & CHIP STYLES ── */
+    .spok-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      border: 1px solid var(--border);
+      border-left: 5px solid #2563eb;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+    .spok-header {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+    }
+    .spok-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #1d4ed8;
+      background: #dbeafe;
+      padding: 0.2rem 0.65rem;
+      border-radius: 12px;
+    }
+    .spok-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .spok-desc {
+      font-size: 0.85rem;
+      color: var(--sub);
+      line-height: 1.5;
+    }
+    .spok-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+    @media (max-width: 680px) {
+      .spok-grid { grid-template-columns: 1fr; }
+    }
+    .spok-card {
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .spok-card-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .spok-formula {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 0.65rem 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .spok-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .chip-s { background: #dbeafe; color: #1e40af; border: 1px solid #bfdbfe; }
+    .chip-w { background: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+    .chip-t { background: #ede9fe; color: #5b21b6; border: 1px solid #ddd6fe; }
+    .chip-p { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+    .chip-o { background: #ffe4e6; color: #9f1239; border: 1px solid #fecdd3; }
+    .chip-k { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
+    .spok-plus {
+      color: #94a3b8;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+    .spok-notes {
+      font-size: 0.82rem;
+      color: #475569;
+      line-height: 1.55;
+    }
+    .spok-notes strong { color: var(--text); }
+    .match-card-interactive:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08) !important;
+      border-color: #cbd5e1 !important;
+    }
+    .item-number {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+    .item-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      flex: 1;
+    }
+
+    /* ── NUMBER CARDS (XIAOYU'S CLASSROOM) ── */
+    .number-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+      gap: 0.65rem;
+    }
+    .number-grid.wide {
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+    }
+    .number-card {
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 0.75rem 0.6rem;
+      text-align: center;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .number-card:hover {
+      border-color: #cbd5e1;
+      transform: translateY(-2px);
+      background: #ffffff;
+    }
+    .number-card .bubble-hanzi {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.25;
+    }
+    .number-card .bubble-pinyin {
+      font-size: 0.78rem;
+      color: #64748b;
+      font-weight: 600;
+      margin-top: 0.25rem;
+    }
+    .number-card .bubble-arti {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 0.25rem;
+      padding-top: 0.25rem;
+      border-top: 1px dashed rgba(0, 0, 0, 0.12);
+    }
+
+/* ── GRAMMAR BOX (.de-box) ── */
+    .de-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      border-left: 5px solid var(--primary);
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .de-header {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .de-badge {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .de-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .de-desc {
+      font-size: 0.85rem;
+      color: var(--sub);
+      line-height: 1.5;
+    }
+
+    /* ── GRAMMAR BANNER & CARD REDESIGN ── */
+    .grammar-hero-card {
+      background: #ffffff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1.5px solid #e2e8f0;
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
+    .grammar-banner {
+      background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%);
+      color: #ffffff;
+      padding: 1.6rem 1.4rem;
+      text-align: center;
+      position: relative;
+      cursor: pointer;
+      user-select: none;
+    }
+    .grammar-banner::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-width: 10px 12px 0 12px;
+      border-style: solid;
+      border-color: #3730a3 transparent transparent transparent;
+      display: block;
+      width: 0;
+    }
+    .grammar-banner-pinyin {
+      font-size: 1.15rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      color: #e0e7ff;
+      margin-bottom: 0.25rem;
+    }
+    .grammar-banner-hanzi {
+      font-size: 2.25rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      line-height: 1.25;
+      color: #ffffff;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.15);
+      margin-bottom: 0.45rem;
+    }
+    .grammar-banner-arti {
+      font-size: 1rem;
+      font-weight: 400;
+      color: #c7d2fe;
+      font-style: italic;
+    }
+    .grammar-banner-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.72rem;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 0.2rem 0.7rem;
+      border-radius: 999px;
+      margin-top: 0.75rem;
+      color: #ffffff;
+      letter-spacing: 0.3px;
+    }
+
+    .grammar-content {
+      padding: 1.6rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .grammar-rule-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.25rem 0.7rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      align-self: flex-start;
+    }
+    .grammar-formula-bar {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      background: #f8fafc;
+      border: 1.5px dashed #cbd5e1;
+      padding: 0.9rem 1.1rem;
+      border-radius: 12px;
+    }
+    .formula-tag {
+      padding: 0.35rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .tag-s { background: #e0e7ff; color: #3730a3; border: 1px solid #c7d2fe; }
+    .tag-time { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
+    .tag-place { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+    .tag-verb { background: #fce7f3; color: #9d174d; border: 1px solid #fbcfe8; }
+    .tag-obj { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; }
+    .formula-sep { font-weight: 800; color: #94a3b8; font-size: 1rem; }
+
+    .grammar-breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.75rem;
+    }
+    @media (max-width: 640px) {
+      .grammar-breakdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .breakdown-box {
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 0.9rem 0.6rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.2rem;
+      transition: all 0.2s;
+    }
+    .breakdown-box:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      border-color: #cbd5e1;
+    }
+    .breakdown-type {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      margin-bottom: 0.35rem;
+    }
+    .breakdown-hz {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.2;
+    }
+    .breakdown-py {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #4f46e5;
+    }
+    .breakdown-id {
+      font-size: 0.75rem;
+      color: #64748b;
+      margin-top: 0.15rem;
+    }
+
+    .grammar-compare-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+      font-size: 0.85rem;
+      line-height: 1.6;
+    }
+    .grammar-compare-box .correct-row {
+      color: #15803d;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+    .grammar-compare-box .wrong-row {
+      color: #b91c1c;
+      font-size: 0.82rem;
+    }
+
+    /* ── DIALOGUE COMPLETION EXERCISE (完成对话) ── */
+    .dialogue-cloze-card {
+      background: #ffffff;
+      border: 1.5px solid #fed7aa;
+      border-radius: 14px;
+      padding: 1.1rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      box-shadow: 0 2px 8px rgba(217, 119, 6, 0.05);
+      transition: all 0.2s ease;
+    }
+    .dialogue-cloze-card:hover {
+      border-color: #f97316;
+      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.1);
+    }
+    .dialogue-cloze-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px dashed #fed7aa;
+      padding-bottom: 0.5rem;
+    }
+    .dialogue-num-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-weight: 800;
+      font-size: 0.82rem;
+      color: #c2410c;
+      background: #ffedd5;
+      padding: 0.2rem 0.65rem;
+      border-radius: 6px;
+      letter-spacing: 0.5px;
+    }
+    .dialogue-key-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #15803d;
+      background: #dcfce7;
+      border: 1px solid #bbf7d0;
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+    }
+    .dialogue-chat-flow {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .dialogue-chat-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      cursor: pointer;
+      padding: 0.45rem 0.65rem;
+      border-radius: 8px;
+      transition: background 0.15s;
+    }
+    .dialogue-chat-row:hover {
+      background: #fffaf5;
+    }
+    .dialogue-chat-speaker {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+      color: #fff;
+    }
+    .spk-a { background: #ea580c; }
+    .spk-b { background: #0284c7; }
+    .dialogue-chat-text {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+    .dialogue-hz-line {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #1e293b;
+      letter-spacing: 0.5px;
+      line-height: 1.35;
+    }
+    .dialogue-py-line {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #64748b;
+    }
+    .cloze-blank-box {
+      display: inline-block;
+      padding: 0.1rem 0.45rem;
+      border-radius: 6px;
+      border: 1.5px solid #3b82f6;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-weight: 800;
+      margin: 0 0.2rem;
+      box-shadow: 0 1px 3px rgba(59, 130, 246, 0.15);
+    }
+
+    /* ── STYLED INSIGHT CARD UNTUK PEMBAHASAN & ARTI ── */
+    .dialogue-insight-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin-top: 0.2rem;
+    }
+    .insight-row {
+      display: flex;
+      gap: 0.6rem;
+      align-items: flex-start;
+    }
+    .insight-pill {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      letter-spacing: 0.4px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .pill-reason {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fde68a;
+    }
+    .pill-meaning {
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+    }
+    .insight-text {
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: #334155;
+      flex: 1;
+    }
+    .insight-text strong {
+      color: #0f172a;
+    }
+
+    /* ── LISTENING PRE-TEXT 2 CARD ── */
+    .listen-task-card {
+      background: #ffffff;
+      border: 1.5px solid #fbcfe8;
+      border-radius: 14px;
+      padding: 1.1rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      box-shadow: 0 2px 8px rgba(219, 39, 119, 0.05);
+      transition: all 0.2s ease;
+    }
+    .listen-task-card:hover {
+      border-color: #ec4899;
+      box-shadow: 0 4px 14px rgba(236, 72, 153, 0.1);
+    }
+    .listen-task-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px dashed #fbcfe8;
+      padding-bottom: 0.5rem;
+    }
+    .listen-task-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-weight: 800;
+      font-size: 0.82rem;
+      color: #9d174d;
+      background: #fce7f3;
+      padding: 0.2rem 0.65rem;
+      border-radius: 6px;
+      letter-spacing: 0.5px;
+    }
+    .listen-options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 0.65rem;
+      margin-top: 0.35rem;
+    }
+    .listen-opt-btn {
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 0.65rem 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .listen-opt-btn:hover {
+      border-color: #ec4899;
+      background: #fdf2f8;
+      transform: translateY(-2px);
+    }
+    .listen-opt-btn.correct {
+      border-color: #10b981;
+      background: #ecfdf5;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.15);
+    }
+    .listen-opt-letter {
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: #9d174d;
+    }
+    .listen-opt-btn.correct .listen-opt-letter {
+      color: #059669;
+    }
+    .de-formula {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      margin-top: 0.3rem;
+    }
+    .de-chip {
+      padding: 0.3rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+    .chip-subj { background: #e0e7ff; color: #3730a3; }
+    .chip-time { background: #fef3c7; color: #b45309; }
+    .chip-place { background: #dcfce7; color: #166534; }
+    .chip-act  { background: #fce7f3; color: #9d174d; }
+    .chip-num  { background: #ede9fe; color: #5b21b6; }
+    .de-plus { font-weight: 700; color: #94a3b8; font-size: 0.9rem; }
+
+    /* ── CLASSROOM BOX ── */
+    .classroom-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--gold);
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+    .classroom-header {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+      padding-bottom: 0.85rem;
+    }
+    .classroom-intro {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+    .classroom-badge {
+      display: inline-block;
+      align-self: flex-start;
+      background: #fef3c7;
+      color: #b45309;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .classroom-desc {
+      font-size: 0.85rem;
+      color: var(--sub);
+      line-height: 1.45;
+    }
+    .classroom-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .classroom-item {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+      display: flex;
+      gap: 0.85rem;
+      align-items: flex-start;
+    }
+    .item-number {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .item-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .item-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .item-body {
+      font-size: 0.85rem;
+      color: var(--sub);
+      line-height: 1.5;
+    }
+
+    /* ── SELECTION BOX (SOAL LATIHAN) ── */
+    .selection-box {
+      background: #eff6ff;
+      border: 1.5px dashed #93c5fd;
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .selection-box-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #1d4ed8;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .selection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.5rem;
+    }
+    .selection-item {
+      font-size: 0.85rem;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .selection-letter {
+      font-weight: 700;
+      color: #1d4ed8;
+    }
+    .selection-pinyin {
+      color: #64748b;
+      font-size: 0.78rem;
+    }
+
+    /* ── COMPREHENSIVE EXERCISE STYLING ── */
+    .comp-quiz-options {
+      background: #f0fdfa;
+      border: 1.5px dashed #5eead4;
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+      margin-bottom: 1rem;
+    }
+    .comp-quiz-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #0f766e;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.5rem;
+    }
+    .comp-quiz-badges {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+    .comp-quiz-badge {
+      background: #ffffff;
+      border: 1.5px solid #99f6e4;
+      padding: 0.4rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+    }
+    .comp-quiz-badge strong {
+      color: #0d9488;
+    }
+    .comp-quiz-badge em {
+      font-style: normal;
+      color: #64748b;
+      font-size: 0.82rem;
+    }
+    .comp-answer-pill {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+      font-weight: 700;
+      padding: 0.1rem 0.45rem;
+      border-radius: 5px;
+      margin: 0 0.15rem;
+    }
+    .comp-explain-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 0.55rem 0.85rem;
+      font-size: 0.83rem;
+      color: #1e40af;
+      margin-top: 0.45rem;
+      line-height: 1.5;
+    }
+    .comp-photo-item {
+      display: flex;
+      gap: 1.1rem;
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem;
+      align-items: center;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    }
+    .comp-photo-item:hover {
+      border-color: #cbd5e1;
+      transform: translateX(4px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+    .comp-photo-thumb {
+      flex-shrink: 0;
+      width: 130px;
+      height: 90px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1.5px solid #cbd5e1;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+      background: #f1f5f9;
+    }
+    .comp-photo-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .comp-photo-item:hover .comp-photo-thumb img {
+      transform: scale(1.06);
+    }
+    .comp-photo-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    
+    /* ── MOBILE GLOBAL OVERFLOW & TEXT PROTECTION ── */
+    html, body {
+      overflow-x: clip;
+      max-width: 100vw;
+    }
+    code, pre {
+      word-break: break-word !important;
+      overflow-wrap: break-word !important;
+      white-space: pre-wrap !important;
+    }
+    .classroom-item, .classroom-desc, .classroom-intro {
+      max-width: 100%;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+    .item-content {
+      min-width: 0;
+      flex: 1;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 600px) {
+      .comp-photo-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .comp-photo-thumb {
+        width: 100%;
+        height: 140px;
+      }
+    }
+
+    /* ── XIAOYU TIP BOX (CATATAN KHUSUS) ── */
+    .xiaoyu-tip-box {
+      background: #fffbeb;
+      border: 1.5px solid #fde68a;
+      border-left: 5px solid #f59e0b;
+      border-radius: var(--radius);
+      padding: 1.1rem 1.25rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      gap: 0.9rem;
+      align-items: flex-start;
+      margin-top: 0.8rem;
+    }
+    .xiaoyu-tip-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .xiaoyu-tip-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #b45309;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .xiaoyu-tip-desc {
+      font-size: 0.84rem;
+      color: #78350f;
+      line-height: 1.55;
+    }
+
+    /* ── CHAR CARDS (TOKOH) ── */
+    .character-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.85rem;
+    }
+    .char-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+    .char-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+    .char-name-group {
+      display: flex;
+      align-items: baseline;
+      gap: 0.4rem;
+    }
+    .char-name-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .char-name-pinyin {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #64748b;
+      display: none;
+    }
+    body.show-pinyin .char-name-pinyin { display: inline; }
+    .char-desc-hanzi {
+      font-size: 0.78rem;
+      color: var(--primary-dark);
+      font-weight: 600;
+    }
+    .char-desc-pinyin {
+      font-size: 0.72rem;
+      color: #94a3b8;
+      display: none;
+    }
+    body.show-pinyin .char-desc-pinyin { display: block; }
+    .char-desc-arti {
+      font-size: 0.76rem;
+      color: var(--sub);
+      display: none;
+    }
+    body.show-arti .char-desc-arti { display: block; }
+
+/* ── DIALOG TOOLBAR (FIXED FLOATING DOCK) ── */
+    .dialog-toolbar {
+      position: fixed;
+      bottom: 1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 2rem);
+      max-width: 720px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.04);
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      border: 1px solid rgba(226, 232, 240, 0.95);
+    }
+    .toolbar-title {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .toolbar-buttons {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex: 1;
+      justify-content: flex-end;
+    }
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.42rem 0.8rem;
+      border-radius: 20px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .toggle-switch-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      border-color: #94a3b8;
+    }
+    .toggle-switch-btn .status-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 0.12rem 0.42rem;
+      border-radius: 12px;
+      background: #cbd5e1;
+      color: #475569;
+      transition: all 0.2s ease;
+    }
+    .toggle-switch-btn.active {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #10b981;
+    }
+    .toggle-switch-btn.active .status-badge {
+      background: #10b981;
+      color: #ffffff;
+    }
+
+    .btn-text-mobile { display: none; }
+
+    /* 🎨 COLOR MODE HIGHLIGHTING ── */
+    body.show-color .dialog-line.right .bubble {
+      background: #ffffff !important;
+      color: var(--text) !important;
+      border: 1.5px solid var(--border) !important;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04) !important;
+    }
+    body.show-color .dialog-line.right .bubble .bubble-pinyin {
+      color: #64748b !important;
+    }
+    body.show-color .dialog-line.right .bubble .bubble-arti {
+      color: #475569 !important;
+      border-top-color: rgba(0, 0, 0, 0.12) !important;
+    }
+
+/* 🎨 Adaptasi Grammar Hero Banner saat Color Mode Aktif */
+    body.show-color .grammar-banner {
+      background: #f8fafc !important;
+      border-bottom: 2px solid #e2e8f0;
+      color: #1e293b !important;
+    }
+    body.show-color .grammar-banner::after {
+      border-color: #cbd5e1 transparent transparent transparent !important;
+    }
+    body.show-color .grammar-banner-hanzi {
+      color: #1e293b !important;
+      text-shadow: none !important;
+    }
+    body.show-color .grammar-banner-pinyin {
+      color: #64748b !important;
+    }
+    body.show-color .grammar-banner-arti {
+      color: #64748b !important;
+    }
+    body.show-color .grammar-banner-hint {
+      background: #e2e8f0 !important;
+      color: #475569 !important;
+    }
+
+/* ── RESPONSIVE MOBILE ── */
+    
+    /* ── MOBILE GLOBAL OVERFLOW & TEXT PROTECTION ── */
+    html, body {
+      overflow-x: clip;
+      max-width: 100vw;
+    }
+    code, pre {
+      word-break: break-word !important;
+      overflow-wrap: break-word !important;
+      white-space: pre-wrap !important;
+    }
+    .classroom-item, .classroom-desc, .classroom-intro {
+      max-width: 100%;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+    .item-content {
+      min-width: 0;
+      flex: 1;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 600px) {
+      .btn-text-desktop { display: none; }
+      .btn-text-mobile  { display: inline; }
+      header { padding: 2rem 1rem 1.6rem; }
+      header h1 { font-size: 1.55rem; }
+      header::before { font-size: 8rem; }
+      .wrap { margin: 1.2rem auto 2rem; padding: 0 0.8rem; gap: 1.4rem; }
+      .dialog-box { padding: 1.1rem 0.9rem; }
+      .dialog-line { gap: 0.65rem; }
+      .avatar { width: 38px; height: 38px; font-size: 0.9rem; }
+      .bubble-wrap { max-width: 86%; }
+      .bubble { padding: 0.6rem 0.85rem; }
+      .bubble-hanzi { font-size: 1.12rem; }
+      .bubble-pinyin { font-size: 0.8rem; }
+      .bubble-arti { font-size: 0.78rem; }
+      .breakdown-grid { grid-template-columns: repeat(2, 1fr); gap: 0.65rem; }
+      .word-card { padding: 0.75rem 0.5rem; }
+      .word-char { font-size: 1.5rem; }
+      .word-pinyin { font-size: 0.72rem; }
+      .word-arti { font-size: 0.74rem; }
+      .nav { padding: 0.5rem 0.75rem; }
+      .nav-home-btn span.label { display: none; }
+      .nav-tab { padding: 0.35rem 0.7rem; font-size: 0.78rem; }
+      .nav-pager-btn { padding: 0.38rem 0.75rem; font-size: 0.78rem; }
+      .dialog-toolbar {
+        bottom: 0.8rem;
+        width: calc(100% - 1.2rem);
+        padding: 0.5rem 0.6rem;
+      }
+      .toolbar-title { display: none; }
+      .toolbar-buttons { width: 100%; justify-content: space-between; gap: 0.35rem; }
+      .toggle-switch-btn {
+        flex: 1;
+        padding: 0.42rem 0.35rem;
+        font-size: 0.74rem;
+        gap: 0.25rem;
+      }
+      .toggle-switch-btn .status-badge { font-size: 0.62rem; padding: 0.08rem 0.32rem; }
+      .classroom-box { padding: 1.1rem 0.9rem; }
+      .classroom-item { padding: 0.75rem 0.85rem; gap: 0.65rem; }
+      .char-breakdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.5rem;
+      }
+      .number-grid { grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+      .number-grid.wide { grid-template-columns: repeat(2, 1fr); }
+      .number-card { padding: 0.6rem 0.4rem; }
+      .number-card .bubble-hanzi { font-size: 1.2rem; }
+      .number-card .bubble-pinyin { font-size: 0.72rem; }
+      .number-card .bubble-arti { font-size: 0.75rem; }
+    }
+
+    /* ── TOGGLE BUTTONS (SYMBOLS ONLY) ── */
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.45rem 0.75rem;
+      border-radius: 12px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+    .toggle-switch-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      border-color: #94a3b8;
+      transform: translateY(-1px);
+    }
+    .toggle-switch-btn.active {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #10b981;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
+    }
+    .toggle-switch-btn#btnColor.active {
+      background: #fef3c7;
+      color: #b45309;
+      border-color: #f59e0b;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+    }
+  
+    @media (max-width: 600px) {
+      .classroom-header {
+        align-items: flex-start;
+        gap: 0.65rem;
+      }
+      .classroom-item {
+        align-items: flex-start;
+        gap: 0.65rem;
+        padding: 0.75rem 0.6rem;
+      }
+      .item-number {
+        width: 24px;
+        height: 24px;
+        font-size: 0.75rem;
+        flex-shrink: 0;
+      }
+      .item-content {
+        min-width: 0;
+        flex: 1;
+        width: 100%;
+      }
+      .spok-formula {
+        font-size: 0.75rem;
+        padding: 0.5rem 0.5rem;
+        gap: 0.25rem;
+      }
+      .spok-chip {
+        font-size: 0.72rem;
+        padding: 0.15rem 0.4rem;
+      }
+      [style*="grid-template-columns"] {
+        max-width: 100%;
+      }
+    }
+
+      .inline-py, .inline-py em, .quiz-options em, .comp-quiz-badge em, .bubble-pinyin, .word-pinyin, .speaker-pinyin, .badge-py { font-style: normal !important; }
+      .bubble-pinyin, .speaker-pinyin, .word-pinyin, .twister-pinyin, .selection-pinyin, .obj-py, .inline-py, .inline-pinyin, .opt-py, .vocab-py, .dialog-py, .dialog5-pinyin, .soal-py, .dialog-soal-py, .soal-option-py, .erhua-py, .pair-py, .match-py, .cloze-py, .pair-box-py, .phonetic-pinyin, .phonetic-pinyin-toned, .tone-opt-pinyin, .quiz-options em, .comp-quiz-badge em { font-style: normal !important; }
+  </style>
+</head>
+<body class="show-pinyin show-arti show-vocab">
+
+<!-- HEADER RESMI -->
+<header>
+  <h1>🈶 Dialog Bahasa Mandarin</h1>
+  <p>Latihan percakapan · 对话练习</p>
+  <div class="bab">Bab 9 — 我明天上午在学校学习 (Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí) · Besok Pagi Saya Belajar di Sekolah</div>
+  <div style="margin-top:0.55rem;">
+    <a href="../Workbookbab/WorkBookBab9.html" style="display:inline-flex;align-items:center;gap:0.35rem;background:rgba(255,255,255,0.22);color:#fff;text-decoration:none;padding:0.3rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:600;border:1px solid rgba(255,255,255,0.4);transition:all 0.2s ease;">
+      📝 Buka Workbook Bab 9 (Latihan Mandiri &amp; Fonetik) →
+    </a>
+  </div>
+</header>
+
+<!-- NAVBAR 3-KOLOM SIMETRIS -->
+<nav class="nav-bar">
+  <div class="nav">
+    <div class="nav-side-left">
+      <a href="Bab8.html" class="nav-pager-btn prev" title="Kembali ke Bab 8">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        <span>Bab 8</span>
+      </a>
+    </div>
+    <div class="nav-center">
+      <a href="../index.html" class="nav-home-btn" title="Kembali ke Menu Utama">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        <span class="label">Menu Utama</span>
+      </a>
+    </div>
+    <div class="nav-side-right">
+      <a href="Bab10.html" class="nav-pager-btn next" title="Lanjut ke Bab 10">
+        <span>Bab 10</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══ MATERI PENGANTAR TATA BAHASA: WAKTU, TEMPAT & AKTIVITAS ══ -->
+  <div>
+    <div class="section-title">📐 Pola Tata Bahasa · 语法解析 (Struktur Kalimat Bahasa Mandarin)</div>
+    
+    <div class="grammar-hero-card">
+      <!-- Banner Atas (Mirip Header Buku Pelajaran) -->
+      <div class="grammar-banner" onclick="playPinyin('Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí.')" title="Klik dengar pelafalan audio">
+        <div class="grammar-banner-pinyin bubble-pinyin">Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí</div>
+        <div class="grammar-banner-hanzi bubble-hanzi">我明天上午在学校学习</div>
+        <div class="grammar-banner-arti">I'll be studying at school tomorrow morning · Saya besok pagi belajar di sekolah</div>
+        <div>
+          <span class="grammar-banner-hint">🔊 Klik banner ini untuk mendengarkan lafal audio</span>
+        </div>
+      </div>
+
+      <!-- Konten Detail & Formula -->
+      <div class="grammar-content">
+        
+        <!-- Penjelasan Singkat & Tag -->
+        <div style="display:flex; flex-direction:column; gap:0.4rem;">
+          <div class="grammar-rule-badge">
+            <span>📌 Rumus Pokok Kalimat (Word Order)</span>
+          </div>
+          <div style="font-size:0.88rem; color:#475569; line-height:1.55;">
+            Berbeda dengan bahasa Indonesia atau Inggris yang sering menaruh keterangan waktu dan tempat di akhir kalimat, dalam <strong>Bahasa Mandarin</strong> urutan kata bersifat sangat tertib dan berurutan: <strong>Keterangan waktu selalu mendahului tempat, dan tempat selalu diletakkan sebelum tindakan/kata kerja!</strong>
+          </div>
+        </div>
+
+        <!-- Formula Baris (Sesuai Gambar User) -->
+        <div class="grammar-formula-bar">
+          <span class="formula-tag tag-s">S (Subjek)</span>
+          <span class="formula-sep">+</span>
+          <span class="formula-tag tag-time">ket waktu</span>
+          <span class="formula-sep">+</span>
+          <span class="formula-tag tag-place">在 zài + ket tempat</span>
+          <span class="formula-sep">+</span>
+          <span class="formula-tag tag-verb">verb (kata kerja)</span>
+          <span class="formula-sep">+</span>
+          <span class="formula-tag tag-obj">(obj)</span>
+        </div>
+
+        <!-- Grid Komponen Terurai (Breakdown) -->
+        <div class="grammar-breakdown-grid">
+          <!-- 1. Subjek -->
+          <div class="breakdown-box" style="border-top: 3px solid #4f46e5;">
+            <span class="breakdown-type tag-s">Subjek (S)</span>
+            <span class="breakdown-hz bubble-hanzi">我</span>
+            <span class="breakdown-py bubble-pinyin">wǒ</span>
+            <span class="breakdown-id">Saya</span>
+          </div>
+          <!-- 2. Waktu -->
+          <div class="breakdown-box" style="border-top: 3px solid #d97706;">
+            <span class="breakdown-type tag-time">Ket. Waktu</span>
+            <span class="breakdown-hz bubble-hanzi">明天上午</span>
+            <span class="breakdown-py bubble-pinyin">míngtiān shàngwǔ</span>
+            <span class="breakdown-id">Besok pagi</span>
+          </div>
+          <!-- 3. Tempat -->
+          <div class="breakdown-box" style="border-top: 3px solid #16a34a;">
+            <span class="breakdown-type tag-place">在 + Tempat</span>
+            <span class="breakdown-hz bubble-hanzi">在学校</span>
+            <span class="breakdown-py bubble-pinyin">zài xuéxiào</span>
+            <span class="breakdown-id">Di sekolah</span>
+          </div>
+          <!-- 4. Verb -->
+          <div class="breakdown-box" style="border-top: 3px solid #db2777;">
+            <span class="breakdown-type tag-verb">Verb (Aktivitas)</span>
+            <span class="breakdown-hz bubble-hanzi">学习</span>
+            <span class="breakdown-py bubble-pinyin">xuéxí</span>
+            <span class="breakdown-id">Belajar</span>
+          </div>
+        </div>
+
+        <!-- Komparasi Benar vs Salah -->
+        <div class="grammar-compare-box">
+          <div class="correct-row">
+            ✅ <strong>Benar (Mandarin):</strong> 我 <strong>明天上午</strong> (waktu) <strong>在学校</strong> (tempat) <strong>学习</strong> (aktivitas).
+          </div>
+          <div class="wrong-row">
+            ❌ <strong>Salah (Urutan Terbalik):</strong> 我 在学校 明天上午 学习 <em>(Waktu tidak boleh berada setelah tempat)</em>.
+          </div>
+          <div class="wrong-row" style="margin-top:0.25rem;">
+            ❌ <strong>Salah (Pola Bhs Indonesia):</strong> 我 在学校 学习 明天上午 <em>(Keterangan waktu &amp; tempat tidak ditaruh di akhir)</em>.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ MATERI WARM-UP (热身 RÈSHĒN) & KATA SATUAN (量词 LIÀNGCÍ) ══ -->
+  <div>
+    <div class="section-title">🔥 Pemanasan · 热身 Warm-Up (Mencocokkan Gambar &amp; Kata Satuan)</div>
+    
+    <div class="classroom-box" style="border-left: 5px solid #ea580c; background: #fff;">
+      
+      <!-- Header Warm-Up -->
+      <div class="classroom-header">
+        <div class="avatar" style="background:#ea580c; font-size:1.15rem; font-weight:700; color:#fff;">热</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background:#ffedd5; color:#c2410c;">热身 · Warm-Up &amp; 量词 (Kata Satuan)</div>
+          <div class="classroom-desc">
+            <strong>给下面的词语选择对应的图片。</strong> (Match the words/phrases with the pictures / Pasangkan kata/frasa dengan gambar yang sesuai).
+          </div>
+        </div>
+      </div>
+
+      <!-- Kotak Catatan Kata Satuan (量词 Liàngcí) -->
+      <div style="background:#fff7ed; border:1.5px dashed #fdba74; border-radius:12px; padding:1rem 1.2rem;">
+        <div style="font-size:0.85rem; font-weight:700; color:#c2410c; margin-bottom:0.6rem; display:flex; align-items:center; gap:0.4rem;">
+          <span>📏 Rangkuman Kata Satuan Penting (量词 · Liàngcí):</span>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.65rem;">
+          <div class="comp-quiz-badge" style="background:#fff; border:1px solid #fed7aa; border-radius:8px; padding:0.5rem 0.75rem; cursor:pointer;" onclick="playPinyin('gè')" title="Klik dengar 个">
+            <span class="badge-hz" style="font-weight:700; color:#ea580c; font-size:1.05rem;">个</span> <span class="badge-py" style="font-weight:600; color:#7c2d12;">(gè)</span>
+            <div style="font-size:0.75rem; color:#64748b; margin-top:2px;">Satuan umum/general (orang, benda, dsb.)</div>
+          </div>
+          <div class="comp-quiz-badge" style="background:#fff; border:1px solid #fed7aa; border-radius:8px; padding:0.5rem 0.75rem; cursor:pointer;" onclick="playPinyin('kǒu')" title="Klik dengar 口">
+            <span class="badge-hz" style="font-weight:700; color:#ea580c; font-size:1.05rem;">口</span> <span class="badge-py" style="font-weight:600; color:#7c2d12;">(kǒu)</span>
+            <div style="font-size:0.75rem; color:#64748b; margin-top:2px;">Satuan anggota keluarga (misal: 一家三口人)</div>
+          </div>
+          <div class="comp-quiz-badge" style="background:#fff; border:1px solid #fed7aa; border-radius:8px; padding:0.5rem 0.75rem; cursor:pointer;" onclick="playPinyin('běn')" title="Klik dengar 本">
+            <span class="badge-hz" style="font-weight:700; color:#ea580c; font-size:1.05rem;">本</span> <span class="badge-py" style="font-weight:600; color:#7c2d12;">(běn)</span>
+            <div style="font-size:0.75rem; color:#64748b; margin-top:2px;">Satuan buku/jilid (misal: 一本书<span class="badge-py"> yì běn shū</span>)</div>
+          </div>
+          <div class="comp-quiz-badge" style="background:#fff; border:1px solid #fed7aa; border-radius:8px; padding:0.5rem 0.75rem; cursor:pointer;" onclick="playPinyin('zhī')" title="Klik dengar 只">
+            <span class="badge-hz" style="font-weight:700; color:#ea580c; font-size:1.05rem;">只</span> <span class="badge-py" style="font-weight:600; color:#7c2d12;">(zhī)</span>
+            <div style="font-size:0.75rem; color:#64748b; margin-top:2px;">Satuan hewan/binatang (misal: 一只小狗)</div>
+          </div>
+          <div class="comp-quiz-badge" style="background:#fff; border:1px solid #fed7aa; border-radius:8px; padding:0.5rem 0.75rem; cursor:pointer;" onclick="playPinyin('bēi')" title="Klik dengar 杯">
+            <span class="badge-hz" style="font-weight:700; color:#ea580c; font-size:1.05rem;">杯</span> <span class="badge-py" style="font-weight:600; color:#7c2d12;">(bēi)</span>
+            <div style="font-size:0.75rem; color:#64748b; margin-top:2px;">Satuan cangkir/gelas: <strong>一杯茶<span class="badge-py"> (yì bēi chá)</span></strong> = Segelas teh</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ilustrasi Gambar Asli Buku -->
+      <div style="text-align:center; margin:0.5rem 0;">
+        <img src="Image/bab9-warmup.jpg" alt="Warm-Up Bab 9" style="max-width:100%; height:auto; border-radius:12px; border:1.5px solid #e2e8f0; box-shadow:0 4px 12px rgba(0,0,0,0.06);" />
+        <div style="font-size:0.75rem; color:#64748b; margin-top:0.4rem; font-style:italic;">
+          📌 Gambar Soal Pemanasan (Warm-Up) Buku Standar Bab 9
+        </div>
+      </div>
+
+      <!-- Grid 6 Soal Mencocokkan (A — F) -->
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:0.85rem; margin-top:0.35rem;">
+        
+        <!-- Item A: 小狗 -->
+        <div class="classroom-item" style="border:1.5px solid #fed7aa; background:#fffaf5; border-radius:12px; padding:0.9rem;">
+          <div class="item-number" style="background:#ea580c; color:#fff; font-size:0.85rem; width:30px; height:30px;">A</div>
+          <div class="item-content">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-weight:800; font-size:0.75rem; color:#ea580c;">PILIHAN A · KECOCOKAN GAMBAR</span>
+              <span style="font-size:0.75rem; font-weight:700; background:#dcfce7; color:#15803d; padding:1px 6px; border-radius:4px;">Gambar Anjing</span>
+            </div>
+            <div style="cursor:pointer; margin-top:0.25rem;" onclick="playPinyin('xiǎo gǒu')" title="Klik dengar 小狗">
+              <div class="bubble-pinyin" style="font-size:0.88rem; font-weight:600; color:#ea580c;">xiǎo gǒu</div>
+              <div class="bubble-hanzi" style="font-size:1.35rem; font-weight:700; color:#1e293b;">小狗</div>
+            </div>
+            <div class="bubble-arti" style="font-size:0.8rem; color:#475569; margin-top:0.3rem;">
+              <strong>Arti:</strong> Anjing / anak anjing
+            </div>
+            <div style="background:#ffedd5; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.5rem; font-size:0.78rem; color:#7c2d12; cursor:pointer;" onclick="playPinyin('yì zhī xiǎo gǒu')" title="Klik dengar frasa kata satuan">
+              📏 Frasa Satuan: <strong class="inline-hz">一只小狗</strong> <span class="inline-py"><em>yì zhī xiǎo gǒu</em></span> <span class="inline-arti">Seekor anak anjing</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item B: 电视 -->
+        <div class="classroom-item" style="border:1.5px solid #fed7aa; background:#fffaf5; border-radius:12px; padding:0.9rem;">
+          <div class="item-number" style="background:#ea580c; color:#fff; font-size:0.85rem; width:30px; height:30px;">B</div>
+          <div class="item-content">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-weight:800; font-size:0.75rem; color:#ea580c;">PILIHAN B · KECOCOKAN GAMBAR</span>
+              <span style="font-size:0.75rem; font-weight:700; background:#dcfce7; color:#15803d; padding:1px 6px; border-radius:4px;">Gambar Televisi</span>
+            </div>
+            <div style="cursor:pointer; margin-top:0.25rem;" onclick="playPinyin('diànshì')" title="Klik dengar 电视">
+              <div class="bubble-pinyin" style="font-size:0.88rem; font-weight:600; color:#ea580c;">diànshì</div>
+              <div class="bubble-hanzi" style="font-size:1.35rem; font-weight:700; color:#1e293b;">电视</div>
+            </div>
+            <div class="bubble-arti" style="font-size:0.8rem; color:#475569; margin-top:0.3rem;">
+              <strong>Arti:</strong> Televisi (TV)
+            </div>
+            <div style="background:#ffedd5; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.5rem; font-size:0.75rem; color:#7c2d12;">
+              💡 <em>Keluarga Kata 電 (diàn):</em><br>
+              • <strong onclick="playPinyin('diànhuà')" style="cursor:pointer;">电话</strong> (<em>diànhuà</em> = telepon)<br>
+              • <strong onclick="playPinyin('diànnǎo')" style="cursor:pointer;">电脑</strong> (<em>diànnǎo</em> = komputer)<br>
+              • <strong onclick="playPinyin('diànyǐng')" style="cursor:pointer;">电影</strong> (<em>diànyǐng</em> = film bioskop)
+            </div>
+          </div>
+        </div>
+
+        <!-- Item C: 学习 -->
+        <div class="classroom-item" style="border:1.5px solid #fed7aa; background:#fffaf5; border-radius:12px; padding:0.9rem;">
+          <div class="item-number" style="background:#ea580c; color:#fff; font-size:0.85rem; width:30px; height:30px;">C</div>
+          <div class="item-content">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-weight:800; font-size:0.75rem; color:#ea580c;">PILIHAN C · KECOCOKAN GAMBAR</span>
+              <span style="font-size:0.75rem; font-weight:700; background:#dcfce7; color:#15803d; padding:1px 6px; border-radius:4px;">Gambar Orang Belajar</span>
+            </div>
+            <div style="cursor:pointer; margin-top:0.25rem;" onclick="playPinyin('xuéxí')" title="Klik dengar 学习">
+              <div class="bubble-pinyin" style="font-size:0.88rem; font-weight:600; color:#ea580c;">xuéxí</div>
+              <div class="bubble-hanzi" style="font-size:1.35rem; font-weight:700; color:#1e293b;">学习</div>
+            </div>
+            <div class="bubble-arti" style="font-size:0.8rem; color:#475569; margin-top:0.3rem;">
+              <strong>Arti:</strong> Belajar / menuntut ilmu
+            </div>
+            <div style="background:#ffedd5; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.5rem; font-size:0.78rem; color:#7c2d12;">
+              📚 Cocok dengan gambar pria yang sedang duduk menulis dan belajar di meja belajar.
+            </div>
+          </div>
+        </div>
+
+        <!-- Item D: 玩 -->
+        <div class="classroom-item" style="border:1.5px solid #fed7aa; background:#fffaf5; border-radius:12px; padding:0.9rem;">
+          <div class="item-number" style="background:#ea580c; color:#fff; font-size:0.85rem; width:30px; height:30px;">D</div>
+          <div class="item-content">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-weight:800; font-size:0.75rem; color:#ea580c;">PILIHAN D · KECOCOKAN GAMBAR</span>
+              <span style="font-size:0.75rem; font-weight:700; background:#dcfce7; color:#15803d; padding:1px 6px; border-radius:4px;">Gambar Anak Bermain</span>
+            </div>
+            <div style="cursor:pointer; margin-top:0.25rem;" onclick="playPinyin('wán')" title="Klik dengar 玩">
+              <div class="bubble-pinyin" style="font-size:0.88rem; font-weight:600; color:#ea580c;">wán (wánr)</div>
+              <div class="bubble-hanzi" style="font-size:1.35rem; font-weight:700; color:#1e293b;">玩 (玩儿)</div>
+            </div>
+            <div class="bubble-arti" style="font-size:0.8rem; color:#475569; margin-top:0.3rem;">
+              <strong>Arti:</strong> Bermain / bersenang-senang
+            </div>
+            <div style="background:#ffedd5; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.5rem; font-size:0.78rem; color:#7c2d12;">
+              🎲 Cocok dengan gambar anak-anak yang sedang asyik bermain balok bersama di lantai.
+            </div>
+          </div>
+        </div>
+
+        <!-- Item E: 椅子 -->
+        <div class="classroom-item" style="border:1.5px solid #fed7aa; background:#fffaf5; border-radius:12px; padding:0.9rem;">
+          <div class="item-number" style="background:#ea580c; color:#fff; font-size:0.85rem; width:30px; height:30px;">E</div>
+          <div class="item-content">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-weight:800; font-size:0.75rem; color:#ea580c;">PILIHAN E · KECOCOKAN GAMBAR</span>
+              <span style="font-size:0.75rem; font-weight:700; background:#dcfce7; color:#15803d; padding:1px 6px; border-radius:4px;">Gambar Kursi</span>
+            </div>
+            <div style="cursor:pointer; margin-top:0.25rem;" onclick="playPinyin('yǐzi')" title="Klik dengar 椅子">
+              <div class="bubble-pinyin" style="font-size:0.88rem; font-weight:600; color:#ea580c;">yǐzi</div>
+              <div class="bubble-hanzi" style="font-size:1.35rem; font-weight:700; color:#1e293b;">椅子</div>
+            </div>
+            <div class="bubble-arti" style="font-size:0.8rem; color:#475569; margin-top:0.3rem;">
+              <strong>Arti:</strong> Kursi
+            </div>
+            <div style="background:#ffedd5; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.5rem; font-size:0.75rem; color:#7c2d12;">
+              💡 <em>Benda Sekitarnya:</em><br>
+              • <strong onclick="playPinyin('zhuōzi')" style="cursor:pointer;">桌子</strong> (<em>zhuōzi</em> = meja)<br>
+              • <strong onclick="playPinyin('bēizi')" style="cursor:pointer;">杯子</strong> (<em>bēizi</em> = cangkir/gelas)
+            </div>
+          </div>
+        </div>
+
+        <!-- Item F: 书 -->
+        <div class="classroom-item" style="border:1.5px solid #fed7aa; background:#fffaf5; border-radius:12px; padding:0.9rem;">
+          <div class="item-number" style="background:#ea580c; color:#fff; font-size:0.85rem; width:30px; height:30px;">F</div>
+          <div class="item-content">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-weight:800; font-size:0.75rem; color:#ea580c;">PILIHAN F · KECOCOKAN GAMBAR</span>
+              <span style="font-size:0.75rem; font-weight:700; background:#dcfce7; color:#15803d; padding:1px 6px; border-radius:4px;">Gambar Tumpukan Buku</span>
+            </div>
+            <div style="cursor:pointer; margin-top:0.25rem;" onclick="playPinyin('shū')" title="Klik dengar 书">
+              <div class="bubble-pinyin" style="font-size:0.88rem; font-weight:600; color:#ea580c;">shū</div>
+              <div class="bubble-hanzi" style="font-size:1.35rem; font-weight:700; color:#1e293b;">书</div>
+            </div>
+            <div class="bubble-arti" style="font-size:0.8rem; color:#475569; margin-top:0.3rem;">
+              <strong>Arti:</strong> Buku
+            </div>
+            <div style="background:#ffedd5; border-radius:6px; padding:0.4rem 0.6rem; margin-top:0.5rem; font-size:0.78rem; color:#7c2d12; cursor:pointer;" onclick="playPinyin('yì běn shū')" title="Klik dengar frasa kata satuan">
+              📏 Frasa Satuan: <strong class="inline-hz">一本书</strong> <span class="inline-py"><em>yì běn shū</em></span> <span class="inline-arti">Sebuah buku / satu jilid buku</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ TEKS 1 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 1: Di Kampus (在校园里)</div>
+
+    <!-- 💡 XIAOYU'S TIP ATAS: PENGUCAPAN ERHUA & KARAKTER “边” (biān / bian) -->
+    <div class="xiaoyu-tip-box" style="margin-bottom: 1rem; border-left-color: #f43f5e; background: #fff1f2; border-color: #fecdd3;">
+      <div class="avatar" style="width:38px;height:38px;font-size:0.95rem;background:linear-gradient(135deg, #f43f5e, #be123c);color:#fff;">语</div>
+      <div class="xiaoyu-tip-content">
+        <div class="xiaoyu-tip-title" style="color:#be123c;">
+          <span>💡 小语助力 (Xiaoyu's Tip): Pengucapan “前边” &amp; Karakter “边”</span>
+        </div>
+        <div class="xiaoyu-tip-desc" style="color:#881337;">
+          <div style="font-weight:600; margin-bottom:0.25rem;">
+            “前边”可儿化，说成“前边儿”。“边”是后缀，读轻声。“边”做名词时，读成“biān”。
+          </div>
+          <div style="font-size:0.8rem; color:#9f1239; line-height:1.45;">
+            <em>"前边" (qiánbian) can be pronounced with a retroflex suffix as "前边儿" (qiánbiānr). Here, "边" functions as a suffix and is pronounced with a neutral tone (qīngshēng). When "边" functions as a noun, it is pronounced as "biān" (1st tone).</em>
+          </div>
+          <div style="background:#ffffff; border-radius:8px; padding:0.5rem 0.75rem; margin-top:0.45rem; border:1px solid #fecdd3; font-size:0.8rem; color:#475569;">
+            📌 <strong>Penjelasan Bahasa Indonesia:</strong><br>
+            • Kata <strong>前边</strong> (<em>qiánbian</em> - depan) bisa diucapkan dengan akhiran Erhua (兒化) menjadi <strong>前边儿</strong> (<em>qiánbiānr</em>).<br>
+            • Pada kata arah/posisi ini, karakter <strong>“边”</strong> berperan sebagai sufiks (akhiran posisi) sehingga dibaca dengan <strong>nada netral / ringan (轻声 · neutral tone)</strong>.<br>
+            • Namun saat <strong>“边”</strong> berdiri sendiri sebagai kata benda murni (yang berarti tepi/sisi/pinggir), ia diucapkan dengan <strong>nada pertama</strong>: <strong>biān</strong>.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dialog-box">
+      <div class="dialog-header">
+        <div class="dialog-title">📍 Teks 1: 李文 (Li Wen) dan 白家月 (Bai Jiayue) merencanakan nonton film</div>
+      </div>
+      <div class="dialog-body">
+
+        <!-- Line 1: Li Wen -->
+        <div class="dialog-line">
+          <div class="avatar av-li" title="李文 (Lǐ Wén)">李</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">李文</span>
+              <span class="speaker-pinyin">Lǐ Wén</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">学校前边有一家电影院。</div>
+              <div class="bubble-pinyin">Xuéxiào qiánbian yǒu yì jiā diànyǐngyuàn.</div>
+              <div class="bubble-arti">Di depan sekolah ada satu bioskop.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Line 2: Bai Jiayue -->
+        <div class="dialog-line right">
+          <div class="avatar av-bai" title="白家月 (Bái Jiāyuè)">白</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">白家月</span>
+              <span class="speaker-pinyin">Bái Jiāyuè</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">对。我们晚上去那个电影院看电影吧。</div>
+              <div class="bubble-pinyin">Duì. Wǒmen wǎnshang qù nàge diànyǐngyuàn kàn diànyǐng ba.</div>
+              <div class="bubble-arti">Betul. Malam kita pergi ke bioskop nonton film yuk.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Line 3: Li Wen -->
+        <div class="dialog-line">
+          <div class="avatar av-li" title="李文 (Lǐ Wén)">李</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">李文</span>
+              <span class="speaker-pinyin">Lǐ Wén</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">好！我们七点在电影院外边见，好吗？</div>
+              <div class="bubble-pinyin">Hǎo! Wǒmen qī diǎn zài diànyǐngyuàn wàibian jiàn, hǎo ma?</div>
+              <div class="bubble-arti">Oke! Jam 7 kita temuan di depan (luar) bioskop, oke gak?</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Line 4: Bai Jiayue -->
+        <div class="dialog-line right">
+          <div class="avatar av-bai" title="白家月 (Bái Jiāyuè)">白</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">白家月</span>
+              <span class="speaker-pinyin">Bái Jiāyuè</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">好的，晚上七点见！</div>
+              <div class="bubble-pinyin">Hǎo de, wǎnshang qī diǎn jiàn!</div>
+              <div class="bubble-arti">Oke, sampai ketemu jam 7 malam nanti.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 💡 XIAOYU'S TIP KANAN: PENGUCAPAN LISAN “那个” (nàge / nèige) -->
+      <div class="xiaoyu-tip-box" style="margin-top: 0.5rem; border-left-color: #f43f5e; background: #fff1f2; border-color: #fecdd3;">
+        <div class="avatar" style="width:38px;height:38px;font-size:0.95rem;background:linear-gradient(135deg, #f43f5e, #be123c);color:#fff;">语</div>
+        <div class="xiaoyu-tip-content">
+          <div class="xiaoyu-tip-title" style="color:#be123c;">
+            <span>💡 小语助力 (Xiaoyu's Tip): Pengucapan Lisan “那个” (nàge / nèige)</span>
+          </div>
+          <div class="xiaoyu-tip-desc" style="color:#881337;">
+            <div style="font-weight:600; margin-bottom:0.25rem;">
+              “那个”在口语中也说成“nèige”。
+            </div>
+            <div style="font-size:0.8rem; color:#9f1239; line-height:1.45;">
+              <em>"那个" (nàge) can be pronounced as "nèige" in colloquial speech.</em>
+            </div>
+            <div style="background:#ffffff; border-radius:8px; padding:0.5rem 0.75rem; margin-top:0.45rem; border:1px solid #fecdd3; font-size:0.8rem; color:#475569;">
+              📌 <strong>Penjelasan Bahasa Indonesia:</strong><br>
+              • Dalam percakapan sehari-hari / bahasa lisan santai (<em>colloquial speech</em>), kata penunjuk <strong>“那个”</strong> (yang bermakna "itu / that") sering kali diucapkan sebagai <strong>“nèige”</strong> (di samping pelafalan bakunya <em>“nàge”</em>).<br>
+              • Hal serupa juga berlaku pada kata penunjuk dekat <strong>“这个”</strong> yang dalam bahasa lisan sangat umum diucapkan sebagai <strong>“zhèige”</strong> (selain <em>“zhège”</em>).
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KOSAKATA TEKS 1 -->
+      <div class="sub-breakdown">
+        <div class="sub-title">📖 Kosakata Baru · Teks 1</div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">前边</div>
+            <div class="word-pinyin">qián bian</div>
+            <div class="word-arti">bagian depan (front)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">边</div>
+            <div class="word-pinyin">biān</div>
+            <div class="word-arti">sisi / bagian (side)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">家</div>
+            <div class="word-pinyin">jiā</div>
+            <div class="word-arti">satuan toko/bioskop/bisnis</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">电影院</div>
+            <div class="word-pinyin">diàn yǐng yuàn</div>
+            <div class="word-arti">bioskop (cinema)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">那个</div>
+            <div class="word-pinyin">nà ge</div>
+            <div class="word-arti">yang itu (that one)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">外边</div>
+            <div class="word-pinyin">wài bian</div>
+            <div class="word-arti">bagian luar (outside)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">见</div>
+            <div class="word-pinyin">jiàn</div>
+            <div class="word-arti">bertemu (meet, see)</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ XIAOYU'S CLASSROOM (DI BAWAH TEKS 1) ══ -->
+  <div>
+    <div class="section-title">🎓 Xiaoyu's Classroom · 小语讲堂 (Materi Teks 1)</div>
+    <div class="classroom-box">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu" style="background: linear-gradient(135deg, #f59e0b, #d97706); color:#fff;">语</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background:#fef3c7; color:#b45309;">Xiaoyu's Classroom · 小语讲堂</div>
+          <div class="classroom-desc">Materi Pendalaman Teks 1: Kalimat Eksistensial (存现句), Urutan Keterangan Waktu &amp; Tempat, serta Latihan Melengkapi Percakapan (完成对话).</div>
+        </div>
+      </div>
+
+      <div class="classroom-list">
+
+        <!-- 1. 存现句 (1) Existential Sentences (1) -->
+        <div class="classroom-item" style="border-left: 4px solid var(--primary);">
+          <div class="item-number" style="background:var(--primary); color:#fff;">1</div>
+          <div class="item-content">
+            <div style="font-size:0.95rem; font-weight:700; color:var(--text); margin-bottom:0.45rem;">
+              1. 存现句 (1) Existential Sentences (1) — Kalimat Eksistensial
+            </div>
+            
+            <div style="background:#fff; border-radius:10px; padding:0.85rem 1rem; border:1px solid var(--border); display:flex; flex-direction:column; gap:0.5rem;">
+              <div style="font-size:0.85rem; color:var(--text); line-height:1.55;">
+                <strong>Penjelasan Tata Bahasa:</strong> Kalimat eksistensial adalah kalimat yang digunakan untuk menunjukkan keberadaan seseorang atau sesuatu di suatu tempat atau lokasi tertentu, umumnya ditandai dengan penggunaan kata <strong>“有” (yǒu - ada)</strong> atau <strong>“是” (shì - adalah)</strong>.
+              </div>
+
+              <div style="background:#fff1f2; border:1px solid #fecdd3; border-radius:8px; padding:0.55rem 0.8rem; font-size:0.82rem; color:#9f1239; line-height:1.5;">
+                ⚠️ <strong>Catatan Penting Penyangkalan (Negatif):</strong> Saat membuat kalimat negatif / penyangkalan (menggunakan <em>没有 méiyǒu</em> atau <em>不是 bú shì</em>), <strong>frasa kata bilangan-pengukur (numeral-measure word phrase seperti 一家, 一只, 一本) TIDAK BOLEH digunakan</strong> di depan objek!
+              </div>
+
+              <!-- Latihan Membaca Aloud -->
+              <div style="border-top:1px dashed #e2e8f0; padding-top:0.5rem; margin-top:0.2rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#334155; margin-bottom:0.4rem;">
+                  🗣️ Latihan Membaca Aloud (大声朗读):
+                </div>
+                <div style="display:flex; flex-direction:column; gap:0.45rem;">
+
+                  <!-- Contoh 1 -->
+                  <div style="background:#f8fafc; border-radius:8px; padding:0.55rem 0.8rem; border:1px solid var(--border);">
+                    <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b;">学校前边有一家电影院。</div>
+                    <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#64748b; margin-top:0.1rem;">Xuéxiào qiánbiān yǒu yì jiā diànyǐngyuàn.</div>
+                    <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem; border-top:1px dashed #e2e8f0; padding-top:0.25rem;">
+                      → <strong>Arti:</strong> Di depan sekolah ada satu bioskop.
+                    </div>
+                  </div>
+
+                  <!-- Contoh 2 -->
+                  <div style="background:#f8fafc; border-radius:8px; padding:0.55rem 0.8rem; border:1px solid var(--border);">
+                    <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b;">电影院前边是一家超市。</div>
+                    <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#64748b; margin-top:0.1rem;">Diànyǐngyuàn qiánbiān shì yì jiā chāoshì.</div>
+                    <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem; border-top:1px dashed #e2e8f0; padding-top:0.25rem;">
+                      → <strong>Arti:</strong> Di depan bioskop adalah sebuah supermarket.
+                    </div>
+                  </div>
+
+                  <!-- Contoh 3 (Negatif 不是) -->
+                  <div style="background:#f8fafc; border-radius:8px; padding:0.55rem 0.8rem; border:1px solid var(--border);">
+                    <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#991b1b;">电影院前边不是超市。</div>
+                    <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#64748b; margin-top:0.1rem;">Diànyǐngyuàn qiánbiān bú shì chāoshì.</div>
+                    <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem; border-top:1px dashed #e2e8f0; padding-top:0.25rem;">
+                      → <strong>Arti:</strong> Di depan bioskop bukanlah supermarket. <em>(Perhatikan: tanpa 一家)</em>
+                    </div>
+                  </div>
+
+                  <!-- Contoh 4 (Negatif 没有) -->
+                  <div style="background:#f8fafc; border-radius:8px; padding:0.55rem 0.8rem; border:1px solid var(--border);">
+                    <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#991b1b;">桌子上没有小猫。</div>
+                    <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#64748b; margin-top:0.1rem;">Zhuōzi shàng méiyǒu xiǎomāo.</div>
+                    <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem; border-top:1px dashed #e2e8f0; padding-top:0.25rem;">
+                      → <strong>Arti:</strong> Di atas meja tidak ada kucing kecil. <em>(Perhatikan: tanpa 一只)</em>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. 时间词语和处所词语同时作状语的顺序 -->
+        <div class="classroom-item" style="border-left: 4px solid var(--primary);">
+          <div class="item-number" style="background:var(--primary); color:#fff;">2</div>
+          <div class="item-content">
+            <div style="font-size:0.95rem; font-weight:700; color:var(--text); margin-bottom:0.45rem;">
+              2. 时间词语和处所词语同时作状语的顺序 — Urutan Keterangan Waktu dan Tempat
+            </div>
+            
+            <div style="background:#fff; border-radius:10px; padding:0.85rem 1rem; border:1px solid var(--border); display:flex; flex-direction:column; gap:0.5rem;">
+              <div style="font-size:0.85rem; color:var(--text); line-height:1.55;">
+                <strong>Penjelasan Tata Bahasa:</strong> Ketika keterangan waktu <em>(time expression)</em> dan keterangan tempat <em>(location expression)</em> digunakan secara bersamaan sebagai keterangan dalam sebuah kalimat, <strong>keterangan waktu harus diletakkan sebelum keterangan tempat</strong>.
+              </div>
+
+              <!-- Pola Rumus -->
+              <div style="background:#f0fdfa; border:1px solid #ccfbf1; border-radius:8px; padding:0.45rem 0.8rem;">
+                <code style="color:#0f766e; font-size:0.86rem; font-weight:700; font-family:inherit;">Subjek + Waktu + 在 + Tempat + Kata Kerja + Objek</code>
+              </div>
+
+              <!-- Latihan Membaca Aloud -->
+              <div style="border-top:1px dashed #e2e8f0; padding-top:0.5rem; margin-top:0.2rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#334155; margin-bottom:0.4rem;">
+                  🗣️ Latihan Membaca Aloud (大声朗读):
+                </div>
+                <div style="display:flex; flex-direction:column; gap:0.45rem;">
+
+                  <!-- Contoh 1 -->
+                  <div style="background:#f8fafc; border-radius:8px; padding:0.55rem 0.8rem; border:1px solid var(--border);">
+                    <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b;">我们七点在电影院外边见。</div>
+                    <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#64748b; margin-top:0.1rem;">Wǒmen qī diǎn zài diànyǐngyuàn wàibian jiàn.</div>
+                    <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem; border-top:1px dashed #e2e8f0; padding-top:0.25rem;">
+                      → <strong>Arti:</strong> Kita bertemu pukul tujuh di luar bioskop. <em>(七点: Waktu, 在电影院外边: Tempat)</em>
+                    </div>
+                  </div>
+
+                  <!-- Contoh 2 -->
+                  <div style="background:#f8fafc; border-radius:8px; padding:0.55rem 0.8rem; border:1px solid var(--border);">
+                    <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b;">安妮下午在家里学中文。</div>
+                    <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#64748b; margin-top:0.1rem;">Ānní xiàwǔ zài jiālǐ xué Zhōngwén.</div>
+                    <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem; border-top:1px dashed #e2e8f0; padding-top:0.25rem;">
+                      → <strong>Arti:</strong> Anni belajar bahasa Mandarin di rumah pada sore hari. <em>(下午: Waktu, 在家里: Tempat)</em>
+                    </div>
+                  </div>
+
+                  <!-- Contoh 3 -->
+                  <div style="background:#f8fafc; border-radius:8px; padding:0.55rem 0.8rem; border:1px solid var(--border);">
+                    <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b;">陈天中明天中午在学校吃午饭。</div>
+                    <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#64748b; margin-top:0.1rem;">Chén Tiānzhōng míngtiān zhōngwǔ zài xuéxiào chī wǔfàn.</div>
+                    <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem; border-top:1px dashed #e2e8f0; padding-top:0.25rem;">
+                      → <strong>Arti:</strong> Chen Tianzhong makan siang di sekolah besok siang. <em>(明天中午: Waktu, 在学校: Tempat)</em>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. 完成对话 (Complete the Dialogues) -->
+        <div class="classroom-item" style="border-left: 4px solid var(--primary);">
+          <div class="item-number" style="background:var(--primary); color:#fff;">3</div>
+          <div class="item-content">
+            <div style="font-size:0.95rem; font-weight:700; color:var(--text); margin-bottom:0.45rem;">
+              3. 完成对话 (Complete the Dialogues) — Melengkapi Percakapan
+            </div>
+            
+            <div style="background:#fff; border-radius:10px; padding:0.85rem 1rem; border:1px solid var(--border); display:flex; flex-direction:column; gap:0.6rem;">
+              <div style="font-size:0.85rem; color:var(--text); line-height:1.5;">
+                Latihan melengkapi bagian rumpang pada kalimat tanya berdasarkan jawaban lawan bicara (klik baris untuk mendengar audio):
+              </div>
+
+              <div style="display:flex; flex-direction:column; gap:0.75rem;">
+
+                <!-- Percakapan ( 1 ) -->
+                <div style="background:#f8fafc; border-radius:8px; padding:0.65rem 0.85rem; border:1px solid var(--border);">
+                  <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.4rem;">
+                    <span style="font-size:0.8rem; font-weight:700; color:var(--primary); text-transform:uppercase;">📌 Percakapan ( 1 )</span>
+                    <span class="comp-quiz-badge" style="background:#ecfdf5; color:#059669; font-size:0.75rem; font-weight:700; padding:0.15rem 0.55rem; border-radius:6px; border:1px solid #a7f3d0;">Kunci: <span class="badge-hz">在哪儿</span><span class="badge-py"> (zài nǎr)</span></span>
+                  </div>
+
+                  <!-- Dialog Baris A & B -->
+                  <div style="display:flex; flex-direction:column; gap:0.45rem;">
+                    <div style="cursor:pointer; display:flex; gap:0.4rem; align-items:flex-start;" onclick="playPinyin('Nǐmen jīntiān xiàwǔ liǎng diǎn zài nǎr shàngkè?')" title="Klik dengar kalimat A">
+                      <strong style="color:var(--text); font-size:0.95rem; line-height:1.4; flex-shrink:0; margin-top:0.1rem;">A:</strong>
+                      <div style="flex:1;">
+                        <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#64748b;">Nǐmen jīntiān xiàwǔ liǎng diǎn zài nǎr shàngkè?</div>
+                        <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">
+                          你们今天下午两点（ <span style="color:#059669; font-weight:700; border-bottom:2px solid #059669; padding:0 0.2rem;">在哪儿</span> ）上课？
+                        </div>
+                      </div>
+                    </div>
+                    <div style="cursor:pointer; display:flex; gap:0.4rem; align-items:flex-start;" onclick="playPinyin('Zài xuéxiào.')" title="Klik dengar kalimat B">
+                      <strong style="color:var(--text); font-size:0.95rem; line-height:1.4; flex-shrink:0; margin-top:0.1rem;">B:</strong>
+                      <div style="flex:1;">
+                        <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#64748b;">Zài xuéxiào.</div>
+                        <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">在学校。</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Pembahasan & Arti -->
+                  <div style="border-top:1px dashed #e2e8f0; padding-top:0.4rem; margin-top:0.45rem; font-size:0.82rem; color:var(--text); line-height:1.5;">
+                    <div>💡 <strong>Alasan:</strong> Karena respons <strong>B</strong> menyatakan lokasi/tempat belajar (<strong>在学校</strong> · <em>zài xuéxiào = di sekolah</em>), maka kata tanya yang tepat untuk melengkapi bagian rumpang adalah kata tanya penunjuk lokasi: <strong>在哪儿 (zài nǎr - di mana)</strong>.</div>
+                    <div class="bubble-arti" style="margin-top:0.25rem; border-top:none; padding-top:0;">💬 <strong>Arti:</strong> A: "Jam dua siang ini kalian kuliah/sekolah di mana?" — B: "Di sekolah."</div>
+                  </div>
+                </div>
+
+                <!-- Percakapan ( 2 ) -->
+                <div style="background:#f8fafc; border-radius:8px; padding:0.65rem 0.85rem; border:1px solid var(--border);">
+                  <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.4rem;">
+                    <span style="font-size:0.8rem; font-weight:700; color:var(--primary); text-transform:uppercase;">📌 Percakapan ( 2 )</span>
+                    <span class="comp-quiz-badge" style="background:#ecfdf5; color:#059669; font-size:0.75rem; font-weight:700; padding:0.15rem 0.55rem; border-radius:6px; border:1px solid #a7f3d0;">Kunci: <span class="badge-hz">现在</span><span class="badge-py"> (xiànzài)</span></span>
+                  </div>
+
+                  <!-- Dialog Baris A & B -->
+                  <div style="display:flex; flex-direction:column; gap:0.45rem;">
+                    <div style="cursor:pointer; display:flex; gap:0.4rem; align-items:flex-start;" onclick="playPinyin('Nǐmen xiànzài zài chāoshì mǎi shénme ne?')" title="Klik dengar kalimat A">
+                      <strong style="color:var(--text); font-size:0.95rem; line-height:1.4; flex-shrink:0; margin-top:0.1rem;">A:</strong>
+                      <div style="flex:1;">
+                        <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#64748b;">Nǐmen xiànzài zài chāoshì mǎi shénme ne?</div>
+                        <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">
+                          你们（ <span style="color:#059669; font-weight:700; border-bottom:2px solid #059669; padding:0 0.2rem;">现在</span> ）在超市买什么呢？
+                        </div>
+                      </div>
+                    </div>
+                    <div style="cursor:pointer; display:flex; gap:0.4rem; align-items:flex-start;" onclick="playPinyin('Mǎi cài ne.')" title="Klik dengar kalimat B">
+                      <strong style="color:var(--text); font-size:0.95rem; line-height:1.4; flex-shrink:0; margin-top:0.1rem;">B:</strong>
+                      <div style="flex:1;">
+                        <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600; color:#64748b;">Mǎi cài ne.</div>
+                        <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:#1e293b;">买菜呢。</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Pembahasan & Arti -->
+                  <div style="border-top:1px dashed #e2e8f0; padding-top:0.4rem; margin-top:0.45rem; font-size:0.82rem; color:var(--text); line-height:1.5;">
+                    <div>💡 <strong>Alasan:</strong> Sesuai rumus baku kalimat bahasa Mandarin: <strong>Subjek (你们) + Keterangan Waktu (现在) + 在 + Tempat (在超市) + Verb (买) + Objek (什么) + 呢</strong>. Kata yang paling tepat mengisi bagian rumpang sebelum <em>在超市</em> adalah keterangan waktu saat ini: <strong>现在 (xiànzài - sekarang)</strong>.</div>
+                    <div class="bubble-arti" style="margin-top:0.25rem; border-top:none; padding-top:0;">💬 <strong>Arti:</strong> A: "Kalian sekarang sedang belanja apa di supermarket?" — B: "Sedang beli sayuran."</div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ LATIHAN MENDENGARKAN (LISTENING) TEKS 2 ══ -->
+  <div>
+    <div class="section-title">🎧 Latihan Mendengarkan · 听力练习 (Teks 2)</div>
+    <div class="classroom-box">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu" style="background: linear-gradient(135deg, #4f46e5, #3730a3); color:#fff;">听</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background:#e0e7ff; color:#3730a3;">Latihan Pilihan Ganda · 选择正确答案</div>
+          <div class="classroom-desc">
+            Gambar di atas adalah soal latihan mendengarkan <em>(listening exercise)</em> dalam bahasa Mandarin yang meminta untuk memilih jawaban yang tepat berdasarkan dialog. Berikut adalah terjemahan soal dan pilihan jawabannya:
+          </div>
+        </div>
+      </div>
+      
+      <div class="classroom-list">
+        <!-- Soal 1 -->
+        <div class="classroom-item" style="border-left:4px solid var(--primary);">
+          <div class="item-number" style="background:var(--primary); color:#fff;">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">
+              椅子上有（一本书）。
+            </div>
+            <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; margin-top:0.15rem;">
+              Yǐzi shang yǒu (yì běn shū).
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem;">
+              Arti: Di atas kursi ada satu buku.
+            </div>
+            
+            <div class="quiz-options" style="margin-top:0.6rem; font-size:0.95rem; display:flex; gap:0.65rem; flex-wrap:wrap;">
+              <span style="background:#ecfdf5; color:#059669; font-weight:700; padding:0.35rem 0.75rem; border-radius:8px; border:1.5px solid #059669;">
+                <strong>A. 一本书</strong> <em>(yì běn shū)</em><span class="opt-arti"> → Sebuah buku</span> ✓
+              </span>
+              <span style="background:var(--bg); padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border);">
+                <strong>B. 一只猫</strong> <em>(yì zhī māo)</em><span class="opt-arti"> → Seekor kucing</span>
+              </span>
+              <span style="background:var(--bg); padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border);">
+                <strong>C. 一个手机</strong> <em>(yí gè shǒujī)</em><span class="opt-arti"> → Sebuah ponsel/HP</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soal 2 -->
+        <div class="classroom-item" style="border-left:4px solid var(--primary);">
+          <div class="item-number" style="background:var(--primary); color:#fff;">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">
+              这是陈天中的（第二本）中文书。
+            </div>
+            <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; margin-top:0.15rem;">
+              Zhè shì Chén Tiānzhōng de (dì-èr běn) Zhōngwén shū.
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem;">
+              Arti: Ini adalah buku bahasa Mandarin ke-2 milik Chen Tianzhong.
+            </div>
+            
+            <div class="quiz-options" style="margin-top:0.6rem; font-size:0.95rem; display:flex; gap:0.65rem; flex-wrap:wrap;">
+              <span style="background:var(--bg); padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border);">
+                <strong>A. 第一本</strong> <em>(dì-yī běn)</em><span class="opt-arti"> → Buku pertama</span>
+              </span>
+              <span style="background:#ecfdf5; color:#059669; font-weight:700; padding:0.35rem 0.75rem; border-radius:8px; border:1.5px solid #059669;">
+                <strong>B. 第二本</strong> <em>(dì-èr běn)</em><span class="opt-arti"> → Buku kedua</span> ✓
+              </span>
+              <span style="background:var(--bg); padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border);">
+                <strong>C. 第三本</strong> <em>(dì-sān běn)</em><span class="opt-arti"> → Buku ketiga</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ TEKS 2 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 2: Di Ruang Kelas (在教室里)</div>
+
+    <!-- 💡 XIAOYU'S TIP: PENGUCAPAN KARAKTER “上” (shang / shàng) -->
+    <div class="xiaoyu-tip-box" style="margin-bottom: 1rem; border-left-color: #f43f5e; background: #fff1f2; border-color: #fecdd3;">
+      <div class="avatar" style="width:38px;height:38px;font-size:0.95rem;background:linear-gradient(135deg, #f43f5e, #be123c);color:#fff;">语</div>
+      <div class="xiaoyu-tip-content">
+        <div class="xiaoyu-tip-title" style="color:#be123c;">
+          <span>💡 小语助力 (Xiaoyu's Tip): Pengucapan Karakter “上” (shang / shàng)</span>
+        </div>
+        <div class="xiaoyu-tip-desc" style="color:#881337;">
+          <div style="font-weight:600; margin-bottom:0.25rem;">
+            作方位词时，“上”在名词后，比如“椅子上”“书上”，读轻声；表示位置在高处，或次序、时间在前时，比如“上方”“上半年”，“上”读四声。
+          </div>
+          <div style="font-size:0.8rem; color:#9f1239; line-height:1.45;">
+            <em>When used as a positional word, “上” is pronounced with a neutral tone when it follows a noun, as in “椅子上” and “书上”. However, when indicating a higher position, or precedence in sequence or time, as in “上方” and “上半年”, it is pronounced with the fourth tone.</em>
+          </div>
+          <div class="bubble-arti" style="font-size:0.8rem; color:#881337; line-height:1.45; margin-top:0.35rem;">
+            <strong>Terjemahan:</strong> Ketika digunakan sebagai kata penunjuk posisi, “上” dibaca dengan nada ringan/netral jika mengikuti kata benda, seperti pada “椅子上” dan “书上”. Namun, ketika menunjukkan posisi yang lebih tinggi, atau urutan maupun waktu yang lebih awal, seperti pada “上方” dan “上半年”, huruf ini dibaca dengan nada ke-4.
+          </div>
+          <div style="background:#ffffff; border-radius:8px; padding:0.5rem 0.75rem; margin-top:0.45rem; border:1px solid #fecdd3; font-size:0.8rem; color:#475569;">
+            📌 <strong>Penjelasan Bahasa Indonesia:</strong><br>
+            • <strong>Dibaca Nada Ringan / Netral (<em>qīngshēng</em> · <code>shang</code>):</strong> Ketika <strong>“上”</strong> berfungsi sebagai kata penunjuk arah/posisi di belakang kata benda (<em>Noun + 上</em>), seperti <strong>椅子上</strong> (<em>yǐzi shang</em> - di atas kursi) atau <strong>书上</strong> (<em>shū shang</em> - di buku).<br>
+            • <strong>Dibaca Nada Ke-4 (<em>sìshēng</em> · <code>shàng</code>):</strong> Ketika menunjukkan posisi di bagian tinggi (contoh: <strong>上方</strong> <em>shàngfāng</em> = arah atas) atau menunjukkan urutan/waktu terdahulu (contoh: <strong>上午</strong> <em>shàngwǔ</em> = pagi).<br>
+            • <strong>Pasangan Waktu Semester / Paruh Tahun:</strong><br>
+            &nbsp;&nbsp;▸ <span><strong class="inline-hz">上半年</strong> <span class="inline-py"><em>shàng bàn nián</em></span> <span class="inline-arti">paruh pertama tahun / semester 1 (bln 1-6)</span></span><br>
+            &nbsp;&nbsp;▸ <span><strong class="inline-hz">下半年</strong> <span class="inline-py"><em>xià bàn nián</em></span> <span class="inline-arti">paruh kedua tahun / semester 2 (bln 7-12)</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dialog-box">
+      <div class="dialog-header">
+        <div class="dialog-title">📍 Teks 2: 白家月 dan 陈天中 di dalam kelas setelah kuliah</div>
+      </div>
+      <div class="dialog-body">
+
+        <!-- Line 1: Bai Jiayue -->
+        <div class="dialog-line">
+          <div class="avatar av-bai" title="白家月 (Bái Jiāyuè)">白</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">白家月</span>
+              <span class="speaker-pinyin">Bái Jiāyuè</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">椅子上有一本中文书，那是谁的书？</div>
+              <div class="bubble-pinyin">Yǐzi shang yǒu yì běn Zhōngwén shū, nà shì shéi de shū?</div>
+              <div class="bubble-arti">Di atas kursi ada sebuah buku bahasa Mandarin, itu buku milik siapa?</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Line 2: Chen Tianzhong -->
+        <div class="dialog-line right">
+          <div class="avatar av-chen" title="陈天中 (Chén Tiānzhōng)">陈</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">陈天中</span>
+              <span class="speaker-pinyin">Chén Tiānzhōng</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">是我的书，谢谢，这是我的第二本中文书。</div>
+              <div class="bubble-pinyin">Shì wǒ de shū, xièxie, zhè shì wǒ de dì-èr běn Zhōngwén shū.</div>
+              <div class="bubble-arti">Itu buku saya, terima kasih, ini adalah buku bahasa Mandarin kedua saya.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Line 3: Bai Jiayue -->
+        <div class="dialog-line">
+          <div class="avatar av-bai" title="白家月 (Bái Jiāyuè)">白</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">白家月</span>
+              <span class="speaker-pinyin">Bái Jiāyuè</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">不客气。你明天上午在哪儿？</div>
+              <div class="bubble-pinyin">Bú kèqi. Nǐ míngtiān shàngwǔ zài nǎr?</div>
+              <div class="bubble-arti">Sama-sama. Besok pagi kamu ada di mana?</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Line 4: Chen Tianzhong -->
+        <div class="dialog-line right">
+          <div class="avatar av-chen" title="陈天中 (Chén Tiānzhōng)">陈</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">陈天中</span>
+              <span class="speaker-pinyin">Chén Tiānzhōng</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">我明天上午在学校学习。</div>
+              <div class="bubble-pinyin">Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí.</div>
+              <div class="bubble-arti">Besok pagi saya belajar di sekolah.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- KOSAKATA TEKS 2 -->
+      <div class="sub-breakdown">
+        <div class="sub-title">📖 Kosakata Baru · Teks 2</div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">椅子</div>
+            <div class="word-pinyin">yǐ zi</div>
+            <div class="word-arti">kursi (chair)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">上</div>
+            <div class="word-pinyin">shang / shàng</div>
+            <div class="word-arti">digunakan setelah kata benda untuk menunjukkan posisi / posisi lebih tinggi (di atas)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">下</div>
+            <div class="word-pinyin">xia / xià</div>
+            <div class="word-arti">di bawah (below, under)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">上半年</div>
+            <div class="word-pinyin">shàng bàn nián</div>
+            <div class="word-arti">paruh pertama tahun (bln 1-6)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">下半年</div>
+            <div class="word-pinyin">xià bàn nián</div>
+            <div class="word-arti">paruh kedua tahun (bln 7-12)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">本</div>
+            <div class="word-pinyin">běn</div>
+            <div class="word-arti">satuan buku (jilid)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">书</div>
+            <div class="word-pinyin">shū</div>
+            <div class="word-arti">buku (book)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">那</div>
+            <div class="word-pinyin">nà</div>
+            <div class="word-arti">itu (that)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">第</div>
+            <div class="word-pinyin">dì</div>
+            <div class="word-arti">ke- (awalan angka urutan)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">第二</div>
+            <div class="word-pinyin">dì-èr</div>
+            <div class="word-arti">kedua (second)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">学习</div>
+            <div class="word-pinyin">xué xí</div>
+            <div class="word-arti">belajar (study, learn)</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ══ LATIHAN PEMAHAMAN TEKS 2 (根据课文内容回答问题) ══ -->
+    <div class="classroom-box" style="margin-top: 1.2rem; border-left: 5px solid #8e44ad;">
+      <div class="classroom-header">
+        <div class="avatar av-chen" style="width:40px;height:40px;font-size:1rem;">陈</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background:#f3e8ff;color:#6b21a8;">Latihan Teks 2 · 课文练习</div>
+          <div class="classroom-desc">
+            ■ <strong>分角色朗读对话。</strong> (Role-play the dialogue — Praktikkan membaca percakapan sesuai peran)<br>
+            ■ <strong>根据课文内容回答问题。</strong> (Answer the questions according to the text — Jawab pertanyaan berdasarkan isi teks percakapan)
+          </div>
+        </div>
+      </div>
+
+      <div class="classroom-list">
+
+        <!-- Pertanyaan 1 -->
+        <div class="classroom-item" style="border-left: 4px solid #8e44ad;">
+          <div class="item-number" style="background:#8e44ad;color:#fff;">1</div>
+          <div class="item-content">
+            <div class="item-title" style="font-size:0.95rem;color:var(--text);">
+              <div style="font-size:0.8rem;font-weight:700;color:#6b21a8;margin-bottom:0.25rem;">（1）Pertanyaan:</div>
+              <div class="bubble-hanzi" style="font-size:1.15rem;font-weight:700;color:#1e293b;">椅子上的书是谁的？</div>
+              <div class="bubble-pinyin" style="font-size:0.85rem;font-weight:600;color:#64748b;margin-top:0.15rem;">Yǐzi shang de shū shì shéi de?</div>
+              <div class="bubble-arti" style="font-size:0.82rem;color:var(--sub);margin-top:0.2rem;">Whose book is on the chair? (Buku di atas kursi itu milik siapa?)</div>
+            </div>
+            <div class="item-body" style="margin-top:0.5rem;">
+              <div style="background:#faf5ff;border:1px solid #e9d5ff;border-radius:10px;padding:0.7rem 0.9rem;">
+                <div style="font-size:0.8rem;font-weight:700;color:#6b21a8;margin-bottom:0.25rem;">✅ Jawaban:</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem;font-weight:700;color:#6b21a8;">这是陈天中的书 / 是陈天中的。</div>
+                <div class="bubble-pinyin" style="font-size:0.85rem;font-weight:600;color:#64748b;margin-top:0.15rem;">Zhè shì Chén Tiānzhōng de shū / Shì Chén Tiānzhōng de.</div>
+                <div class="bubble-arti" style="font-size:0.82rem;color:var(--sub);margin-top:0.2rem;">Ini adalah buku Chen Tianzhong / (Buku itu) adalah milik Chen Tianzhong.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pertanyaan 2 -->
+        <div class="classroom-item" style="border-left: 4px solid #8e44ad;">
+          <div class="item-number" style="background:#8e44ad;color:#fff;">2</div>
+          <div class="item-content">
+            <div class="item-title" style="font-size:0.95rem;color:var(--text);">
+              <div style="font-size:0.8rem;font-weight:700;color:#6b21a8;margin-bottom:0.25rem;">（2）Pertanyaan:</div>
+              <div class="bubble-hanzi" style="font-size:1.15rem;font-weight:700;color:#1e293b;">陈天中明天上午在哪儿学习？</div>
+              <div class="bubble-pinyin" style="font-size:0.85rem;font-weight:600;color:#64748b;margin-top:0.15rem;">Chén Tiānzhōng míngtiān shàngwǔ zài nǎr xuéxí?</div>
+              <div class="bubble-arti" style="font-size:0.82rem;color:var(--sub);margin-top:0.2rem;">Where will Chen Tianzhong be studying tomorrow morning? (Besok pagi Chen Tianzhong belajar di mana?)</div>
+            </div>
+            <div class="item-body" style="margin-top:0.5rem;">
+              <div style="background:#faf5ff;border:1px solid #e9d5ff;border-radius:10px;padding:0.7rem 0.9rem;">
+                <div style="font-size:0.8rem;font-weight:700;color:#6b21a8;margin-bottom:0.25rem;">✅ Jawaban:</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem;font-weight:700;color:#6b21a8;">陈天中明天在学校学习 / 在学校。</div>
+                <div class="bubble-pinyin" style="font-size:0.85rem;font-weight:600;color:#64748b;margin-top:0.15rem;">Chén Tiānzhōng míngtiān zài xuéxiào xuéxí / Zài xuéxiào.</div>
+                <div class="bubble-arti" style="font-size:0.82rem;color:var(--sub);margin-top:0.2rem;">Chen Tianzhong besok belajar di sekolah / Di sekolah.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══ XIAOYU'S CLASSROOM (DI BAWAH TEKS 2) ══ -->
+    <div class="classroom-box" style="margin-top: 1.2rem; border-left: 5px solid var(--gold);">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu" style="background: linear-gradient(135deg, #f59e0b, #d97706); color:#fff;">语</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background:#fef3c7; color:#b45309;">Xiaoyu's Classroom · 小语讲堂</div>
+          <div class="classroom-desc">Materi Pendalaman Teks 2: Angka Ordinal / Bilangan Bertingkat dengan “第” (dì) dan Latihan Membaca Nyaring.</div>
+        </div>
+      </div>
+
+      <div class="classroom-list">
+        <!-- 3 表示序数的“第” -->
+        <div class="classroom-item" style="border-left: 4px solid var(--primary);">
+          <div class="item-number" style="background:var(--primary); color:#fff;">3</div>
+          <div class="item-content">
+            <div style="font-size:0.95rem; font-weight:700; color:var(--text); margin-bottom:0.45rem;">
+              3. 表示序数的 “第” — “第” Indicating Ordinal Numbers
+            </div>
+            
+            <div style="background:#fff; border-radius:10px; padding:0.85rem 1rem; border:1px solid var(--border); display:flex; flex-direction:column; gap:0.5rem;">
+              <div style="font-size:0.85rem; color:var(--text); line-height:1.55;">
+                <strong>“第”</strong> 位于整数的数词前，表示序数。<br>
+                <em>“第” (dì) precedes cardinal numbers to indicate ordinal numbers (angka urutan/tingkat).</em>
+              </div>
+              
+              <!-- Rumus Pola Struktur -->
+              <div style="border-top:1px dashed #e2e8f0; padding-top:0.45rem; margin-top:0.15rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#334155; margin-bottom:0.35rem;">
+                  基本结构 (Basic Structures):
+                </div>
+                <div style="display:flex; flex-direction:column; gap:0.35rem;">
+                  <div style="background:#f0fdfa; border:1px solid #ccfbf1; border-radius:8px; padding:0.4rem 0.75rem;">
+                    <code style="color:#0f766e; font-size:0.85rem; font-weight:700; font-family:inherit;">( 1 ) 第 (dì) + 数词 (Numeral)</code>
+                  </div>
+                  <div style="background:#f0fdfa; border:1px solid #ccfbf1; border-radius:8px; padding:0.4rem 0.75rem;">
+                    <code style="color:#0f766e; font-size:0.85rem; font-weight:700; font-family:inherit;">( 2 ) 第 (dì) + 数词 (Numeral) + 量词 (Measure Word) + （名词 Noun）</code>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 大声朗读 Read aloud -->
+              <div style="border-top:1px dashed #e2e8f0; padding-top:0.5rem; margin-top:0.2rem;">
+                <div style="font-size:0.82rem; font-weight:700; color:#334155; margin-bottom:0.4rem;">
+                  ■ 大声朗读。Read aloud. (Latihan Membaca Nyaring)
+                </div>
+                <div style="display:flex; flex-direction:column; gap:0.45rem;">
+
+                  <!-- (1) 第一, 第二, 第三 -->
+                  <div style="background:#f8fafc; border-radius:8px; padding:0.55rem 0.8rem; border:1px solid var(--border); cursor:pointer;" onclick="playPinyin('Dì-yī, dì-èr, dì-sān')" title="Klik dengar audio">
+                    <div style="font-size:0.78rem; font-weight:700; color:var(--primary); margin-bottom:0.15rem;">( 1 ) 第 + 数词 (Ordinal Numbers)</div>
+                    <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b; letter-spacing:1px;">
+                      第一， 第二， 第三
+                    </div>
+                    <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#64748b; margin-top:0.1rem;">
+                      Dì-yī, dì-èr, dì-sān
+                    </div>
+                    <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem; border-top:1px dashed #e2e8f0; padding-top:0.25rem;">
+                      → <strong>Arti:</strong> Pertama (ke-1), kedua (ke-2), ketiga (ke-3)
+                    </div>
+                  </div>
+
+                  <!-- (2) 第一个, 第二个, 第一本 -->
+                  <div style="background:#f8fafc; border-radius:8px; padding:0.55rem 0.8rem; border:1px solid var(--border); cursor:pointer;" onclick="playPinyin('Dì-yí ge, dì-èr ge, dì-yì běn')" title="Klik dengar audio">
+                    <div style="font-size:0.78rem; font-weight:700; color:var(--primary); margin-bottom:0.15rem;">( 2 ) 第 + 数词 + 量词 (Ordinal + Measure Word)</div>
+                    <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b; letter-spacing:1px;">
+                      第一个， 第二个， 第一本
+                    </div>
+                    <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#64748b; margin-top:0.1rem;">
+                      Dì-yí ge, dì-èr ge, dì-yì běn
+                    </div>
+                    <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem; border-top:1px dashed #e2e8f0; padding-top:0.25rem;">
+                      → <strong>Arti:</strong> Yang pertama, yang kedua, jilid/buah pertama
+                    </div>
+                  </div>
+
+                  <!-- (3) 第一个学生, 第一本书 -->
+                  <div style="background:#f8fafc; border-radius:8px; padding:0.55rem 0.8rem; border:1px solid var(--border); cursor:pointer;" onclick="playPinyin('Dì-yí ge xuésheng, dì-yì běn shū')" title="Klik dengar audio">
+                    <div style="font-size:0.78rem; font-weight:700; color:var(--primary); margin-bottom:0.15rem;">( 3 ) 第 + 数词 + 量词 + 名词 (Ordinal + Measure Word + Noun)</div>
+                    <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:#1e293b; letter-spacing:1px;">
+                      第一个学生， 第一本书
+                    </div>
+                    <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; color:#64748b; margin-top:0.1rem;">
+                      Dì-yí ge xuésheng, dì-yì běn shū
+                    </div>
+                    <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem; border-top:1px dashed #e2e8f0; padding-top:0.25rem;">
+                      → <strong>Arti:</strong> Siswa pertama, buku yang pertama
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ LATIHAN MENDENGARKAN (LISTENING) TEKS 3 ══ -->
+  <div>
+    <div class="section-title">🎧 Latihan Mendengarkan · 听力练习 (Teks 3)</div>
+    <div class="classroom-box" style="border-left: 5px solid #2563eb;">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu" style="background: linear-gradient(135deg, #2563eb, #1d4ed8); color:#fff;">听</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background:#dbeafe; color:#1e40af;">Latihan Pilihan Ganda · 选择正确答案</div>
+          <div class="classroom-desc">
+            📍 <strong>在办公室里，休息时，王一雪和杨同乐谈论周末生活。</strong><br>
+            听两遍对话，选择正确答案 <em>(Dengarkan rekaman percakapan dua kali, lalu pilihlah jawaban yang benar)</em>:
+          </div>
+        </div>
+      </div>
+      
+      <div class="classroom-list">
+        <!-- Soal 1 -->
+        <div class="classroom-item" style="border-left:4px solid #2563eb;">
+          <div class="item-number" style="background:#2563eb; color:#fff;">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">
+              杨同乐唱歌（ 很好听 ）。
+            </div>
+            <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; margin-top:0.15rem;">
+              Yáng Tónglè chàng gē ( hěn hǎotīng ).
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem;">
+              Arti: Nyanyian Yang Tongle (sangat merdu / enak didengar).
+            </div>
+            
+            <div class="quiz-options" style="margin-top:0.6rem; font-size:0.95rem; display:flex; gap:0.65rem; flex-wrap:wrap;">
+              <span style="background:var(--bg); padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border);">
+                <strong>A. 不太好</strong> <em>(bú tài hǎo)</em><span class="opt-arti"> → Kurang bagus</span>
+              </span>
+              <span style="background:var(--bg); padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border);">
+                <strong>B. 不好听</strong> <em>(bù hǎotīng)</em><span class="opt-arti"> → Tidak enak didengar</span>
+              </span>
+              <span style="background:#ecfdf5; color:#059669; font-weight:700; padding:0.35rem 0.75rem; border-radius:8px; border:1.5px solid #059669;">
+                <strong>C. 很好听</strong> <em>(hěn hǎotīng)</em><span class="opt-arti"> → Sangat merdu / enak</span> ✓
+              </span>
+            </div>
+
+            <!-- Pembahasan -->
+            <div style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:8px; padding:0.45rem 0.75rem; margin-top:0.5rem; font-size:0.8rem; color:#1e40af;">
+              💡 <strong>Alasan:</strong> Wang Yixue memuji Yang Tongle dalam dialog: <em>“你唱歌很好听。”</em> (Kamu bernyanyi sangat merdu), sehingga jawaban yang benar adalah <strong>C. 很好听</strong>.
+            </div>
+          </div>
+        </div>
+
+        <!-- Soal 2 -->
+        <div class="classroom-item" style="border-left:4px solid #2563eb;">
+          <div class="item-number" style="background:#2563eb; color:#fff;">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700;">
+              王一雪家有一只（ 小狗 ）。
+            </div>
+            <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; margin-top:0.15rem;">
+              Wáng Yīxuě jiā yǒu yì zhī ( xiǎogǒu ).
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem;">
+              Arti: Di rumah Wang Yixue ada seekor (anak anjing).
+            </div>
+            
+            <div class="quiz-options" style="margin-top:0.6rem; font-size:0.95rem; display:flex; gap:0.65rem; flex-wrap:wrap;">
+              <span style="background:var(--bg); padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border);">
+                <strong>A. 小猫</strong> <em>(xiǎomāo)</em><span class="opt-arti"> → Kucing kecil</span>
+              </span>
+              <span style="background:#ecfdf5; color:#059669; font-weight:700; padding:0.35rem 0.75rem; border-radius:8px; border:1.5px solid #059669;">
+                <strong>B. 小狗</strong> <em>(xiǎogǒu)</em><span class="opt-arti"> → Anjing kecil</span> ✓
+              </span>
+              <span style="background:var(--bg); padding:0.35rem 0.75rem; border-radius:8px; border:1px solid var(--border);">
+                <strong>C. 大狗</strong> <em>(dàgǒu)</em><span class="opt-arti"> → Anjing besar</span>
+              </span>
+            </div>
+
+            <!-- Pembahasan -->
+            <div style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:8px; padding:0.45rem 0.75rem; margin-top:0.5rem; font-size:0.8rem; color:#1e40af;">
+              💡 <strong>Alasan:</strong> Wang Yixue berkata dalam dialog: <em>“我在家里做饭、看电视，和孩子们、小狗玩。”</em> (Saya di rumah masak, nonton TV, dan bermain bersama anak-anak dan anjing kecil), sehingga jawaban yang benar adalah <strong>B. 小狗</strong>.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ TEKS 3 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 3: Rencana Akhir Pekan (周末计划)</div>
+
+    <!-- 💡 XIAOYU'S TIP: PENGUCAPAN ERHUA “玩” -> “玩儿” (wán / wánr) -->
+    <div class="xiaoyu-tip-box" style="margin-bottom: 1rem; border-left-color: #f43f5e; background: #fff1f2; border-color: #fecdd3;">
+      <div class="avatar" style="width:38px;height:38px;font-size:0.95rem;background:linear-gradient(135deg, #f43f5e, #be123c);color:#fff;">语</div>
+      <div class="xiaoyu-tip-content">
+        <div class="xiaoyu-tip-title" style="color:#be123c;">
+          <span>💡 小语助力 (Xiaoyu's Tip): Bentuk Erhua “玩儿” (wánr) pada Kata Kerja “玩” (wán)</span>
+        </div>
+        <div class="xiaoyu-tip-desc" style="color:#881337;">
+          <div style="font-weight:600; margin-bottom:0.25rem;">
+            在口语中常儿化，说 “玩儿”。
+          </div>
+          <div style="font-size:0.8rem; color:#9f1239; line-height:1.45;">
+            <em>In colloquial speech, it is often pronounced with a retroflex suffix as “玩儿” (wánr).</em>
+          </div>
+          <div style="background:#ffffff; border-radius:8px; padding:0.5rem 0.75rem; margin-top:0.45rem; border:1px solid #fecdd3; font-size:0.8rem; color:#475569;">
+            📌 <strong>Penjelasan Bahasa Indonesia:</strong><br>
+            • Kata <strong>玩 (wán)</strong> berarti <em>bermain / bersenang-senang</em>.<br>
+            • Dalam bahasa percakapan lisan sehari-hari (<em>kǒuyǔ</em>), kata ini sangat sering mengalami penambahan akhiran retroflex <strong>儿 (Erhua)</strong> menjadi <strong>玩儿 (wánr)</strong>.<br>
+            • Maknanya tetap sama dengan <strong>玩 (wán)</strong>, tetapi <strong>玩儿 (wánr)</strong> terdengar jauh lebih luwes, santai, dan alami dalam percakapan akrab (terutama di daerah Beijing/Tiongkok Utara).<br>
+            • <strong>Catatan Perubahan Nada (Tone Sandhi) pada Kalimat Balasan 杨同乐:</strong><br>
+            &nbsp;&nbsp;▸ <strong>我也有一只小狗</strong>: kata <strong>也 (yě - nada 3)</strong> bertemu kata <strong>有 (yǒu - nada 3)</strong>, sehingga nada kata <strong>也</strong> otomatis dibaca berubah naik menjadi <strong>nada ke-2 (yé)</strong>: <em>Wǒ yé yǒu...</em><br>
+            &nbsp;&nbsp;▸ Angka <strong>一 (yī)</strong> yang diikuti kata bernada 1 (<strong>只 zhī</strong>) mengalami perubahan nada menjadi nada ke-4: <strong>yì zhī</strong>.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="dialog-box">
+      <div class="dialog-header">
+        <div class="dialog-title">📍 Teks 3: 在办公室里，王一雪 (Wang Yixue) dan 杨同乐 (Yang Tongle) membicarakan kegiatan akhir pekan</div>
+      </div>
+      <div class="dialog-body">
+
+        <!-- Line 1: Wang Yixue -->
+        <div class="dialog-line">
+          <div class="avatar av-wang" title="王一雪 (Wáng Yīxuě)">王</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">王一雪</span>
+              <span class="speaker-pinyin">Wáng Yīxuě</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">明天星期六，你做什么？</div>
+              <div class="bubble-pinyin">Míngtiān xīngqīliù, nǐ zuò shénme?</div>
+              <div class="bubble-arti">Besok hari Sabtu, kamu melakukan apa?</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Line 2: Yang Tongle -->
+        <div class="dialog-line right">
+          <div class="avatar av-yang" title="杨同乐 (Yáng Tónglè)">杨</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">杨同乐</span>
+              <span class="speaker-pinyin">Yáng Tónglè</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">我白天在家里读书，晚上和朋友们去外边唱歌。</div>
+              <div class="bubble-pinyin">Wǒ báitiān zài jiā lǐ dúshū, wǎnshang hé péngyoumen qù wàibian chàng gē.</div>
+              <div class="bubble-arti">Saya siang hari membaca buku di rumah, malam hari pergi ke luar menyanyi bersama teman-teman.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Line 3: Wang Yixue -->
+        <div class="dialog-line">
+          <div class="avatar av-wang" title="王一雪 (Wáng Yīxuě)">王</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">王一雪</span>
+              <span class="speaker-pinyin">Wáng Yīxuě</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">你唱歌很好听。</div>
+              <div class="bubble-pinyin">Nǐ chàng gē hěn hǎotīng.</div>
+              <div class="bubble-arti">Kamu bernyanyi sangat merdu / enak didengar.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Line 4: Yang Tongle -->
+        <div class="dialog-line right">
+          <div class="avatar av-yang" title="杨同乐 (Yáng Tónglè)">杨</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">杨同乐</span>
+              <span class="speaker-pinyin">Yáng Tónglè</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">谢谢！您星期六做什么？</div>
+              <div class="bubble-pinyin">Xièxie! Nín xīngqīliù zuò shénme?</div>
+              <div class="bubble-arti">Terima kasih! Anda melakukan apa hari Sabtu?</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Line 5: Wang Yixue -->
+        <div class="dialog-line">
+          <div class="avatar av-wang" title="王一雪 (Wáng Yīxuě)">王</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">王一雪</span>
+              <span class="speaker-pinyin">Wáng Yīxuě</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">我在家里做饭、看电视，和孩子们、小狗玩。</div>
+              <div class="bubble-pinyin">Wǒ zài jiā lǐ zuò fàn, kàn diànshì, hé háizimen, xiǎogǒu wán.</div>
+              <div class="bubble-arti">Saya memasak dan menonton TV di rumah, serta bermain bersama anak-anak dan anjing kecil.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Line 6: Yang Tongle -->
+        <div class="dialog-line right">
+          <div class="avatar av-yang" title="杨同乐 (Yáng Tónglè)">杨</div>
+          <div class="bubble-wrap">
+            <span class="speaker-name">
+              <span class="speaker-hanzi">杨同乐</span>
+              <span class="speaker-pinyin">Yáng Tónglè</span>
+            </span>
+            <div class="bubble">
+              <div class="bubble-hanzi">我也有一只小狗。</div>
+              <div class="bubble-pinyin">Wǒ yě yǒu yì zhī xiǎogǒu.</div>
+              <div class="bubble-arti">Saya juga punya seekor anak anjing.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- KOSAKATA TEKS 3 -->
+      <div class="sub-breakdown">
+        <div class="sub-title">📖 Kosakata Baru · Teks 3</div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">做</div>
+            <div class="word-pinyin">zuò</div>
+            <div class="word-arti">melakukan, membuat</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">白天</div>
+            <div class="word-pinyin">bái tiān</div>
+            <div class="word-arti">siang hari (daytime)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">读书</div>
+            <div class="word-pinyin">dú shū</div>
+            <div class="word-arti">membaca buku, belajar</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">和</div>
+            <div class="word-pinyin">hé</div>
+            <div class="word-arti">dan, bersama dengan</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">朋友</div>
+            <div class="word-pinyin">péng you</div>
+            <div class="word-arti">teman (friend)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">唱</div>
+            <div class="word-pinyin">chàng</div>
+            <div class="word-arti">bernyanyi (sing)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">歌</div>
+            <div class="word-pinyin">gē</div>
+            <div class="word-arti">lagu (song)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">好听</div>
+            <div class="word-pinyin">hǎo tīng</div>
+            <div class="word-arti">enak didengar, merdu</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">电视</div>
+            <div class="word-pinyin">diàn shì</div>
+            <div class="word-arti">televisi (TV)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">狗</div>
+            <div class="word-pinyin">gǒu</div>
+            <div class="word-arti">anjing (dog)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">玩</div>
+            <div class="word-pinyin">wán (wánr)</div>
+            <div class="word-arti">bermain (play, have fun)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">玩儿</div>
+            <div class="word-pinyin">wánr</div>
+            <div class="word-arti">bermain (bentuk lisan Erhua)</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ══ LATIHAN PEMAHAMAN TEKS 3 (根据课文内容回答问题) ══ -->
+    <div class="classroom-box" style="margin-top: 1.2rem; border-left: 5px solid #2563eb;">
+      <div class="classroom-header">
+        <div class="avatar av-yang" style="width:40px;height:40px;font-size:1rem;">杨</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background:#dbeafe;color:#1e40af;">Latihan Teks 3 · 课文练习</div>
+          <div class="classroom-desc">
+            ■ <strong>分角色朗读对话。</strong> (Role-play the dialogue — Praktikkan membaca percakapan sesuai peran)<br>
+            ■ <strong>根据课文内容回答问题。</strong> (Answer the questions according to the text — Jawab pertanyaan berdasarkan isi teks percakapan)
+          </div>
+        </div>
+      </div>
+
+      <div class="classroom-list">
+
+        <!-- Pertanyaan 1 -->
+        <div class="classroom-item" style="border-left: 4px solid #2563eb;">
+          <div class="item-number" style="background:#2563eb;color:#fff;">1</div>
+          <div class="item-content">
+            <div class="item-title" style="font-size:0.95rem;color:var(--text);">
+              <div style="font-size:0.8rem;font-weight:700;color:#1d4ed8;margin-bottom:0.25rem;">（1）Pertanyaan:</div>
+              <div class="bubble-hanzi" style="font-size:1.15rem;font-weight:700;color:#1e293b;">杨同乐星期六做什么？</div>
+              <div class="bubble-pinyin" style="font-size:0.85rem;font-weight:600;color:#64748b;margin-top:0.15rem;">Yáng Tónglè xīngqīliù zuò shénme?</div>
+              <div class="bubble-arti" style="font-size:0.82rem;color:var(--sub);margin-top:0.2rem;">What will Yang Tongle do on Saturday? (Apa yang dilakukan Yang Tongle pada hari Sabtu?)</div>
+            </div>
+            <div class="item-body" style="margin-top:0.5rem;">
+              <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:0.7rem 0.9rem;">
+                <div style="font-size:0.8rem;font-weight:700;color:#1d4ed8;margin-bottom:0.25rem;">✅ Jawaban:</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem;font-weight:700;color:#1e40af;">他白天在家里读书，晚上和朋友们去外边唱歌。</div>
+                <div class="bubble-pinyin" style="font-size:0.85rem;font-weight:600;color:#64748b;margin-top:0.15rem;">Tā báitiān zài jiā lǐ dúshū, wǎnshang hé péngyoumen qù wàibian chàng gē.</div>
+                <div class="bubble-arti" style="font-size:0.82rem;color:var(--sub);margin-top:0.2rem;">(Pada hari Sabtu) dia siang hari membaca buku di rumah, malam hari pergi ke luar menyanyi bersama teman-teman.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pertanyaan 2 -->
+        <div class="classroom-item" style="border-left: 4px solid #2563eb;">
+          <div class="item-number" style="background:#2563eb;color:#fff;">2</div>
+          <div class="item-content">
+            <div class="item-title" style="font-size:0.95rem;color:var(--text);">
+              <div style="font-size:0.8rem;font-weight:700;color:#1d4ed8;margin-bottom:0.25rem;">（2）Pertanyaan:</div>
+              <div class="bubble-hanzi" style="font-size:1.15rem;font-weight:700;color:#1e293b;">王一雪星期六做什么？</div>
+              <div class="bubble-pinyin" style="font-size:0.85rem;font-weight:600;color:#64748b;margin-top:0.15rem;">Wáng Yīxuě xīngqīliù zuò shénme?</div>
+              <div class="bubble-arti" style="font-size:0.82rem;color:var(--sub);margin-top:0.2rem;">What will Wang Yixue do on Saturday? (Apa yang dilakukan Wang Yixue pada hari Sabtu?)</div>
+            </div>
+            <div class="item-body" style="margin-top:0.5rem;">
+              <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:0.7rem 0.9rem;">
+                <div style="font-size:0.8rem;font-weight:700;color:#1d4ed8;margin-bottom:0.25rem;">✅ Jawaban:</div>
+                <div class="bubble-hanzi" style="font-size:1.12rem;font-weight:700;color:#1e40af;">她在家里做饭、看电视，和孩子们、小狗玩。</div>
+                <div class="bubble-pinyin" style="font-size:0.85rem;font-weight:600;color:#64748b;margin-top:0.15rem;">Tā zài jiā lǐ zuò fàn, kàn diànshì, hé háizimen, xiǎogǒu wán.</div>
+                <div class="bubble-arti" style="font-size:0.82rem;color:var(--sub);margin-top:0.2rem;">Dia memasak dan menonton TV di rumah, serta bermain bersama anak-anak dan anjing kecil.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ LATIHAN KOMPREHENSIF (综合练习 COMPREHENSIVE EXERCISES) ══ -->
+  <div>
+    <div class="section-title">📝 Comprehensive Exercises · 综合练习</div>
+    <div class="classroom-box" style="border-left: 5px solid #0d9488;">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu" style="background: linear-gradient(135deg, #0d9488, #0f766e); color:#fff;">练</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background:#ccfbf1; color:#0f766e;">Comprehensive Exercises · 综合练习</div>
+          <div class="classroom-desc">
+            Evaluasi pemahaman Anda dengan melengkapi kalimat (选词填空) dan mendeskripsikan gambar (看图描述) berdasarkan kosakata dan pola tata bahasa Bab 9:
+          </div>
+        </div>
+      </div>
+
+      <div class="classroom-list">
+
+        <!-- ══ BAGIAN 1: 选词填空 ══ -->
+        <div class="classroom-group-title" style="font-weight:700; color:var(--primary-dark); font-size:0.95rem; margin-top:0.5rem; border-bottom:1.5px solid var(--border); padding-bottom:0.4rem;">
+          <span>✏️ Bagian 1: 选词填空 · Latihan Melengkapi Kalimat (Choose the Proper Words)</span>
+        </div>
+
+        <!-- Kotak Pilihan Kata Bank (A - E) -->
+        <div class="comp-quiz-options">
+          <div class="comp-quiz-tag">Pilihan Kata · 选项 (A–E):</div>
+          <div class="comp-quiz-badges">
+            <span class="comp-quiz-badge"><strong>A. <span class="badge-hz">是</span></strong> <em>(<span class="badge-py">shì</span><span class="badge-sep"> / </span><span class="badge-arti">adalah</span>)</em></span>
+            <span class="comp-quiz-badge"><strong>B. <span class="badge-hz">好听</span></strong> <em>(<span class="badge-py">hǎotīng</span><span class="badge-sep"> / </span><span class="badge-arti">enak didengar, merdu</span>)</em></span>
+            <span class="comp-quiz-badge"><strong>C. <span class="badge-hz">在学校</span></strong> <em>(<span class="badge-py">zài xuéxiào</span><span class="badge-sep"> / </span><span class="badge-arti">di sekolah</span>)</em></span>
+            <span class="comp-quiz-badge"><strong>D. <span class="badge-hz">今天上午</span></strong> <em>(<span class="badge-py">jīntiān shàngwǔ</span><span class="badge-sep"> / </span><span class="badge-arti">pagi hari ini</span>)</em></span>
+            <span class="comp-quiz-badge"><strong>E. <span class="badge-hz">椅子</span></strong> <em>(<span class="badge-py">yǐzi</span><span class="badge-sep"> / </span><span class="badge-arti">kursi</span>)</em></span>
+          </div>
+        </div>
+
+        <!-- Soal (1) -->
+        <div class="classroom-item" style="border-left: 4px solid #0d9488;">
+          <div class="item-number" style="background:#0d9488; color:#fff;">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:var(--primary-dark);">
+              （ <span class="comp-answer-pill">椅子</span> ）上有一只小猫，房间外（ <span class="comp-answer-pill">是</span> ）一只小狗。
+            </div>
+            <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; margin-top:0.2rem;">
+              ( Yǐzi ) shang yǒu yì zhī xiǎomāo, fángjiān wài ( shì ) yì zhī xiǎogǒu.
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.25rem;">
+              <strong>Arti:</strong> Di atas (kursi) ada seekor anak kucing, di luar kamar (adalah) seekor anjing kecil.
+            </div>
+            <div class="comp-explain-box">
+              💡 <strong>Jawaban:</strong> <strong>E (椅子)</strong> dan <strong>A (是)</strong><br>
+              <em>Alasan:</em> Kata tempat di atas yang berpasangan dengan "上" adalah <strong>椅子</strong> (kursi), dan pola kalimat eksistensial penunjuk keberadaan setelah penunjuk lokasi kamar adalah <strong>是</strong> (adalah).
+            </div>
+          </div>
+        </div>
+
+        <!-- Soal (2) -->
+        <div class="classroom-item" style="border-left: 4px solid #0d9488;">
+          <div class="item-number" style="background:#0d9488; color:#fff;">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi" style="font-size:1.12rem; font-weight:700; color:var(--primary-dark);">
+              她（ <span class="comp-answer-pill">今天上午</span> ）在家里学习。
+            </div>
+            <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; margin-top:0.2rem;">
+              Tā ( jīntiān shàngwǔ ) zài jiā lǐ xuéxí.
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.25rem;">
+              <strong>Arti:</strong> Dia (pagi hari ini) belajar di rumah.
+            </div>
+            <div class="comp-explain-box">
+              💡 <strong>Jawaban:</strong> <strong>D (今天上午)</strong><br>
+              <em>Alasan:</em> Sesuai pola urutan keterangan dalam kalimat bahasa Mandarin: Subjek (她) + <strong>Waktu (今天上午)</strong> + Tempat (在家里) + Aktivitas (学习).
+            </div>
+          </div>
+        </div>
+
+        <!-- Soal (3) -->
+        <div class="classroom-item" style="border-left: 4px solid #0d9488;">
+          <div class="item-number" style="background:#0d9488; color:#fff;">3</div>
+          <div class="item-content">
+            <div style="display:flex; flex-direction:column; gap:0.4rem;">
+              <div style="display:flex; gap:0.4rem; align-items:flex-start;">
+                <div style="flex-shrink:0;">
+                  <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600;">Wáng Yīxuě:</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700; color:var(--primary-dark);">王一雪：</div>
+                </div>
+                <div style="flex:1;">
+                  <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600;">
+                    Nǐ chàng gē hěn ( hǎotīng ).
+                  </div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700; color:var(--primary-dark);">
+                    你唱歌很（ <span class="comp-answer-pill">好听</span> ）。
+                  </div>
+                </div>
+              </div>
+              <div style="display:flex; gap:0.4rem; align-items:flex-start;">
+                <div style="flex-shrink:0;">
+                  <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600;">Yáng Tónglè:</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700; color:var(--primary-dark);">杨同乐：</div>
+                </div>
+                <div style="flex:1;">
+                  <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600;">
+                    Xièxie!
+                  </div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700; color:var(--primary-dark);">
+                    谢谢！
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.25rem;">
+              <strong>Arti:</strong> Wang Yixue: Kamu bernyanyi sangat (merdu/enak didengar). / Yang Tongle: Terima kasih!
+            </div>
+            <div class="comp-explain-box">
+              💡 <strong>Jawaban:</strong> <strong>B (好听)</strong><br>
+              <em>Alasan:</em> Kata sifat yang tepat untuk menerangkan aktivitas bernyanyi (唱歌) dan disambut dengan ucapan terima kasih adalah <strong>好听</strong> (merdu / enak didengar).
+            </div>
+          </div>
+        </div>
+
+        <!-- Soal (4) -->
+        <div class="classroom-item" style="border-left: 4px solid #0d9488;">
+          <div class="item-number" style="background:#0d9488; color:#fff;">4</div>
+          <div class="item-content">
+            <div style="display:flex; flex-direction:column; gap:0.4rem;">
+              <div style="display:flex; gap:0.4rem; align-items:flex-start;">
+                <div style="flex-shrink:0;">
+                  <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600;">Chén Tiānzhōng:</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700; color:var(--primary-dark);">陈天中：</div>
+                </div>
+                <div style="flex:1;">
+                  <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600;">
+                    Nǐ xiàwǔ qù nǎr?
+                  </div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700; color:var(--primary-dark);">
+                    你下午去哪儿？
+                  </div>
+                </div>
+              </div>
+              <div style="display:flex; gap:0.4rem; align-items:flex-start;">
+                <div style="flex-shrink:0;">
+                  <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600;">Ān Nī:</div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700; color:var(--primary-dark);">安　妮：</div>
+                </div>
+                <div style="flex:1;">
+                  <div class="bubble-pinyin" style="font-size:0.84rem; font-weight:600;">
+                    Wǒ xiàwǔ hái ( zài xuéxiào ) shàngkè.
+                  </div>
+                  <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700; color:var(--primary-dark);">
+                    我下午还（ <span class="comp-answer-pill">在学校</span> ）上课。
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.25rem;">
+              <strong>Arti:</strong> Chen Tianzhong: Kamu sore ini pergi ke mana? / Anni: Saya sore ini masih ada kelas (di sekolah).
+            </div>
+            <div class="comp-explain-box">
+              💡 <strong>Jawaban:</strong> <strong>C (在学校)</strong><br>
+              <em>Alasan:</em> Menjawab pertanyaan "去哪儿" (ke mana) yang menanyakan tempat keberadaan untuk aktivitas kuliah/sekolah (<strong>在学校</strong>上课).
+            </div>
+          </div>
+        </div>
+
+        <!-- ══ BAGIAN 2: 看图描述 ══ -->
+        <div class="classroom-group-title" style="font-weight:700; color:var(--primary-dark); font-size:0.95rem; margin-top:1.5rem; border-bottom:1.5px solid var(--border); padding-bottom:0.4rem;">
+          <span>🖼️ Bagian 2: 用本课新学的词语和语言点描述图片 · Latihan Mendeskripsikan Gambar</span>
+        </div>
+
+        <!-- Gambar Deskripsi 1 -->
+        <div class="comp-photo-item" style="border-left: 4px solid #0891b2;">
+          <div class="comp-photo-thumb">
+            <img src="Image/bab9-photo-1.png" alt="桌子上的书和两杯水 (Buku dan Dua Cangkir Air di Atas Meja)">
+          </div>
+          <div class="comp-photo-content">
+            <div style="font-size:0.8rem; color:#0891b2; font-weight:700;">
+              📖 Gambar 1: Buku &amp; Gelas di Atas Meja
+            </div>
+            <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:var(--primary-dark);">
+              桌子上 <span class="comp-answer-pill" style="text-decoration:underline;">有一本书和两杯水</span>
+            </div>
+            <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; margin-top:0.15rem;">
+              Zhuōzi shang ( yǒu yì běn shū hé liǎng bēi shuǐ ).
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem;">
+              <strong>Arti:</strong> Di atas meja (ada sebuah buku dan dua cangkir air). <span style="color:#0891b2; font-weight:600;">(Pola: Kata Tempat 上 + 有 + Jumlah-Satuan + Benda)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gambar Deskripsi 2 -->
+        <div class="comp-photo-item" style="border-left: 4px solid #059669;">
+          <div class="comp-photo-thumb">
+            <img src="Image/bab9-photo-2.png" alt="孩子们看电视 (Anak-anak Menonton TV)">
+          </div>
+          <div class="comp-photo-content">
+            <div style="font-size:0.8rem; color:#059669; font-weight:700;">
+              📺 Gambar 2: Anak-anak Menonton TV di Rumah
+            </div>
+            <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:var(--primary-dark);">
+              孩子们 <span class="comp-answer-pill" style="text-decoration:underline;">都/现在</span> 在家里 <span class="comp-answer-pill" style="text-decoration:underline;">看电视</span>。
+            </div>
+            <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; margin-top:0.15rem;">
+              Háizimen ( dōu / xiànzài ) zài jiā lǐ ( kàn diànshì ).
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem;">
+              <strong>Arti:</strong> Anak-anak (semuanya / sekarang) di rumah (menonton televisi). <span style="color:#059669; font-weight:600;">(Pola: Subjek + Keterangan + Tempat 在家里 + Aktivitas 看电视)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gambar Deskripsi 3 -->
+        <div class="comp-photo-item" style="border-left: 4px solid #4f46e5;">
+          <div class="comp-photo-thumb">
+            <img src="Image/bab9-photo-3.png" alt="两只小狗 (Dua Ekor Anak Anjing)">
+          </div>
+          <div class="comp-photo-content">
+            <div style="font-size:0.8rem; color:#4f46e5; font-weight:700;">
+              🐶 Gambar 3: Dua Ekor Anak Anjing
+            </div>
+            <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:var(--primary-dark);">
+              <span class="comp-answer-pill" style="text-decoration:underline;">第</span> 一只小狗是我的，<span class="comp-answer-pill" style="text-decoration:underline;">第</span> 二只小狗是她的。
+            </div>
+            <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; margin-top:0.15rem;">
+              ( Dì ) yī zhī xiǎogǒu shì wǒ de, ( dì ) èr zhī xiǎogǒu shì tā de.
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem;">
+              <strong>Arti:</strong> Anak anjing ke-(satu) adalah milik saya, anak anjing ke-(dua) adalah miliknya. <span style="color:#4f46e5; font-weight:600;">(Pola: Bilangan Ordinal 第 + Angka 一/二 + Satuan 只)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gambar Deskripsi 4 -->
+        <div class="comp-photo-item" style="border-left: 4px solid #ea580c;">
+          <div class="comp-photo-thumb">
+            <img src="Image/bab9-photo-4.png" alt="学校外边的小店 (Toko di Luar Sekolah)">
+          </div>
+          <div class="comp-photo-content">
+            <div style="font-size:0.8rem; color:#ea580c; font-weight:700;">
+              🏪 Gambar 4: Belanja di Toko Luar Sekolah
+            </div>
+            <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:var(--primary-dark);">
+              学校外边是一家小店，<span class="comp-answer-pill" style="text-decoration:underline;">里边有很多东西</span>。
+            </div>
+            <div class="bubble-pinyin" style="font-size:0.85rem; font-weight:600; margin-top:0.15rem;">
+              Xuéxiào wàibian shì yì jiā xiǎodiàn, ( lǐbian yǒu hěn duō dōngxi ).
+            </div>
+            <div class="bubble-arti" style="font-size:0.82rem; color:var(--text); margin-top:0.2rem;">
+              <strong>Arti:</strong> Di luar sekolah adalah sebuah toko kecil, (di dalamnya ada banyak barang). <span style="color:#ea580c; font-weight:600;">(Pola: Kata Tempat 里边 + 有 + Banyak Barang 很多东西)</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══ TOGGLE CONTROLS (DI PALING BAWAH) ══ -->
+  <div class="dialog-toolbar">
+    <div class="toolbar-title">
+      <span class="icon">⚙️</span>
+      <span>Bantuan:</span>
+    </div>
+    <div class="toolbar-buttons">
+      <button id="btnPinyin" class="toggle-switch-btn active" onclick="togglePinyin()" title="Tampilkan / Sembunyikan Pinyin">🔤</button>
+      <button id="btnArti" class="toggle-switch-btn active" onclick="toggleArti()" title="Tampilkan / Sembunyikan Arti Kalimat">🇮🇩</button>
+      <button id="btnVocab" class="toggle-switch-btn active" onclick="toggleVocab()" title="Tampilkan / Sembunyikan Arti Per Kata">📖</button>
+      <button id="btnColor" class="toggle-switch-btn" onclick="toggleColor()" title="Warna-warni Hanzi &amp; Pinyin">🎨</button>
+    </div>
+  </div>
+</div><!-- /wrap -->
+
+<script>
+  const COLOR_PALETTE = [
+    '#e11d48', '#16a34a', '#2563eb', '#ea580c', '#7c3aed',
+    '#0891b2', '#c026d3', '#ca8a04', '#4f46e5', '#059669',
+    '#d97706', '#db2777', '#0284c7', '#9333ea', '#65a30d'
+  ];
+
+  const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+  const _finals = [
+    _I+_A+'ng', _I+_O+'ng', _U+_A+'ng', _U+_E+'ng',
+    _I+_A+'n', _I+_A+_O, _I+'ng', _U+_A+'i', _U+_A+'n', _U+_E+'n',
+    _A+'ng', _E+'ng', _O+'ng',
+    _A+'i', _E+'i', _A+_O, _O+_U, _A+'n', _E+'n',
+    _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
+    '[üÜv]'+_E, 'er',
+    _A, _O, _E, _I, _U, _V
+  ].join('|');
+  const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')' + '(?:r(?![a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv]))?', 'i');
+
+  function isHanziChar(ch) {
+    return /[〇一-龥]/.test(ch);
+  }
+
+  function colorizePair(hanziText, pinyinText, charColorMap) {
+    if (!hanziText || !pinyinText) return { hanzi: hanziText, pinyin: pinyinText };
+
+    // First pass: extract Hanzi chars and assign sequential colors with zero adjacent duplicates
+    const hzItems = [];
+    let prevColor = null;
+
+    for (const ch of hanziText) {
+      if (isHanziChar(ch)) {
+        let chosenColor = charColorMap[ch];
+        if (!chosenColor || chosenColor === prevColor) {
+          let baseIdx = Object.keys(charColorMap).length;
+          let candidate = COLOR_PALETTE[baseIdx % COLOR_PALETTE.length];
+          let offset = 0;
+          while (candidate === prevColor) {
+            offset++;
+            candidate = COLOR_PALETTE[(baseIdx + offset) % COLOR_PALETTE.length];
+          }
+          chosenColor = candidate;
+          if (!charColorMap[ch]) {
+            charColorMap[ch] = chosenColor;
+          }
+        }
+        hzItems.push({ ch, color: chosenColor });
+        prevColor = chosenColor;
+      }
+    }
+
+    let outHz = '';
+    let hzAssignIdx = 0;
+    for (const ch of hanziText) {
+      if (isHanziChar(ch)) {
+        const item = hzItems[hzAssignIdx++];
+        outHz += '<span style="color:' + item.color + ';font-weight:700;">' + ch + '</span>';
+      } else {
+        outHz += ch;
+      }
+    }
+
+    let outPy = '';
+    let hzIdx = 0;
+    let remaining = pinyinText;
+
+    while (remaining.length > 0) {
+      const tagMatch = remaining.match(/^<[^>]+>/);
+      if (tagMatch) {
+        outPy += tagMatch[0];
+        remaining = remaining.substring(tagMatch[0].length);
+        continue;
+      }
+
+      const nonLetterMatch = remaining.match(/^[^a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv<]+/);
+      if (nonLetterMatch) {
+        outPy += nonLetterMatch[0];
+        remaining = remaining.substring(nonLetterMatch[0].length);
+        continue;
+      }
+
+      const match = remaining.match(PINYIN_SYLL_RE);
+      if (match) {
+        const syll = match[0];
+        const isErhua = /r$/i.test(syll) &&
+                        !/^[eēéěè]r$/i.test(syll) &&
+                        hzIdx + 1 < hzItems.length &&
+                        hzItems[hzIdx + 1].ch === '儿';
+        if (isErhua) {
+          const rootSyll = syll.slice(0, -1);
+          const rootItem = hzItems[hzIdx];
+          const erItem = hzItems[hzIdx + 1];
+          outPy += '<span style="color:' + rootItem.color + ';font-weight:700;">' + rootSyll + '</span>' +
+                   '<span style="color:' + erItem.color + ';font-weight:700;">r</span>';
+          hzIdx += 2;
+        } else {
+          const item = hzItems[hzIdx];
+          if (item) {
+            outPy += '<span style="color:' + item.color + ';font-weight:700;">' + syll + '</span>';
+            hzIdx++;
+          } else {
+            outPy += syll;
+          }
+        }
+        remaining = remaining.substring(syll.length);
+      } else {
+        outPy += remaining[0];
+        remaining = remaining.substring(1);
+      }
+    }
+
+    return { hanzi: outHz, pinyin: outPy };
+  }
+
+  function applyColors() {
+    const charColorMap = {
+      '我': '#4f46e5',
+      '明': '#059669',
+      '天': '#2563eb',
+      '上': '#d97706',
+      '午': '#ca8a04',
+      '在': '#ea580c',
+      '学': '#7c3aed',
+      '校': '#0891b2',
+      '习': '#db2777'
+    };
+
+    // 1. Dialog bubbles
+    document.querySelectorAll('.bubble').forEach(bubble => {
+      const hzEl = bubble.querySelector('.bubble-hanzi');
+      const pyEl = bubble.querySelector('.bubble-pinyin');
+      if (!hzEl || !pyEl) return;
+
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 2. Word cards
+    document.querySelectorAll('.word-card').forEach(card => {
+      const charEl = card.querySelector('.word-char');
+      const pyEl = card.querySelector('.word-pinyin');
+      if (!charEl || !pyEl) return;
+
+      if (!charEl.dataset.origHtml) charEl.dataset.origHtml = charEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(charEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      charEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 3. Speaker names
+    document.querySelectorAll('.speaker-name').forEach(spk => {
+      const hzEl = spk.querySelector('.speaker-hanzi');
+      const pyEl = spk.querySelector('.speaker-pinyin');
+      if (!hzEl || !pyEl) return;
+
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 4. Classroom & Exercise items
+    document.querySelectorAll('.classroom-box').forEach(box => {
+      box.querySelectorAll('.bubble-hanzi').forEach(hzEl => {
+        const item = hzEl.closest('.bubble-wrap') || hzEl.parentElement;
+        const pyEl = item ? item.querySelector('.bubble-pinyin') : null;
+        if (!pyEl) return;
+
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+    });
+
+    // 5. Grammar Hero Card items
+    document.querySelectorAll('.grammar-hero-card').forEach(card => {
+      // Banner
+      const bHz = card.querySelector('.grammar-banner-hanzi');
+      const bPy = card.querySelector('.grammar-banner-pinyin');
+      if (bHz && bPy) {
+        if (!bHz.dataset.origHtml) bHz.dataset.origHtml = bHz.innerHTML;
+        if (!bPy.dataset.origHtml) bPy.dataset.origHtml = bPy.innerHTML;
+        const res = colorizePair(bHz.dataset.origHtml, bPy.dataset.origHtml, charColorMap);
+        bHz.innerHTML = res.hanzi;
+        bPy.innerHTML = res.pinyin;
+      }
+      // Breakdown boxes
+      card.querySelectorAll('.breakdown-box').forEach(box => {
+        const hzEl = box.querySelector('.breakdown-hz');
+        const pyEl = box.querySelector('.breakdown-py');
+        if (!hzEl || !pyEl) return;
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+    });
+
+    // 6. Quiz Badges & Inline Speakers (.comp-quiz-badge, .speaker-inline)
+    document.querySelectorAll('.comp-quiz-badge, .speaker-inline').forEach(badge => {
+      const hzEl = badge.querySelector('.badge-hz');
+      const pyEl = badge.querySelector('.badge-py');
+      if (!hzEl) return;
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (pyEl) {
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+        const hadParens = /^\s*\(/.test(pyEl.dataset.origHtml) && /\)\s*$/.test(pyEl.dataset.origHtml);
+        const pyClean = pyEl.dataset.origHtml.replace(/^\s*\(/, '').replace(/\)\s*$/, '');
+        const res = colorizePair(hzEl.dataset.origHtml, pyClean, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = hadParens ? ' (' + res.pinyin + ')' : res.pinyin;
+      } else if (badge.dataset.py) {
+        const res = colorizePair(hzEl.dataset.origHtml, badge.dataset.py, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+      }
+    });
+
+    // 7. Quiz Options (.quiz-options span)
+    document.querySelectorAll('.quiz-options span').forEach(opt => {
+      const strong = opt.querySelector('strong');
+      const em = opt.querySelector('em');
+      if (!strong || !em) return;
+      if (!strong.dataset.origHtml) strong.dataset.origHtml = strong.innerHTML;
+      if (!em.dataset.origHtml) em.dataset.origHtml = em.innerHTML;
+      const sm = strong.dataset.origHtml.match(/^([A-Z][.:]\s*)([\s\S]+)$/u);
+      if (sm) {
+        const prefix = sm[1];
+        const hzPart = sm[2].replace(/<[^>]+>/g, '').trim();
+        const pyClean = em.dataset.origHtml.replace(/<[^>]+>/g, '').trim().replace(/^[(（]/, '').replace(/[)）]$/, '').trim();
+        const res = colorizePair(hzPart, pyClean, charColorMap);
+        strong.innerHTML = prefix + res.hanzi;
+        em.innerHTML = '(' + res.pinyin + ')';
+      }
+    });
+      document.querySelectorAll('.inline-hz').forEach(hzEl => {
+        const parent = hzEl.parentElement;
+        const pyEl = parent ? parent.querySelector('.inline-py') : null;
+        if (!pyEl) return;
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+  }
+
+  function removeColors() {
+    const selector = '.bubble-hanzi, .bubble-pinyin, .word-char, .word-pinyin, .speaker-hanzi, .speaker-pinyin, .grammar-banner-hanzi, .grammar-banner-pinyin, .breakdown-hz, .breakdown-py, .badge-hz, .badge-py, .inline-hz, .inline-py';
+    document.querySelectorAll(selector).forEach(el => {
+      if (el.dataset.origHtml !== undefined) {
+        el.innerHTML = el.dataset.origHtml;
+      } else if (el.dataset.origText !== undefined) {
+        el.textContent = el.dataset.origText;
+      }
+      el.style.color = '';
+      el.style.fontWeight = '';
+    });
+    document.querySelectorAll('.quiz-options span').forEach(opt => {
+      const strong = opt.querySelector('strong');
+      const em = opt.querySelector('em');
+      if (strong && strong.dataset.origHtml) strong.innerHTML = strong.dataset.origHtml;
+      if (em && em.dataset.origHtml) em.innerHTML = em.dataset.origHtml;
+    });
+  }
+
+  function updateToggleUI() {
+    const s = cl => document.body.classList.contains(cl);
+    const set = (id, cls) => {
+      const b = document.getElementById(id);
+      if (!b) return;
+      b.classList.toggle('active', s(cls));
+    };
+    set('btnPinyin', 'show-pinyin');
+    set('btnArti', 'show-arti');
+    set('btnVocab', 'show-vocab');
+    set('btnColor', 'show-color');
+  }
+
+  function togglePinyin() {
+    document.body.classList.toggle('show-pinyin');
+    localStorage.setItem('mandarin_show_pinyin', document.body.classList.contains('show-pinyin') ? '1' : '0');
+    updateToggleUI();
+  }
+
+  function toggleArti() {
+    document.body.classList.toggle('show-arti');
+    localStorage.setItem('mandarin_show_arti', document.body.classList.contains('show-arti') ? '1' : '0');
+    updateToggleUI();
+  }
+
+  function toggleVocab() {
+    const anchor = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 3);
+    const viewportOffset = anchor ? anchor.getBoundingClientRect().top : 0;
+    document.body.classList.toggle('show-vocab');
+    localStorage.setItem('mandarin_show_vocab', document.body.classList.contains('show-vocab') ? '1' : '0');
+    updateToggleUI();
+    if (anchor) {
+      const docOffsetAfter = anchor.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({ top: docOffsetAfter - viewportOffset, behavior: 'instant' });
+    }
+  }
+
+  function toggleColor() {
+    document.body.classList.toggle('show-color');
+    const on = document.body.classList.contains('show-color');
+    localStorage.setItem('mandarin_show_color', on ? '1' : '0');
+    on ? applyColors() : removeColors();
+    updateToggleUI();
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('mandarin_show_pinyin') === '1' || localStorage.getItem('mandarin_show_pinyin') === null) {
+      document.body.classList.add('show-pinyin');
+    } else {
+      document.body.classList.remove('show-pinyin');
+    }
+    if (localStorage.getItem('mandarin_show_arti') === '1' || localStorage.getItem('mandarin_show_arti') === null) {
+      document.body.classList.add('show-arti');
+    } else {
+      document.body.classList.remove('show-arti');
+    }
+    if (localStorage.getItem('mandarin_show_vocab') !== '0') {
+      document.body.classList.add('show-vocab');
+    } else {
+      document.body.classList.remove('show-vocab');
+    }if (localStorage.getItem('mandarin_show_color') === '1') {
+      document.body.classList.add('show-color');
+      applyColors();
+    }
+    updateToggleUI();
+    initBabAudio();
+  });
+
+  // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+  let chineseVoice = null;
+  function getChineseVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    if (chineseVoice) return chineseVoice;
+    const voices = window.speechSynthesis.getVoices();
+    const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+    chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                || voices.find(v => isMainland(v))
+                || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+    return chineseVoice;
+  }
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.onvoiceschanged = () => {
+      chineseVoice = null;
+      getChineseVoice();
+    };
+  }
+
+  const PINYIN_HZ = {
+    'bā':'八','bái':'白','bān':'班','bāozi':'包子','běn':'本','biān':'边','bīn':'宾','bīng':'冰','bō':'玻','bù':'不',
+    'ca':'擦','cai':'猜','cài':'菜','can':'餐','cang':'仓','cao':'操','ce':'测','cen':'参','ceng':'层',
+    'cha':'茶','chá':'茶','chai':'拆','chan':'产','chǎn':'产','chang':'长','chàng':'唱','chǎng':'场','chao':'超','chǎo':'炒',
+    'che':'车','chē':'车','chen':'陈','cheng':'成','chi':'吃','chī':'吃','chong':'虫','chou':'抽',
+    'chu':'出','chua':'欻','chuan':'穿','chuān':'穿','chuang':'窗','chuáng':'床','chuàng':'创','chuǎng':'闯','chuāng':'窗',
+    'chui':'吹','chun':'春','chūn':'春','chuo':'戳','chūzūchē':'出租车','ci':'次','cong':'从','cóng':'从','cou':'凑',
+    'cu':'粗','cuan':'窜','cui':'催','cun':'村','cūn':'村','cuo':'错',
+    'dà':'大','dí':'笛','dì':'弟','dǐ':'底','dī':'低','diē':'爹','diū':'丢','dōng':'东','dōu':'都','duō':'多',
+    'fāng':'方','fángjiānhào':'房间号','fēi':'飞','fén':'坟','fēn':'分','fó':'佛','fō':'佛','fú':'福','fù':'父','fǔ':'府','fū':'夫',
+    'gāoxìng':'高兴','gè':'个','gē':'哥','gègè':'个个','gēge':'哥哥','gěi':'给','gén':'哏','gèn':'艮','gěn':'哏','gēn':'跟',
+    'gǒng':'拱','gōng':'工','gǒu':'狗','guó':'国',
+    'hán':'寒','hàn':'汉','hǎn':'喊','hān':'憨','hǎo':'好','hén':'痕','hěn':'很','hòu':'后','hún':'魂','huó':'活',
+    'jí':'急','jì':'记','jǐ':'几','jī':'机','jiǎ':'假','jiā':'家','jiàn':'见','jiān':'间','jiāng':'江','jiào':'叫','jiǎo':'饺','jiāo':'教',
+    'jié':'节','jiě':'姐','jiē':'接','jiějie':'姐姐','jīn':'今','jīng':'京','jiōng':'窘','jiù':'就','jiǔ':'九','jiū':'究',
+    'jú':'局','jù':'句','jǔ':'举','jū':'居','juān':'捐','juē':'撅','jūn':'军',
+    'kāi':'开','kàn':'看','kànjiàn':'看见','kànkan':'看看','kè':'课','kǒng':'孔','kuò':'阔',
+    'lǎo':'老','lǎoshī':'老师','lěng':'冷','li':'里','lǐ':'里','lián':'连','liè':'列','liǔ':'柳',
+    'lóu':'楼','lòu':'漏','lǒu':'搂','lōu':'搂','lüè':'略','luò':'落','lǚyóu':'旅游',
+    'mǎi':'买','máng':'忙','māo':'猫','mèimei':'妹妹','méiyǒu':'没有','miàntiáor':'面条儿','mǐfàn':'米饭','míngzi':'名字','miù':'谬',
+    'mō':'摸','mó':'磨','mǒ':'抹','mò':'墨',
+    'nàbiān':'那边','néng':'能','nǐ':'你','nián':'年','niú':'牛','niúnǎi':'牛奶','nǚ':'女','nuó':'挪',
+    'pán':'盘','páng':'旁','pàng':'胖','pǎng':'膀','pāng':'乓','péng':'朋','péngyou':'朋友','pō':'坡',
+    'qī':'七','qiā':'掐','qián':'钱','qiān':'千','qiāng':'枪','qiāo':'敲','qiē':'切','qīn':'亲','qǐng':'请','qīng':'清',
+    'qiōng':'穷','qiú':'球','qiū':'秋','qú':'渠','qù':'去','qǔ':'取','qū':'区','quán':'全','quān':'圈','quē':'缺','qún':'群','qūn':'群',
+    'ran':'然','rang':'让','rao':'绕','re':'热','rè':'热','ren':'人','rén':'人','rěn':'忍','reng':'扔','ri':'日','rì':'日',
+    'rong':'容','rou':'肉','ru':'如','rua':'挼','ruan':'软','rui':'瑞','run':'润','ruo':'弱',
+    'sa':'撒','sai':'赛','san':'三','sān':'三','sang':'桑','sao':'扫','se':'色','sen':'森','seng':'僧',
+    'sha':'沙','shai':'晒','shan':'山','shang':'上','shàng':'上','shao':'少','she':'蛇','shé':'蛇','shè':'设','shě':'舍','shē':'奢',
+    'shei':'谁','shéi':'谁','shen':'神','shěn':'审','sheng':'声','shēng':'生','shi':'是','shì':'是','shíjiān':'时间',
+    'shou':'手','shǒu':'手','shǒujī':'手机','shu':'书','shū':'书','shua':'刷','shuan':'栓','shuang':'双','shūdiàn':'书店',
+    'shui':'水','shuì':'睡','shuǐ':'水','shun':'顺','shuo':'说','si':'四','sì':'四','song':'送','sou':'搜','su':'苏','suan':'酸','sui':'岁','suì':'岁','sun':'孙','suo':'所',
+    'tā':'他','táo':'桃','tào':'套','tǎo':'讨','tāo':'涛','tiē':'贴','tīnglì':'听力','tīngting':'听听','tóng':'同','tuō':'脱',
+    'wā':'蛙','wá':'娃','wǎ':'瓦','wà':'袜','wàibian':'外边','wēi':'威','wéi':'围','wěi':'伟','wèi':'位','wǒ':'我',
+    'wū':'屋','wú':'无','wǔ':'五','wù':'物',
+    'xī':'西','xià':'下','xiā':'虾','xiān':'先','xiǎng':'想','xiāng':'香','xiǎngxiang':'想想','xiǎo':'小','xiāo':'消',
+    'xiè':'谢','xiě':'写','xiē':'些','xièxie':'谢谢','xīn':'新','xīng':'星','xīngqī':'星期','xiōng':'兄','xiǔ':'朽','xiū':'休','xiūxi':'休息',
+    'xū':'虚','xú':'徐','xǔ':'许','xù':'序','xuān':'宣','xué':'学','xuě':'雪','xuē':'薛','xūn':'熏',
+    'yī':'一','yí':'一','yǐ':'以','yì':'意','yīshēng':'医生','yīyuàn':'医院','yǐzi':'椅子',
+    'yōu':'优','yóu':'油','yǒu':'有','yòu':'又','yóuyǒng':'游泳','yū':'迂','yú':'鱼','yǔ':'雨','yù':'玉',
+    'za':'扎','zai':'在','zài':'在','zàijiàn':'再见','zan':'赞','zang':'脏','zao':'早','zǎo':'早','ze':'则','zei':'贼','zen':'怎','zěn':'怎','zeng':'增',
+    'zhā':'扎','zhá':'炸','zhǎ':'眨','zhà':'炸','zha':'扎','zhai':'摘','zhan':'站','zhang':'张','zhao':'找',
+    'zhe':'这','zhège':'这个','zhei':'这','zhen':'真','zhēn':'真','zheng':'正','zhèng':'正','zhi':'知','zhī':'知',
+    'zhong':'中','zhōng':'中','zhou':'周','zhu':'猪','zhua':'抓','zhuan':'转','zhuang':'装','zhui':'追','zhun':'准','zhuo':'桌','zhuō':'桌','zhuōzi':'桌子',
+    'zi':'资','zì':'字','zong':'总','zou':'走','zǒu':'走','zu':'租','zū':'租','zuan':'钻','zui':'嘴','zuǐ':'嘴','zun':'尊',
+    'zuo':'做','zuō':'作','zuó':'昨','zuǒ':'左','zuò':'坐'
+  };
+
+  function _resolveHanzi(text) {
+    if (!text) return '';
+    if (/[\u4e00-\u9fff]/.test(text)) return text;
+    try {
+      const el = window.event && window.event.currentTarget;
+      if (el && el.querySelector) {
+        const hzEl = el.querySelector('.bubble-hanzi, .dialog-hz, .pair-box-hz, .cloze-hz, .opt-hz, .hanzi');
+        if (hzEl && /[\u4e00-\u9fff]/.test(hzEl.textContent)) {
+          return hzEl.textContent.trim();
+        }
+      }
+    } catch (e) {}
+    const tokens = text.trim().split(/\s+/);
+    let mappedCount = 0;
+    const mapped = tokens.map(tok => {
+      const clean = tok.toLowerCase().replace(/[.,!?;:()"'。，！？]/g, '');
+      if (PINYIN_HZ[clean]) { mappedCount++; return PINYIN_HZ[clean]; }
+      return tok;
+    });
+    return mappedCount > 0 ? mapped.join('') : text;
+  }
+
+  function playWord(hanzi, pinyin) {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const textToSpeak = hanzi || _resolveHanzi(pinyin);
+    if (!textToSpeak) return;
+    const u = new SpeechSynthesisUtterance(textToSpeak);
+    u.lang = 'zh-CN';
+    u.rate = 0.75;
+    const v = getChineseVoice();
+    if (v) u.voice = v;
+    window.speechSynthesis.speak(u);
+  }
+
+  function playPinyin(text) {
+    playWord(_resolveHanzi(text), text);
+  }
+
+  function playSentence(text) {
+    playPinyin(text);
+  }
+
+  function initBabAudio() {
+    const bind = (el, getText) => {
+      if (!el || el.dataset.audioBound || el.hasAttribute('onclick')) return;
+      const txt = getText();
+      if (!txt || !/[\u4e00-\u9fff]/.test(txt)) return;
+      el.dataset.audioBound = '1';
+      el.style.cursor = 'pointer';
+      if (!el.title) el.title = 'Klik untuk mendengar audio';
+      el.addEventListener('click', (e) => {
+        e.stopPropagation();
+        playWord(getText());
+      });
+    };
+
+    document.querySelectorAll('.bubble').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.word-card').forEach(el => {
+      const hz = el.querySelector('.word-char');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.number-card').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.bubble-hanzi').forEach(el => {
+      if (!el.closest('.bubble') && !el.closest('.number-card')) {
+        bind(el, () => el.textContent.trim());
+      }
+    });
+  }
+</script>
+
+</body>
+</html>

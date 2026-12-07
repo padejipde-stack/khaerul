@@ -1,0 +1,2363 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dialog Bahasa Mandarin - Bab 2: 我叫李文 (Wǒ jiào Lǐ Wén)</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    :root {
+      --primary:      #8e44ad;
+      --primary-dark: #5b2c6f;
+      --primary-soft: rgba(142, 68, 173, 0.08);
+      --gold:         #f39c12;
+      --bg:           #f4f6f9;
+      --card-bg:      #ffffff;
+      --text:         #2d3436;
+      --sub:          #636e72;
+      --border:       #e2e8f0;
+      --radius:       16px;
+      --shadow:       0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 3rem;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '对话';
+      position: absolute;
+      font-size: 11rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.05);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      position: relative;
+    }
+    header p {
+      margin-top: 0.35rem;
+      font-size: 0.88rem;
+      opacity: 0.88;
+      position: relative;
+    }
+    header .bab {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      border-radius: 20px;
+      padding: 0.2rem 0.95rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-top: 0.65rem;
+      position: relative;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    /* ── MODERN STICKY NAVBAR ── */
+    .nav-bar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+    .nav-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 0.45rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .nav-home-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .nav-tabs {
+      display: inline-flex;
+      background: #f1f5f9;
+      padding: 0.25rem;
+      border-radius: 10px;
+      gap: 0.25rem;
+      border: 1px solid var(--border);
+    }
+    .nav-tab {
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.38rem 0.9rem;
+      border-radius: 8px;
+      color: #64748b;
+      transition: all 0.2s ease;
+    }
+    .nav-tab:hover {
+      color: #1e293b;
+    }
+    .nav-tab.active {
+      background: #ffffff;
+      color: var(--primary);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+    }
+    .nav-pager-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+    .nav-pager-btn.next {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    .nav-pager-btn.next:hover {
+      background: var(--primary-dark);
+      transform: translateX(2px);
+    }
+    .nav-pager-btn.prev {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid var(--border);
+    }
+    .nav-pager-btn.prev:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      transform: translateX(-2px);
+    }
+
+    /* ── WRAPPER ── */
+    .wrap {
+      max-width: 860px;
+      margin: 1.5rem auto 2.5rem;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+
+    /* ── SECTION TITLE ── */
+    .section-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* ── DIALOG BOX ── */
+    .dialog-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+    .dialog-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+    }
+    .dialog-line.right {
+      flex-direction: row-reverse;
+    }
+
+    /* avatars */
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    }
+    .av-wang   { background: linear-gradient(135deg, #c0392b, #8e1a12); }
+    .av-stu    { background: linear-gradient(135deg, #2980b9, #1a5276); }
+    .av-xiaoyu { background: linear-gradient(135deg, #f39c12, #d68910); }
+    .av-chen   { background: linear-gradient(135deg, #8e44ad, #5b2c6f); }
+    .av-bai    { background: linear-gradient(135deg, #16a085, #0e6655); }
+    .av-li     { background: linear-gradient(135deg, #e67e22, #d35400); }
+
+    .bubble-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      max-width: 82%;
+    }
+    .dialog-line.right .bubble-wrap {
+      align-items: flex-end;
+    }
+
+    .speaker-name {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--sub);
+      padding: 0 0.3rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .speaker-pinyin {
+      display: none;
+      font-weight: 500;
+      color: #64748b;
+    }
+    body.show-pinyin .speaker-pinyin {
+      display: inline;
+    }
+
+    .bubble {
+      padding: 0.75rem 1.1rem;
+      border-radius: 0 16px 16px 16px;
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      color: var(--text);
+      line-height: 1.5;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+    }
+    .bubble-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+    .bubble-pinyin {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #64748b;
+      margin-top: 0.3rem;
+      display: none;
+    }
+    .bubble-arti {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: #475569;
+      margin-top: 0.35rem;
+      padding-top: 0.35rem;
+      border-top: 1px dashed rgba(0, 0, 0, 0.12);
+      display: none;
+    }
+
+    /* Right bubble colors */
+    .dialog-line.right .bubble {
+      border-radius: 16px 0 16px 16px;
+      border-color: transparent;
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    }
+    .dialog-line.chen .bubble {
+      background: linear-gradient(135deg, #8e44ad, #5b2c6f);
+    }
+    .dialog-line.bai .bubble {
+      background: linear-gradient(135deg, #16a085, #0e6655);
+    }
+    .dialog-line.li .bubble {
+      background: linear-gradient(135deg, #e67e22, #d35400);
+    }
+
+    .dialog-line.right .bubble .bubble-pinyin {
+      color: rgba(255, 255, 255, 0.85);
+    }
+    .dialog-line.right .bubble .bubble-arti {
+      color: rgba(255, 255, 255, 0.95);
+      border-top-color: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Active visibility state */
+    body.show-pinyin .bubble-pinyin { display: block; }
+    body.show-arti .bubble-arti { display: block; }
+
+    /* ── SUB-BREAKDOWN (ARTI PER KATA PER TEKS) ── */
+    .sub-breakdown {
+      display: none;
+      margin-top: 1.25rem;
+      padding-top: 1.25rem;
+      border-top: 1.5px dashed var(--border);
+    }
+    body.show-vocab .sub-breakdown {
+      display: block;
+    }
+    .sub-breakdown-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* ── WORD BREAKDOWN GRID ── */
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+      gap: 0.85rem;
+    }
+    .word-card {
+      background: #f8fafc;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      padding: 0.95rem 0.75rem;
+      text-align: center;
+      border-top: 4px solid var(--primary);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .word-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+    }
+    .word-char {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.1;
+    }
+    .word-pinyin {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--sub);
+      margin-top: 0.35rem;
+      display: none;
+    }
+    body.show-pinyin .word-pinyin { display: block; }
+    .word-arti {
+      font-size: 0.8rem;
+      color: var(--text);
+      margin-top: 0.35rem;
+      line-height: 1.35;
+      display: none;
+    }
+    body.show-arti .word-arti { display: block; }
+
+    
+    /* ── XIAOYU'S CLASSROOM BREAKDOWN (ARTI PER KATA) ── */
+    .char-breakdown {
+      display: none;
+      margin-top: 0.85rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--border);
+    }
+    body.show-vocab .char-breakdown {
+      display: block;
+    }
+    .char-breakdown-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.55rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .char-breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+      gap: 0.55rem;
+    }
+    .char-breakdown-grid .word-card {
+      background: #ffffff;
+      padding: 0.65rem 0.5rem;
+      border-top: 3px solid var(--primary);
+      border-radius: 10px;
+    }
+    .char-breakdown-grid .word-char {
+      font-size: 1.35rem;
+    }
+    .char-breakdown-grid .word-pinyin {
+      font-size: 0.75rem;
+    }
+    .char-breakdown-grid .word-arti {
+      font-size: 0.75rem;
+    }
+
+    /* ── XIAOYU'S CLASSROOM ── */
+    .classroom-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      border-left: 5px solid var(--gold);
+    }
+    .classroom-header {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+    }
+    .classroom-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #b7791f;
+      background: #fefcbf;
+      padding: 0.2rem 0.65rem;
+      border-radius: 12px;
+      margin-bottom: 0.25rem;
+    }
+    .classroom-desc {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .classroom-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .classroom-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 0.85rem 1.1rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .classroom-item:hover {
+      border-color: #cbd5e1;
+      transform: translateX(3px);
+    }
+    .classroom-group-title {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 0.35rem;
+      padding-bottom: 0.25rem;
+      border-bottom: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    /* Pinyin di classroom selalu tampil (tidak ikut toggle show-pinyin) */
+    .classroom-box .bubble-pinyin { display: none; }
+    body.show-pinyin .classroom-box .bubble-pinyin { display: block; }
+    .classroom-box .bubble-hanzi  { color: var(--primary-dark); }
+    /* Color mode: hapus override primary-dark agar span warna terlihat */
+    body.show-color .classroom-box .bubble-hanzi { color: var(--text); }
+    body.show-color .classroom-box .bubble-pinyin { color: var(--sub); }
+    .item-number {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+    .item-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      flex: 1;
+    }
+
+    /* ── TONGUE TWISTER ── */
+    .twister-box {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.6rem 1.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+      color: #fff;
+    }
+    .twister-line {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+    .twister-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+    }
+    .twister-pinyin {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+      letter-spacing: 0.03em;
+      display: none;
+    }
+    body.show-pinyin .twister-pinyin { display: block; }
+    .twister-arti {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.85);
+      margin-top: 0.25rem;
+      padding-top: 0.25rem;
+      border-top: 1px dashed rgba(255, 255, 255, 0.2);
+      display: none;
+    }
+    body.show-arti .twister-arti { display: block; }
+
+    /* ── DIALOG TOOLBAR (FIXED FLOATING DOCK) ── */
+    .dialog-toolbar {
+      position: fixed;
+      bottom: 1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 2rem);
+      max-width: 720px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.04);
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      border: 1px solid rgba(226, 232, 240, 0.95);
+    }
+    .toolbar-title {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .toolbar-buttons {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex: 1;
+      justify-content: flex-end;
+    }
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.42rem 0.8rem;
+      border-radius: 20px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .toggle-switch-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      border-color: #94a3b8;
+    }
+    .toggle-switch-btn .status-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 0.12rem 0.42rem;
+      border-radius: 12px;
+      background: #cbd5e1;
+      color: #475569;
+      transition: all 0.2s ease;
+    }
+    .toggle-switch-btn.active {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #10b981;
+    }
+    .toggle-switch-btn.active .status-badge {
+      background: #10b981;
+      color: #ffffff;
+    }
+
+    .btn-text-mobile { display: none; }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.8rem;
+      color: var(--sub);
+      border-top: 1px solid var(--border);
+    }
+    footer span {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    /* ── RESPONSIVE MOBILE ── */
+    
+    /* ── MOBILE GLOBAL OVERFLOW & TEXT PROTECTION ── */
+    html, body {
+      overflow-x: clip;
+      max-width: 100vw;
+    }
+    code, pre {
+      word-break: break-word !important;
+      overflow-wrap: break-word !important;
+      white-space: pre-wrap !important;
+    }
+    .classroom-item, .classroom-desc, .classroom-intro {
+      max-width: 100%;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+    .item-content {
+      min-width: 0;
+      flex: 1;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 600px) {
+      .btn-text-desktop { display: none; }
+      .btn-text-mobile { display: inline; }
+      header { padding: 2rem 1rem 1.6rem; }
+      header h1 { font-size: 1.55rem; }
+      header::before { font-size: 8rem; }
+      .wrap { margin: 1.2rem auto 2rem; padding: 0 0.8rem; gap: 1.4rem; }
+      .dialog-box { padding: 1.1rem 0.9rem; }
+      .dialog-line { gap: 0.65rem; }
+      .avatar { width: 38px; height: 38px; font-size: 0.9rem; }
+      .bubble-wrap { max-width: 86%; }
+      .bubble { padding: 0.6rem 0.85rem; }
+      .bubble-hanzi { font-size: 1.12rem; }
+      .bubble-pinyin { font-size: 0.8rem; }
+      .bubble-arti { font-size: 0.78rem; }
+
+      /* Breakdown 2 symmetrical columns on mobile */
+      .breakdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.65rem;
+      }
+      .word-card { padding: 0.75rem 0.5rem; }
+      .word-char { font-size: 1.5rem; }
+      .word-pinyin { font-size: 0.72rem; }
+      .word-arti { font-size: 0.74rem; }
+
+      .classroom-box { padding: 1.1rem 0.9rem; }
+      .classroom-item { padding: 0.75rem 0.85rem; gap: 0.65rem; }
+      .char-breakdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.5rem;
+      }
+      .item-number { width: 24px; height: 24px; font-size: 0.75rem; }
+
+      .twister-box { padding: 1.2rem; }
+      .twister-hanzi { font-size: 1.35rem; }
+      .twister-pinyin { font-size: 0.82rem; }
+
+      /* Mobile Navbar */
+      .nav { padding: 0.5rem 0.75rem; }
+      .nav-home-btn span.label { display: none; }
+      .nav-tab { padding: 0.35rem 0.7rem; font-size: 0.78rem; }
+      .nav-pager-btn { padding: 0.38rem 0.75rem; font-size: 0.78rem; }
+
+      /* Mobile Toolbar: clean floating pill at bottom */
+      .dialog-toolbar {
+        bottom: 0.8rem;
+        width: calc(100% - 1.2rem);
+        padding: 0.5rem 0.6rem;
+      }
+      .toolbar-title { display: none; }
+      .toolbar-buttons {
+        width: 100%;
+        justify-content: space-between;
+        gap: 0.35rem;
+      }
+      .toggle-switch-btn {
+        flex: 1;
+        padding: 0.42rem 0.35rem;
+        font-size: 0.74rem;
+        gap: 0.25rem;
+      }
+      .toggle-switch-btn .status-badge {
+        font-size: 0.62rem;
+        padding: 0.08rem 0.32rem;
+      }
+    }
+
+    /* â”€â”€ COLOR MODE â”€â”€ */
+    .toggle-switch-btn.color-btn.active { background:#fefce8; color:#b45309; border-color:#f59e0b; }
+    .toggle-switch-btn.color-btn.active .status-badge { background:#f59e0b; color:#fff; }
+
+    /* â”€â”€ TOGGLE BUTTONS (SYMBOLS ONLY) â”€â”€ */
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.45rem 0.75rem;
+      border-radius: 12px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+    .toggle-switch-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      border-color: #94a3b8;
+      transform: translateY(-1px);
+    }
+    .toggle-switch-btn.active {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #10b981;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
+    }
+    .toggle-switch-btn#btnColor.active {
+      background: #fef3c7;
+      color: #b45309;
+      border-color: #f59e0b;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+    }
+
+    /* â”€â”€ COLOR MODE HIGHLIGHTING â”€â”€ */
+    body.show-color .twister-box {
+      background: #ffffff !important;
+      border: 1.5px solid var(--border) !important;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06) !important;
+    }
+    body.show-color .twister-hanzi {
+      color: var(--text) !important;
+    }
+    body.show-color .twister-pinyin {
+      color: #64748b !important;
+    }
+    body.show-color .twister-arti {
+      color: #475569 !important;
+      border-top-color: rgba(0, 0, 0, 0.12) !important;
+    }
+    body.show-color .dialog-line.right .bubble {
+      background: #ffffff !important;
+      color: var(--text) !important;
+      border: 1.5px solid var(--border) !important;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04) !important;
+    }
+    body.show-color .dialog-line.right .bubble .bubble-pinyin {
+      color: #64748b !important;
+    }
+    body.show-color .dialog-line.right .bubble .bubble-arti {
+      color: #475569 !important;
+      border-top-color: rgba(0, 0, 0, 0.12) !important;
+    }
+  
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: grid !important;
+      grid-template-columns: 1fr auto 1fr !important;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .nav-side-left {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+    .nav-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .nav-side-right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+  
+    /* ── SPOK GRAMMAR BOX ── */
+    .spok-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      border: 1px solid var(--border);
+      border-left: 5px solid #2563eb;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .spok-header {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+    }
+    .spok-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #1d4ed8;
+      background: #dbeafe;
+      padding: 0.2rem 0.65rem;
+      border-radius: 12px;
+    }
+    .spok-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .spok-desc {
+      font-size: 0.85rem;
+      color: var(--sub);
+      line-height: 1.5;
+    }
+    .spok-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+    @media (max-width: 680px) {
+      .spok-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .spok-card {
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .spok-card-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .spok-formula {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 0.65rem 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .spok-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .chip-s { background: #dbeafe; color: #1e40af; border: 1px solid #bfdbfe; }
+    .chip-w { background: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+    .chip-t { background: #ede9fe; color: #5b21b6; border: 1px solid #ddd6fe; }
+    .chip-p { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+    .chip-o { background: #ffe4e6; color: #9f1239; border: 1px solid #fecdd3; }
+    .chip-k { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
+    .spok-plus {
+      color: #94a3b8;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+    .spok-notes {
+      font-size: 0.8rem;
+      color: #475569;
+      line-height: 1.55;
+    }
+    .spok-notes ul {
+      padding-left: 1.15rem;
+      margin-top: 0.35rem;
+    }
+    .spok-notes li {
+      margin-bottom: 0.3rem;
+    }
+    .spok-example-box {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1.15rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .example-header {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .example-sentence {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #334155;
+      background: #f8fafc;
+      padding: 0.45rem 0.75rem;
+      border-radius: 8px;
+      border-left: 3px solid var(--primary);
+    }
+    .example-compare {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .compare-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .compare-lang {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #64748b;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .compare-blocks {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .compare-block {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0.3rem 0.6rem;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      line-height: 1.25;
+      min-width: 54px;
+      text-align: center;
+    }
+    .compare-block .block-text {
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .compare-block .block-role {
+      font-size: 0.68rem;
+      font-weight: 600;
+      opacity: 0.85;
+      margin-top: 0.15rem;
+    }
+    .compare-pinyin {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--sub);
+      margin-top: 0.2rem;
+    }
+    .spok-tip-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 0.75rem 1rem;
+      font-size: 0.8rem;
+      color: #1e40af;
+      line-height: 1.5;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+  
+    /* ── TONGUE TWISTER SUB-BREAKDOWN (ARTI PER KATA) ── */
+    .twister-breakdown {
+      display: none;
+      margin-top: 1.25rem;
+      padding-top: 1.15rem;
+      border-top: 1px dashed rgba(255, 255, 255, 0.25);
+    }
+    body.show-vocab .twister-breakdown {
+      display: block;
+    }
+    body.show-color .twister-breakdown {
+      border-top-color: var(--border);
+    }
+    .twister-breakdown-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    body.show-color .twister-breakdown-title {
+      color: var(--primary);
+    }
+    .twister-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+      gap: 0.65rem;
+    }
+    .twister-grid .word-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-top: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: 0.75rem 0.5rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      color: #ffffff;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .twister-grid .word-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+    body.show-color .twister-grid .word-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      color: var(--text);
+    }
+    .twister-grid .word-char {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.1;
+    }
+    body.show-color .twister-grid .word-char {
+      color: var(--primary);
+    }
+    .twister-grid .word-pinyin {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.75);
+      margin-top: 0.35rem;
+      display: none;
+    }
+    body.show-pinyin .twister-grid .word-pinyin {
+      display: block;
+    }
+    body.show-color .twister-grid .word-pinyin {
+      color: var(--sub);
+    }
+    .twister-grid .word-arti {
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.9);
+      margin-top: 0.35rem;
+      line-height: 1.35;
+      display: none;
+    }
+    body.show-arti .twister-grid .word-arti {
+      display: block;
+    }
+    body.show-color .twister-grid .word-arti {
+      color: var(--text);
+    }
+    @media (max-width: 600px) {
+      .twister-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.5rem;
+      }
+    }
+
+  
+    /* SPOK Panel Pinyin & Arti Toggle */
+    .spok-py {
+      display: none;
+    }
+    body.show-pinyin .spok-py {
+      display: block;
+    }
+    .spok-arti {
+      display: none;
+    }
+    body.show-arti .spok-arti {
+      display: block;
+    }
+
+      body:not(.show-pinyin) .compare-pinyin { display: none !important; }
+    .compare-pinyin, .bubble-pinyin, .word-pinyin, .speaker-pinyin, .twister-pinyin, .spok-py { font-style: normal !important; }
+      .bubble-pinyin, .speaker-pinyin, .word-pinyin, .twister-pinyin, .selection-pinyin, .obj-py, .inline-py, .inline-pinyin, .opt-py, .vocab-py, .dialog-py, .dialog5-pinyin, .soal-py, .dialog-soal-py, .soal-option-py, .erhua-py, .pair-py, .match-py, .cloze-py, .pair-box-py, .phonetic-pinyin, .phonetic-pinyin-toned, .tone-opt-pinyin, .quiz-options em, .comp-quiz-badge em { font-style: normal !important; }
+  </style>
+</head>
+<body class="show-pinyin show-arti show-vocab">
+
+<header>
+  <h1>🈶 Dialog Bahasa Mandarin</h1>
+  <p>Latihan percakapan · 对话练习</p>
+  <div class="bab">Bab 2 — 我叫李文 (Wǒ jiào Lǐ Wén) · Saya Bernama Li Wen</div>
+  <div style="margin-top:0.55rem;"><a href="../Workbookbab/WorkBookBab2.html" style="display:inline-flex;align-items:center;gap:0.35rem;background:rgba(255,255,255,0.22);color:#fff;text-decoration:none;padding:0.3rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:600;border:1px solid rgba(255,255,255,0.4);transition:all 0.2s ease;">📝 Buka Workbook Bab 2 (Inisial j, q, x) →</a></div>
+</header>
+
+<!-- nav bar -->
+<nav class="nav-bar">
+  <div class="nav">
+    <div class="nav-side-left">
+      <a href="Bab1.html" class="nav-pager-btn prev" title="Kembali ke Bab 1">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        <span>Bab 1</span>
+      </a>
+    </div>
+    <div class="nav-center">
+      <a href="../index.html" class="nav-home-btn" title="Kembali ke Daftar Bab">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        <span class="label">Menu Utama</span>
+      </a>
+    </div>
+    <div class="nav-side-right">
+      <a href="Bab3.html" class="nav-pager-btn next" title="Lanjut ke Bab 3">
+        <span>Bab 3</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+    <!-- ══ POLA KALIMAT SPOK MANDARIN & INDONESIA ══ -->
+  <div>
+    <div class="section-title">📐 Pola Kalimat · 句子结构 (Struktur SPOK)</div>
+    <div class="spok-box">
+      <div class="spok-header">
+        <span class="spok-badge">💡 Tata Bahasa Dasar · 汉语基本句式</span>
+        <div class="spok-title">Perbandingan Pola Kalimat SPOK: Bahasa Indonesia vs Bahasa Mandarin</div>
+        <div class="spok-desc">Pahami perbedaan mendasar penempatan Subjek, Predikat, Objek, serta Keterangan Waktu &amp; Tempat agar tidak keliru saat menyusun kalimat bahasa Mandarin:</div>
+      </div>
+
+      <div class="spok-grid">
+        <!-- 1. Struktur Bahasa Indonesia -->
+        <div class="spok-card">
+          <div class="spok-card-title">
+            <span>🇮🇩 1. Struktur Bahasa Indonesia</span>
+          </div>
+          <div class="spok-formula">
+            <span class="spok-chip chip-s">Subjek (S)</span>
+            <span class="spok-plus">+</span>
+            <span class="spok-chip chip-p">Predikat (P)</span>
+            <span class="spok-plus">+</span>
+            <span class="spok-chip chip-o">Objek (O)</span>
+            <span class="spok-plus">+</span>
+            <span class="spok-chip chip-k">Keterangan (K)</span>
+          </div>
+          <div class="spok-notes">
+            <strong>Ciri khas:</strong>
+            <ul>
+              <li>Keterangan (seperti <em>waktu</em> dan <em>tempat</em>) biasanya diletakkan di <strong>akhir kalimat</strong> (atau sesekali di paling awal kalimat).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2. Struktur Bahasa Mandarin -->
+        <div class="spok-card">
+          <div class="spok-card-title">
+            <span>🇨🇳 2. Struktur Bahasa Mandarin</span>
+          </div>
+          <div class="spok-formula">
+            <span class="spok-chip chip-s">Subjek (S)</span>
+            <span class="spok-plus">+</span>
+            <span class="spok-chip chip-w">Ket. Waktu</span>
+            <span class="spok-plus">+</span>
+            <span class="spok-chip chip-p">Predikat (P)</span>
+            <span class="spok-plus">+</span>
+            <span class="spok-chip chip-t">Ket. Tempat</span>
+            <span class="spok-plus">+</span>
+            <span class="spok-chip chip-o">Objek (O)</span>
+          </div>
+          <div class="spok-notes">
+            <strong>Ciri khas:</strong>
+            <ul>
+              <li><strong>Keterangan Waktu</strong> selalu diletakkan <strong>sebelum kata kerja (Predikat)</strong> — bisa di depan Subjek atau persis setelah Subjek.</li>
+              <li><strong>Keterangan Tempat</strong> biasanya dibentuk dengan struktur <code>在 (zài) + Tempat</code> dan diletakkan <strong>sebelum kata kerja utama</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contoh Perbandingan Kalimat -->
+      <div class="spok-example-box">
+        <div class="example-header">
+          <span>🔍 Contoh Studi Kasus Perbandingan Kalimat</span>
+        </div>
+        <div class="example-sentence">
+          Contoh Kalimat: <strong>"Saya makan nasi di rumah besok."</strong>
+        </div>
+
+        <div class="example-compare">
+          <!-- Versi Bahasa Indonesia -->
+          <div class="compare-item">
+            <div class="compare-lang">🇮🇩 Versi Bahasa Indonesia (S - P - O - K.Tempat - K.Waktu):</div>
+            <div class="compare-blocks">
+              <div class="compare-block chip-s">
+                <span class="block-text">Saya</span>
+                <span class="block-role">(S)</span>
+              </div>
+              <span class="spok-plus">+</span>
+              <div class="compare-block chip-p">
+                <span class="block-text">makan</span>
+                <span class="block-role">(P)</span>
+              </div>
+              <span class="spok-plus">+</span>
+              <div class="compare-block chip-o">
+                <span class="block-text">nasi</span>
+                <span class="block-role">(O)</span>
+              </div>
+              <span class="spok-plus">+</span>
+              <div class="compare-block chip-t">
+                <span class="block-text">di rumah</span>
+                <span class="block-role">(K. Tempat)</span>
+              </div>
+              <span class="spok-plus">+</span>
+              <div class="compare-block chip-w">
+                <span class="block-text">besok</span>
+                <span class="block-role">(K. Waktu)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Versi Bahasa Mandarin -->
+          <div class="compare-item">
+            <div class="compare-lang">🇨🇳 Versi Bahasa Mandarin (S - K.Waktu - P - K.Tempat - O):</div>
+            <div class="compare-blocks">
+              <div class="compare-block chip-s">
+                <span class="block-text">我</span>
+                <span class="block-role">(S)</span>
+              </div>
+              <span class="spok-plus">+</span>
+              <div class="compare-block chip-w">
+                <span class="block-text">明天</span>
+                <span class="block-role">(K. Waktu)</span>
+              </div>
+              <span class="spok-plus">+</span>
+              <div class="compare-block chip-t">
+                <span class="block-text">在家</span>
+                <span class="block-role">(K. Tempat)</span>
+              </div>
+              <span class="spok-plus">+</span>
+              <div class="compare-block chip-p">
+                <span class="block-text">吃</span>
+                <span class="block-role">(P)</span>
+              </div>
+              <span class="spok-plus">+</span>
+              <div class="compare-block chip-o">
+                <span class="block-text">饭</span>
+                <span class="block-role">(O)</span>
+              </div>
+            </div>
+            <div class="compare-pinyin">Pinyin: Wǒ míngtiān zài jiā chī fàn.</div>
+          </div>
+        </div>
+
+        <div class="spok-tip-box">
+          <span style="font-size:1.1rem;">💡</span>
+          <div>
+            <strong>Rumus Emas Mandarin:</strong> Kapanpun Anda ingin menyebutkan waktu atau lokasi suatu aktivitas dalam bahasa Mandarin, selalu sebutkan <strong>WAKTU dan TEMPAT TERLEBIH DAHULU</strong> sebelum menyebutkan kata kerjanya (aksi)!
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ TEKS 1 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 1</div>
+    <div class="dialog-box">
+
+      <!-- 王一飞: 请问，你叫什么名字？ -->
+      <div class="dialog-line">
+        <div class="avatar av-wang">王</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">王一飞</span><span class="speaker-pinyin"> (Wáng Yīfēi)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">请问，你叫什么名字？</div>
+            <div class="bubble-pinyin">Qǐngwèn, nǐ jiào shénme míngzi?</div>
+            <div class="bubble-arti">Permisi, siapa namamu?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 陈天中: 我叫陈天中。 -->
+      <div class="dialog-line right chen">
+        <div class="avatar av-chen">陈</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">陈天中</span><span class="speaker-pinyin"> (Chén Tiānzhōng)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">我叫陈天中。</div>
+            <div class="bubble-pinyin">Wǒ jiào Chén Tiānzhōng.</div>
+            <div class="bubble-arti">Nama saya Chen Tianzhong.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arti Per Kata Teks 1 -->
+      <div class="sub-breakdown">
+        <div class="sub-breakdown-title">📖 Arti Per Kata · Teks 1</div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">请问</div>
+            <div class="word-pinyin">qǐngwèn</div>
+            <div class="word-arti">Permisi / Boleh saya tanya</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">你叫</div>
+            <div class="word-pinyin">nǐ jiào</div>
+            <div class="word-arti">Kamu dipanggil / Namamu</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">什么</div>
+            <div class="word-pinyin">shénme</div>
+            <div class="word-arti">Apa</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">名字</div>
+            <div class="word-pinyin">míngzi</div>
+            <div class="word-arti">Nama</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我</div>
+            <div class="word-pinyin">wǒ</div>
+            <div class="word-arti">Saya / Aku</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">叫</div>
+            <div class="word-pinyin">jiào</div>
+            <div class="word-arti">Dipanggil / Bernama</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我叫</div>
+            <div class="word-pinyin">wǒ jiào</div>
+            <div class="word-arti">Nama saya adalah…</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">陈天中</div>
+            <div class="word-pinyin">Chén Tiānzhōng</div>
+            <div class="word-arti">Nama orang (陈=marga Chen)</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ TEKS 2 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 2</div>
+    <div class="dialog-box">
+
+      <!-- 陈天中: 你好，安妮！ -->
+      <div class="dialog-line right chen">
+        <div class="avatar av-chen">陈</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">陈天中</span><span class="speaker-pinyin"> (Chén Tiānzhōng)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">你好，安妮！</div>
+            <div class="bubble-pinyin">Nǐ hǎo, Ānnī!</div>
+            <div class="bubble-arti">Halo, Annie!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 白家月: 你好，陈天中！我不是安妮，我是白家月。 -->
+      <div class="dialog-line">
+        <div class="avatar av-bai">白</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">白家月</span><span class="speaker-pinyin"> (Bái Jiāyuè)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">你好，陈天中！我不是安妮，我是白家月。</div>
+            <div class="bubble-pinyin">Nǐ hǎo, Chén Tiānzhōng! Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè.</div>
+            <div class="bubble-arti">Halo, Chen Tianzhong! Saya bukan Annie, saya Bai Jiayue.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 陈天中: 对不起！ -->
+      <div class="dialog-line right chen">
+        <div class="avatar av-chen">陈</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">陈天中</span><span class="speaker-pinyin"> (Chén Tiānzhōng)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">对不起！</div>
+            <div class="bubble-pinyin">Duìbuqǐ!</div>
+            <div class="bubble-arti">Maaf!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 白家月: 没关系！ -->
+      <div class="dialog-line">
+        <div class="avatar av-bai">白</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">白家月</span><span class="speaker-pinyin"> (Bái Jiāyuè)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">没关系！</div>
+            <div class="bubble-pinyin">Méi guānxi!</div>
+            <div class="bubble-arti">Tidak apa-apa!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arti Per Kata Teks 2 -->
+      <div class="sub-breakdown">
+        <div class="sub-breakdown-title">📖 Arti Per Kata · Teks 2</div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">是</div>
+            <div class="word-pinyin">shì</div>
+            <div class="word-arti">Adalah / Iya (kata kerja "to be")</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">不是</div>
+            <div class="word-pinyin">bú shì</div>
+            <div class="word-arti">Bukan / Tidak adalah</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我不是</div>
+            <div class="word-pinyin">wǒ bú shì</div>
+            <div class="word-arti">Saya bukan…</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我是</div>
+            <div class="word-pinyin">wǒ shì</div>
+            <div class="word-arti">Saya adalah…</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">对不起</div>
+            <div class="word-pinyin">duìbuqǐ</div>
+            <div class="word-arti">Maaf / Minta maaf</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">没关系</div>
+            <div class="word-pinyin">méi guānxi</div>
+            <div class="word-arti">Tidak apa-apa / Tidak masalah</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">安妮</div>
+            <div class="word-pinyin">Ānnī</div>
+            <div class="word-arti">Nama orang (Annie)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">白家月</div>
+            <div class="word-pinyin">Bái Jiāyuè</div>
+            <div class="word-arti">Nama orang (白=marga Bai)</div>
+          </div>
+<!-- b2_added -->
+          <div class="word-card">
+            <div class="word-char">你好</div>
+            <div class="word-pinyin">nǐ hǎo</div>
+            <div class="word-arti">Halo / Hai</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">陈天中</div>
+            <div class="word-pinyin">Chén Tiānzhōng</div>
+            <div class="word-arti">Nama orang (陈=marga Chen, 天中=nama)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我</div>
+            <div class="word-pinyin">wǒ</div>
+            <div class="word-arti">Saya / Aku</div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ XIAOYU'S CLASSROOM ══ -->
+  <div>
+    <div class="section-title">🎓 Xiaoyu's Classroom · 小语课堂</div>
+    <div class="classroom-box">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu">语</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge">Tata Bahasa · 基本语法</div>
+          <div class="classroom-desc">Susunan Kalimat Dasar &amp; Latihan Membaca bersama Xiaoyu!</div>
+        </div>
+      </div>
+
+      <!-- Bagian 1: Susunan Kalimat Dasar S-P-O -->
+      <div class="classroom-group-title" style="font-size:0.86rem;font-weight:700;color:var(--primary);margin-top:0.2rem;padding-bottom:0.35rem;border-bottom:1px dashed var(--border);display:flex;align-items:center;gap:0.4rem;">
+        <span>📐 Susunan Kalimat Dasar · 基本语序 (Basic Word Order)</span>
+      </div>
+
+      <!-- Panel S-P-O -->
+      <div style="background:#f0f9ff;border:1.5px solid #bae6fd;border-radius:12px;padding:1rem 1.15rem;display:flex;flex-direction:column;gap:0.75rem;">
+        <div style="font-size:0.88rem;font-weight:700;color:#0c4a6e;">
+          Pola: <span style="font-family:'Noto Sans SC',sans-serif;">主语 (Subjek) + 谓语 (Predikat) + 宾语 (Objek)</span>
+        </div>
+        <div style="font-size:0.82rem;color:#0369a1;line-height:1.55;">
+          Sama seperti Bahasa Indonesia, Bahasa Mandarin menggunakan pola dasar <strong>S – P – O</strong>.
+          Namun ada perbedaan penting pada posisi keterangan waktu dan tempat (lihat bagian Pola Kalimat SPOK di atas).
+        </div>
+
+        <!-- Formula Visual -->
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.45rem;background:#fff;border:1px solid #bae6fd;border-radius:10px;padding:0.65rem 0.85rem;">
+          <span class="spok-chip chip-s">主语 Subjek (S)</span>
+          <span class="spok-plus">+</span>
+          <span class="spok-chip chip-p">谓语 Predikat (P)</span>
+          <span class="spok-plus">+</span>
+          <span class="spok-chip chip-o">宾语 Objek (O)</span>
+        </div>
+
+        <!-- Contoh Kalimat -->
+        <div style="background:#fff;border:1px solid #bae6fd;border-radius:10px;padding:0.75rem 1rem;">
+          <div style="font-size:0.75rem;font-weight:700;color:#0369a1;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:0.55rem;">📝 Contoh · 例句</div>
+          <div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:0.5rem;">
+            <div style="display:flex;flex-direction:column;align-items:center;background:#dbeafe;border:1px solid #bfdbfe;border-radius:8px;padding:0.45rem 0.65rem;text-align:center;min-width:60px;">
+              <span class="spok-wo-hz" style="font-family:'Noto Sans SC',sans-serif;font-size:1.25rem;font-weight:700;">我</span>
+              <span class="spok-wo-py spok-py" style="font-size:0.7rem;font-weight:600;margin-top:0.1rem;">wǒ</span>
+              <span style="font-size:0.65rem;font-weight:700;color:#1d4ed8;margin-top:0.15rem;">主语 (S)</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;background:#dcfce7;border:1px solid #bbf7d0;border-radius:8px;padding:0.45rem 0.65rem;text-align:center;min-width:60px;">
+              <span class="spok-jiao-hz" style="font-family:'Noto Sans SC',sans-serif;font-size:1.25rem;font-weight:700;">叫</span>
+              <span class="spok-jiao-py spok-py" style="font-size:0.7rem;font-weight:600;margin-top:0.1rem;">jiào</span>
+              <span style="font-size:0.65rem;font-weight:700;color:#166534;margin-top:0.15rem;">谓语 (P)</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:8px;padding:0.45rem 0.65rem;text-align:center;min-width:60px;">
+              <span class="spok-chen-hz" style="font-family:'Noto Sans SC',sans-serif;font-size:1.25rem;font-weight:700;">陈天中</span>
+              <span class="spok-chen-py spok-py" style="font-size:0.7rem;font-weight:600;margin-top:0.1rem;color:#475569;">Chén Tiānzhōng</span>
+              <span style="font-size:0.65rem;font-weight:700;color:#64748b;margin-top:0.15rem;">宾语 (O)</span>
+            </div>
+          </div>
+          <div class="bubble-arti" style="margin-top:0.55rem;font-size:0.8rem;color:#475569;border-top:none;padding-top:0;">
+            🇮🇩 Terjemahan: <strong>Saya</strong> (Subjek) <strong>bernama</strong> (Predikat) <strong>Chen Tianzhong</strong> (Objek).
+          </div>
+        </div>
+      </div>
+
+      <!-- Bagian 2: Latihan Membaca Nyaring -->
+      <div class="classroom-group-title" style="font-size:0.86rem;font-weight:700;color:var(--primary);margin-top:0.5rem;padding-bottom:0.35rem;border-bottom:1px dashed var(--border);display:flex;align-items:center;gap:0.4rem;">
+        <span>🔊 Latihan Membaca Nyaring · 大声朗读</span>
+      </div>
+
+      <div class="classroom-list">
+        <!-- Item 1: 你叫什么名字？ -->
+        <div class="classroom-item">
+          <div class="item-number">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">你叫什么名字？</div>
+            <div class="bubble-pinyin">Nǐ jiào shénme míngzi?</div>
+            <div class="bubble-arti">Siapa nama kamu?</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">你</div>
+                  <div class="word-pinyin">nǐ</div>
+                  <div class="word-arti">kamu, Anda</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">叫</div>
+                  <div class="word-pinyin">jiào</div>
+                  <div class="word-arti">bernama, dipanggil</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">什么</div>
+                  <div class="word-pinyin">shénme</div>
+                  <div class="word-arti">apa</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">名字</div>
+                  <div class="word-pinyin">míngzi</div>
+                  <div class="word-arti">nama</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: 我叫白家月。 -->
+        <div class="classroom-item">
+          <div class="item-number">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">我叫白家月。</div>
+            <div class="bubble-pinyin">Wǒ jiào Bái Jiāyuè.</div>
+            <div class="bubble-arti">Nama saya Bai Jiayue.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">我</div>
+                  <div class="word-pinyin">wǒ</div>
+                  <div class="word-arti">saya, aku</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">叫</div>
+                  <div class="word-pinyin">jiào</div>
+                  <div class="word-arti">bernama, dipanggil</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">白家月</div>
+                  <div class="word-pinyin">Bái Jiāyuè</div>
+                  <div class="word-arti">(nama orang) Bai Jiayue</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3: 我是学生。 -->
+        <div class="classroom-item">
+          <div class="item-number">3</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">我是学生。</div>
+            <div class="bubble-pinyin">Wǒ shì xuésheng.</div>
+            <div class="bubble-arti">Saya adalah seorang pelajar/mahasiswa.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">我</div>
+                  <div class="word-pinyin">wǒ</div>
+                  <div class="word-arti">saya, aku</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">是</div>
+                  <div class="word-pinyin">shì</div>
+                  <div class="word-arti">adalah</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">学生</div>
+                  <div class="word-pinyin">xuésheng</div>
+                  <div class="word-arti">murid, pelajar, mahasiswa</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ TEKS 3 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 3</div>
+    <div class="dialog-box">
+
+      <!-- 李文: 你好！我叫李文。 -->
+      <div class="dialog-line">
+        <div class="avatar av-li">李</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">李文</span><span class="speaker-pinyin"> (Lǐ Wén)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">你好！我叫李文。</div>
+            <div class="bubble-pinyin">Nǐ hǎo! Wǒ jiào Lǐ Wén.</div>
+            <div class="bubble-arti">Halo! Nama saya Li Wen.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 白家月: 你好！我叫白家月。 -->
+      <div class="dialog-line right bai">
+        <div class="avatar av-bai">白</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">白家月</span><span class="speaker-pinyin"> (Bái Jiāyuè)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">你好！我叫白家月。</div>
+            <div class="bubble-pinyin">Nǐ hǎo! Wǒ jiào Bái Jiāyuè.</div>
+            <div class="bubble-arti">Halo! Nama saya Bai Jiayue.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 李文: 很高兴认识你。 -->
+      <div class="dialog-line">
+        <div class="avatar av-li">李</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">李文</span><span class="speaker-pinyin"> (Lǐ Wén)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">很高兴认识你。</div>
+            <div class="bubble-pinyin">Hěn gāoxìng rènshi nǐ.</div>
+            <div class="bubble-arti">Senang berkenalan denganmu.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 白家月: 认识你我也很高兴。 -->
+      <div class="dialog-line right bai">
+        <div class="avatar av-bai">白</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">白家月</span><span class="speaker-pinyin"> (Bái Jiāyuè)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">认识你我也很高兴。</div>
+            <div class="bubble-pinyin">Rènshi nǐ wǒ yě hěn gāoxìng.</div>
+            <div class="bubble-arti">Senang berkenalan denganmu juga.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arti Per Kata Teks 3 -->
+      <div class="sub-breakdown">
+        <div class="sub-breakdown-title">📖 Arti Per Kata · Teks 3</div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">很</div>
+            <div class="word-pinyin">hěn</div>
+            <div class="word-arti">Sangat</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">高兴</div>
+            <div class="word-pinyin">gāoxìng</div>
+            <div class="word-arti">Senang / Gembira</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">很高兴</div>
+            <div class="word-pinyin">hěn gāoxìng</div>
+            <div class="word-arti">Sangat senang</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">认识</div>
+            <div class="word-pinyin">rènshi</div>
+            <div class="word-arti">Mengenal / Berkenalan</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">很高兴认识你</div>
+            <div class="word-pinyin">hěn gāoxìng rènshi nǐ</div>
+            <div class="word-arti">Senang berkenalan denganmu</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">也</div>
+            <div class="word-pinyin">yě</div>
+            <div class="word-arti">Juga / Pun</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">李文</div>
+            <div class="word-pinyin">Lǐ Wén</div>
+            <div class="word-arti">Nama orang (李=marga Li)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">你好</div>
+            <div class="word-pinyin">nǐ hǎo</div>
+            <div class="word-arti">Halo / Hai</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我叫</div>
+            <div class="word-pinyin">wǒ jiào</div>
+            <div class="word-arti">Nama saya adalah…</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">白家月</div>
+            <div class="word-pinyin">Bái Jiāyuè</div>
+            <div class="word-arti">Nama orang (Bai Jiayue)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">你</div>
+            <div class="word-pinyin">nǐ</div>
+            <div class="word-arti">Kamu</div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ TONGUE TWISTER ══ -->
+  <div>
+    <div class="section-title">👅 Tongue Twister · 绕口令</div>
+    <div class="twister-box">
+      <div class="twister-line">
+        <div class="twister-hanzi">七加一，再减一，加完减完等于几？</div>
+        <div class="twister-pinyin">Qī jiā yī, zài jiǎn yī, jiāwán jiǎnwán děngyú jǐ?</div>
+        <div class="twister-arti">Tujuh tambah satu, lalu kurang satu, setelah ditambah dan dikurang sama dengan berapa?</div>
+      </div>
+      <div class="twister-line">
+        <div class="twister-hanzi">加完减完还是七。</div>
+
+      <div class="twister-pinyin">Jiāwán jiǎnwán háishì qī.</div>
+        <div class="twister-arti">Setelah ditambah dan dikurang hasilnya tetap tujuh.</div>
+      </div>
+
+      <!-- Sub-Breakdown Kosakata Tongue Twister -->
+      <div class="twister-breakdown">
+        <div class="twister-breakdown-title">
+          <span>📖 Arti per Kata · 词汇拆解</span>
+        </div>
+        <div class="twister-grid">
+          <div class="word-card">
+            <div class="word-char">七</div>
+            <div class="word-pinyin">qī</div>
+            <div class="word-arti">tujuh (7)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">加</div>
+            <div class="word-pinyin">jiā</div>
+            <div class="word-arti">tambah, menambah</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">一</div>
+            <div class="word-pinyin">yī</div>
+            <div class="word-arti">satu (1)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">再</div>
+            <div class="word-pinyin">zài</div>
+            <div class="word-arti">lalu, kemudian</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">减</div>
+            <div class="word-pinyin">jiǎn</div>
+            <div class="word-arti">kurang, mengurangi</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">加完</div>
+            <div class="word-pinyin">jiāwán</div>
+            <div class="word-arti">selesai ditambah</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">减完</div>
+            <div class="word-pinyin">jiǎnwán</div>
+            <div class="word-arti">selesai dikurang</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">等于</div>
+            <div class="word-pinyin">děngyú</div>
+            <div class="word-arti">sama dengan</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">几</div>
+            <div class="word-pinyin">jǐ</div>
+            <div class="word-arti">berapa</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">还是</div>
+            <div class="word-pinyin">háishì</div>
+            <div class="word-arti">tetap, masih tetap</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ TOGGLE CONTROLS (DI PALING BAWAH) ══ -->
+  <div class="dialog-toolbar">
+    <div class="toolbar-title">
+      <span class="icon">⚙️</span>
+      <span>Bantuan:</span>
+    </div>
+    <div class="toolbar-buttons">
+      <button id="btnPinyin" class="toggle-switch-btn active" onclick="togglePinyin()" title="Tampilkan / Sembunyikan Pinyin">🔤</button>
+      <button id="btnArti" class="toggle-switch-btn active" onclick="toggleArti()" title="Tampilkan / Sembunyikan Arti Kalimat">🇮🇩</button>
+      <button id="btnVocab" class="toggle-switch-btn active" onclick="toggleVocab()" title="Tampilkan / Sembunyikan Arti Per Kata">📖</button>
+      <button id="btnColor" class="toggle-switch-btn" onclick="toggleColor()" title="Warna-warni Hanzi &amp; Pinyin">🎨</button>
+    </div>
+  </div>
+</div><!-- /wrap -->
+
+<script>
+  // Palet warna kontras & cerah untuk karakter per kata
+  const COLOR_PALETTE = [
+    '#e11d48', // Merah (seperti pada "你 / nǐ")
+    '#16a34a', // Hijau (seperti pada "好 / hǎo")
+    '#2563eb', // Biru royal
+    '#ea580c', // Oranye
+    '#7c3aed', // Ungu
+    '#0891b2', // Cyan / Teal
+    '#c026d3', // Magenta / Pink fuchsia
+    '#ca8a04', // Kuning emas
+    '#4f46e5', // Indigo
+    '#059669', // Zamrud
+    '#d97706', // Amber
+    '#db2777', // Pink cerah
+    '#0284c7', // Sky blue
+    '#9333ea', // Deep violet
+    '#65a30d'  // Lime green
+  ];
+
+  // Finals dan Regex Pinyin untuk mencocokkan suku kata (syllable) Mandarin
+  const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+  const _finals = [
+    _I+_A+'ng', _I+_O+'ng', _U+_A+'ng', _U+_E+'ng',
+    _I+_A+'n', _I+_A+_O, _I+'ng', _U+_A+'i', _U+_A+'n', _U+_E+'n',
+    _A+'ng', _E+'ng', _O+'ng',
+    _A+'i', _E+'i', _A+_O, _O+_U, _A+'n', _E+'n',
+    _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
+    '[üÜv]'+_E, 'er',
+    _A, _O, _E, _I, _U, _V
+  ].join('|');
+  const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')' + '(?:r(?![a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv]))?', 'i');
+
+  function isHanziChar(ch) {
+    return /[\u3007\u4e00-\u9fa5]/.test(ch);
+  }
+
+  // Mewarnai pasangan teks Hanzi dan Pinyin per-karakter / per-kata
+  function colorizePair(hanziText, pinyinText, charColorMap) {
+    if (!hanziText || !pinyinText) return { hanzi: hanziText, pinyin: pinyinText };
+
+    // 1. Ekstrak semua karakter Hanzi dan pastikan punya warna (hindari warna sama saat bersebelahan)
+    const hzList = [];
+    let prevColor = null;
+    for (const ch of hanziText) {
+      if (isHanziChar(ch)) {
+        hzList.push(ch);
+        if (!charColorMap[ch]) {
+          let colorIdx = Object.keys(charColorMap).length % COLOR_PALETTE.length;
+          let candidate = COLOR_PALETTE[colorIdx];
+          if (candidate === prevColor) {
+            candidate = COLOR_PALETTE[(colorIdx + 1) % COLOR_PALETTE.length];
+          }
+          charColorMap[ch] = candidate;
+        }
+        prevColor = charColorMap[ch];
+      }
+    }
+
+    // 2a. Pastikan posisi bersebelahan (termasuk karakter kembar seperti 谢谢/妈妈) tidak pernah sama warna
+    const hzColors = [];
+    let _prevCol = null;
+    for (let i = 0; i < hzList.length; i++) {
+      let col = charColorMap[hzList[i]];
+      if (col === _prevCol) {
+        const baseIdx = Math.max(0, COLOR_PALETTE.indexOf(col));
+        let off = 1;
+        while (off < COLOR_PALETTE.length && COLOR_PALETTE[(baseIdx + off) % COLOR_PALETTE.length] === _prevCol) {
+          off++;
+        }
+        col = COLOR_PALETTE[(baseIdx + off) % COLOR_PALETTE.length];
+      }
+      hzColors.push(col);
+      _prevCol = col;
+    }
+
+    // 2. Beri warna pada tiap karakter Hanzi
+    let outHz = '';
+    let _hzPos = 0;
+    for (const ch of hanziText) {
+      if (isHanziChar(ch)) {
+        outHz += '<span style="color:' + hzColors[_hzPos++] + ';font-weight:700;">' + ch + '</span>';
+      } else {
+        outHz += ch;
+      }
+    }
+
+    // 3. Beri warna pada tiap suku kata Pinyin yang bersesuaian
+    let outPy = '';
+    let hzIdx = 0;
+    let remaining = pinyinText;
+
+    while (remaining.length > 0) {
+      // Lewati akronim alfabetik kapital (seperti "AI")
+      const acronymMatch = remaining.match(/^[A-Z]{2,}(?=[^a-zāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜv]|$)/);
+      if (acronymMatch) {
+        outPy += acronymMatch[0];
+        remaining = remaining.substring(acronymMatch[0].length);
+        continue;
+      }
+
+      // Lewati spasi dan tanda baca
+      const nonLetterMatch = remaining.match(/^[^a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv<]+/);
+      if (nonLetterMatch) {
+        outPy += nonLetterMatch[0];
+        remaining = remaining.substring(nonLetterMatch[0].length);
+        continue;
+      }
+
+      // Cocokkan suku kata pinyin
+      const match = remaining.match(PINYIN_SYLL_RE);
+      if (match) {
+        const syll = match[0];
+        const isErhua = /r$/i.test(syll) &&
+                        !/^[eēéěè]r$/i.test(syll) &&
+                        hzIdx + 1 < hzList.length &&
+                        hzList[hzIdx + 1] === '儿';
+        if (isErhua) {
+          outPy += '<span style="color:' + hzColors[hzIdx] + ';font-weight:700;">' + syll.slice(0, -1) + '</span>' +
+                   '<span style="color:' + (hzColors[hzIdx + 1] || hzColors[hzIdx]) + ';font-weight:700;">r</span>';
+          hzIdx += 2;
+        } else {
+          const pairedColor = hzColors[hzIdx];
+          if (pairedColor) {
+            outPy += '<span style="color:' + pairedColor + ';font-weight:700;">' + syll + '</span>';
+            hzIdx++;
+          } else {
+            outPy += syll;
+          }
+        }
+        remaining = remaining.substring(syll.length);
+      } else {
+        outPy += remaining[0];
+        remaining = remaining.substring(1);
+      }
+    }
+
+    return { hanzi: outHz, pinyin: outPy };
+  }
+
+  function applyColors() {
+    // Inisialisasi peta warna dengan 你 (merah) dan 好 (hijau) sebagai acuan
+    const charColorMap = {
+      '你': '#e11d48', // Merah
+      '好': '#16a34a', // Hijau
+      '现': '#2563eb', // Biru Royal (Xiàn)
+      '在': '#ea580c', // Oranye Terang (zài)
+      '陈': '#0891b2', // Cyan (Chén)
+      '天': '#ca8a04', // Kuning Emas (Tiān)
+      '中': '#7c3aed'  // Ungu (zhōng)
+    };
+
+    // 1. Warnai dialog bubbles
+    document.querySelectorAll('.bubble').forEach(bubble => {
+      const hzEl = bubble.querySelector('.bubble-hanzi');
+      const pyEl = bubble.querySelector('.bubble-pinyin');
+      if (!hzEl || !pyEl) return;
+
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 2. Warnai word cards (arti per kata)
+    document.querySelectorAll('.word-card').forEach(card => {
+      const charEl = card.querySelector('.word-char');
+      const pyEl = card.querySelector('.word-pinyin');
+      if (!charEl || !pyEl) return;
+
+      if (!charEl.dataset.origHtml) charEl.dataset.origHtml = charEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(charEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      charEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 3. Warnai nama pembicara (speaker name)
+    document.querySelectorAll('.speaker-name').forEach(spk => {
+      const hzEl = spk.querySelector('.speaker-hanzi');
+      const pyEl = spk.querySelector('.speaker-pinyin');
+      if (!hzEl || !pyEl) return;
+
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 4. Tongue Twister (jika ada)
+    document.querySelectorAll('.twister-box').forEach(box => {
+      const hzs = box.querySelectorAll('.twister-hanzi');
+      const pys = box.querySelectorAll('.twister-pinyin');
+      hzs.forEach((hzEl, i) => {
+        const pyEl = pys[i];
+        if (!hzEl || !pyEl) return;
+
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+    });
+
+    // 5. Warnai Xiaoyu Classroom items (classroom-item & number-card)
+    //    Elemen ini pakai .bubble-hanzi/.bubble-pinyin, selalu visible di classroom
+    document.querySelectorAll('.classroom-box').forEach(box => {
+      const items = box.querySelectorAll('.item-content, .number-card');
+      items.forEach(item => {
+        const hzEl = item.querySelector('.bubble-hanzi');
+        const pyEl = item.querySelector('.bubble-pinyin');
+        if (!hzEl || !pyEl) return;
+
+        // Simpan teks asli (gunakan textContent agar bersih dari span warna sebelumnya)
+        if (!hzEl.dataset.origText) hzEl.dataset.origText = hzEl.textContent;
+        if (!pyEl.dataset.origText) pyEl.dataset.origText = pyEl.textContent;
+
+        const res = colorizePair(hzEl.dataset.origText, pyEl.dataset.origText, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+    });
+  
+    // 6. Warnai contoh kalimat SPOK (我, 叫, 陈天中)
+    document.querySelectorAll('.spok-wo-hz').forEach(el => {
+      if (!el.dataset.origHtml) el.dataset.origHtml = el.innerHTML;
+      el.innerHTML = '<span style="color:' + (charColorMap['我'] || '#2563eb') + ';font-weight:700;">我</span>';
+    });
+    document.querySelectorAll('.spok-wo-py').forEach(el => {
+      if (!el.dataset.origHtml) el.dataset.origHtml = el.innerHTML;
+      el.innerHTML = '<span style="color:' + (charColorMap['我'] || '#2563eb') + ';font-weight:700;">wǒ</span>';
+    });
+
+    document.querySelectorAll('.spok-jiao-hz').forEach(el => {
+      if (!el.dataset.origHtml) el.dataset.origHtml = el.innerHTML;
+      el.innerHTML = '<span style="color:' + (charColorMap['叫'] || '#ea580c') + ';font-weight:700;">叫</span>';
+    });
+    document.querySelectorAll('.spok-jiao-py').forEach(el => {
+      if (!el.dataset.origHtml) el.dataset.origHtml = el.innerHTML;
+      el.innerHTML = '<span style="color:' + (charColorMap['叫'] || '#ea580c') + ';font-weight:700;">jiào</span>';
+    });
+
+    document.querySelectorAll('.spok-chen-hz').forEach(el => {
+      if (!el.dataset.origHtml) el.dataset.origHtml = el.innerHTML;
+      el.innerHTML = '<span style="color:#0891b2;font-weight:700;">陈</span><span style="color:#ca8a04;font-weight:700;">天</span><span style="color:#7c3aed;font-weight:700;">中</span>';
+    });
+    document.querySelectorAll('.spok-chen-py').forEach(el => {
+      if (!el.dataset.origHtml) el.dataset.origHtml = el.innerHTML;
+      el.innerHTML = '<span style="color:#0891b2;font-weight:700;">Chén</span> <span style="color:#ca8a04;font-weight:700;">Tiān</span><span style="color:#7c3aed;font-weight:700;">zhōng</span>';
+    });
+  }
+
+  function removeColors() {
+    // Kembalikan semua teks ke kondisi asli tanpa span warna
+    const selector = '.bubble-hanzi, .bubble-pinyin, .word-char, .word-pinyin, .speaker-hanzi, .speaker-pinyin, .twister-hanzi, .twister-pinyin, .spok-wo-hz, .spok-wo-py, .spok-jiao-hz, .spok-jiao-py, .spok-chen-hz, .spok-chen-py';
+    document.querySelectorAll(selector).forEach(el => {
+      if (el.dataset.origHtml) {
+        el.innerHTML = el.dataset.origHtml;
+      } else if (el.dataset.origText) {
+        el.textContent = el.dataset.origText;
+      }
+      el.style.color = '';
+      el.style.fontWeight = '';
+    });
+  }
+
+  function updateToggleUI() {
+    const s = cl => document.body.classList.contains(cl);
+    const set = (id, cls) => {
+      const b = document.getElementById(id);
+      if (!b) return;
+      b.classList.toggle('active', s(cls));
+    };
+    set('btnPinyin', 'show-pinyin');
+    set('btnArti', 'show-arti');
+    set('btnVocab', 'show-vocab');
+    set('btnColor', 'show-color');
+  }
+
+  function togglePinyin() {
+    document.body.classList.toggle('show-pinyin');
+    localStorage.setItem('mandarin_show_pinyin', document.body.classList.contains('show-pinyin') ? '1' : '0');
+    updateToggleUI();
+  }
+
+  function toggleArti() {
+    document.body.classList.toggle('show-arti');
+    localStorage.setItem('mandarin_show_arti', document.body.classList.contains('show-arti') ? '1' : '0');
+    updateToggleUI();
+  }
+
+  function toggleVocab() {
+    // Pilih elemen yang saat ini terlihat di tengah-atas viewport
+    const anchor = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 3);
+    // Simpan posisi viewport-nya (jarak dari atas layar)
+    const viewportOffset = anchor ? anchor.getBoundingClientRect().top : 0;
+    // Simpan posisi absolut dalam dokumen sebelum toggle
+    const docOffsetBefore = anchor ? anchor.getBoundingClientRect().top + window.scrollY : window.scrollY;
+
+    document.body.classList.toggle('show-vocab');
+    localStorage.setItem('mandarin_show_vocab', document.body.classList.contains('show-vocab') ? '1' : '0');
+    updateToggleUI();
+
+    // Setelah DOM berubah, hitung posisi absolut baru elemen tersebut
+    // lalu scroll agar elemen kembali ke viewport offset yang sama
+    if (anchor) {
+      const docOffsetAfter = anchor.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({ top: docOffsetAfter - viewportOffset, behavior: 'instant' });
+    }
+  }
+
+  function toggleColor() {
+    document.body.classList.toggle('show-color');
+    const on = document.body.classList.contains('show-color');
+    localStorage.setItem('mandarin_show_color', on ? '1' : '0');
+    on ? applyColors() : removeColors();
+    updateToggleUI();
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('mandarin_show_pinyin') === '1' || localStorage.getItem('mandarin_show_pinyin') === null) {
+      document.body.classList.add('show-pinyin');
+    } else {
+      document.body.classList.remove('show-pinyin');
+    }
+    if (localStorage.getItem('mandarin_show_arti') === '1' || localStorage.getItem('mandarin_show_arti') === null) {
+      document.body.classList.add('show-arti');
+    } else {
+      document.body.classList.remove('show-arti');
+    }
+    if (localStorage.getItem('mandarin_show_vocab') !== '0') {
+      document.body.classList.add('show-vocab');
+    } else {
+      document.body.classList.remove('show-vocab');
+    }if (localStorage.getItem('mandarin_show_color') === '1') {
+      document.body.classList.add('show-color');
+      applyColors();
+    }
+    updateToggleUI();
+    initBabAudio();
+  });
+
+  // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+  let chineseVoice = null;
+  function getChineseVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    if (chineseVoice) return chineseVoice;
+    const voices = window.speechSynthesis.getVoices();
+    const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+    chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                || voices.find(v => isMainland(v))
+                || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+    return chineseVoice;
+  }
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.onvoiceschanged = () => {
+      chineseVoice = null;
+      getChineseVoice();
+    };
+  }
+
+  function playWord(hanzi, pinyin) {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const textToSpeak = (hanzi || pinyin || '').trim();
+    if (!textToSpeak) return;
+    const u = new SpeechSynthesisUtterance(textToSpeak);
+    u.lang = 'zh-CN';
+    u.rate = 0.75;
+    const v = getChineseVoice();
+    if (v) u.voice = v;
+    window.speechSynthesis.speak(u);
+  }
+
+  function playPinyin(text) {
+    playWord(text, text);
+  }
+  function initBabAudio() {
+    const bind = (el, getText) => {
+      if (!el || el.dataset.audioBound || el.hasAttribute('onclick')) return;
+      const txt = getText();
+      if (!txt || !/[\u4e00-\u9fff]/.test(txt)) return;
+      el.dataset.audioBound = '1';
+      el.style.cursor = 'pointer';
+      if (!el.title) el.title = 'Klik untuk mendengar audio';
+      el.addEventListener('click', (e) => {
+        e.stopPropagation();
+        playWord(getText());
+      });
+    };
+
+    document.querySelectorAll('.bubble').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.word-card').forEach(el => {
+      const hz = el.querySelector('.word-char');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.number-card').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.bubble-hanzi').forEach(el => {
+      if (!el.closest('.bubble') && !el.closest('.number-card')) {
+        bind(el, () => el.textContent.trim());
+      }
+    });
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Belajar Bahasa Mandarin</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;600;700&family=Poppins:wght@300;400;600;700&display=swap');
+
+    :root {
+      --primary: #c0392b;
+      --secondary: #8e44ad;
+      --gold: #f39c12;
+      --dark: #2c3e50;
+      --bg: #f4f6f9;
+      --card-bg: #ffffff;
+      --text: #2d3436;
+      --sub: #636e72;
+      --radius: 16px;
+      --shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ── HEADER HERO ── */
+    header {
+      background: linear-gradient(135deg, #1e272e 0%, #2c3e50 100%);
+      color: #fff;
+      text-align: center;
+      padding: 3.5rem 1.5rem 3rem;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '汉语学习';
+      position: absolute;
+      font-size: 9rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.04);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      white-space: nowrap;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 0.3rem 1rem;
+      border-radius: 20px;
+      margin-bottom: 0.8rem;
+    }
+    header h1 {
+      font-size: 2.3rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      font-size: 1rem;
+      color: #cbd5e1;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    /* ── CONTAINER ── */
+    .container {
+      max-width: 960px;
+      margin: 1.5rem auto 2rem;
+      padding: 0 1.5rem;
+      width: 100%;
+      flex: 1;
+    }
+
+    .section-header {
+      margin-bottom: 1.8rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .section-header h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+    .section-header span {
+      font-size: 0.85rem;
+      color: var(--sub);
+    }
+
+    /* ── CHAPTER GRID ── */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid rgba(0,0,0,0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      position: relative;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+    }
+
+    .card-top {
+      padding: 1.8rem 1.6rem 1.2rem;
+      position: relative;
+      color: #fff;
+    }
+    .card-top.bab1 {
+      background: linear-gradient(135deg, #c0392b 0%, #8e1a12 100%);
+    }
+    .card-top.bab2 {
+      background: linear-gradient(135deg, #8e44ad 0%, #5b2c6f 100%);
+    }
+    .card-top.bab3 {
+      background: linear-gradient(135deg, #2980b9 0%, #1a5276 100%);
+    }
+    .card-top.bab4 {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    }
+    .card-top.bab5 {
+      background: linear-gradient(135deg, #d35400 0%, #a04000 100%);
+    }
+    .card-top.bab6 {
+      background: linear-gradient(135deg, #2980b9 0%, #1a5276 100%);
+    }
+    .btn-bab6 {
+      background: #2980b9;
+      color: #fff;
+    }
+    .btn-bab6:hover {
+      background: #1a5276;
+    }
+    .card-top.bab7 {
+      background: linear-gradient(135deg, #be123c 0%, #881337 100%);
+    }
+    .btn-bab7 {
+      background: #be123c;
+      color: #fff;
+    }
+    .btn-bab7:hover {
+      background: #881337;
+    }
+    .card-top.bab8 {
+      background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+    }
+    .btn-bab8 {
+      background: #0d9488;
+      color: #fff;
+    }
+    .btn-bab8:hover {
+      background: #0f766e;
+    }
+    .card-top.bab9 {
+      background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%);
+    }
+    .btn-bab9 {
+      background: #4f46e5;
+      color: #fff;
+    }
+    .btn-bab9:hover {
+      background: #3730a3;
+    }
+    .card-top.bab10 {
+      background: linear-gradient(135deg, #e06055 0%, #b83a30 100%);
+    }
+    .btn-bab10 {
+      background: #e06055;
+      color: #fff;
+    }
+    .btn-bab10:hover {
+      background: #b83a30;
+    }
+    .card-top.bab11 {
+      background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+    }
+    .btn-bab11 {
+      background: #0284c7;
+      color: #fff;
+    }
+    .btn-bab11:hover {
+      background: #0369a1;
+    }
+    .card-top.bab12 {
+      background: linear-gradient(135deg, #c2410c 0%, #9a3412 100%);
+    }
+    .btn-bab12 {
+      background: #c2410c;
+      color: #fff;
+    }
+    .btn-bab12:hover {
+      background: #9a3412;
+    }
+    .card-top.bab13 {
+      background: linear-gradient(135deg, #15803d 0%, #166534 100%);
+    }
+    .btn-bab13 {
+      background: #15803d;
+      color: #fff;
+    }
+    .btn-bab13:hover {
+      background: #166534;
+    }
+    .card-top.bab14 {
+      background: linear-gradient(135deg, #be123c 0%, #881337 100%);
+    }
+    .btn-bab14 {
+      background: #be123c;
+      color: #fff;
+    }
+    .btn-bab14:hover {
+      background: #881337;
+    }
+    .card-top.bab15 {
+      background: linear-gradient(135deg, #c2410c 0%, #9a3412 100%);
+    }
+    .btn-bab15 {
+      background: #c2410c;
+      color: #fff;
+    }
+    .btn-bab15:hover {
+      background: #9a3412;
+    }
+    .card-top.bab16 {
+      background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+    }
+    .btn-bab16 {
+      background: #d97706;
+      color: #fff;
+    }
+    .btn-bab16:hover {
+      background: #b45309;
+    }
+    .card-top.bab17 {
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    }
+    .btn-bab17 {
+      background: #2563eb;
+      color: #fff;
+    }
+    .btn-bab17:hover {
+      background: #1d4ed8;
+    }
+    .card-top.bab18 {
+      background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+    }
+    .btn-bab18 {
+      background: #0d9488;
+      color: #fff;
+    }
+    .btn-bab18:hover {
+      background: #0f766e;
+    }
+    .card-top.coming-soon {
+      background: linear-gradient(135deg, #718093 0%, #2f3640 100%);
+    }
+
+    .card-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      opacity: 0.85;
+      margin-bottom: 0.3rem;
+    }
+    .card-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+    .card-subtitle {
+      font-size: 0.95rem;
+      opacity: 0.9;
+      font-family: 'Noto Sans SC', sans-serif;
+    }
+
+    .card-body {
+      padding: 1.5rem 1.6rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      flex: 1;
+    }
+    .feature-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      line-height: 1.4;
+    }
+    .feature-list li span.icon {
+      font-size: 1rem;
+      line-height: 1.2;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 1rem;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.75rem 1.2rem;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .btn-bab1 {
+      background: #c0392b;
+      color: #fff;
+    }
+    .btn-bab1:hover {
+      background: #a93226;
+    }
+    .btn-bab2 {
+      background: #8e44ad;
+      color: #fff;
+    }
+    .btn-bab2:hover {
+      background: #763693;
+    }
+    .btn-bab3 {
+      background: #2980b9;
+      color: #fff;
+    }
+    .btn-bab3:hover {
+      background: #1f618d;
+    }
+    .btn-bab4 {
+      background: #059669;
+      color: #fff;
+    }
+    .btn-bab4:hover {
+      background: #047857;
+    }
+    .btn-bab5 {
+      background: #d35400;
+      color: #fff;
+    }
+    .btn-bab5:hover {
+      background: #a04000;
+    }
+    .btn-disabled {
+      background: #e2e8f0;
+      color: #94a3b8;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.8rem; }
+      header p { font-size: 0.9rem; }
+      .container { padding: 0 1rem; margin-top: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge">Buku Pembelajaran</div>
+  <h1>🈶 Mandarin Learning Hub</h1>
+  <p>Pilih materi bab di bawah ini untuk memulai latihan percakapan, membaca hanzi, dan menghafal kosakata.</p>
+</header>
+
+<div class="container">
+  <div class="section-header">
+    <h2>Daftar Bab Pembelajaran</h2>
+    <span>Total 5 Bab Tersedia</span>
+  </div>
+
+  <div class="grid">
+
+    <!-- ══ BAB 1 ══ -->
+    <div class="card">
+      <div class="card-top bab1">
+        <div class="card-tag">Pelajaran 1 · 第一课</div>
+        <div class="card-title">Bab 1</div>
+        <div class="card-subtitle">AI小语，你好！ (AI Xiǎoyǔ, nǐ hǎo! · AI Xiaoyu, Halo!)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>3 Dialog:</strong> Sapaan guru &amp; murid, terima kasih (谢谢), perpisahan (再见).</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>19 Kosakata:</strong> Arti per kata lengkap dengan Pinyin dan Hanzi.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Tokoh Utama (主要人物):</strong> Profil lengkap 11 karakter (AI Xiaoyu, Guru Wang, Mahasiswa &amp; Keluarga Beijing).</div>
+          </li>
+          <li>
+            <span class="icon">🏫</span>
+            <div><strong>Classroom Language (课堂用语):</strong> 14 ungkapan kelas untuk guru (10 ungkapan) dan siswa (4 ungkapan).</div>
+          </li>
+                    <li>
+            <span class="icon">📝</span>
+            <div><strong>Workbook 生词 (20 Kosakata):</strong> Kosakata buku latihan HSK 1 (茶, 狗, 猫, 菜, 杯子, 学生, 老师, 鸡蛋, 面包, 电脑, dsb).</div>
+          </li>
+          <li>
+            <span class="icon">👅</span>
+            <div><strong>Tongue Twister:</strong> 绕口令 (Latihan nada ma, má, mǎ, mà).</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab1.html" class="btn btn-bab1">Mulai Belajar Bab 1 →</a>
+          <a href="Workbookbab/WorkBookBab1.html" class="btn" style="background:#d35400;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 1 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 2 ══ -->
+    <div class="card">
+      <div class="card-top bab2">
+        <div class="card-tag">Pelajaran 2 · 第二课</div>
+        <div class="card-title">Bab 2</div>
+        <div class="card-subtitle">我叫李文 (Wǒ jiào Lǐ Wén · Saya Bernama Li Wen)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>3 Dialog:</strong> Tanya nama, salah orang (对不起/没关系), dan senang berkenalan (很高兴认识你).</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>24 Kosakata:</strong> Kata ganti, kata kerja 是/叫, perkenalan, dan kata sifat 高兴.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Karakter Baru:</strong> 陈天中, 白家月, dan 李文 (Lǐ Wén).</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Xiaoyu's Classroom:</strong> Pola kalimat penting (你叫什么名字 / 我叫白家月 / 我是学生).</div>
+          </li>
+          <li>
+            <span class="icon">👅</span>
+            <div><strong>Tongue Twister:</strong> 绕口令 (七加一，再减一，加完减完还是七).</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab2.html" class="btn btn-bab2">Mulai Belajar Bab 2 →</a>
+          <a href="Workbookbab/WorkBookBab2.html" class="btn" style="background:#7c3aed;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 2 (j, q, x) 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 3 ══ -->
+    <div class="card">
+      <div class="card-top bab3">
+        <div class="card-tag">Pelajaran 3 · 第三课</div>
+        <div class="card-title">Bab 3</div>
+        <div class="card-subtitle">我是中国人 (Wǒ shì Zhōngguórén · Saya Orang Tiongkok)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>3 Dialog:</strong> Asal negara (中国人/法国人), menanyakan pacar (这是谁 / 哪国人), dan telepon keluarga (工作还忙吗).</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>36 Kosakata:</strong> Negara, bahasa, partikel 的, kata tanya 谁 &amp; 哪, hubungan/keluarga, dan kata kerja/sifat.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Karakter:</strong> 李文, 白家月, 安妮, 陈天中, 王一飞, dan 王一雪.</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Xiaoyu's Classroom (7 Bagian):</strong> Pola 是/不是, frasa &amp; penghilangan 的 (我老师), tanya 吗, latihan percakapan (你是哪国人/她是谁), serta bacaan deskripsi (读一读).</div>
+          </li>
+          <li>
+            <span class="icon">👅</span>
+            <div><strong>Tongue Twister:</strong> 绕口令 (四是四，十是十，十四是十四，四十是四十).</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab3.html" class="btn btn-bab3">Mulai Belajar Bab 3 →</a>
+          <a href="Workbookbab/WorkBookBab3.html" class="btn" style="background:#0369a1;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 3 (zh, ch, sh) 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 4 ══ -->
+    <div class="card">
+      <div class="card-top bab4">
+        <div class="card-tag">Pelajaran 4 · 第四课</div>
+        <div class="card-title">Bab 4</div>
+        <div class="card-subtitle">我有两个孩子 (Wǒ yǒu liǎng gè háizi · Saya Punya Dua Anak)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>3 Dialog:</strong> Jumlah murid (二十个学生), anggota keluarga (几口人/四口人), dan usia anak (几岁/多大).</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>38 Kosakata:</strong> Kata tanya 多少/几/多大, satuan 个/口/岁, angka, dan hubungan keluarga/anak.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Karakter:</strong> 刘明, 王一雪, dan 杨同乐 (Yáng Tónglè).</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Xiaoyu's Classroom &amp; Soal Pemahaman:</strong> Angka (0–9.999), 二 vs 两, 几 vs 多少, dialog jumlah keluarga/saudara, &amp; soal pemahaman Teks 3.</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab4.html" class="btn btn-bab4">Mulai Belajar Bab 4 →</a>
+          <a href="Workbookbab/WorkBookBab4.html" class="btn" style="background:#15803d;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 4 (Tone Sandhi &amp; Nada Netral) 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 5 ══ -->
+    <div class="card">
+      <div class="card-top bab5">
+        <div class="card-tag">Pelajaran 5 · 第五课</div>
+        <div class="card-title">Bab 5</div>
+        <div class="card-subtitle">今天我休息 (Jīntiān wǒ xiūxi · Hari Ini Saya Istirahat)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>3 Dialog:</strong> Tanggal &amp; hari (今天几号/星期几), kemampuan memasak (你会做饭吗/面条儿/饺子), dan komputer baru pulang kerja (下班/新电脑/真好看).</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>28 Kosakata:</strong> Tanggal/bulan/hari, kemampuan 会/做饭, masakan 面条儿/饺子/菜, dan kata kerja/sifat 下班/新/电脑/好看/喜欢.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Karakter:</strong> 王一雪 (Wáng Yīxuě), 刘明 (Liú Míng), dan 杨同乐 (Yáng Tónglè).</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Xiaoyu's Classroom (3 Sesi) &amp; Soal Pemahaman:</strong> Tanggal/bulan/hari, 会/不会, tanya jawab komputer baru, bacaan tanggal lengkap (2025年), &amp; soal pemahaman Teks 2 &amp; 3.</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab5.html" class="btn btn-bab5">Mulai Belajar Bab 5 →</a>
+          <a href="Workbookbab/WorkBookBab5.html" class="btn" style="background:#ea580c;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 5 (Tone Sandhi "不" &amp; "一") 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 6 ══ -->
+    <div class="card">
+      <div class="card-top bab6">
+        <div class="card-tag">Pelajaran 6 · 第六课</div>
+        <div class="card-title">Bab 6</div>
+        <div class="card-subtitle">你的手机号是多少？ (Nǐ de shǒujī hào shì duōshao? · Berapa Nomor Ponselmu?)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>3 Dialog:</strong> Bertukar nomor ponsel (手机号/多少), rencana belanja ke supermarket (超市/牛奶), dan makan malam keluarga + naik taksi (西安饭店/包子/米饭/出租车).</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>40 Kosakata:</strong> 手机号, 多少, 好的, 明天, 去, 哪儿, 想, 超市, 买, 东西, 牛奶, 我们, 吃, 晚饭, 包子, 非常, 好吃, 米饭, 坐, 出租车, dan lainnya.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Karakter:</strong> 王一雪, 杨同乐, 陈天中, 白家月, 刘明, 刘小雪, &amp; 刘小明.</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Xiaoyu's Classroom:</strong> Pola menyatakan tujuan (去 + tempat + aktivitas), transportasi (坐 + kendaraan), &amp; pola tanya "怎么去...".</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab6.html" class="btn btn-bab6">Mulai Belajar Bab 6 →</a>
+          <a href="Workbookbab/WorkBookBab6.html" class="btn" style="background:#2980b9;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 6 (Nomor Telepon &amp; yāo) 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 7 ══ -->
+    <div class="card">
+      <div class="card-top bab7">
+        <div class="card-tag">Pelajaran 7 · 第七课</div>
+        <div class="card-title">Bab 7</div>
+        <div class="card-subtitle">我晚上六点半下班 (Wǒ wǎnshang liù diǎn bàn xiàbān · Saya Pulang Kerja Jam 6:30 Malam)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>3 Dialog:</strong> Menanyakan jam &amp; janji temu (现在几点 / 两点见吧), ajakan bioskop vs kuliah (看电影 / 四点半下课), dan telepon jadwal kerja &amp; belanja (喂 / 医院上班 / 十分钟后去).</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>37 Kosakata:</strong> Jam/menit (点/分/半/刻/差/分钟), waktu (早上/上午/下午/晚上/后), tempat (家里/医院/店里), dan aktivitas (有课/上课/看电影/上班/下班).</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Karakter:</strong> 白家月 (Bái Jiāyuè), 安妮 (Ānnī), 李文 (Lǐ Wén), 王一雪 (Wáng Yīxuě), &amp; 刘明 (Liú Míng).</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Xiaoyu's Classroom:</strong> Latihan membaca nyaring, dialog jadwal, &amp; partikel penegasan "呢" (serta Pencocokan Waktu pemanasan sebelum Teks 1).</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab7.html" class="btn btn-bab7">Mulai Belajar Bab 7 →</a>
+          <a href="Workbookbab/WorkBookBab7.html" class="btn" style="background:#be123c;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 7 (Inisial Berembus) 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 8 ══ -->
+    <div class="card">
+      <div class="card-top bab8">
+        <div class="card-tag">Pelajaran 8 · 第八课</div>
+        <div class="card-title">Bab 8</div>
+        <div class="card-subtitle">我爸爸也在医院工作 (Wǒ bàba yě zài yīyuàn gōngzuò · Papa Saya Juga Bekerja di Rumah Sakit)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>3 Dialog:</strong> Melihat anak kucing di rumah Wang Yifei (房间外有一只小猫 / 桌子下), janji bertemu di kampus &amp; makan siang (学校书店前见吧 / 吃午饭), dan percakapan dokter di RS (大医院病人多 / 两个医生).</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>40+ Kosakata:</strong> 医院, 工作, 爸爸, 也, 在, 房间, 外, 只, 小, 猫, 漂亮, 没, 看见, 桌子, 下, 书店, 前, 能, 到, 吃, 午饭, 病人, 多, 医生, 非常, 忙, 是的, 对.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Karakter:</strong> 白家月 (Bái Jiāyuè), 陈天中 (Chén Tiānzhōng), 李文 (Lǐ Wén), 刘明 (Liú Míng), &amp; 胡医生 (Hú Yīshēng).</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Kotak Biru, Kotak Merah &amp; Xiaoyu's Classroom:</strong> Rumus $S + 去 + Tempat + Aktivitas$, perbandingan dua fungsi "在" (di tempat vs sedang beraktivitas: 爸爸在医院工作 vs 爸爸在工作), kata posisi (方位词), kata bantu modal 能 (néng), dan penguat derajat 非常 (fēicháng).</div>
+          </li>
+          <li>
+            <span class="icon">👅</span>
+            <div><strong>Tongue Twister &amp; Latihan:</strong> 绕口令 (白猫与黑猫) serta latihan komprehensif 选词填空 &amp; 连词成句.</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab8.html" class="btn btn-bab8">Mulai Belajar Bab 8 →</a>
+          <a href="Workbookbab/WorkBookBab8.html" class="btn" style="background:#4f46e5;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 8 (Lokasi &amp; Profesi) 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 9 ══ -->
+    <div class="card">
+      <div class="card-top bab9">
+        <div class="card-tag">Pelajaran 9 · 第九课</div>
+        <div class="card-title">Bab 9</div>
+        <div class="card-subtitle">我明天上午在学校学习 (Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí · Besok Pagi Saya Belajar di Sekolah)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>3 Dialog:</strong> Janji nonton bioskop di depan kampus (学校前边有一家电影院 / 七点电影院外边见), mencari buku Mandarin di atas kursi (椅子上有一本中文书 / 第二本 / 明天上午在学校学习), dan jadwal kegiatan akhir pekan (白天读书 / 晚上去外边唱歌 / 做饭看电视玩狗).</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>25+ Kosakata:</strong> 前边, 边, 家, 电影院, 那个, 外边, 见, 椅子, 上, 本, 书, 那, 第, 学习, 做, 白天, 读书, 和, 朋友, 唱, 歌, 好听, 电视, 狗, 玩.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Karakter:</strong> 李文 (Lǐ Wén), 白家月 (Bái Jiāyuè), 陈天中 (Chén Tiānzhōng), 王一雪 (Wáng Yīxuě), &amp; 杨同乐 (Yáng Tónglè).</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Xiaoyu's Classroom &amp; Tata Bahasa:</strong> Urutan keterangan waktu &amp; tempat (Waktu di Depan, Tempat di Belakang: $S + Waktu + 在 Tempat + Aktivitas$) serta pembentukan bilangan urutan/tingkat dengan "第" (dì).</div>
+          </li>
+          <li>
+            <span class="icon">👅</span>
+            <div><strong>Tongue Twister &amp; Latihan:</strong> 绕口令 (四是四，十是十) latihan pelafalan konsonan $s$ dan $sh$ serta Comprehensive Exercises (Pilihan Kata A–E &amp; Pembahasan).</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab9.html" class="btn btn-bab9">Mulai Belajar Bab 9 →</a>
+          <a href="Workbookbab/WorkBookBab9.html" class="btn" style="background:#0d9488;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 9 (Waktu &amp; Tempat) 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 10 ══ -->
+    <div class="card">
+      <div class="card-top bab10">
+        <div class="card-tag">Pelajaran 10 · 第十课</div>
+        <div class="card-title">Bab 10</div>
+        <div class="card-subtitle">这儿的苹果真便宜！ (Zhèr de píngguǒ zhēn piányi! · Apel di Sini Sangat Murah!)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>3 Dialog:</strong> Membeli cangkir di toko kelontong (请问有杯子吗 / 这些五块钱一个 / 我买这个吧), membeli apel di toko buah (水果真不少 / 两斤苹果 / 三块五一斤 / 这儿的苹果真便宜), dan membeli baju di toko pakaian (这家商店的衣服真多 / 一百元怎么样 / 好看也不贵 / 小雪能穿买一件吧).</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>25+ Kosakata:</strong> 衣服, 便宜, 苹果, 穿, 杯子, 商店, 这边, 多少, 钱, 块, 这些, 那些, 买, 水果, 真, 少, 斤, 多, 件, 百, 元, 怎么样, 好看, 贵, 小雪, 能.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Karakter:</strong> 王一雪 (Wáng Yīxuě), 售货员 (Shòuhuòyuán / Pramuniaga), 李文 (Lǐ Wén), &amp; 白家月 (Bái Jiāyuè).</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Xiaoyu's Classroom &amp; Tata Bahasa:</strong> Kalimat seru &amp; pujian dengan kata keterangan "真" (zhēn + Adjektiva!), satuan mata uang lisan vs tulisan (块 vs 元, angka pecahan koma 三块五), serta satuan berat tradisional 斤 (1 斤 = 500g).</div>
+          </li>
+          <li>
+            <span class="icon">👅</span>
+            <div><strong>Tongue Twister &amp; Latihan:</strong> 绕口令 (吃葡萄不吐葡萄皮) latihan artikulasi serta Comprehensive Exercises (Latihan Isi Rumpang Kosakata Belanja &amp; Pembahasan).</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab10.html" class="btn btn-bab10">Mulai Belajar Bab 10 →</a>
+          <a href="Workbookbab/WorkBookBab10.html" class="btn" style="background:#b83a30;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 10 (Harga &amp; Belanja) 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 11 ══ -->
+    <div class="card">
+      <div class="card-top bab11">
+        <div class="card-tag">Pelajaran 11 · 第十一课</div>
+        <div class="card-title">Bab 11</div>
+        <div class="card-subtitle">我读大学呢 (Wǒ dú dàxué ne · Saya Sedang Kuliah)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>Percakapan Nyata:</strong> Percakapan di jalan mencari restoran, menanyakan kondisi, serta kegiatan yang sedang berlangsung.</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>Kosakata Bab 11:</strong> 开车, 睡觉, 问, 饭店, 找, 大学生, 喂, 正在, 坐车, 呢, dll.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Karakter:</strong> 王一飞 (Wáng Yīfēi) &amp; 李文 (Lǐ Wén).</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Xiaoyu's Classroom &amp; Tata Bahasa:</strong> Kalimat tanya positif-negatif 正反问 (pola x + 不/没 + x) baik untuk kata kerja maupun kata sifat.</div>
+          </li>
+          <li>
+            <span class="icon">🔥</span>
+            <div><strong>Warm-Up &amp; Interaktif:</strong> Mencocokkan gambar ilustrasi, audio Web Speech API, serta 4 tombol toggle dock (Pinyin, Terjemahan, Kosakata, Mode Warna).</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab11.html" class="btn btn-bab11">Mulai Belajar Bab 11 →</a>
+          <a href="Workbookbab/WorkBookBab11.html" class="btn" style="background:#0284c7;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 11 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 12 ══ -->
+    <div class="card">
+      <div class="card-top bab12">
+        <div class="card-tag">Pelajaran 12 · 第十二课</div>
+        <div class="card-title">Bab 12</div>
+        <div class="card-subtitle">昨天下雪了 (Zuótiān xià xuě le · Kemarin Turun Salju)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">💬</span>
+            <div><strong>Percakapan Cuaca &amp; Sakit:</strong> Menanyakan cuaca kemarin &amp; hari ini serta kondisi sakit dan berobat ke dokter.</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>Kosakata Bab 12:</strong> 昨天, 天气, 怎么样, 下雪, 冷, 生病, 看病, 医院, 身体, 医生, 水, 喝, 休息, dll.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Karakter:</strong> 陈天中 (Chén Tiānzhōng), 李文 (Lǐ Wén), &amp; 王老师 (Wáng lǎoshī).</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Xiaoyu's Classroom &amp; Tata Bahasa:</strong> Partikel modal perubahan kondisi <strong>了</strong> (change of state $A \rightarrow B$), derajat tinggi <strong>太……了</strong>, serta pertanyaan <strong>怎么样</strong>.</div>
+          </li>
+          <li>
+            <span class="icon">🔥</span>
+            <div><strong>Warm-Up &amp; Interaktif:</strong> Mencocokkan gambar payung, orang kedinginan, terbaring sakit, dokter, salju, dan gelas air, audio native, &amp; 4 floating toggle switch.</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab12.html" class="btn btn-bab12">Mulai Belajar Bab 12 →</a>
+          <a href="Workbookbab/WorkBookBab12.html" class="btn" style="background:#9a3412;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 12 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 13 ══ -->
+    <div class="card">
+      <div class="card-top bab13">
+        <div class="card-tag">Pelajaran 13 · 第十三课</div>
+        <div class="card-title">Bab 13</div>
+        <div class="card-subtitle">请给我一杯茶 (Qǐng gěi wǒ yì bēi chá · Tolong Beri Saya Secangkir Teh)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">🍵</span>
+            <div><strong>Permintaan Sopan:</strong> Memesan minuman dan meminta sesuatu menggunakan pola <strong>请给我……</strong>.</div>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div><strong>Kosakata Warm-Up:</strong> 面包, 蛋糕, 说, 给, 茶, 一半, 请, 杯, 苹果.</div>
+          </li>
+          <li>
+            <span class="icon">🎓</span>
+            <div><strong>Catatan Kosakata &amp; Nada:</strong> Perbedaan <strong>半个苹果</strong> vs <strong>一半苹果</strong> serta perubahan nada angka <strong>一</strong> (yī → yì / yí).</div>
+          </li>
+          <li>
+            <span class="icon">🔥</span>
+            <div><strong>Warm-Up &amp; Interaktif:</strong> Mencocokkan 6 gambar (tangan memberi buku, roti, pelayan, berbicara, teh hijau, setengah apel), audio native, &amp; 4 floating toggle switch.</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab13.html" class="btn btn-bab13">Mulai Belajar Bab 13 →</a>
+          <a href="Workbookbab/WorkBookBab13.html" class="btn" style="background:#166534;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 13 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 14 ══ -->
+    <div class="card">
+      <div class="card-top bab14">
+        <div class="card-tag">Pelajaran 14 · 第十四课</div>
+        <div class="card-title">Bab 14</div>
+        <div class="card-subtitle">我看了一个电影 (Wǒ kànle yí gè diànyǐng · Saya Menonton Sebuah Film)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">🎬</span>
+            <div><strong>Partikel Aspek 了 (2):</strong> Menyatakan tindakan sudah terjadi/selesai (<strong>看了一个电影</strong>) dan bentuk negatifnya dengan <strong>没</strong>.</div>
+          </li>
+          <li>
+            <span class="icon">🧩</span>
+            <div><strong>Kata Kerja Terpisah (离合词):</strong> Penggunaan gabung &amp; pisah seperti <strong>睡觉 → 睡了觉</strong>, <strong>上课 → 上中文课</strong>, <strong>说话 → 说了很多话</strong>.</div>
+          </li>
+          <li>
+            <span class="icon">👥</span>
+            <div><strong>Kata Keterangan 都 &amp; Kata Ganti:</strong> Penggunaan <strong>都</strong> (semua) dan perbedaan <strong>他们 / 她们 / 它们</strong>.</div>
+          </li>
+          <li>
+            <span class="icon">🔥</span>
+            <div><strong>Warm-Up, 3 Teks Dialog &amp; Latihan:</strong> Dilengkapi audio TTS Mandarin, 4 floating toggle switch, dan latihan komprehensif.</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab14.html" class="btn btn-bab14">Mulai Belajar Bab 14 →</a>
+          <a href="Workbookbab/WorkBookBab14.html" class="btn" style="background:#881337;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 14 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 15 ══ -->
+    <div class="card">
+      <div class="card-top bab15">
+        <div class="card-tag">Pelajaran 15 · 第十五课</div>
+        <div class="card-title">Bab 15</div>
+        <div class="card-subtitle">大兴机场见！ (Dàxīng Jīchǎng jiàn! · Sampai Jumpa di Bandara Daxing!)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">✈️</span>
+            <div><strong>Rencana Perjalanan &amp; Beijing:</strong> Kosakata perjalanan dan mengenal ibu kota Tiongkok, <strong>北京</strong>.</div>
+          </li>
+          <li>
+            <span class="icon">🔗</span>
+            <div><strong>Kalimat Majemuk “……，还/也……”:</strong> Menghubungkan dua pernyataan (<strong>这些菜都好吃，还很好看</strong>).</div>
+          </li>
+          <li>
+            <span class="icon">🥢</span>
+            <div><strong>Budaya Meja Makan Tiongkok:</strong> Mengenal budaya menjamu tamu (<strong>劝饭</strong>) dan kosakata <strong>爱</strong>, <strong>哪个</strong>.</div>
+          </li>
+          <li>
+            <span class="icon">🔥</span>
+            <div><strong>Warm-Up, Teks 1 &amp; Latihan:</strong> Dilengkapi audio TTS Mandarin, 4 floating toggle switch, dan latihan pemahaman.</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab15.html" class="btn btn-bab15">Mulai Belajar Bab 15 →</a>
+          <a href="Workbookbab/WorkBookBab15.html" class="btn" style="background:#9a3412;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 15 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 16 ══ -->
+    <div class="card">
+      <div class="card-top bab16">
+        <div class="card-tag">HSK 2 · Pelajaran 1 · 第一课</div>
+        <div class="card-title">Bab 16</div>
+        <div class="card-subtitle">她请我们吃了北京烤鸭 (Tā qǐng wǒmen chīle Běijīng Kǎoyā · Dia Mentraktir Kami Makan Bebek Panggang Beijing)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">🦆</span>
+            <div><strong>Penjemputan &amp; Wisata di Beijing:</strong> Kosakata perjalanan, meminta bantuan, dan kuliner khas <strong>北京烤鸭</strong>.</div>
+          </li>
+          <li>
+            <span class="icon">✨</span>
+            <div><strong>Pola Penekanan “是……的”:</strong> Menekankan waktu, tempat, cara, pelaku, atau tujuan (<strong>我们是来旅游的</strong>).</div>
+          </li>
+          <li>
+            <span class="icon">🔗</span>
+            <div><strong>Kalimat Berantai (兼语句) &amp; Partikel “吧”:</strong> Pola <strong>请 / 让 / 叫</strong> dan partikel dugaan <strong>……吧？</strong></div>
+          </li>
+          <li>
+            <span class="icon">🔥</span>
+            <div><strong>Warm-Up, Teks 1–4 &amp; Latihan:</strong> Lengkap dengan TTS Mandarin, 4 floating toggle switch, dan deskripsi gambar.</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab16.html" class="btn btn-bab16">Mulai Belajar Bab 16 →</a>
+          <a href="Workbookbab/WorkBookBab16.html" class="btn" style="background:#b45309;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 16 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 17 ══ -->
+    <div class="card">
+      <div class="card-top bab17">
+        <div class="card-tag">HSK 2 · Pelajaran 2 · 第二课</div>
+        <div class="card-title">Bab 17</div>
+        <div class="card-subtitle">还是打车去北大吧 (Háishi dǎchē qù Běidà ba · Sebaiknya Kita Naik Taksi ke Universitas Peking)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">🚕</span>
+            <div><strong>Transportasi &amp; Kampus Beida:</strong> Bertanya arah, naik taksi (打车), dan mengenal kampus ternama <strong>北京大学</strong>.</div>
+          </li>
+          <li>
+            <span class="icon">🎯</span>
+            <div><strong>Pola Pilihan “还是……吧”:</strong> Menyatakan pilihan atau keputusan yang dianggap lebih baik (<strong>我们还是打车去吧</strong>).</div>
+          </li>
+          <li>
+            <span class="icon">🔢</span>
+            <div><strong>Angka Perkiraan “多” &amp; Atributif:</strong> Penggunaan <strong>多</strong> pada kelipatan 10 vs satuan (<strong>四万多名</strong> / <strong>五块多</strong>) dan klausa atributif <strong>……的 + 名词</strong>.</div>
+          </li>
+          <li>
+            <span class="icon">🔥</span>
+            <div><strong>Warm-Up, Teks 1–4 &amp; Latihan:</strong> Lengkap dengan audio TTS Mandarin, 4 floating toggle switch, dan latihan komprehensif.</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab17.html" class="btn btn-bab17">Mulai Belajar Bab 17 →</a>
+          <a href="Workbookbab/WorkBookBab17.html" class="btn" style="background:#1d4ed8;color:#fff;margin-top:0.45rem;">Buka Workbook Bab 17 📝</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BAB 18 ══ -->
+    <div class="card">
+      <div class="card-top bab18">
+        <div class="card-tag">HSK 2 · Pelajaran 3 · 第三课</div>
+        <div class="card-title">Bab 18</div>
+        <div class="card-subtitle">我想去西安旅游 (Wǒ xiǎng qù Xī'ān lǚyóu · Saya Ingin Pergi Berwisata ke Xi'an)</div>
+      </div>
+      <div class="card-body">
+        <ul class="feature-list">
+          <li>
+            <span class="icon">🏯</span>
+            <div><strong>Rencana Liburan &amp; Kota Xi'an:</strong> Bertanya alasan dengan <strong>为什么</strong>, percakapan keluarga, dan mengenal wisata kota kuno <strong>西安</strong> (钟楼, 兵马俑, 大雁塔, 城墙).</div>
+          </li>
+          <li>
+            <span class="icon">🎯</span>
+            <div><strong>Pelengkap Hasil (结果补语):</strong> Menyatakan hasil tindakan (<strong>做好了</strong>, <strong>吃完饭了</strong>), bentuk negatif (<strong>没吃完</strong> tanpa 了), dan 3 bentuk kalimat tanya.</div>
+          </li>
+          <li>
+            <span class="icon">🔁</span>
+            <div><strong>Reduplikasi Kata Kerja (动词重叠 1 &amp; 2):</strong> Pola aksi singkat <strong>A(一)A</strong> / <strong>ABAB</strong> / <strong>AAB</strong> serta bentuk lampau <strong>A了A</strong> / <strong>AB了一下</strong> / <strong>A了AB</strong>.</div>
+          </li>
+          <li>
+            <span class="icon">🔥</span>
+            <div><strong>Warm-Up, Teks 1–4 &amp; Latihan:</strong> Lengkap dengan audio TTS Mandarin, 4 floating toggle switch, dan latihan komprehensif.</div>
+          </li>
+        </ul>
+        <div class="card-footer">
+          <a href="Bab/Bab18.html" class="btn btn-bab18">Mulai Belajar Bab 18 →</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

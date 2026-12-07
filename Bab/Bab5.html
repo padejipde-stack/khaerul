@@ -1,0 +1,3413 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dialog Bahasa Mandarin - Bab 5: 今天我休息 (Jīntiān wǒ xiūxi)</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary:      #d35400;
+      --primary-dark: #a04000;
+      --primary-soft: rgba(211, 84, 0, 0.08);
+      --gold:         #f39c12;
+      --bg:           #f4f6f9;
+      --card-bg:      #ffffff;
+      --text:         #2d3436;
+      --sub:          #636e72;
+      --border:       #e2e8f0;
+      --radius:       16px;
+      --shadow:       0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 3rem;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '对话';
+      position: absolute;
+      font-size: 11rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.05);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      position: relative;
+    }
+    header p {
+      margin-top: 0.35rem;
+      font-size: 0.88rem;
+      opacity: 0.88;
+      position: relative;
+    }
+    header .bab {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      border-radius: 20px;
+      padding: 0.2rem 0.95rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-top: 0.65rem;
+      position: relative;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    /* ── NAVBAR ── */
+    .nav-bar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .nav-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      color: #334155;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.42rem 0.85rem;
+      border-radius: 10px;
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .nav-home-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      transform: translateX(-2px);
+    }
+    .nav-home-btn svg {
+      color: var(--primary);
+    }
+    .nav-tabs {
+      display: inline-flex;
+      background: #f1f5f9;
+      padding: 0.25rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      gap: 0.2rem;
+    }
+    .nav-tab {
+      text-decoration: none;
+      color: #64748b;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.4rem 0.95rem;
+      border-radius: 9px;
+      transition: all 0.2s ease;
+    }
+    .nav-tab:hover {
+      color: #1e293b;
+    }
+    .nav-tab.active {
+      background: #ffffff;
+      color: var(--primary);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+    .nav-pager-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+    .nav-pager-btn.next {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    .nav-pager-btn.next:hover {
+      background: var(--primary-dark);
+      transform: translateX(2px);
+    }
+    .nav-pager-btn.prev {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid var(--border);
+    }
+    .nav-pager-btn.prev:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      transform: translateX(-2px);
+    }
+
+    /* ── WRAPPER ── */
+    .wrap {
+      max-width: 860px;
+      margin: 1.5rem auto 2.5rem;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+
+    /* ── SECTION TITLE ── */
+    .section-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* ── DIALOG BOX ── */
+    .dialog-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+
+    /* ── DIALOG LINE ── */
+    .dialog-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+    }
+    .dialog-line.right {
+      flex-direction: row-reverse;
+    }
+
+    /* ── AVATARS ── */
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    }
+    .av-xue    { background: linear-gradient(135deg, #27ae60, #1e8449); }
+    .av-liu    { background: linear-gradient(135deg, #1e3799, #0c2461); }
+    .av-yang   { background: linear-gradient(135deg, #6c5ce7, #4834d4); }
+    .av-wang   { background: linear-gradient(135deg, #c0392b, #8e1a12); }
+    .av-chen   { background: linear-gradient(135deg, #8e44ad, #5b2c6f); }
+    .av-bai    { background: linear-gradient(135deg, #16a085, #0e6655); }
+    .av-li     { background: linear-gradient(135deg, #e67e22, #d35400); }
+    .av-anni   { background: linear-gradient(135deg, #e84393, #fd79a8); }
+    .av-xiaoyu { background: linear-gradient(135deg, #f39c12, #d68910); }
+
+    .bubble-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      max-width: 82%;
+    }
+    .dialog-line.right .bubble-wrap {
+      align-items: flex-end;
+    }
+
+    .speaker-name {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--sub);
+      padding: 0 0.3rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .speaker-pinyin {
+      display: none;
+      font-weight: 500;
+      color: #64748b;
+    }
+    body.show-pinyin .speaker-pinyin {
+      display: inline;
+    }
+
+    /* ── BUBBLES ── */
+    .bubble {
+      padding: 0.75rem 1.1rem;
+      border-radius: 0 16px 16px 16px;
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      color: var(--text);
+      line-height: 1.5;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+    }
+    .dialog-line.right .bubble {
+      border-radius: 16px 0 16px 16px;
+      border-color: transparent;
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    }
+    .dialog-line.liu .bubble {
+      background: linear-gradient(135deg, #1e3799, #0c2461);
+    }
+    .dialog-line.xue .bubble {
+      background: linear-gradient(135deg, #27ae60, #1e8449);
+    }
+    .dialog-line.yang .bubble {
+      background: linear-gradient(135deg, #6c5ce7, #4834d4);
+    }
+
+    .bubble-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+    .bubble-pinyin {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #64748b;
+      margin-top: 0.3rem;
+      display: none;
+    }
+    .bubble-arti {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: #475569;
+      margin-top: 0.35rem;
+      padding-top: 0.35rem;
+      border-top: 1px dashed rgba(0, 0, 0, 0.12);
+      display: none;
+    }
+
+    .dialog-line.right .bubble .bubble-pinyin {
+      color: rgba(255, 255, 255, 0.85);
+    }
+    .dialog-line.right .bubble .bubble-arti {
+      color: rgba(255, 255, 255, 0.95);
+      border-top-color: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Active visibility state */
+    body.show-pinyin .bubble-pinyin { display: block; }
+    body.show-arti .bubble-arti { display: block; }
+    .quiz-options em, .quiz-arti { display: none; }
+    body.show-pinyin .quiz-options em { display: inline; }
+    body.show-arti .quiz-arti { display: inline; }
+    .opt-py-wrap, .opt-arti { display: none; }
+    body.show-pinyin .opt-py-wrap { display: inline; }
+    body.show-arti .opt-arti { display: inline; }
+    body:not(.show-pinyin) .opt-arti .opt-sep { display: none; }
+    body:not(.show-pinyin) .opt-arti::before { content: "— "; }
+
+    /* ── SUB-BREAKDOWN (ARTI PER KATA) ── */
+    .sub-breakdown {
+      margin-top: 1.2rem;
+      padding-top: 1.2rem;
+      border-top: 1.5px dashed var(--border);
+      display: none; /* Controlled by body.show-vocab */
+    }
+    body.show-vocab .sub-breakdown {
+      display: block;
+    }
+    .sub-breakdown-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+      gap: 0.85rem;
+    }
+    .word-card {
+      background: #f8fafc;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      padding: 0.95rem 0.75rem;
+      text-align: center;
+      border-top: 4px solid var(--primary);
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .word-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      background: #ffffff;
+    }
+    .word-char {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.2;
+    }
+    .word-pinyin {
+      font-size: 0.76rem;
+      color: #64748b;
+      font-weight: 600;
+      margin-top: 0.25rem;
+      display: none;
+    }
+    body.show-pinyin .word-pinyin { display: block; }
+    .word-arti {
+      font-size: 0.8rem;
+      color: var(--text);
+      margin-top: 0.35rem;
+      line-height: 1.35;
+      display: none;
+    }
+    body.show-arti .word-arti { display: block; }
+
+    
+    /* ── XIAOYU'S CLASSROOM BREAKDOWN (ARTI PER KATA) ── */
+    .char-breakdown {
+      display: none;
+      margin-top: 0.85rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--border);
+    }
+    body.show-vocab .char-breakdown {
+      display: block;
+    }
+    .char-breakdown-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.55rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .char-breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+      gap: 0.55rem;
+    }
+    .char-breakdown-grid .word-card {
+      background: #ffffff;
+      padding: 0.65rem 0.5rem;
+      border-top: 3px solid var(--primary);
+      border-radius: 10px;
+    }
+    .char-breakdown-grid .word-char {
+      font-size: 1.35rem;
+    }
+    .char-breakdown-grid .word-pinyin {
+      font-size: 0.75rem;
+    }
+    .char-breakdown-grid .word-arti {
+      font-size: 0.75rem;
+    }
+
+    /* ── XIAOYU'S CLASSROOM ── */
+    .classroom-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      border-left: 5px solid var(--gold);
+    }
+    .classroom-header {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+    }
+    .classroom-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #b7791f;
+      background: #fefcbf;
+      padding: 0.2rem 0.65rem;
+      border-radius: 12px;
+      margin-bottom: 0.25rem;
+    }
+    .classroom-desc {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .classroom-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .classroom-group-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 0.35rem;
+      padding-bottom: 0.25rem;
+      border-bottom: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .classroom-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 0.85rem 1.1rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .classroom-item:hover {
+      border-color: #cbd5e1;
+      transform: translateX(3px);
+    }
+    /* Pinyin di classroom selalu tampil (tidak ikut toggle show-pinyin) */
+    .classroom-box .bubble-pinyin { display: none; }
+    body.show-pinyin .classroom-box .bubble-pinyin { display: block; }
+    .classroom-box .bubble-hanzi  { color: var(--primary-dark); }
+    /* Color mode: hapus override primary-dark agar span warna terlihat */
+    body.show-color .classroom-box .bubble-hanzi { color: var(--text); }
+    body.show-color .classroom-box .bubble-pinyin { color: var(--sub); }
+    .item-number {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+    .item-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      flex: 1;
+    }
+
+    /* ── NUMBER CARDS (XIAOYU'S CLASSROOM) ── */
+    .number-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+      gap: 0.65rem;
+    }
+    .number-grid.wide {
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    }
+    .number-card {
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 0.75rem 0.6rem;
+      text-align: center;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .number-card:hover {
+      border-color: #cbd5e1;
+      transform: translateY(-2px);
+      background: #ffffff;
+    }
+    .number-card .bubble-hanzi {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.25;
+    }
+    .number-card .bubble-pinyin {
+      font-size: 0.78rem;
+      color: #64748b;
+      font-weight: 600;
+      margin-top: 0.25rem;
+    }
+    .number-card .bubble-arti {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 0.25rem;
+      padding-top: 0.25rem;
+      border-top: 1px dashed rgba(0, 0, 0, 0.12);
+    }
+
+    /* ── DIALOG TOOLBAR (FIXED FLOATING DOCK) ── */
+    .dialog-toolbar {
+      position: fixed;
+      bottom: 1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 2rem);
+      max-width: 720px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15), 0 1px 3px rgba(0, 0, 0, 0.08);
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+    .toolbar-title {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .toolbar-title .icon {
+      font-size: 1rem;
+    }
+    .toolbar-buttons {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      background: #f1f5f9;
+      color: #64748b;
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.75rem;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+    .toggle-switch-btn:hover {
+      background: #e2e8f0;
+      color: #334155;
+    }
+    .toggle-switch-btn .switch-icon {
+      font-size: 0.95rem;
+    }
+    .toggle-switch-btn .status-badge {
+      font-size: 0.65rem;
+      padding: 0.12rem 0.42rem;
+      border-radius: 12px;
+      background: #cbd5e1;
+      color: #475569;
+      transition: all 0.2s ease;
+    }
+    .toggle-switch-btn.active {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #10b981;
+    }
+    .toggle-switch-btn.active .status-badge {
+      background: #10b981;
+      color: #ffffff;
+    }
+
+    .btn-text-mobile { display: none; }
+
+    /* ── RESPONSIVE MOBILE ── */
+    
+    /* ── MOBILE GLOBAL OVERFLOW & TEXT PROTECTION ── */
+    html, body {
+      overflow-x: clip;
+      max-width: 100vw;
+    }
+    code, pre {
+      word-break: break-word !important;
+      overflow-wrap: break-word !important;
+      white-space: pre-wrap !important;
+    }
+    .classroom-item, .classroom-desc, .classroom-intro {
+      max-width: 100%;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+    .item-content {
+      min-width: 0;
+      flex: 1;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 600px) {
+      .btn-text-desktop { display: none; }
+      .btn-text-mobile { display: inline; }
+      header { padding: 2rem 1rem 1.6rem; }
+      header h1 { font-size: 1.55rem; }
+      header::before { font-size: 8rem; }
+      .wrap { margin: 1.2rem auto 2rem; padding: 0 0.8rem; gap: 1.4rem; }
+      .dialog-box { padding: 1.1rem 0.9rem; }
+      .dialog-line { gap: 0.65rem; }
+      .avatar { width: 38px; height: 38px; font-size: 0.9rem; }
+      .bubble-wrap { max-width: 86%; }
+      .bubble { padding: 0.6rem 0.85rem; }
+      .bubble-hanzi { font-size: 1.12rem; }
+      .bubble-pinyin { font-size: 0.8rem; }
+      .bubble-arti { font-size: 0.78rem; }
+
+      /* Breakdown 2 symmetrical columns on mobile */
+      .breakdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.65rem;
+      }
+      .word-card { padding: 0.75rem 0.5rem; }
+      .word-char { font-size: 1.5rem; }
+      .word-pinyin { font-size: 0.72rem; }
+      .word-arti { font-size: 0.74rem; }
+
+      /* Mobile Navbar */
+      .nav { padding: 0.5rem 0.75rem; }
+      .nav-home-btn span.label { display: none; }
+      .nav-tab { padding: 0.35rem 0.7rem; font-size: 0.78rem; }
+      .nav-pager-btn { padding: 0.38rem 0.75rem; font-size: 0.78rem; }
+
+      /* Mobile Toolbar: clean floating pill at bottom */
+      .dialog-toolbar {
+        bottom: 0.8rem;
+        width: calc(100% - 1.2rem);
+        padding: 0.5rem 0.6rem;
+      }
+      .toolbar-title { display: none; }
+      .toolbar-buttons {
+        width: 100%;
+        justify-content: space-between;
+        gap: 0.35rem;
+      }
+      .toggle-switch-btn {
+        flex: 1;
+        padding: 0.42rem 0.35rem;
+        font-size: 0.74rem;
+        gap: 0.25rem;
+      }
+      .toggle-switch-btn .status-badge {
+        font-size: 0.62rem;
+        padding: 0.08rem 0.32rem;
+      }
+      .classroom-box { padding: 1.1rem 0.9rem; }
+      .classroom-item { padding: 0.75rem 0.85rem; gap: 0.65rem; }
+      .char-breakdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.5rem;
+      }
+      .number-grid { grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+      .number-grid.wide { grid-template-columns: repeat(2, 1fr); }
+      .number-card { padding: 0.6rem 0.4rem; }
+      .number-card .bubble-hanzi { font-size: 1.2rem; }
+      .number-card .bubble-pinyin { font-size: 0.72rem; }
+      .number-card .bubble-arti { font-size: 0.75rem; }
+    }
+
+    /* â”€â”€ COLOR MODE â”€â”€ */
+    .toggle-switch-btn.color-btn.active { background:#fefce8; color:#b45309; border-color:#f59e0b; }
+    .toggle-switch-btn.color-btn.active .status-badge { background:#f59e0b; color:#fff; }
+
+    /* â”€â”€ TOGGLE BUTTONS (SYMBOLS ONLY) â”€â”€ */
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.45rem 0.75rem;
+      border-radius: 12px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+    .toggle-switch-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      border-color: #94a3b8;
+      transform: translateY(-1px);
+    }
+    .toggle-switch-btn.active {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #10b981;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
+    }
+    .toggle-switch-btn#btnColor.active {
+      background: #fef3c7;
+      color: #b45309;
+      border-color: #f59e0b;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+    }
+
+    /* â”€â”€ COLOR MODE HIGHLIGHTING â”€â”€ */
+    body.show-color .dialog-line.right .bubble {
+      background: #ffffff !important;
+      color: var(--text) !important;
+      border: 1.5px solid var(--border) !important;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04) !important;
+    }
+    body.show-color .dialog-line.right .bubble .bubble-pinyin {
+      color: #64748b !important;
+    }
+    body.show-color .dialog-line.right .bubble .bubble-arti {
+      color: #475569 !important;
+      border-top-color: rgba(0, 0, 0, 0.12) !important;
+    }
+  
+    
+    .nav-side-left {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+    .nav-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .nav-side-right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+  
+    @media (max-width: 600px) {
+      .classroom-header {
+        align-items: flex-start;
+        gap: 0.65rem;
+      }
+      .classroom-item {
+        align-items: flex-start;
+        gap: 0.65rem;
+        padding: 0.75rem 0.6rem;
+      }
+      .item-number {
+        width: 24px;
+        height: 24px;
+        font-size: 0.75rem;
+        flex-shrink: 0;
+      }
+      .item-content {
+        min-width: 0;
+        flex: 1;
+        width: 100%;
+      }
+      .spok-formula {
+        font-size: 0.75rem;
+        padding: 0.5rem 0.5rem;
+        gap: 0.25rem;
+      }
+      .spok-chip {
+        font-size: 0.72rem;
+        padding: 0.15rem 0.4rem;
+      }
+      [style*="grid-template-columns"] {
+        max-width: 100%;
+      }
+    }
+
+      .bubble-pinyin, .speaker-pinyin, .word-pinyin, .twister-pinyin, .selection-pinyin, .obj-py, .inline-py, .inline-pinyin, .opt-py, .vocab-py, .dialog-py, .dialog5-pinyin, .soal-py, .dialog-soal-py, .soal-option-py, .erhua-py, .pair-py, .match-py, .cloze-py, .pair-box-py, .phonetic-pinyin, .phonetic-pinyin-toned, .tone-opt-pinyin, .quiz-options em, .comp-quiz-badge em { font-style: normal !important; }
+  </style>
+</head>
+<body class="show-pinyin show-arti show-vocab">
+
+<header>
+  <h1>🈶 Dialog Bahasa Mandarin</h1>
+  <p>Latihan percakapan · 对话练习</p>
+  <div class="bab">Bab 5 — 今天我休息 (Jīntiān wǒ xiūxi) · Hari Ini Saya Istirahat</div>
+  <div style="margin-top:0.55rem;">
+    <a href="../Workbookbab/WorkBookBab5.html" style="display:inline-flex;align-items:center;gap:0.35rem;background:rgba(255,255,255,0.22);color:#fff;text-decoration:none;padding:0.3rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:600;border:1px solid rgba(255,255,255,0.4);transition:all 0.2s ease;">
+      📝 Buka Workbook Bab 5 (Tone Sandhi "不" &amp; "一") →
+    </a>
+  </div>
+</header>
+
+<!-- nav bar -->
+<nav class="nav-bar">
+  <div class="nav">
+    <div class="nav-side-left">
+      <a href="Bab4.html" class="nav-pager-btn prev" title="Kembali ke Bab 4">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        <span>Bab 4</span>
+      </a>
+    </div>
+    <div class="nav-center">
+      <a href="../index.html" class="nav-home-btn" title="Kembali ke Daftar Bab">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        <span class="label">Menu Utama</span>
+      </a>
+    </div>
+    <div class="nav-side-right">
+      <a href="Bab6.html" class="nav-pager-btn next" title="Lanjut ke Bab 6">
+        <span>Bab 6</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══ MATERI PEMBELAJARAN LESSON 5: WAKTU & AKTIVITAS HARIAN ══ -->
+  <div>
+    <div class="section-title">🎯 Materi Pembelajaran · Lesson 5 (Waktu &amp; Aktivitas Harian)</div>
+    <div class="classroom-box" style="border-left-color: var(--primary);">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu" style="background: linear-gradient(135deg, var(--primary), var(--primary-dark));">五</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background: #ffedd5; color: var(--primary-dark);">Materi Pembelajaran Lesson 5 · 学习要点</div>
+          <div class="classroom-desc">Gambar tersebut adalah materi pembelajaran bahasa Mandarin untuk Lesson 5 dengan tema waktu dan aktivitas harian. Berikut adalah penjelasan lengkap mengenai poin-poin yang ada di dalam gambar:</div>
+        </div>
+      </div>
+
+      <div class="classroom-list">
+        <!-- 1. Kalimat Utama (Judul Pelajaran) -->
+        <div class="classroom-group-title">
+          <span>🌟 1. Kalimat Utama (Judul Pelajaran) · 核心句</span>
+        </div>
+        <div class="classroom-item" style="border-left: 4px solid var(--primary); background: #fffaf5;">
+          <div class="item-number" style="background: var(--primary); color: #fff;">1</div>
+          <div class="item-content">
+            <div style="font-size: 0.8rem; font-weight: 600; color: var(--primary); margin-bottom: 0.25rem;">Kalimat Utama:</div>
+            <div class="bubble-hanzi" style="font-size: 1.45rem;">今天我休息</div>
+            <div class="bubble-pinyin" style="font-size: 0.92rem;">Jīntiān wǒ xiūxi</div>
+            <div class="bubble-arti" style="font-size: 0.88rem; color: #334155;">Hari ini aku istirahat / libur (I'm off today)</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">今天</div>
+                  <div class="word-pinyin">jīntiān</div>
+                  <div class="word-arti">hari ini</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">我</div>
+                  <div class="word-pinyin">wǒ</div>
+                  <div class="word-arti">aku / saya</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">休息</div>
+                  <div class="word-pinyin">xiūxi</div>
+                  <div class="word-arti">istirahat / libur</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Kosakata Keterangan Waktu (Hari) -->
+        <div class="classroom-group-title">
+          <span>🕒 2. Kosakata Keterangan Waktu (Hari) · 时间词（日）</span>
+        </div>
+        <div style="font-size: 0.85rem; color: #475569; margin: 0.1rem 0 0.4rem 0.2rem;">
+          Bagian ini menunjukkan kosakata yang berkaitan dengan hari/waktu relatif:
+        </div>
+        <div class="number-grid wide">
+          <!-- 前天 -->
+          <div class="number-card">
+            <div style="font-size: 0.7rem; color: #94a3b8; margin-bottom: 0.15rem; font-weight: 600;">-2 HARI</div>
+            <div class="bubble-hanzi">前天</div>
+            <div class="bubble-pinyin">qiántiān</div>
+            <div class="bubble-arti">Kemarin lusa</div>
+          </div>
+          <!-- 昨天 -->
+          <div class="number-card">
+            <div style="font-size: 0.7rem; color: #94a3b8; margin-bottom: 0.15rem; font-weight: 600;">-1 HARI</div>
+            <div class="bubble-hanzi">昨天</div>
+            <div class="bubble-pinyin">zuótiān</div>
+            <div class="bubble-arti">Kemarin</div>
+          </div>
+          <!-- 今天 -->
+          <div class="number-card" style="border-color: var(--primary); background: #fffaf5; box-shadow: 0 2px 8px rgba(211, 84, 0, 0.12);">
+            <div style="font-size: 0.7rem; color: var(--primary); margin-bottom: 0.15rem; font-weight: 700;">HARI INI</div>
+            <div class="bubble-hanzi" style="color: var(--primary-dark);">今天</div>
+            <div class="bubble-pinyin">jīntiān</div>
+            <div class="bubble-arti">Hari ini</div>
+          </div>
+          <!-- 明天 -->
+          <div class="number-card">
+            <div style="font-size: 0.7rem; color: #94a3b8; margin-bottom: 0.15rem; font-weight: 600;">+1 HARI</div>
+            <div class="bubble-hanzi">明天</div>
+            <div class="bubble-pinyin">míngtiān</div>
+            <div class="bubble-arti">Besok</div>
+          </div>
+          <!-- 后天 -->
+          <div class="number-card">
+            <div style="font-size: 0.7rem; color: #94a3b8; margin-bottom: 0.15rem; font-weight: 600;">+2 HARI</div>
+            <div class="bubble-hanzi">后天</div>
+            <div class="bubble-pinyin">hòutiān</div>
+            <div class="bubble-arti">Besok lusa</div>
+          </div>
+        </div>
+
+        <!-- 3. Kosakata Tambahan & Frasa -->
+        <div class="classroom-group-title">
+          <span>📚 3. Kosakata Tambahan &amp; Frasa · 补充词汇与短语</span>
+        </div>
+        <div class="number-grid wide">
+          <!-- 放假 -->
+          <div class="number-card">
+            <div class="bubble-hanzi">放假</div>
+            <div class="bubble-pinyin">fàngjià</div>
+            <div class="bubble-arti">Libur / cuti</div>
+          </div>
+          <!-- 天 -->
+          <div class="number-card">
+            <div class="bubble-hanzi">天</div>
+            <div class="bubble-pinyin">tiān</div>
+            <div class="bubble-arti">Hari (satuan waktu)</div>
+          </div>
+          <!-- 一天 -->
+          <div class="number-card">
+            <div class="bubble-hanzi">一天</div>
+            <div class="bubble-pinyin">yìtiān</div>
+            <div class="bubble-arti">Satu hari</div>
+          </div>
+          <!-- 两天 -->
+          <div class="number-card">
+            <div class="bubble-hanzi">两天</div>
+            <div class="bubble-pinyin">liǎngtiān</div>
+            <div class="bubble-arti">Dua hari</div>
+          </div>
+        </div>
+        <div style="background: #f8fafc; border: 1.5px dashed #cbd5e1; border-radius: 12px; padding: 0.75rem 1rem; font-size: 0.83rem; color: #334155; line-height: 1.5; margin-top: 0.3rem;">
+          📌 <strong>Catatan Penting:</strong> Penggunaan <em>两 (liǎng)</em> digunakan untuk menyatakan jumlah/kuantitas angka 2 sebelum satuan (misal: <strong>两天</strong> = dua hari, bukan <s>二天</s>).
+        </div>
+
+        <!-- 4. Pola Kalimat / Objectives (Tujuan Pembelajaran) -->
+        <div class="classroom-group-title">
+          <span>📐 4. Pola Kalimat / Objectives (Tujuan Pembelajaran) · 句型与语法</span>
+        </div>
+        <div style="font-size: 0.85rem; color: #475569; margin: 0.1rem 0 0.4rem 0.2rem;">
+          Di bagian bawah terdapat panduan struktur tata bahasa (grammar) dasar mengenai penempatan keterangan waktu dalam kalimat:
+        </div>
+
+        <!-- Pola 1: Subjek + Keterangan Waktu + ... -->
+        <div class="classroom-item" style="border-left: 4px solid #3b82f6;">
+          <div class="item-number" style="background: #3b82f6; color: #fff;">A</div>
+          <div class="item-content">
+            <div style="font-size: 0.92rem; font-weight: 700; color: #1e40af; margin-bottom: 0.25rem;">
+              Subjek + Keterangan Waktu + ...
+            </div>
+            <div style="font-size: 0.82rem; color: #64748b; margin-bottom: 0.45rem;">
+              Contoh struktur: <em>Saya hari ini...</em>
+            </div>
+            <div style="background: #eff6ff; border-radius: 10px; padding: 0.7rem 0.9rem; border: 1px solid #bfdbfe;">
+              <div class="bubble-hanzi" style="font-size: 1.22rem; color: #1e3a8a;">我今天休息。</div>
+              <div class="bubble-pinyin" style="font-size: 0.85rem; color: #475569;">Wǒ jīntiān xiūxi.</div>
+              <div class="bubble-arti" style="font-size: 0.82rem; color: #1e293b;">Saya hari ini istirahat / libur.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pola 2: Keterangan Waktu + Subjek + ... -->
+        <div class="classroom-item" style="border-left: 4px solid #10b981;">
+          <div class="item-number" style="background: #10b981; color: #fff;">B</div>
+          <div class="item-content">
+            <div style="font-size: 0.92rem; font-weight: 700; color: #065f46; margin-bottom: 0.25rem;">
+              Keterangan Waktu + Subjek + ...
+            </div>
+            <div style="font-size: 0.82rem; color: #64748b; margin-bottom: 0.45rem;">
+              Contoh struktur: <em>Hari ini saya istirahat / Jīntiān wǒ xiūxi</em>
+            </div>
+            <div style="background: #ecfdf5; border-radius: 10px; padding: 0.7rem 0.9rem; border: 1px solid #a7f3d0;">
+              <div class="bubble-hanzi" style="font-size: 1.22rem; color: #064e3b;">今天我休息。</div>
+              <div class="bubble-pinyin" style="font-size: 0.85rem; color: #475569;">Jīntiān wǒ xiūxi.</div>
+              <div class="bubble-arti" style="font-size: 0.82rem; color: #1e293b;">Hari ini saya istirahat / libur.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ LATIHAN KOSAKATA SEBELUM TEKS 1 ══ -->
+  <div>
+    <div class="section-title">🔑 Kosakata Kunci · 关键词语</div>
+    <div class="classroom-box" style="border-left-color: var(--primary);">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu" style="background: linear-gradient(135deg, var(--primary), var(--primary-dark));">语</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background: #ffedd5; color: var(--primary-dark);">Rangkuman Materi Waktu &amp; Kosakata · 核心知识</div>
+          <div class="classroom-desc">Berikut adalah rangkuman lengkap mengenai keseluruhan materi tanggal, bulan, dan tahun beserta kosakata yang ada di halaman tersebut:</div>
+        </div>
+      </div>
+
+      <div class="classroom-list">
+        <!-- 1. Pola Penulisan Tanggal -->
+        <div class="classroom-group-title">
+          <span>📅 1. Pola Penulisan Tanggal (Kecil → Besar vs Besar → Kecil) · 日期书写顺序</span>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.85rem; margin-top: 0.15rem;">
+          <!-- Pola Kecil -> Besar -->
+          <div class="classroom-item" style="border-left: 4px solid #3b82f6; background: #f0f7ff;">
+            <div class="item-number" style="background: #3b82f6; color: #fff;">1</div>
+            <div class="item-content">
+              <div style="font-size: 0.9rem; font-weight: 700; color: #1d4ed8; margin-bottom: 0.25rem;">
+                Kecil → Besar (Urutan dari yang spesifik ke umum)
+              </div>
+              <div style="font-size: 0.83rem; color: #475569; margin-bottom: 0.45rem;">
+                Urutan: <strong>hari → tanggal → bulan → tahun</strong>
+              </div>
+              <div style="background: #ffffff; border-radius: 8px; padding: 0.55rem 0.85rem; border: 1px solid #bfdbfe; font-size: 0.85rem; color: #1e293b;">
+                <strong>Contoh:</strong> Senin, 19 Oktober 2026
+              </div>
+            </div>
+          </div>
+
+          <!-- Pola Besar -> Kecil -->
+          <div class="classroom-item" style="border-left: 4px solid var(--primary); background: #fffaf5;">
+            <div class="item-number" style="background: var(--primary); color: #fff;">2</div>
+            <div class="item-content">
+              <div style="font-size: 0.9rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 0.25rem;">
+                Besar → Kecil (Urutan standar bahasa Mandarin)
+              </div>
+              <div style="font-size: 0.83rem; color: #475569; margin-bottom: 0.45rem;">
+                Urutan: <strong>tahun (年) → bulan (月) → tanggal (日/号) → hari (星期)</strong>
+              </div>
+              <div style="background: #ffffff; border-radius: 8px; padding: 0.55rem 0.85rem; border: 1px solid #fed7aa; font-size: 0.85rem;">
+                <div class="bubble-hanzi" style="font-size: 1.15rem; font-weight: 700; color: var(--primary-dark);">二〇二六年十月十九日 星期一</div>
+                <div class="bubble-pinyin" style="font-size: 0.8rem; color: #64748b;">èr líng èr liù nián shí yuè shíjiǔ rì xīngqīyī</div>
+                <div style="font-size: 0.8rem; color: #475569; margin-top: 0.2rem;">Senin, 19 Oktober 2026 (2026年10月19日 星期一)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Kosakata Penunjuk Waktu & Angka (Samping Kiri) -->
+        <div class="classroom-group-title">
+          <span>⏰ 2. Kosakata Penunjuk Waktu &amp; Angka (Samping Kiri) · 时间词与数字</span>
+        </div>
+        <div style="font-size: 0.85rem; color: #475569; margin: 0.1rem 0 0.2rem 0.2rem;">
+          Bagian ini menunjukkan cara membaca bulan dan tahun dalam bahasa Mandarin:
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.75rem;">
+          <!-- 二月 -->
+          <div class="classroom-item" style="border-left: 4px solid #8e44ad; background: #faf5ff;">
+            <div class="item-number" style="background: #8e44ad; color: #fff;">月</div>
+            <div class="item-content">
+              <div class="bubble-hanzi" style="font-size: 1.25rem; font-weight: 700;">二月</div>
+              <div class="bubble-pinyin" style="font-size: 0.85rem;">èr yuè</div>
+              <div class="bubble-arti" style="font-size: 0.85rem; color: #334155; margin-top: 0.2rem;">
+                <strong>Bulan 2 (Februari)</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- 一九八七年 -->
+          <div class="classroom-item" style="border-left: 4px solid #059669; background: #ecfdf5;">
+            <div class="item-number" style="background: #059669; color: #fff;">年</div>
+            <div class="item-content">
+              <div class="bubble-hanzi" style="font-size: 1.25rem; font-weight: 700;">一九八七年</div>
+              <div class="bubble-pinyin" style="font-size: 0.85rem;">yī jiǔ bā qī nián</div>
+              <div class="bubble-arti" style="font-size: 0.85rem; color: #334155; margin-top: 0.2rem;">
+                <strong>Tahun 1987</strong> (1 = yī, 9 = jiǔ, 8 = bā, 7 = qī, Tahun = nián)
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Latihan Mencocokkan Kosakata dengan Gambar (Warm-Up / 热身 - rèshēn) -->
+        <div class="classroom-group-title">
+          <span>🖼️ 3. Latihan Mencocokkan Kosakata dengan Gambar (Warm-Up / 热身 · rèshēn)</span>
+        </div>
+
+        <!-- A: 2025年 5月 (二〇二五年五月) -->
+        <div class="classroom-item">
+          <div class="item-number" style="background:#6d28d9;color:#fff;">A</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">二〇二五年五月</div>
+            <div class="bubble-pinyin">èr líng èr wǔ nián wǔ yuè</div>
+            <div class="bubble-arti"><strong>Mei 2025</strong> (2025年 5月 · Cocok dengan gambar A - Kalender Mei 2025)</div>
+          </div>
+        </div>
+
+        <!-- B: 星期一 -->
+        <div class="classroom-item">
+          <div class="item-number" style="background:#0284c7;color:#fff;">B</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">星期一</div>
+            <div class="bubble-pinyin">xīngqīyī</div>
+            <div class="bubble-arti"><strong>Hari Senin</strong> (Cocok dengan gambar B - Balok kayu bertuliskan hari Senin)</div>
+          </div>
+        </div>
+
+        <!-- C: 电脑 -->
+        <div class="classroom-item">
+          <div class="item-number" style="background:#0891b2;color:#fff;">C</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">电脑</div>
+            <div class="bubble-pinyin">diànnǎo</div>
+            <div class="bubble-arti"><strong>Komputer</strong> (Cocok dengan gambar C - Layar komputer)</div>
+          </div>
+        </div>
+
+        <!-- D: 做饭 -->
+        <div class="classroom-item">
+          <div class="item-number" style="background:#d97706;color:#fff;">D</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">做饭</div>
+            <div class="bubble-pinyin">zuò fàn</div>
+            <div class="bubble-arti"><strong>Memasak</strong> (Cocok dengan gambar D - Orang memasak di dapur)</div>
+          </div>
+        </div>
+
+        <!-- E: 休息 -->
+        <div class="classroom-item">
+          <div class="item-number" style="background:#059669;color:#fff;">E</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">休息</div>
+            <div class="bubble-pinyin">xiūxi</div>
+            <div class="bubble-arti"><strong>Istirahat</strong> (Cocok dengan gambar E - Orang bersantai di kursi)</div>
+          </div>
+        </div>
+
+        <!-- F: 饺子 -->
+        <div class="classroom-item">
+          <div class="item-number" style="background:#e11d48;color:#fff;">F</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">饺子</div>
+            <div class="bubble-pinyin">jiǎozi</div>
+            <div class="bubble-arti"><strong>Dumpling / Pangsit</strong> (Cocok dengan gambar F - Piring berisi dumpling)</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ TEKS 1 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 1</div>
+    <div class="dialog-box">
+
+      <!-- 王一雪: 今天几号？ -->
+      <div class="dialog-line">
+        <div class="avatar av-xue">雪</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">王一雪</span><span class="speaker-pinyin"> (Wáng Yīxuě)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">今天几号？</div>
+            <div class="bubble-pinyin">Jīntiān jǐ hào?</div>
+            <div class="bubble-arti">Hari ini tanggal berapa?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 刘明: 今天 9 月 8 号。 -->
+      <div class="dialog-line right liu">
+        <div class="avatar av-liu">刘</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">刘明</span><span class="speaker-pinyin"> (Liú Míng)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">今天九月八号。</div>
+            <div class="bubble-pinyin">Jīntiān jiǔ yuè bā hào.</div>
+            <div class="bubble-arti">Hari ini tanggal 8 September (9月8号).</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 王一雪: 星期几？ -->
+      <div class="dialog-line">
+        <div class="avatar av-xue">雪</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">王一雪</span><span class="speaker-pinyin"> (Wáng Yīxuě)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">星期几？</div>
+            <div class="bubble-pinyin">Xīngqī jǐ?</div>
+            <div class="bubble-arti">Hari apa?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 刘明: 星期日。今天我休息。 -->
+      <div class="dialog-line right liu">
+        <div class="avatar av-liu">刘</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">刘明</span><span class="speaker-pinyin"> (Liú Míng)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">星期日。今天我休息。</div>
+            <div class="bubble-pinyin">Xīngqīrì. Jīntiān wǒ xiūxi.</div>
+            <div class="bubble-arti">Hari Minggu. Hari ini saya istirahat / libur.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-Breakdown: Kosakata Teks 1 -->
+      <div class="sub-breakdown">
+        <div class="sub-breakdown-title">
+          <span>📖 Kosakata Teks 1</span>
+        </div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">今天</div>
+            <div class="word-pinyin">jīntiān</div>
+            <div class="word-arti">Hari ini</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">几</div>
+            <div class="word-pinyin">jǐ</div>
+            <div class="word-arti">Berapa (&lt;10 / kalender &amp; hari)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">号</div>
+            <div class="word-pinyin">hào</div>
+            <div class="word-arti">Tanggal / Nomor</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">几号</div>
+            <div class="word-pinyin">jǐ hào</div>
+            <div class="word-arti">Tanggal berapa?</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">月</div>
+            <div class="word-pinyin">yuè</div>
+            <div class="word-arti">Bulan</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">九月八号</div>
+            <div class="word-pinyin">jiǔ yuè bā hào</div>
+            <div class="word-arti">8 September (9月8号)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">星期</div>
+            <div class="word-pinyin">xīngqī</div>
+            <div class="word-arti">Minggu / Pekan / Hari</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">星期几</div>
+            <div class="word-pinyin">xīngqī jǐ</div>
+            <div class="word-arti">Hari apa?</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">星期日</div>
+            <div class="word-pinyin">xīngqīrì</div>
+            <div class="word-arti">Hari Minggu</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我</div>
+            <div class="word-pinyin">wǒ</div>
+            <div class="word-arti">Saya / Aku</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">休息</div>
+            <div class="word-pinyin">xiūxi</div>
+            <div class="word-arti">Istirahat / Libur</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ MATERI PEMBELAJARAN: NAMA HARI & DURASI MINGGU (DI BAWAH TEKS 1) ══ -->
+  <div>
+    <div class="section-title">📅 Nama Hari &amp; Durasi Minggu · 星期与周数</div>
+    <div class="classroom-box" style="border-left-color: var(--primary);">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu" style="background: linear-gradient(135deg, var(--primary), var(--primary-dark));">周</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background: #ffedd5; color: var(--primary-dark);">Materi Pembelajaran Tambahan · 知识要点</div>
+          <div class="classroom-desc">Materi pembelajaran bahasa Mandarin tentang nama-nama hari dalam seminggu dan cara menyatakan durasi/jumlah minggu:</div>
+        </div>
+      </div>
+
+      <div class="classroom-list">
+        <!-- 1. Nama-Nama Hari (星期 / xīngqī) -->
+        <div class="classroom-group-title">
+          <span>☀️ 1. Nama-Nama Hari (星期 / xīngqī) · 星期名称</span>
+        </div>
+        <div style="font-size: 0.85rem; color: #475569; margin: 0.1rem 0 0.3rem 0.2rem;">
+          Pola dasar untuk menyatakan hari adalah <strong>星期 (xīngqī)</strong> ditambah dengan angka (1 sampai 6):
+        </div>
+
+        <div class="number-grid wide">
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期一</div>
+            <div class="bubble-pinyin">xīngqīyī</div>
+            <div class="bubble-arti">Senin</div>
+          </div>
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期二</div>
+            <div class="bubble-pinyin">xīngqī'èr</div>
+            <div class="bubble-arti">Selasa</div>
+          </div>
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期三</div>
+            <div class="bubble-pinyin">xīngqīsān</div>
+            <div class="bubble-arti">Rabu</div>
+          </div>
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期四</div>
+            <div class="bubble-pinyin">xīngqīsì</div>
+            <div class="bubble-arti">Kamis</div>
+          </div>
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期五</div>
+            <div class="bubble-pinyin">xīngqīwǔ</div>
+            <div class="bubble-arti">Jumat</div>
+          </div>
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期六</div>
+            <div class="bubble-pinyin">xīngqīliù</div>
+            <div class="bubble-arti">Sabtu</div>
+          </div>
+        </div>
+
+        <!-- 2. Menyatakan Durasi/Jumlah Minggu -->
+        <div class="classroom-group-title">
+          <span>⏳ 2. Menyatakan Durasi/Jumlah Minggu · 表达持续时间（周数）</span>
+        </div>
+        <div style="font-size: 0.85rem; color: #475569; margin: 0.1rem 0 0.3rem 0.2rem;">
+          Pola untuk menyatakan durasi waktu dalam minggu menggunakan rumus:
+        </div>
+
+        <!-- Formula Box -->
+        <div style="background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%); border: 1.5px solid #fed7aa; border-radius: 12px; padding: 0.85rem 1.1rem; text-align: center; margin-bottom: 0.2rem;">
+          <div style="font-size: 0.78rem; font-weight: 700; color: #9a3412; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.35rem;">Rumus Durasi Minggu</div>
+          <div style="font-size: 1.12rem; font-weight: 700; color: #c2410c; display: flex; align-items: center; justify-content: center; gap: 0.5rem; flex-wrap: wrap;">
+            <span style="background: #ffffff; padding: 0.3rem 0.8rem; border-radius: 8px; border: 1px solid #fdba74; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">Angka (数字)</span>
+            <span>+</span>
+            <span style="background: #ffffff; padding: 0.3rem 0.8rem; border-radius: 8px; border: 1px solid #fdba74; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">个 (gè)</span>
+            <span>+</span>
+            <span style="background: #ffffff; padding: 0.3rem 0.8rem; border-radius: 8px; border: 1px solid #fdba74; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">星期 (xīngqī)</span>
+          </div>
+        </div>
+
+        <!-- Contoh Durasi -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.75rem;">
+          <!-- 三个星期 -->
+          <div class="classroom-item" style="border-left: 4px solid #0284c7; background: #f0f9ff;">
+            <div class="item-number" style="background: #0284c7; color: #fff;">3</div>
+            <div class="item-content">
+              <div class="bubble-hanzi" style="font-size: 1.25rem; font-weight: 700; color: #0369a1;">三个星期</div>
+              <div class="bubble-pinyin" style="font-size: 0.85rem;">sān gè xīngqī</div>
+              <div class="bubble-arti" style="font-size: 0.85rem; color: #334155; margin-top: 0.2rem;">
+                <strong>Tiga minggu</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- 两个星期 -->
+          <div class="classroom-item" style="border-left: 4px solid #16a34a; background: #f0fdf4;">
+            <div class="item-number" style="background: #16a34a; color: #fff;">2</div>
+            <div class="item-content">
+              <div class="bubble-hanzi" style="font-size: 1.25rem; font-weight: 700; color: #15803d;">两个星期</div>
+              <div class="bubble-pinyin" style="font-size: 0.85rem;">liǎng gè xīngqī</div>
+              <div class="bubble-arti" style="font-size: 0.85rem; color: #334155; margin-top: 0.2rem;">
+                <strong>Dua minggu</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Catatan Khusus Penggunaan liang -->
+        <div style="background: #f8fafc; border: 1.5px dashed #cbd5e1; border-radius: 12px; padding: 0.75rem 1rem; font-size: 0.83rem; color: #334155; line-height: 1.5; margin-top: 0.15rem;">
+          📌 <strong>Catatan Khusus:</strong> Menggunakan <strong>两 (liǎng)</strong> untuk menyatakan jumlah/kuantitas "dua" di depan kata satuan ukuran/penggolong (<em>量词 liàngcí</em>) seperti <strong>个 (gè)</strong>, sehingga ditulis <strong>两个星期 (liǎng gè xīngqī)</strong>, bukan <s>二个星期</s>.
+        </div>
+
+        <!-- 3. Menanyakan Durasi dengan 几 (jǐ) -->
+        <div class="classroom-group-title">
+          <span>❓ 3. Menanyakan Durasi dengan 几 (jǐ) · 询问持续时间</span>
+        </div>
+        <div style="font-size: 0.85rem; color: #475569; margin: 0.1rem 0 0.3rem 0.2rem;">
+          Kata <strong>几 (jǐ)</strong> digunakan untuk menanyakan jumlah yang relatif kecil (biasanya di bawah 10). Kata penunjuk waktu ini sering digunakan dalam percakapan sehari-hari saat menanyakan durasi suatu kegiatan atau rencana:
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.75rem;">
+          <!-- 几个星期 -->
+          <div class="classroom-item" style="border-left: 4px solid #7c3aed; background: #faf5ff;">
+            <div class="item-number" style="background: #7c3aed; color: #fff;">?</div>
+            <div class="item-content">
+              <div class="bubble-hanzi" style="font-size: 1.25rem; font-weight: 700; color: #5b21b6;">几个星期</div>
+              <div class="bubble-pinyin" style="font-size: 0.85rem;">jǐ gè xīngqī</div>
+              <div class="bubble-arti" style="font-size: 0.85rem; color: #334155; margin-top: 0.2rem;">
+                <strong>Berapa minggu?</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- 几天 -->
+          <div class="classroom-item" style="border-left: 4px solid #db2777; background: #fdf2f8;">
+            <div class="item-number" style="background: #db2777; color: #fff;">?</div>
+            <div class="item-content">
+              <div class="bubble-hanzi" style="font-size: 1.25rem; font-weight: 700; color: #9d174d;">几天</div>
+              <div class="bubble-pinyin" style="font-size: 0.85rem;">jǐ tiān</div>
+              <div class="bubble-arti" style="font-size: 0.85rem; color: #334155; margin-top: 0.2rem;">
+                <strong>Berapa hari?</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Mengapa Nama Hari Tidak Pakai 个 (gè) -->
+        <div class="classroom-group-title">
+          <span>🔍 4. Mengapa Nama Hari Tidak Memakai 个 (gè)? · 为什么星期名称不用量词</span>
+        </div>
+
+        <!-- Perbedaan: Nama Hari vs Durasi Minggu -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.75rem;">
+          <!-- Nama Hari -->
+          <div class="classroom-item" style="border-left: 4px solid #0369a1; background: #f0f9ff;">
+            <div class="item-number" style="background: #0369a1; color: #fff; font-size: 0.72rem;">名称</div>
+            <div class="item-content">
+              <div style="font-size: 0.9rem; font-weight: 700; color: #0369a1; margin-bottom: 0.3rem;">Nama Hari (星期 / 周)</div>
+              <div style="font-size: 0.83rem; color: #334155; line-height: 1.55; margin-bottom: 0.4rem;">
+                Kata <strong>xīngqī</strong> atau <strong>zhōu</strong> dalam konteks hari berfungsi sebagai <em>nama</em> atau <em>penanda kategori waktu tetap</em> (bagian dari siklus kalender). Ketika menyebutkan "hari Senin" (<strong>星期一</strong>), kata xīngqī diikuti langsung oleh angka urutan harinya. Karena sudah dianggap sebagai nama tetap, <strong>tidak memerlukan kata satuan 个 (gè)</strong>.
+              </div>
+              <div style="background: #ffffff; border: 1px solid #bae6fd; border-radius: 8px; padding: 0.45rem 0.7rem; text-align: center;">
+                <div class="bubble-hanzi" style="font-size: 1.1rem; font-weight: 700; color: #0369a1;">星期 + 一/二/三...</div>
+                <div class="bubble-pinyin" style="font-size: 0.78rem; color: #64748b;">xīngqī + yī / èr / sān...</div>
+                <div style="font-size: 0.78rem; color: #475569; margin-top: 0.15rem;">❌ Tidak pakai 个 (gè)</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Durasi Minggu -->
+          <div class="classroom-item" style="border-left: 4px solid var(--primary); background: #fffaf5;">
+            <div class="item-number" style="background: var(--primary); color: #fff; font-size: 0.72rem;">量词</div>
+            <div class="item-content">
+              <div style="font-size: 0.9rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 0.3rem;">Satuan Minggu (个星期)</div>
+              <div style="font-size: 0.83rem; color: #334155; line-height: 1.55; margin-bottom: 0.4rem;">
+                Ketika menyatakan <em>durasi atau jumlah minggu</em> (mis. "dua minggu"), kata <strong>xīngqī</strong> berfungsi sebagai <em>kata benda satuan waktu</em>. Dalam tata bahasa Mandarin, kata benda satuan waktu/umum memerlukan <strong>kata bantu bilangan / measure word 个 (gè)</strong> di antara angka dan kata bendanya.
+              </div>
+              <div style="background: #ffffff; border: 1px solid #fed7aa; border-radius: 8px; padding: 0.45rem 0.7rem; text-align: center;">
+                <div class="bubble-hanzi" style="font-size: 1.1rem; font-weight: 700; color: var(--primary-dark);">Angka + 个 + 星期</div>
+                <div class="bubble-pinyin" style="font-size: 0.78rem; color: #64748b;">sān gè xīngqī = tiga minggu</div>
+                <div style="font-size: 0.78rem; color: #475569; margin-top: 0.15rem;">✅ Wajib pakai 个 (gè)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ XIAOYU'S CLASSROOM (SESI 1) ══ -->
+  <div>
+    <div class="section-title">🎓 Xiaoyu's Classroom · 小语讲堂 (Sesi 1)</div>
+    <div class="classroom-box">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu">语</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge">Format Tanggal, Bulan &amp; Hari · 日期、月份与星期</div>
+          <div class="classroom-desc">Yuk pelajari urutan penulisan tanggal Mandarin (Tahun → Bulan → Tanggal → Hari), nama-nama bulan, hari, serta contoh kalimatnya bersama Xiaoyu!</div>
+        </div>
+      </div>
+      
+      <div class="classroom-list">
+        <!-- Bagian 1: 示例 (Contoh Format Penulisan Tanggal) -->
+        <div class="classroom-group-title">
+          <span>📅 1. 示例 · Format Penulisan Tanggal Mandarin (Tahun 年 → Bulan 月 → Tanggal 日/号 → Hari 星期)</span>
+        </div>
+
+        <div class="classroom-item">
+          <div class="item-number">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">一九九二年五月十六日/号，星期六</div>
+            <div class="bubble-pinyin">Yī jiǔ jiǔ èr nián wǔ yuè shíliù rì / hào, xīngqīliù</div>
+            <div class="bubble-arti">Sabtu, 16 Mei 1992 (1992年5月16日/号 · Hari Sabtu)</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">一九九二年</div>
+                  <div class="word-pinyin">yī jiǔ jiǔ èr nián</div>
+                  <div class="word-arti">tahun 1992</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">五月</div>
+                  <div class="word-pinyin">wǔ yuè</div>
+                  <div class="word-arti">bulan Mei</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">十六</div>
+                  <div class="word-pinyin">shíliù</div>
+                  <div class="word-arti">enam belas</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">日/号</div>
+                  <div class="word-pinyin">rì / hào</div>
+                  <div class="word-arti">tanggal</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">星期六</div>
+                  <div class="word-pinyin">xīngqīliù</div>
+                  <div class="word-arti">hari Sabtu</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="classroom-item">
+          <div class="item-number">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">二〇二四年十月二十二日/号，星期二</div>
+            <div class="bubble-pinyin">Èr líng èr sì nián shí yuè èrshí'èr rì / hào, xīngqī'èr</div>
+            <div class="bubble-arti">Selasa, 22 Oktober 2024 (2024年10月22日/号 · Hari Selasa)</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">二〇二四年</div>
+                  <div class="word-pinyin">èr líng èr sì nián</div>
+                  <div class="word-arti">tahun 2024</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">十月</div>
+                  <div class="word-pinyin">shí yuè</div>
+                  <div class="word-arti">bulan Oktober</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">二十二</div>
+                  <div class="word-pinyin">èrshí'èr</div>
+                  <div class="word-arti">dua puluh dua</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">日/号</div>
+                  <div class="word-pinyin">rì / hào</div>
+                  <div class="word-arti">tanggal</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">星期二</div>
+                  <div class="word-pinyin">xīngqī'èr</div>
+                  <div class="word-arti">hari Selasa</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bagian 2: 月份 (Nama-Nama Bulan) -->
+        <div class="classroom-group-title">
+          <span>🌙 2. 月份 · Nama-Nama Bulan (Angka 1–12 + 月)</span>
+        </div>
+
+        <div class="number-grid">
+          <div class="number-card">
+            <div class="bubble-hanzi">一月</div>
+            <div class="bubble-pinyin">yī yuè</div>
+            <div class="bubble-arti">Januari</div>
+          </div>
+          <div class="number-card">
+            <div class="bubble-hanzi">二月</div>
+            <div class="bubble-pinyin">èr yuè</div>
+            <div class="bubble-arti">Februari</div>
+          </div>
+          <div class="number-card">
+            <div class="bubble-hanzi">三月</div>
+            <div class="bubble-pinyin">sān yuè</div>
+            <div class="bubble-arti">Maret</div>
+          </div>
+          <div class="number-card">
+            <div class="bubble-hanzi">四月</div>
+            <div class="bubble-pinyin">sì yuè</div>
+            <div class="bubble-arti">April</div>
+          </div>
+          <div class="number-card">
+            <div class="bubble-hanzi">五月</div>
+            <div class="bubble-pinyin">wǔ yuè</div>
+            <div class="bubble-arti">Mei</div>
+          </div>
+          <div class="number-card">
+            <div class="bubble-hanzi">六月</div>
+            <div class="bubble-pinyin">liù yuè</div>
+            <div class="bubble-arti">Juni</div>
+          </div>
+          <div class="number-card">
+            <div class="bubble-hanzi">七月</div>
+            <div class="bubble-pinyin">qī yuè</div>
+            <div class="bubble-arti">Juli</div>
+          </div>
+          <div class="number-card">
+            <div class="bubble-hanzi">八月</div>
+            <div class="bubble-pinyin">bā yuè</div>
+            <div class="bubble-arti">Agustus</div>
+          </div>
+          <div class="number-card">
+            <div class="bubble-hanzi">九月</div>
+            <div class="bubble-pinyin">jiǔ yuè</div>
+            <div class="bubble-arti">September</div>
+          </div>
+          <div class="number-card">
+            <div class="bubble-hanzi">十月</div>
+            <div class="bubble-pinyin">shí yuè</div>
+            <div class="bubble-arti">Oktober</div>
+          </div>
+          <div class="number-card">
+            <div class="bubble-hanzi">十一月</div>
+            <div class="bubble-pinyin">shíyī yuè</div>
+            <div class="bubble-arti">November</div>
+          </div>
+          <div class="number-card">
+            <div class="bubble-hanzi">十二月</div>
+            <div class="bubble-pinyin">shí'èr yuè</div>
+            <div class="bubble-arti">Desember</div>
+          </div>
+        </div>
+
+        <!-- Bagian 3: 星期 (Nama-Nama Hari) -->
+        <div class="classroom-group-title">
+          <span>☀️ 3. 星期 · Nama-Nama Hari (星期 + Angka 1–6 / 日 atau 天)</span>
+        </div>
+
+        <div class="number-grid wide">
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期一</div>
+            <div class="bubble-pinyin">xīngqīyī</div>
+            <div class="bubble-arti">Senin</div>
+          </div>
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期二</div>
+            <div class="bubble-pinyin">xīngqī'èr</div>
+            <div class="bubble-arti">Selasa</div>
+          </div>
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期三</div>
+            <div class="bubble-pinyin">xīngqīsān</div>
+            <div class="bubble-arti">Rabu</div>
+          </div>
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期四</div>
+            <div class="bubble-pinyin">xīngqīsì</div>
+            <div class="bubble-arti">Kamis</div>
+          </div>
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期五</div>
+            <div class="bubble-pinyin">xīngqīwǔ</div>
+            <div class="bubble-arti">Jumat</div>
+          </div>
+          <div class="number-card wide">
+            <div class="bubble-hanzi">星期六</div>
+            <div class="bubble-pinyin">xīngqīliù</div>
+            <div class="bubble-arti">Sabtu</div>
+          </div>
+          <div class="number-card wide" style="grid-column: span 2;">
+            <div class="bubble-hanzi">星期日 / 星期天</div>
+            <div class="bubble-pinyin">xīngqīrì / xīngqītiān</div>
+            <div class="bubble-arti">Minggu (Formal / Lisan Sehari-hari)</div>
+          </div>
+        </div>
+
+        <!-- Bagian 4: 例句 (Contoh Kalimat & Tanya Jawab) -->
+        <div class="classroom-group-title">
+          <span>💬 4. 例句与问答 · Contoh Kalimat &amp; Tanya Jawab</span>
+        </div>
+
+        <div class="classroom-item">
+          <div class="item-number">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">今天九月八号。</div>
+            <div class="bubble-pinyin">Jīntiān jiǔ yuè bā hào.</div>
+            <div class="bubble-arti">Hari ini tanggal 8 September.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">今天</div>
+                  <div class="word-pinyin">jīntiān</div>
+                  <div class="word-arti">hari ini</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">九月</div>
+                  <div class="word-pinyin">jiǔ yuè</div>
+                  <div class="word-arti">bulan September</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">八号</div>
+                  <div class="word-pinyin">bā hào</div>
+                  <div class="word-arti">tanggal 8</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="classroom-item">
+          <div class="item-number">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">今天是二〇二五年五月二十二号。</div>
+            <div class="bubble-pinyin">Jīntiān shì èr líng èr wǔ nián wǔ yuè èrshí'èr hào.</div>
+            <div class="bubble-arti">Hari ini adalah tanggal 22 Mei 2025 (2025年5月22号).</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">今天</div>
+                  <div class="word-pinyin">jīntiān</div>
+                  <div class="word-arti">hari ini</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">是</div>
+                  <div class="word-pinyin">shì</div>
+                  <div class="word-arti">adalah</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">二〇二五年</div>
+                  <div class="word-pinyin">èr líng èr wǔ nián</div>
+                  <div class="word-arti">tahun 2025</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">五月</div>
+                  <div class="word-pinyin">wǔ yuè</div>
+                  <div class="word-arti">bulan Mei</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">二十二号</div>
+                  <div class="word-pinyin">èrshí'èr hào</div>
+                  <div class="word-arti">tanggal 22</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="classroom-item">
+          <div class="item-number">3</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">明天是二〇二四年八月十八号，星期天。</div>
+            <div class="bubble-pinyin">Míngtiān shì èr líng èr sì nián bā yuè shíbā hào, xīngqītiān.</div>
+            <div class="bubble-arti">Besok adalah hari Minggu, 18 Agustus 2024 (2024年8月18号).</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">明天</div>
+                  <div class="word-pinyin">míngtiān</div>
+                  <div class="word-arti">besok</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">是</div>
+                  <div class="word-pinyin">shì</div>
+                  <div class="word-arti">adalah</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">二〇二四年</div>
+                  <div class="word-pinyin">èr líng èr sì nián</div>
+                  <div class="word-arti">tahun 2024</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">八月</div>
+                  <div class="word-pinyin">bā yuè</div>
+                  <div class="word-arti">bulan Agustus</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">十八号</div>
+                  <div class="word-pinyin">shíbā hào</div>
+                  <div class="word-arti">tanggal 18</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">星期天</div>
+                  <div class="word-pinyin">xīngqītiān</div>
+                  <div class="word-arti">hari Minggu</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="classroom-item">
+          <div class="item-number">4</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">A: 今天几号？<br>B: 今天五月一号。</div>
+            <div class="bubble-pinyin">A: Jīntiān jǐ hào?<br>B: Jīntiān wǔ yuè yī hào.</div>
+            <div class="bubble-arti">A: Hari ini tanggal berapa?<br>B: Hari ini tanggal 1 Mei.</div>
+          </div>
+        </div>
+
+        <div class="classroom-item">
+          <div class="item-number">5</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">我妹妹十二岁。</div>
+            <div class="bubble-pinyin">Wǒ mèimei shí'èr suì.</div>
+            <div class="bubble-arti">Adik perempuan saya berusia 12 tahun (12岁).</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">我</div>
+                  <div class="word-pinyin">wǒ</div>
+                  <div class="word-arti">saya</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">妹妹</div>
+                  <div class="word-pinyin">mèimei</div>
+                  <div class="word-arti">adik perempuan</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">十二</div>
+                  <div class="word-pinyin">shí'èr</div>
+                  <div class="word-arti">dua belas</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">岁</div>
+                  <div class="word-pinyin">suì</div>
+                  <div class="word-arti">tahun (usia)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ PERTANYAAN PEMAHAMAN (DI ATAS TEKS 2) ══ -->
+  <div>
+    <div class="section-title">❓ Pertanyaan Pemahaman · 课前预习与选择</div>
+    <div class="classroom-box">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu">问</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge">Latihan Pilihan Ganda · 选择题</div>
+          <div class="classroom-desc">Perhatikan pertanyaan berikut untuk memahami isi percakapan Teks 2!</div>
+        </div>
+      </div>
+      
+      <div class="classroom-list">
+        <!-- Soal 1 -->
+        <div class="classroom-item">
+          <div class="item-number">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">杨同乐会做饭。</div>
+            <div class="bubble-pinyin">Yáng Tónglè huì zuò fàn.</div>
+            <div class="bubble-arti">Yang Tongle bisa memasak.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">杨同乐</div>
+                  <div class="word-pinyin">Yáng Tónglè</div>
+                  <div class="word-arti">(nama orang)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">会</div>
+                  <div class="word-pinyin">huì</div>
+                  <div class="word-arti">bisa, mampu</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">做饭</div>
+                  <div class="word-pinyin">zuò fàn</div>
+                  <div class="word-arti">memasak</div>
+                </div>
+              </div>
+            </div>
+            <div class="quiz-options" style="margin-top:0.55rem;font-size:0.9rem;font-family:'Poppins','Noto Sans SC',sans-serif;display:flex;gap:0.75rem;flex-wrap:wrap;">
+              <span style="background:#ecfdf5;color:var(--primary);font-weight:700;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--primary);">A. 会 <em>(huì)</em> ✓</span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">B. 不 <em>(bù)</em></span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">C. 不会 <em>(bú huì)</em></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soal 2 -->
+        <div class="classroom-item">
+          <div class="item-number">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">杨同乐星期日也做饭。</div>
+            <div class="bubble-pinyin">Yáng Tónglè xīngqīrì yě zuò fàn.</div>
+            <div class="bubble-arti">Yang Tongle pada hari Minggu juga memasak.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">杨同乐</div>
+                  <div class="word-pinyin">Yáng Tónglè</div>
+                  <div class="word-arti">(nama orang)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">星期日</div>
+                  <div class="word-pinyin">xīngqīrì</div>
+                  <div class="word-arti">hari Minggu</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">也</div>
+                  <div class="word-pinyin">yě</div>
+                  <div class="word-arti">juga</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">做饭</div>
+                  <div class="word-pinyin">zuò fàn</div>
+                  <div class="word-arti">memasak</div>
+                </div>
+              </div>
+            </div>
+            <div class="quiz-options" style="margin-top:0.55rem;font-size:0.9rem;font-family:'Poppins','Noto Sans SC',sans-serif;display:flex;gap:0.75rem;flex-wrap:wrap;">
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">A. 星期三 <em>(xīngqīsān)</em></span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">B. 星期六 <em>(xīngqīliù)</em></span>
+              <span style="background:#ecfdf5;color:var(--primary);font-weight:700;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--primary);">C. 星期日 <em>(xīngqīrì)</em> ✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ TEKS 2 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 2</div>
+    <div class="dialog-box">
+
+      <!-- 王一雪: 你会做饭吗？ -->
+      <div class="dialog-line">
+        <div class="avatar av-xue">雪</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">王一雪</span><span class="speaker-pinyin"> (Wáng Yīxuě)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">你会做饭吗？</div>
+            <div class="bubble-pinyin">Nǐ huì zuòfàn ma?</div>
+            <div class="bubble-arti">Apakah kamu bisa memasak?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 杨同乐: 我会做。 -->
+      <div class="dialog-line right yang">
+        <div class="avatar av-yang">乐</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">杨同乐</span><span class="speaker-pinyin"> (Yáng Tónglè)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">我会做。</div>
+            <div class="bubble-pinyin">Wǒ huì zuò.</div>
+            <div class="bubble-arti">Saya bisa (memasak).</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 王一雪: 你会做什么？ -->
+      <div class="dialog-line">
+        <div class="avatar av-xue">雪</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">王一雪</span><span class="speaker-pinyin"> (Wáng Yīxuě)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">你会做什么？</div>
+            <div class="bubble-pinyin">Nǐ huì zuò shénme?</div>
+            <div class="bubble-arti">Kamu bisa memasak apa?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 杨同乐: 我会做面条儿、饺子，也会做一些菜。星期天我也做饭。 -->
+      <div class="dialog-line right yang">
+        <div class="avatar av-yang">乐</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">杨同乐</span><span class="speaker-pinyin"> (Yáng Tónglè)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">我会做面条儿、饺子，也会做一些菜。星期天我也做饭。</div>
+            <div class="bubble-pinyin">Wǒ huì zuò miàntiáor, jiǎozi, yě huì zuò yìxiē cài. Xīngqītiān wǒ yě zuòfàn.</div>
+            <div class="bubble-arti">Saya bisa membuat mi, pangsit, dan juga bisa memasak beberapa masakan. Hari Minggu saya juga memasak.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-breakdown Kosakata Teks 2 -->
+      <div class="sub-breakdown">
+        <div class="sub-breakdown-title">
+          <span>📚 Kosakata Baru · Teks 2</span>
+        </div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">会</div>
+            <div class="word-pinyin">huì</div>
+            <div class="word-arti">Bisa / Mahir (belajar)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">做</div>
+            <div class="word-pinyin">zuò</div>
+            <div class="word-arti">Membuat / Memasak</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">做饭</div>
+            <div class="word-pinyin">zuò fàn</div>
+            <div class="word-arti">Memasak (makanan)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">面条儿</div>
+            <div class="word-pinyin">miàntiáor</div>
+            <div class="word-arti">Mi / Bakmi</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">饺子</div>
+            <div class="word-pinyin">jiǎozi</div>
+            <div class="word-arti">Pangsit / Jiaozi</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">一些</div>
+            <div class="word-pinyin">yìxiē</div>
+            <div class="word-arti">Beberapa / Sedikit</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">菜</div>
+            <div class="word-pinyin">cài</div>
+            <div class="word-arti">Masakan / Sayur / Lauk</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">星期天</div>
+            <div class="word-pinyin">xīngqītiān</div>
+            <div class="word-arti">Hari Minggu</div>
+          </div>
+<!-- b5_added -->
+          <div class="word-card">
+            <div class="word-char">什么</div>
+            <div class="word-pinyin">shénme</div>
+            <div class="word-arti">Apa</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">你</div>
+            <div class="word-pinyin">nǐ</div>
+            <div class="word-arti">Kamu</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我</div>
+            <div class="word-pinyin">wǒ</div>
+            <div class="word-arti">Saya / Aku</div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ XIAOYU'S CLASSROOM (SESI 2) ══ -->
+  <div>
+    <div class="section-title">🎓 Xiaoyu's Classroom · 小语讲堂 (Sesi 2)</div>
+    <div class="classroom-box">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu">语</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge">Pola Kemampuan 会 &amp; 不会 · 重点句型</div>
+          <div class="classroom-desc">Yuk pelajari cara menyatakan kemampuan (会 = bisa karena dipelajari) dan bentuk negatifnya (不会 = tidak bisa) bersama Xiaoyu!</div>
+        </div>
+      </div>
+      
+      <div class="classroom-list">
+        <!-- Bagian 1: Latihan Pola Kalimat 会 / 不会 -->
+        <div class="classroom-group-title">
+          <span>🍳 重点句型 · Latihan Pola Kalimat Kemampuan (会 / 不会 + Kata Kerja)</span>
+        </div>
+
+        <!-- Item 1: 你会做饭吗？ -->
+        <div class="classroom-item">
+          <div class="item-number">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">你会做饭吗？</div>
+            <div class="bubble-pinyin">Nǐ huì zuòfàn ma?</div>
+            <div class="bubble-arti">Apakah kamu bisa memasak?</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">你</div>
+                  <div class="word-pinyin">nǐ</div>
+                  <div class="word-arti">kamu</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">会</div>
+                  <div class="word-pinyin">huì</div>
+                  <div class="word-arti">bisa, mampu</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">做饭</div>
+                  <div class="word-pinyin">zuò fàn</div>
+                  <div class="word-arti">memasak</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">吗</div>
+                  <div class="word-pinyin">ma</div>
+                  <div class="word-arti">? (tanya ya/tidak)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: 我会做面条儿。 -->
+        <div class="classroom-item">
+          <div class="item-number">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">我会做面条儿。</div>
+            <div class="bubble-pinyin">Wǒ huì zuò miàntiáor.</div>
+            <div class="bubble-arti">Saya bisa membuat mi.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">我</div>
+                  <div class="word-pinyin">wǒ</div>
+                  <div class="word-arti">saya</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">会</div>
+                  <div class="word-pinyin">huì</div>
+                  <div class="word-arti">bisa</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">做</div>
+                  <div class="word-pinyin">zuò</div>
+                  <div class="word-arti">membuat</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">面条儿</div>
+                  <div class="word-pinyin">miàntiáor</div>
+                  <div class="word-arti">mi</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3: 我不会做菜。 -->
+        <div class="classroom-item">
+          <div class="item-number">3</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">我不会做菜。</div>
+            <div class="bubble-pinyin">Wǒ bú huì zuò cài.</div>
+            <div class="bubble-arti">Saya tidak bisa memasak lauk/sayur.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">我</div>
+                  <div class="word-pinyin">wǒ</div>
+                  <div class="word-arti">saya</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">不会</div>
+                  <div class="word-pinyin">bú huì</div>
+                  <div class="word-arti">tidak bisa</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">做菜</div>
+                  <div class="word-pinyin">zuò cài</div>
+                  <div class="word-arti">memasak lauk</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ PERTANYAAN PEMAHAMAN (DI ATAS TEKS 3) ══ -->
+  <div>
+    <div class="section-title">❓ Pertanyaan Pemahaman · 课前预习与选择</div>
+    <div class="classroom-box">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu">问</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge">Latihan Pilihan Ganda · 选择题</div>
+          <div class="classroom-desc">Perhatikan pertanyaan berikut untuk memahami isi percakapan Teks 3!</div>
+        </div>
+      </div>
+      
+      <div class="classroom-list">
+        <!-- Soal 1 -->
+        <div class="classroom-item">
+          <div class="item-number">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">杨同乐也下班。</div>
+            <div class="bubble-pinyin">Yáng Tónglè yě xiàbān.</div>
+            <div class="bubble-arti">Yang Tongle juga pulang kerja.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">杨同乐</div>
+                  <div class="word-pinyin">Yáng Tónglè</div>
+                  <div class="word-arti">(nama orang)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">也</div>
+                  <div class="word-pinyin">yě</div>
+                  <div class="word-arti">juga</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">下班</div>
+                  <div class="word-pinyin">xià bān</div>
+                  <div class="word-arti">pulang kerja</div>
+                </div>
+              </div>
+            </div>
+            <div class="quiz-options" style="margin-top:0.55rem;font-size:0.9rem;font-family:'Poppins','Noto Sans SC',sans-serif;display:flex;gap:0.75rem;flex-wrap:wrap;">
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">A. 上班 <em>(shàngbān)</em></span>
+              <span style="background:#ecfdf5;color:var(--primary);font-weight:700;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--primary);">B. 下班 <em>(xiàbān)</em> ✓</span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">C. 休息 <em>(xiūxi)</em></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soal 2 -->
+        <div class="classroom-item">
+          <div class="item-number">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">杨同乐有一个新电脑。</div>
+            <div class="bubble-pinyin">Yáng Tónglè yǒu yí gè xīn diànnǎo.</div>
+            <div class="bubble-arti">Yang Tongle memiliki sebuah komputer baru.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">杨同乐</div>
+                  <div class="word-pinyin">Yáng Tónglè</div>
+                  <div class="word-arti">(nama orang)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">有</div>
+                  <div class="word-pinyin">yǒu</div>
+                  <div class="word-arti">memiliki</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">一个</div>
+                  <div class="word-pinyin">yí gè</div>
+                  <div class="word-arti">satu</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">新</div>
+                  <div class="word-pinyin">xīn</div>
+                  <div class="word-arti">baru</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">电脑</div>
+                  <div class="word-pinyin">diànnǎo</div>
+                  <div class="word-arti">komputer</div>
+                </div>
+              </div>
+            </div>
+            <div class="quiz-options" style="margin-top:0.55rem;font-size:0.9rem;font-family:'Poppins','Noto Sans SC',sans-serif;display:flex;gap:0.75rem;flex-wrap:wrap;">
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">A. 名字 <em>(míngzi)</em></span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">B. 工作 <em>(gōngzuò)</em></span>
+              <span style="background:#ecfdf5;color:var(--primary);font-weight:700;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--primary);">C. 电脑 <em>(diànnǎo)</em> ✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ TEKS 3 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 3</div>
+    <div class="dialog-box">
+
+      <!-- 王一雪: 同乐，下班吗？ -->
+      <div class="dialog-line">
+        <div class="avatar av-xue">雪</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">王一雪</span><span class="speaker-pinyin"> (Wáng Yīxuě)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">同乐，下班吗？</div>
+            <div class="bubble-pinyin">Tónglè, xiàbān ma?</div>
+            <div class="bubble-arti">Tongle, apakah kamu pulang kerja?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 杨同乐: 下班。 -->
+      <div class="dialog-line right yang">
+        <div class="avatar av-yang">乐</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">杨同乐</span><span class="speaker-pinyin"> (Yáng Tónglè)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">下班。</div>
+            <div class="bubble-pinyin">Xiàbān.</div>
+            <div class="bubble-arti">Pulang kerja / Selesai kerja.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 王一雪: 这是你的新电脑吗？ -->
+      <div class="dialog-line">
+        <div class="avatar av-xue">雪</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">王一雪</span><span class="speaker-pinyin"> (Wáng Yīxuě)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">这是你的新电脑吗？</div>
+            <div class="bubble-pinyin">Zhè shì nǐ de xīn diànnǎo ma?</div>
+            <div class="bubble-arti">Apakah ini komputer barumu?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 杨同乐: 是的，是我的新电脑。 -->
+      <div class="dialog-line right yang">
+        <div class="avatar av-yang">乐</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">杨同乐</span><span class="speaker-pinyin"> (Yáng Tónglè)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">是的，是我的新电脑。</div>
+            <div class="bubble-pinyin">Shì de, shì wǒ de xīn diànnǎo.</div>
+            <div class="bubble-arti">Ya, ini komputer baruku.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 王一雪: 真好看！ -->
+      <div class="dialog-line">
+        <div class="avatar av-xue">雪</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">王一雪</span><span class="speaker-pinyin"> (Wáng Yīxuě)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">真好看！</div>
+            <div class="bubble-pinyin">Zhēn hǎokàn!</div>
+            <div class="bubble-arti">Sungguh bagus / Sangat keren!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 杨同乐: 我也很喜欢它。 -->
+      <div class="dialog-line right yang">
+        <div class="avatar av-yang">乐</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">杨同乐</span><span class="speaker-pinyin"> (Yáng Tónglè)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">我也很喜欢它。</div>
+            <div class="bubble-pinyin">Wǒ yě hěn xǐhuan tā.</div>
+            <div class="bubble-arti">Saya juga sangat menyukainya.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-breakdown Kosakata Teks 3 -->
+      <div class="sub-breakdown">
+        <div class="sub-breakdown-title">
+          <span>📚 Kosakata Baru · Teks 3</span>
+        </div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">同乐</div>
+            <div class="word-pinyin">Tónglè</div>
+            <div class="word-arti">Nama orang (Yang Tongle)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">下班</div>
+            <div class="word-pinyin">xià bān</div>
+            <div class="word-arti">Pulang kerja / Selesai jam kerja</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">新</div>
+            <div class="word-pinyin">xīn</div>
+            <div class="word-arti">Baru</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">电脑</div>
+            <div class="word-pinyin">diànnǎo</div>
+            <div class="word-arti">Komputer / Laptop</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">新电脑</div>
+            <div class="word-pinyin">xīn diànnǎo</div>
+            <div class="word-arti">Komputer baru</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">真</div>
+            <div class="word-pinyin">zhēn</div>
+            <div class="word-arti">Sungguh / Benar-benar</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">好看</div>
+            <div class="word-pinyin">hǎokàn</div>
+            <div class="word-arti">Bagus / Enak dipandang / Keren</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">喜欢</div>
+            <div class="word-pinyin">xǐhuan</div>
+            <div class="word-arti">Suka / Menyukai</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">它</div>
+            <div class="word-pinyin">tā</div>
+            <div class="word-arti">Dia / -nya (benda/hewan)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">你的</div>
+            <div class="word-pinyin">nǐ de</div>
+            <div class="word-arti">Milikmu / -mu</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我的</div>
+            <div class="word-pinyin">wǒ de</div>
+            <div class="word-arti">Punya saya / Milikku</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">是的</div>
+            <div class="word-pinyin">shì de</div>
+            <div class="word-arti">Iya / Benar</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">这</div>
+            <div class="word-pinyin">zhè</div>
+            <div class="word-arti">Ini</div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ XIAOYU'S CLASSROOM (SESI 3) ══ -->
+  <div>
+    <div class="section-title">🎓 Xiaoyu's Classroom · 小语讲堂 (Sesi 3)</div>
+    <div class="classroom-box">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu">语</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge">Latihan Pemahaman, Kalimat &amp; Membaca Tanggal · 综合问答与表达</div>
+          <div class="classroom-desc">Yuk latihan tanya jawab teks 3, percakapan kemampuan &amp; komputer, serta membaca tanggal lengkap bersama Xiaoyu!</div>
+        </div>
+      </div>
+      
+      <div class="classroom-list">
+        <!-- Bagian 1: Tanya Jawab Isi Teks 3 · 课文问答 -->
+        <div class="classroom-group-title">
+          <span>📌 Tanya Jawab Pemahaman Teks 3 · 课文问答</span>
+        </div>
+
+        <!-- Item 1: 杨同乐的新电脑怎么样？ 真好看。 -->
+        <div class="classroom-item">
+          <div class="item-number">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">杨同乐的新电脑怎么样？ 真好看。</div>
+            <div class="bubble-pinyin">Yáng Tónglè de xīn diànnǎo zěnmeyàng? Zhēn hǎokàn.</div>
+            <div class="bubble-arti">Bagaimana komputer barunya Yang Tongle? Sungguh bagus / Sangat keren.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">杨同乐</div>
+                  <div class="word-pinyin">Yáng Tónglè</div>
+                  <div class="word-arti">(nama orang)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">的</div>
+                  <div class="word-pinyin">de</div>
+                  <div class="word-arti">kepemilikan (milik)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">新</div>
+                  <div class="word-pinyin">xīn</div>
+                  <div class="word-arti">baru</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">电脑</div>
+                  <div class="word-pinyin">diànnǎo</div>
+                  <div class="word-arti">komputer</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">怎么样</div>
+                  <div class="word-pinyin">zěnme yàng</div>
+                  <div class="word-arti">bagaimana</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">真</div>
+                  <div class="word-pinyin">zhēn</div>
+                  <div class="word-arti">benar-benar</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">好看</div>
+                  <div class="word-pinyin">hǎokàn</div>
+                  <div class="word-arti">bagus</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: 杨同乐喜欢他的新电脑吗？ 他很喜欢。 -->
+        <div class="classroom-item">
+          <div class="item-number">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">杨同乐喜欢他的新电脑吗？ 他很喜欢。</div>
+            <div class="bubble-pinyin">Yáng Tónglè xǐhuan tā de xīn diànnǎo ma? Tā hěn xǐhuan.</div>
+            <div class="bubble-arti">Apakah Yang Tongle menyukai komputer barunya? Dia sangat menyukainya.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">杨同乐</div>
+                  <div class="word-pinyin">Yáng Tónglè</div>
+                  <div class="word-arti">(nama orang)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">喜欢</div>
+                  <div class="word-pinyin">xǐhuan</div>
+                  <div class="word-arti">suka</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">他</div>
+                  <div class="word-pinyin">tā</div>
+                  <div class="word-arti">dia</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">的</div>
+                  <div class="word-pinyin">de</div>
+                  <div class="word-arti">kepemilikan</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">新</div>
+                  <div class="word-pinyin">xīn</div>
+                  <div class="word-arti">baru</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">电脑</div>
+                  <div class="word-pinyin">diànnǎo</div>
+                  <div class="word-arti">komputer</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">吗</div>
+                  <div class="word-pinyin">ma</div>
+                  <div class="word-arti">?</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">很</div>
+                  <div class="word-pinyin">hěn</div>
+                  <div class="word-arti">sangat</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bagian 2: Latihan Kalimat & Percakapan · 句型与对话练习 -->
+        <div class="classroom-group-title">
+          <span>💬 Latihan Kalimat &amp; Percakapan Komprehensif · 句型与对话</span>
+        </div>
+
+        <!-- Kotak Pilihan Kata A - E (Mengisi Teks / 选词填空) -->
+        <div style="background:#faf5ff;border:1.5px dashed #c084fc;border-radius:12px;padding:0.85rem 1rem;margin-bottom:0.85rem;">
+          <div style="font-size:0.78rem;font-weight:700;color:#6b21a8;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:0.45rem;">
+            Pilihan Kata · 选项 (A–E):
+          </div>
+          <div class="selection-options" style="display:flex;gap:0.6rem;flex-wrap:wrap;">
+            <span class="opt-item" style="background:#fff;border:1.5px solid #d8b4fe;padding:0.35rem 0.75rem;border-radius:8px;font-size:0.88rem;color:#581c87;">
+              <strong>A. <span class="opt-hz">菜</span></strong> <em><span class="opt-py-wrap">(<span class="opt-py">cài</span>)</span><span class="opt-arti"><span class="opt-sep">: </span>Sayuran / hidangan / masakan</span></em>
+            </span>
+            <span class="opt-item" style="background:#fff;border:1.5px solid #d8b4fe;padding:0.35rem 0.75rem;border-radius:8px;font-size:0.88rem;color:#581c87;">
+              <strong>B. <span class="opt-hz">喜欢</span></strong> <em><span class="opt-py-wrap">(<span class="opt-py">xǐhuan</span>)</span><span class="opt-arti"><span class="opt-sep">: </span>Suka</span></em>
+            </span>
+            <span class="opt-item" style="background:#fff;border:1.5px solid #d8b4fe;padding:0.35rem 0.75rem;border-radius:8px;font-size:0.88rem;color:#581c87;">
+              <strong>C. <span class="opt-hz">6月22号</span></strong> <em><span class="opt-py-wrap">(<span class="opt-py">liù yuè èrshí'èr hào</span>)</span><span class="opt-arti"><span class="opt-sep">: </span>Tanggal 22 Juni</span></em>
+            </span>
+            <span class="opt-item" style="background:#fff;border:1.5px solid #d8b4fe;padding:0.35rem 0.75rem;border-radius:8px;font-size:0.88rem;color:#581c87;">
+              <strong>D. <span class="opt-hz">新</span></strong> <em><span class="opt-py-wrap">(<span class="opt-py">xīn</span>)</span><span class="opt-arti"><span class="opt-sep">: </span>Baru</span></em>
+            </span>
+            <span class="opt-item" style="background:#fff;border:1.5px solid #d8b4fe;padding:0.35rem 0.75rem;border-radius:8px;font-size:0.88rem;color:#581c87;">
+              <strong>E. <span class="opt-hz">真</span></strong> <em><span class="opt-py-wrap">(<span class="opt-py">zhēn</span> / zhēn de)</span><span class="opt-arti"><span class="opt-sep">: </span>Benar / sungguh / sungguh-sungguh</span></em>
+            </span>
+          </div>
+        </div>
+
+        <!-- Item 1: 今天 6 月 22 号。 -->
+        <div class="classroom-item">
+          <div class="item-number">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">今天六月二十二号。</div>
+            <div class="bubble-pinyin">Jīntiān liù yuè èrshí'èr hào.</div>
+            <div class="bubble-arti">Hari ini tanggal 22 Juni (6月22号).</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">今天</div>
+                  <div class="word-pinyin">jīntiān</div>
+                  <div class="word-arti">hari ini</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">六月</div>
+                  <div class="word-pinyin">liù yuè</div>
+                  <div class="word-arti">bulan Juni</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">二十二号</div>
+                  <div class="word-pinyin">èrshí'èr hào</div>
+                  <div class="word-arti">tanggal 22</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: 杨同乐有一个新电脑。 -->
+        <div class="classroom-item">
+          <div class="item-number">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">杨同乐有一个新电脑。</div>
+            <div class="bubble-pinyin">Yáng Tónglè yǒu yí gè xīn diànnǎo.</div>
+            <div class="bubble-arti">Yang Tongle memiliki sebuah komputer baru.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">杨同乐</div>
+                  <div class="word-pinyin">Yáng Tónglè</div>
+                  <div class="word-arti">(nama orang)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">有</div>
+                  <div class="word-pinyin">yǒu</div>
+                  <div class="word-arti">memiliki</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">一个</div>
+                  <div class="word-pinyin">yí gè</div>
+                  <div class="word-arti">satu</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">新</div>
+                  <div class="word-pinyin">xīn</div>
+                  <div class="word-arti">baru</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">电脑</div>
+                  <div class="word-pinyin">diànnǎo</div>
+                  <div class="word-arti">komputer</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3: 王一雪：你会做这两个菜吗？ / 杨同乐：我会做。 -->
+        <div class="classroom-item">
+          <div class="item-number">3</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">王一雪：你会做这两个菜吗？<br>杨同乐：我会做。</div>
+            <div class="bubble-pinyin">Wáng Yīxuě: Nǐ huì zuò zhè liǎng gè cài ma?<br>Yáng Tónglè: Wǒ huì zuò.</div>
+            <div class="bubble-arti">Wang Yixue: Apakah kamu bisa memasak dua masakan ini?<br>Yang Tongle: Saya bisa memasaknya.</div>
+          </div>
+        </div>
+
+        <!-- Item 4: 王一雪：你的电脑真好看！ / 杨同乐：我也很喜欢。 -->
+        <div class="classroom-item">
+          <div class="item-number">4</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">王一雪：你的电脑真好看！<br>杨同乐：我也很喜欢。</div>
+            <div class="bubble-pinyin">Wáng Yīxuě: Nǐ de diànnǎo zhēn hǎokàn!<br>Yáng Tónglè: Wǒ yě hěn xǐhuan.</div>
+            <div class="bubble-arti">Wang Yixue: Komputermu sungguh keren!<br>Yang Tongle: Saya juga sangat menyukainya.</div>
+          </div>
+        </div>
+
+        <!-- Bagian 3: Latihan Membaca Tanggal & Deskripsi · 读一读 -->
+        <div class="classroom-group-title">
+          <span>📖 Latihan Membaca Tanggal &amp; Deskripsi · 读一读</span>
+        </div>
+
+        <!-- Item 1: 今天 2025年9月7号 -->
+        <div class="classroom-item">
+          <div class="item-number">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">今天二〇二五年九月七号</div>
+            <div class="bubble-pinyin">Jīntiān èr líng èr wǔ nián jiǔ yuè qī hào</div>
+            <div class="bubble-arti">Hari ini tanggal 7 September 2025 (2025年9月7号)</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">今天</div>
+                  <div class="word-pinyin">jīntiān</div>
+                  <div class="word-arti">hari ini</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">二〇二五年</div>
+                  <div class="word-pinyin">èr líng èr wǔ nián</div>
+                  <div class="word-arti">tahun 2025</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">九月</div>
+                  <div class="word-pinyin">jiǔ yuè</div>
+                  <div class="word-arti">bulan September</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">七号</div>
+                  <div class="word-pinyin">qī hào</div>
+                  <div class="word-arti">tanggal 7</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: 杨同乐会做饭 -->
+        <div class="classroom-item">
+          <div class="item-number">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">杨同乐会做饭</div>
+            <div class="bubble-pinyin">Yáng Tónglè huì zuò fàn</div>
+            <div class="bubble-arti">Yang Tongle bisa memasak</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">杨同乐</div>
+                  <div class="word-pinyin">Yáng Tónglè</div>
+                  <div class="word-arti">(nama orang)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">会</div>
+                  <div class="word-pinyin">huì</div>
+                  <div class="word-arti">bisa</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">做饭</div>
+                  <div class="word-pinyin">zuò fàn</div>
+                  <div class="word-arti">memasak</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3: 我做两个菜 -->
+        <div class="classroom-item">
+          <div class="item-number">3</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">我做两个菜</div>
+            <div class="bubble-pinyin">Wǒ zuò liǎng gè cài</div>
+            <div class="bubble-arti">Saya memasak dua jenis masakan/lauk</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">我</div>
+                  <div class="word-pinyin">wǒ</div>
+                  <div class="word-arti">saya</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">做</div>
+                  <div class="word-pinyin">zuò</div>
+                  <div class="word-arti">membuat</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">两个</div>
+                  <div class="word-pinyin">liǎng gè</div>
+                  <div class="word-arti">dua</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">菜</div>
+                  <div class="word-pinyin">cài</div>
+                  <div class="word-arti">lauk</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4: 今天是 2025 年 5 月 1 号，星期四 -->
+        <div class="classroom-item">
+          <div class="item-number">4</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">今天是二〇二五年五月一号，星期四</div>
+            <div class="bubble-pinyin">Jīntiān shì èr líng èr wǔ nián wǔ yuè yī hào, xīngqīsì</div>
+            <div class="bubble-arti">Hari ini adalah Kamis, 1 Mei 2025 (2025年5月1号)</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">今天</div>
+                  <div class="word-pinyin">jīntiān</div>
+                  <div class="word-arti">hari ini</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">是</div>
+                  <div class="word-pinyin">shì</div>
+                  <div class="word-arti">adalah</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">二〇二五年</div>
+                  <div class="word-pinyin">èr líng èr wǔ nián</div>
+                  <div class="word-arti">tahun 2025</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">五月</div>
+                  <div class="word-pinyin">wǔ yuè</div>
+                  <div class="word-arti">bulan Mei</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">一号</div>
+                  <div class="word-pinyin">yī hào</div>
+                  <div class="word-arti">tanggal 1</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">星期四</div>
+                  <div class="word-pinyin">xīngqīsì</div>
+                  <div class="word-arti">hari Kamis</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ TOGGLE CONTROLS (DI PALING BAWAH) ══ -->
+  <div class="dialog-toolbar">
+    <div class="toolbar-title">
+      <span class="icon">⚙️</span>
+      <span>Bantuan:</span>
+    </div>
+    <div class="toolbar-buttons">
+      <button id="btnPinyin" class="toggle-switch-btn active" onclick="togglePinyin()" title="Tampilkan / Sembunyikan Pinyin">🔤</button>
+      <button id="btnArti" class="toggle-switch-btn active" onclick="toggleArti()" title="Tampilkan / Sembunyikan Arti Kalimat">🇮🇩</button>
+      <button id="btnVocab" class="toggle-switch-btn active" onclick="toggleVocab()" title="Tampilkan / Sembunyikan Arti Per Kata">📖</button>
+      <button id="btnColor" class="toggle-switch-btn" onclick="toggleColor()" title="Warna-warni Hanzi &amp; Pinyin">🎨</button>
+    </div>
+  </div>
+</div><!-- /wrap -->
+
+<script>
+  // Palet warna kontras & cerah untuk karakter per kata
+  const COLOR_PALETTE = [
+    '#e11d48', // Merah (seperti pada "你 / nǐ")
+    '#16a34a', // Hijau (seperti pada "好 / hǎo")
+    '#2563eb', // Biru royal
+    '#ea580c', // Oranye
+    '#7c3aed', // Ungu
+    '#0891b2', // Cyan / Teal
+    '#c026d3', // Magenta / Pink fuchsia
+    '#ca8a04', // Kuning emas
+    '#4f46e5', // Indigo
+    '#059669', // Zamrud
+    '#d97706', // Amber
+    '#db2777', // Pink cerah
+    '#0284c7', // Sky blue
+    '#9333ea', // Deep violet
+    '#65a30d'  // Lime green
+  ];
+
+  // Finals dan Regex Pinyin untuk mencocokkan suku kata (syllable) Mandarin
+  // ⚡ ERHUA (儿化) AWARE: suku kata berakhiran -r yang BUKAN "er/ér/ěr/èr" dianggap
+  //    sebagai fusion dengan karakter 儿 berikutnya. Contoh: nǎr = 哪+儿, tiáor = 条+儿
+  const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+  const _finals = [
+    _I+_A+'ng', _I+_O+'ng', _U+_A+'ng', _U+_E+'ng',
+    _I+_A+'n', _I+_A+_O, _I+'ng', _U+_A+'i', _U+_A+'n', _U+_E+'n',
+    _A+'ng', _E+'ng', _O+'ng',
+    _A+'i', _E+'i', _A+_O, _O+_U, _A+'n', _E+'n',
+    _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
+    '[üÜv]'+_E, 'er',
+    _A, _O, _E, _I, _U, _V
+  ].join('|');
+  const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')' + '(?:r(?![a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv]))?', 'i');
+
+  function isHanziChar(ch) {
+    return /[\u3007\u4e00-\u9fa5]/.test(ch);
+  }
+
+  // Mewarnai pasangan teks Hanzi dan Pinyin per-karakter / per-kata
+  // ✅ ATURAN BAKU CLAUDE.MD: Karakter/suku kata yang berdekatan/berdampingan TIDAK BOLEH sama warna!
+  // ✅ ERHUA AWARE: suku kata berakhir -r (bukan "er/ér/ěr/èr") + Hanzi berikutnya = 儿
+  //    → root silabel dipasangkan ke Hanzi sebelum 儿, huruf 'r' dipasangkan ke 儿
+  function colorizePair(hanziText, pinyinText, charColorMap) {
+    if (!hanziText || !pinyinText) return { hanzi: hanziText, pinyin: pinyinText };
+
+    // 1. Ekstrak dan tentukan warna tiap karakter dengan aturan anti-warna sama bersebelahan
+    const hzItems = [];
+    let prevColor = null;
+
+    for (const ch of hanziText) {
+      if (isHanziChar(ch)) {
+        let chosenColor = charColorMap[ch];
+        if (!chosenColor || chosenColor === prevColor) {
+          let baseIdx = Object.keys(charColorMap).length;
+          let candidate = COLOR_PALETTE[baseIdx % COLOR_PALETTE.length];
+          let offset = 0;
+          while (candidate === prevColor) {
+            offset++;
+            candidate = COLOR_PALETTE[(baseIdx + offset) % COLOR_PALETTE.length];
+          }
+          chosenColor = candidate;
+          if (!charColorMap[ch]) {
+            charColorMap[ch] = chosenColor;
+          }
+        }
+        hzItems.push({ ch, color: chosenColor });
+        prevColor = chosenColor;
+      }
+    }
+
+    // 2. Beri warna pada tiap karakter Hanzi
+    let outHz = '';
+    let hzAssignIdx = 0;
+    for (const ch of hanziText) {
+      if (isHanziChar(ch)) {
+        const item = hzItems[hzAssignIdx++];
+        outHz += '<span style="color:' + item.color + ';font-weight:700;">' + ch + '</span>';
+      } else {
+        outHz += ch;
+      }
+    }
+
+    // 3. Beri warna pada tiap suku kata Pinyin yang bersesuaian
+    let outPy = '';
+    let hzIdx = 0;
+    let remaining = pinyinText;
+
+    while (remaining.length > 0) {
+      // Lewati tag HTML (seperti <br>)
+      const tagMatch = remaining.match(/^<[^>]+>/);
+      if (tagMatch) {
+        outPy += tagMatch[0];
+        remaining = remaining.substring(tagMatch[0].length);
+        continue;
+      }
+
+      // Lewati label dialog berupa huruf latin tunggal (seperti "A:", "B:", "A：", "B：")
+      const labelMatch = remaining.match(/^[A-Z][：:]\s*/);
+      if (labelMatch) {
+        outPy += labelMatch[0];
+        remaining = remaining.substring(labelMatch[0].length);
+        continue;
+      }
+
+      // Lewati akronim alfabetik kapital (seperti "AI")
+      const acronymMatch = remaining.match(/^[A-Z]{2,}(?=[^a-zāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜv]|$)/);
+      if (acronymMatch) {
+        outPy += acronymMatch[0];
+        remaining = remaining.substring(acronymMatch[0].length);
+        continue;
+      }
+
+      // Lewati spasi dan tanda baca
+      const nonLetterMatch = remaining.match(/^[^a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv<]+/);
+      if (nonLetterMatch) {
+        outPy += nonLetterMatch[0];
+        remaining = remaining.substring(nonLetterMatch[0].length);
+        continue;
+      }
+
+      // Cocokkan suku kata pinyin
+      const match = remaining.match(PINYIN_SYLL_RE);
+      if (match) {
+        const syll = match[0];
+        // ✅ Erhua detection: suku kata berakhir -r (bukan standalone "er/ér/ěr/èr")
+        //    DAN Hanzi berikutnya adalah 儿 → split r ke 儿
+        const isErhua = /r$/i.test(syll) &&
+                        !/^[eēéěè]r$/i.test(syll) &&
+                        hzIdx + 1 < hzItems.length &&
+                        hzItems[hzIdx + 1].ch === '儿';
+        if (isErhua) {
+          const rootSyll = syll.slice(0, -1);
+          const rootItem = hzItems[hzIdx];
+          const erItem = hzItems[hzIdx + 1];
+          outPy += '<span style="color:' + rootItem.color + ';font-weight:700;">' + rootSyll + '</span>' +
+                   '<span style="color:' + erItem.color + ';font-weight:700;">r</span>';
+          hzIdx += 2;
+        } else {
+          const item = hzItems[hzIdx];
+          if (item) {
+            outPy += '<span style="color:' + item.color + ';font-weight:700;">' + syll + '</span>';
+            hzIdx++;
+          } else {
+            outPy += syll;
+          }
+        }
+        remaining = remaining.substring(syll.length);
+      } else {
+        outPy += remaining[0];
+        remaining = remaining.substring(1);
+      }
+    }
+
+    return { hanzi: outHz, pinyin: outPy };
+  }
+
+  function applyColors() {
+    // Inisialisasi peta warna dengan 你 (merah) dan 好 (hijau) sebagai acuan
+    const charColorMap = {
+      '你': '#e11d48', // Merah
+      '好': '#16a34a', // Hijau
+      '现': '#2563eb', // Biru Royal (Xiàn)
+      '在': '#ea580c', // Oranye Terang (zài)
+      '不': '#e11d48', // Merah (karakter negasi)
+      '我': '#0891b2'  // Cyan / Teal
+    };
+
+    // 1. Warnai dialog bubbles
+    document.querySelectorAll('.bubble').forEach(bubble => {
+      const hzEl = bubble.querySelector('.bubble-hanzi');
+      const pyEl = bubble.querySelector('.bubble-pinyin');
+      if (!hzEl || !pyEl) return;
+
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 2. Warnai word cards (arti per kata)
+    document.querySelectorAll('.word-card').forEach(card => {
+      const charEl = card.querySelector('.word-char');
+      const pyEl = card.querySelector('.word-pinyin');
+      if (!charEl || !pyEl) return;
+
+      if (!charEl.dataset.origHtml) charEl.dataset.origHtml = charEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(charEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      charEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 3. Warnai nama pembicara (speaker name)
+    document.querySelectorAll('.speaker-name').forEach(spk => {
+      const hzEl = spk.querySelector('.speaker-hanzi');
+      const pyEl = spk.querySelector('.speaker-pinyin');
+      if (!hzEl || !pyEl) return;
+
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 4. Tongue Twister (jika ada)
+    document.querySelectorAll('.twister-box').forEach(box => {
+      const hzs = box.querySelectorAll('.twister-hanzi');
+      const pys = box.querySelectorAll('.twister-pinyin');
+      hzs.forEach((hzEl, i) => {
+        const pyEl = pys[i];
+        if (!hzEl || !pyEl) return;
+
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+    });
+
+    // 5. Warnai Xiaoyu Classroom items (classroom-item & number-card)
+    //    Elemen ini pakai .bubble-hanzi/.bubble-pinyin, selalu visible di classroom
+    document.querySelectorAll('.classroom-box').forEach(box => {
+      const items = box.querySelectorAll('.item-content, .number-card');
+      items.forEach(item => {
+        const hzEl = item.querySelector('.bubble-hanzi');
+        const pyEl = item.querySelector('.bubble-pinyin');
+        if (!hzEl || !pyEl) return;
+
+        // Simpan HTML asli (gunakan origHtml agar format & tag <br> terjaga)
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+    });
+
+    // 5b. Warnai Pilihan Kata (A-E) pada .selection-options
+    document.querySelectorAll('.selection-options .opt-item').forEach(item => {
+      const hzEl = item.querySelector('.opt-hz');
+      const pyEl = item.querySelector('.opt-py');
+      if (!hzEl || !pyEl) return;
+
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const rawHz = hzEl.dataset.origHtml.replace(/<[^>]+>/g, '').trim();
+      const rawPy = pyEl.dataset.origHtml.replace(/<[^>]+>/g, '').trim().split('/')[0].trim();
+
+      // Jika ada digit 6 atau 22, petakan sementara ke karakter angka Mandarin agar dapat diwarnai
+      let hzForColor = rawHz.replace(/6/g, '六').replace(/22/g, '二十二');
+      let res = colorizePair(hzForColor, rawPy, charColorMap);
+
+      if (rawHz.includes('6') || rawHz.includes('22')) {
+        let hzFinal = res.hanzi
+          .replace(/六/g, '6')
+          .replace(/(<span[^>]*>)二<\/span><span[^>]*>十<\/span><span[^>]*>二<\/span>/g, '$122</span>')
+          .replace(/二十二/g, '22');
+        hzEl.innerHTML = hzFinal;
+      } else {
+        hzEl.innerHTML = res.hanzi;
+      }
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 6. Warnai quiz-options (pilihan ganda soal latihan)
+    document.querySelectorAll('.quiz-options').forEach(quiz => {
+      Array.from(quiz.children).forEach(opt => {
+        const em = opt.querySelector('em');
+        if (!em) return;
+        const target = Array.from(opt.querySelectorAll('span')).find(s => s.contains(em) && s !== opt) || opt;
+
+        if (!target.dataset.origHtml) target.dataset.origHtml = target.innerHTML;
+
+        const raw = target.dataset.origHtml;
+        const m = raw.match(/^(\s*[A-Z][\.\:]\s*)([^<]+?)(<em[^>]*>\()([^<]+)(\)<\/em>)([\s\S]*)$/);
+        if (m) {
+          const prefix = m[1];
+          const hz = m[2].trim();
+          const emOpen = m[3];
+          const py = m[4].trim();
+          const emClose = m[5];
+          const suffix = m[6];
+
+          const res = colorizePair(hz, py, charColorMap);
+          target.innerHTML = prefix + res.hanzi + ' ' + emOpen + res.pinyin + emClose + suffix;
+        }
+      });
+    });
+  }
+
+  function removeColors() {
+    // Kembalikan semua teks ke kondisi asli tanpa span warna
+    const selector = '.bubble-hanzi, .bubble-pinyin, .word-char, .word-pinyin, .speaker-hanzi, .speaker-pinyin, .twister-hanzi, .twister-pinyin';
+    document.querySelectorAll(selector).forEach(el => {
+      if (el.dataset.origHtml) {
+        el.innerHTML = el.dataset.origHtml;
+      } else if (el.dataset.origText) {
+        el.textContent = el.dataset.origText;
+      }
+      el.style.color = '';
+      el.style.fontWeight = '';
+    });
+
+    // Kembalikan Pilihan Kata (A-E) ke kondisi asli
+    document.querySelectorAll('.opt-hz, .opt-py').forEach(el => {
+      if (el.dataset.origHtml) {
+        el.innerHTML = el.dataset.origHtml;
+      }
+      el.style.color = '';
+      el.style.fontWeight = '';
+    });
+
+    // Kembalikan quiz-options ke kondisi asli
+    document.querySelectorAll('.quiz-options span').forEach(opt => {
+      if (opt.dataset.origHtml) {
+        opt.innerHTML = opt.dataset.origHtml;
+      }
+    });
+  }
+
+  function updateToggleUI() {
+    const s = cl => document.body.classList.contains(cl);
+    const set = (id, cls) => {
+      const b = document.getElementById(id);
+      if (!b) return;
+      b.classList.toggle('active', s(cls));
+    };
+    set('btnPinyin', 'show-pinyin');
+    set('btnArti', 'show-arti');
+    set('btnVocab', 'show-vocab');
+    set('btnColor', 'show-color');
+  }
+
+  function togglePinyin() {
+    document.body.classList.toggle('show-pinyin');
+    localStorage.setItem('mandarin_show_pinyin', document.body.classList.contains('show-pinyin') ? '1' : '0');
+    updateToggleUI();
+  }
+
+  function toggleArti() {
+    document.body.classList.toggle('show-arti');
+    localStorage.setItem('mandarin_show_arti', document.body.classList.contains('show-arti') ? '1' : '0');
+    updateToggleUI();
+  }
+
+  function toggleVocab() {
+    // Pilih elemen yang saat ini terlihat di tengah-atas viewport
+    const anchor = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 3);
+    // Simpan posisi viewport-nya (jarak dari atas layar)
+    const viewportOffset = anchor ? anchor.getBoundingClientRect().top : 0;
+    // Simpan posisi absolut dalam dokumen sebelum toggle
+    const docOffsetBefore = anchor ? anchor.getBoundingClientRect().top + window.scrollY : window.scrollY;
+
+    document.body.classList.toggle('show-vocab');
+    localStorage.setItem('mandarin_show_vocab', document.body.classList.contains('show-vocab') ? '1' : '0');
+    updateToggleUI();
+
+    // Setelah DOM berubah, hitung posisi absolut baru elemen tersebut
+    // lalu scroll agar elemen kembali ke viewport offset yang sama
+    if (anchor) {
+      const docOffsetAfter = anchor.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({ top: docOffsetAfter - viewportOffset, behavior: 'instant' });
+    }
+  }
+
+  function toggleColor() {
+    document.body.classList.toggle('show-color');
+    const on = document.body.classList.contains('show-color');
+    localStorage.setItem('mandarin_show_color', on ? '1' : '0');
+    on ? applyColors() : removeColors();
+    updateToggleUI();
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('mandarin_show_pinyin') === '1' || localStorage.getItem('mandarin_show_pinyin') === null) {
+      document.body.classList.add('show-pinyin');
+    } else {
+      document.body.classList.remove('show-pinyin');
+    }
+    if (localStorage.getItem('mandarin_show_arti') === '1' || localStorage.getItem('mandarin_show_arti') === null) {
+      document.body.classList.add('show-arti');
+    } else {
+      document.body.classList.remove('show-arti');
+    }
+    if (localStorage.getItem('mandarin_show_vocab') !== '0') {
+      document.body.classList.add('show-vocab');
+    } else {
+      document.body.classList.remove('show-vocab');
+    }if (localStorage.getItem('mandarin_show_color') === '1') {
+      document.body.classList.add('show-color');
+      applyColors();
+    }
+    updateToggleUI();
+    initBabAudio();
+  });
+
+  // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+  let chineseVoice = null;
+  function getChineseVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    if (chineseVoice) return chineseVoice;
+    const voices = window.speechSynthesis.getVoices();
+    const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+    chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                || voices.find(v => isMainland(v))
+                || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+    return chineseVoice;
+  }
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.onvoiceschanged = () => {
+      chineseVoice = null;
+      getChineseVoice();
+    };
+  }
+
+  function playWord(hanzi, pinyin) {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const textToSpeak = (hanzi || pinyin || '').trim();
+    if (!textToSpeak) return;
+    const u = new SpeechSynthesisUtterance(textToSpeak);
+    u.lang = 'zh-CN';
+    u.rate = 0.75;
+    const v = getChineseVoice();
+    if (v) u.voice = v;
+    window.speechSynthesis.speak(u);
+  }
+
+  function playPinyin(text) {
+    playWord(text, text);
+  }
+  function initBabAudio() {
+    const bind = (el, getText) => {
+      if (!el || el.dataset.audioBound || el.hasAttribute('onclick')) return;
+      const txt = getText();
+      if (!txt || !/[\u4e00-\u9fff]/.test(txt)) return;
+      el.dataset.audioBound = '1';
+      el.style.cursor = 'pointer';
+      if (!el.title) el.title = 'Klik untuk mendengar audio';
+      el.addEventListener('click', (e) => {
+        e.stopPropagation();
+        playWord(getText());
+      });
+    };
+
+    document.querySelectorAll('.bubble').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.word-card').forEach(el => {
+      const hz = el.querySelector('.word-char');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.number-card').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.bubble-hanzi').forEach(el => {
+      if (!el.closest('.bubble') && !el.closest('.number-card')) {
+        bind(el, () => el.textContent.trim());
+      }
+    });
+  }
+</script>
+
+</body>
+</html>

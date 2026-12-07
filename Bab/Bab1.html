@@ -1,0 +1,4657 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dialog Bahasa Mandarin - Bab 1: AI小语，你好！ (AI Xiǎoyǔ, nǐ hǎo!)</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    :root {
+      --primary:      #c0392b;
+      --primary-dark: #8e1a12;
+      --primary-soft: rgba(192, 57, 43, 0.08);
+      --gold:         #f39c12;
+      --bg:           #f4f6f9;
+      --card-bg:      #ffffff;
+      --text:         #2d3436;
+      --sub:          #636e72;
+      --border:       #e2e8f0;
+      --radius:       16px;
+      --shadow:       0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 3rem;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '对话';
+      position: absolute;
+      font-size: 11rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.05);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      position: relative;
+    }
+    header p {
+      margin-top: 0.35rem;
+      font-size: 0.88rem;
+      opacity: 0.88;
+      position: relative;
+    }
+    header .bab {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      border-radius: 20px;
+      padding: 0.2rem 0.95rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-top: 0.65rem;
+      position: relative;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    /* ── MODERN STICKY NAVBAR ── */
+    .nav-bar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+    .nav-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 0.45rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .nav-home-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .nav-tabs {
+      display: inline-flex;
+      background: #f1f5f9;
+      padding: 0.25rem;
+      border-radius: 10px;
+      gap: 0.25rem;
+      border: 1px solid var(--border);
+    }
+    .nav-tab {
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.38rem 0.9rem;
+      border-radius: 8px;
+      color: #64748b;
+      transition: all 0.2s ease;
+    }
+    .nav-tab:hover {
+      color: #1e293b;
+    }
+    .nav-tab.active {
+      background: #ffffff;
+      color: var(--primary);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+    }
+    .nav-pager-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+    .nav-pager-btn.next {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    .nav-pager-btn.next:hover {
+      background: var(--primary-dark);
+      transform: translateX(2px);
+    }
+    .nav-pager-btn.prev {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid var(--border);
+    }
+    .nav-pager-btn.prev:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      transform: translateX(-2px);
+    }
+
+    /* ── WRAPPER ── */
+    .wrap {
+      max-width: 860px;
+      margin: 1.5rem auto 2.5rem;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+
+    /* ── SECTION TITLE ── */
+    .section-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* ── DIALOG BOX ── */
+    .dialog-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+    .dialog-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+    }
+    .dialog-line.right {
+      flex-direction: row-reverse;
+    }
+
+    /* avatars */
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    }
+    .av-wang   { background: linear-gradient(135deg, #c0392b, #8e1a12); }
+    .av-stu    { background: linear-gradient(135deg, #2980b9, #1a5276); }
+    .av-xiaoyu { background: linear-gradient(135deg, #f39c12, #d68910); }
+    .av-chen   { background: linear-gradient(135deg, #8e44ad, #5b2c6f); }
+    .av-bai    { background: linear-gradient(135deg, #16a085, #0e6655); }
+    .av-anni     { background: linear-gradient(135deg, #e84393, #fd79a8); }
+    .av-li       { background: linear-gradient(135deg, #e67e22, #d35400); }
+    .av-xue      { background: linear-gradient(135deg, #27ae60, #1e8449); }
+    .av-liu      { background: linear-gradient(135deg, #1e3799, #0c2461); }
+    .av-xiaoxue  { background: linear-gradient(135deg, #fd79a8, #e84393); }
+    .av-xiaoming { background: linear-gradient(135deg, #0984e3, #74b9ff); }
+    .av-yang     { background: linear-gradient(135deg, #6c5ce7, #4834d4); }
+
+    .bubble-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      max-width: 82%;
+    }
+    .dialog-line.right .bubble-wrap {
+      align-items: flex-end;
+    }
+
+    .speaker-name {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--sub);
+      padding: 0 0.3rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .speaker-pinyin {
+      display: none;
+      font-weight: 500;
+      color: #64748b;
+    }
+    body.show-pinyin .speaker-pinyin {
+      display: inline;
+    }
+
+    .bubble {
+      padding: 0.75rem 1.1rem;
+      border-radius: 0 16px 16px 16px;
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      color: var(--text);
+      line-height: 1.5;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+    }
+    .bubble-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+    .bubble-pinyin {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #64748b;
+      margin-top: 0.3rem;
+      display: none;
+    }
+    .bubble-arti {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: #475569;
+      margin-top: 0.35rem;
+      padding-top: 0.35rem;
+      border-top: 1px dashed rgba(0, 0, 0, 0.12);
+      display: none;
+    }
+
+    /* Right bubble colors */
+    .dialog-line.right .bubble {
+      border-radius: 16px 0 16px 16px;
+      border-color: transparent;
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    }
+    .dialog-line.stu-right .bubble {
+      background: linear-gradient(135deg, #2980b9, #1a5276);
+    }
+
+    .dialog-line.right .bubble .bubble-pinyin {
+      color: rgba(255, 255, 255, 0.85);
+    }
+    .dialog-line.right .bubble .bubble-arti {
+      color: rgba(255, 255, 255, 0.95);
+      border-top-color: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Active visibility state */
+    body.show-pinyin .bubble-pinyin { display: block; }
+    body.show-arti .bubble-arti { display: block; }
+
+    /* ── SUB-BREAKDOWN (ARTI PER KATA PER TEKS) ── */
+    .sub-breakdown {
+      display: none;
+      margin-top: 1.25rem;
+      padding-top: 1.25rem;
+      border-top: 1.5px dashed var(--border);
+    }
+    body.show-vocab .sub-breakdown {
+      display: block;
+    }
+    .sub-breakdown-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* ── WORD BREAKDOWN GRID ── */
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+      gap: 0.85rem;
+    }
+    .word-card {
+      background: #f8fafc;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      padding: 0.95rem 0.75rem;
+      text-align: center;
+      border-top: 4px solid var(--primary);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .word-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+    }
+    .word-char {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.1;
+    }
+    .word-pinyin {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--sub);
+      margin-top: 0.35rem;
+      display: none;
+    }
+    body.show-pinyin .word-pinyin { display: block; }
+    .word-arti {
+      font-size: 0.8rem;
+      color: var(--text);
+      margin-top: 0.35rem;
+      line-height: 1.35;
+      display: none;
+    }
+    body.show-arti .word-arti { display: block; }
+
+    .shenci-section {
+      display: none;
+    }
+    body.show-vocab .shenci-section {
+      display: block;
+    }
+
+        /* ── CHARACTER BREAKDOWN (ARTI PER KATA TOKOH) ── */
+    .char-breakdown {
+      display: none;
+      margin-top: 0.85rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--border);
+    }
+    body.show-vocab .char-breakdown {
+      display: block;
+    }
+    .char-breakdown-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.55rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .char-breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+      gap: 0.55rem;
+    }
+    .char-breakdown-grid .word-card {
+      background: #ffffff;
+      padding: 0.65rem 0.5rem;
+      border-top: 3px solid var(--primary);
+      border-radius: 10px;
+    }
+    .char-breakdown-grid .word-char {
+      font-size: 1.35rem;
+    }
+    .char-breakdown-grid .word-pinyin {
+      font-size: 0.75rem;
+    }
+    .char-breakdown-grid .word-arti {
+      font-size: 0.75rem;
+    }
+
+    /* ── CHARACTER PROFILE BOX (主要人物) ── */
+    .character-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      border-left: 5px solid var(--primary);
+    }
+    .char-intro-header {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+    }
+    .char-intro-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #b7791f;
+      background: #fefcbf;
+      padding: 0.2rem 0.65rem;
+      border-radius: 12px;
+    }
+    .char-intro-desc {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .char-group-title {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 0.25rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .char-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .char-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 0.85rem 1.1rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .char-card:hover {
+      border-color: #cbd5e1;
+      transform: translateX(3px);
+    }
+    .char-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      flex: 1;
+    }
+    .char-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.15rem;
+    }
+    .char-name-group {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.35rem;
+    }
+    .char-name-hanzi {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+    .char-name-pinyin {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--sub);
+      display: none;
+    }
+    body.show-pinyin .char-name-pinyin { display: inline; }
+    .char-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.18rem 0.55rem;
+      border-radius: 12px;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid var(--border);
+    }
+    .char-desc-hanzi {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .char-desc-pinyin {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: #64748b;
+      margin-top: 0.2rem;
+      line-height: 1.45;
+      display: none;
+    }
+    body.show-pinyin .char-desc-pinyin { display: block; }
+    .char-desc-arti {
+      font-size: 0.82rem;
+      color: #475569;
+      margin-top: 0.35rem;
+      padding-top: 0.35rem;
+      border-top: 1px dashed rgba(0, 0, 0, 0.08);
+      line-height: 1.45;
+      display: none;
+    }
+    body.show-arti .char-desc-arti { display: block; }
+
+    /* ── XIAOYU CLASSROOM (课堂用语) ── */
+    .classroom-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      border-left: 5px solid var(--gold);
+    }
+    .classroom-header {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+    }
+    .classroom-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #b7791f;
+      background: #fefcbf;
+      padding: 0.2rem 0.65rem;
+      border-radius: 12px;
+      margin-bottom: 0.25rem;
+    }
+    .classroom-desc {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .classroom-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .classroom-group-title {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 0.35rem;
+      padding-bottom: 0.25rem;
+      border-bottom: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .classroom-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 0.85rem 1.1rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .classroom-item:hover {
+      border-color: #cbd5e1;
+      transform: translateX(3px);
+    }
+    .classroom-box .bubble-pinyin { display: none; }
+    body.show-pinyin .classroom-box .bubble-pinyin { display: block; }
+    .classroom-box .bubble-hanzi  { color: var(--primary-dark); }
+    /* Color mode: hapus override primary-dark agar span warna terlihat */
+    body.show-color .classroom-box .bubble-hanzi { color: var(--text); }
+    body.show-color .classroom-box .bubble-pinyin { color: var(--sub); }
+    .item-number {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+    .item-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      flex: 1;
+    }
+
+    
+    /* ── PINYIN FINALS GUIDE BOX ── */
+    .pinyin-guide-box {
+      margin-top: 1.5rem;
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-left: 5px solid #2563eb;
+      border-radius: 14px;
+      padding: 1.25rem 1.4rem;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+    .guide-header {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1.5px dashed var(--border);
+    }
+    .guide-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #1d4ed8;
+      background: #dbeafe;
+      padding: 0.2rem 0.65rem;
+      border-radius: 12px;
+    }
+    .guide-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .guide-desc {
+      font-size: 0.82rem;
+      color: var(--sub);
+      line-height: 1.4;
+    }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+    .guide-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .guide-card-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #1e293b;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .guide-card-content {
+      font-size: 0.82rem;
+      color: #334155;
+      line-height: 1.55;
+    }
+    .guide-item {
+      margin-bottom: 0.5rem;
+    }
+    .guide-item:last-child {
+      margin-bottom: 0;
+    }
+    .guide-item-title {
+      font-weight: 600;
+      color: #0f172a;
+      margin-bottom: 0.2rem;
+    }
+    .guide-pill {
+      display: inline-block;
+      font-family: monospace;
+      font-weight: 700;
+      font-size: 0.85rem;
+      background: #e2e8f0;
+      color: #0f172a;
+      padding: 0.1rem 0.4rem;
+      border-radius: 6px;
+    }
+    .guide-arrow {
+      color: #2563eb;
+      font-weight: 700;
+      margin: 0 0.2rem;
+    }
+    .guide-pronounce {
+      font-weight: 700;
+      color: #c0392b;
+      background: #fee2e2;
+      padding: 0.1rem 0.45rem;
+      border-radius: 6px;
+    }
+
+    /* ── PHONETIC VOCABULARY PHOTO CARDS (4 KOLOM) ── */
+    .photo-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.85rem;
+      margin-top: 0.65rem;
+    }
+    .photo-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 1rem 0.85rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .photo-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    }
+    .photo-icon {
+      font-size: 2.3rem;
+      margin-bottom: 0.35rem;
+      line-height: 1;
+    }
+
+    /* ── TONGUE TWISTER ── */
+    .twister-box {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.6rem 1.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+      color: #fff;
+    }
+    .twister-line {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+    .twister-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+    }
+    .twister-pinyin {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+      letter-spacing: 0.03em;
+      display: none;
+    }
+    body.show-pinyin .twister-pinyin { display: block; }
+    body.show-pinyin .nt-pinyin { display: block; }
+    .twister-arti {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.85);
+      margin-top: 0.25rem;
+      padding-top: 0.25rem;
+      border-top: 1px dashed rgba(255, 255, 255, 0.2);
+      display: none;
+    }
+    body.show-arti .twister-arti { display: block; }
+    body.show-arti .nt-arti { display: block; }
+
+    /* ── DIALOG TOOLBAR (FIXED FLOATING DOCK) ── */
+    .dialog-toolbar {
+      position: fixed;
+      bottom: 1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 2rem);
+      max-width: 720px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.04);
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      border: 1px solid rgba(226, 232, 240, 0.95);
+    }
+    .toolbar-title {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .toolbar-buttons {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex: 1;
+      justify-content: flex-end;
+    }
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.42rem 0.8rem;
+      border-radius: 20px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .toggle-switch-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      border-color: #94a3b8;
+    }
+    .toggle-switch-btn .status-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 0.12rem 0.42rem;
+      border-radius: 12px;
+      background: #cbd5e1;
+      color: #475569;
+      transition: all 0.2s ease;
+    }
+    .toggle-switch-btn.active {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #10b981;
+    }
+    .toggle-switch-btn.active .status-badge {
+      background: #10b981;
+      color: #ffffff;
+    }
+
+    .btn-text-mobile { display: none; }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.8rem;
+      color: var(--sub);
+      border-top: 1px solid var(--border);
+    }
+    footer span {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    /* ── RESPONSIVE MOBILE ── */
+    @media (max-width: 900px) {
+      .photo-grid-2 { grid-template-columns: repeat(2, 1fr) !important; }
+    }
+    @media (max-width: 768px) {
+      .tone-sandhi-grid { grid-template-columns: repeat(2, 1fr) !important; }
+    }
+    
+    /* ── MOBILE GLOBAL OVERFLOW & TEXT PROTECTION ── */
+    html, body {
+      overflow-x: clip;
+      max-width: 100vw;
+    }
+    code, pre {
+      word-break: break-word !important;
+      overflow-wrap: break-word !important;
+      white-space: pre-wrap !important;
+    }
+    .classroom-item, .classroom-desc, .classroom-intro {
+      max-width: 100%;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+    .item-content {
+      min-width: 0;
+      flex: 1;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 600px) {
+      .btn-text-desktop { display: none; }
+      .btn-text-mobile { display: inline; }
+      header { padding: 2rem 1rem 1.6rem; }
+      header h1 { font-size: 1.55rem; }
+      header::before { font-size: 8rem; }
+      .wrap { margin: 1.2rem auto 2rem; padding: 0 0.8rem; gap: 1.4rem; }
+      .dialog-box { padding: 1.1rem 0.9rem; }
+      .dialog-line { gap: 0.65rem; }
+      .avatar { width: 38px; height: 38px; font-size: 0.9rem; }
+      .bubble-wrap { max-width: 86%; }
+      .bubble { padding: 0.6rem 0.85rem; }
+      .bubble-hanzi { font-size: 1.12rem; }
+      .bubble-pinyin { font-size: 0.8rem; }
+      .bubble-arti { font-size: 0.78rem; }
+
+      /* Breakdown 2 symmetrical columns on mobile */
+      .breakdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.65rem;
+      }
+      .word-card { padding: 0.75rem 0.5rem; }
+      .word-char { font-size: 1.5rem; }
+      .word-pinyin { font-size: 0.72rem; }
+      .word-arti { font-size: 0.74rem; }
+
+      .twister-box { padding: 1.2rem; }
+      .twister-hanzi { font-size: 1.35rem; }
+      .twister-pinyin { font-size: 0.82rem; }
+
+      .character-box { padding: 1.1rem 0.9rem; }
+      .char-card { padding: 0.75rem 0.85rem; gap: 0.65rem; }
+      .char-name-hanzi { font-size: 0.98rem; }
+      .char-desc-hanzi { font-size: 0.9rem; }
+      .char-desc-pinyin { font-size: 0.76rem; }
+      .char-desc-arti { font-size: 0.76rem; }
+
+      .classroom-box { padding: 1.1rem 0.9rem; }
+      .classroom-item { padding: 0.75rem 0.85rem; gap: 0.65rem; }
+      .char-breakdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.5rem;
+      }
+
+      /* Mobile Navbar */
+      .nav { padding: 0.5rem 0.75rem; }
+      .nav-home-btn span.label { display: none; }
+      .nav-tab { padding: 0.35rem 0.7rem; font-size: 0.78rem; }
+      .nav-pager-btn { padding: 0.38rem 0.75rem; font-size: 0.78rem; }
+
+      /* Mobile Toolbar: clean floating pill at bottom */
+      .dialog-toolbar {
+        bottom: 0.8rem;
+        width: calc(100% - 1.2rem);
+        padding: 0.5rem 0.6rem;
+      }
+      .toolbar-title { display: none; }
+      .toolbar-buttons {
+        width: 100%;
+        justify-content: space-between;
+        gap: 0.35rem;
+      }
+      .toggle-switch-btn {
+        flex: 1;
+        padding: 0.42rem 0.35rem;
+        font-size: 0.74rem;
+        gap: 0.25rem;
+      }
+      .toggle-switch-btn .status-badge {
+        font-size: 0.62rem;
+        padding: 0.08rem 0.32rem;
+      }
+    }
+
+    /* â”€â”€ COLOR MODE â”€â”€ */
+    .toggle-switch-btn.color-btn.active { background:#fefce8; color:#b45309; border-color:#f59e0b; }
+    .toggle-switch-btn.color-btn.active .status-badge { background:#f59e0b; color:#fff; }
+
+    /* â”€â”€ TOGGLE BUTTONS (SYMBOLS ONLY) â”€â”€ */
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.45rem 0.75rem;
+      border-radius: 12px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+    .toggle-switch-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      border-color: #94a3b8;
+      transform: translateY(-1px);
+    }
+    .toggle-switch-btn.active {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #10b981;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
+    }
+    .toggle-switch-btn#btnColor.active {
+      background: #fef3c7;
+      color: #b45309;
+      border-color: #f59e0b;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+    }
+
+    /* â”€â”€ COLOR MODE HIGHLIGHTING â”€â”€ */
+    body.show-color .twister-box {
+      background: #ffffff !important;
+      border: 1.5px solid var(--border) !important;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06) !important;
+    }
+    body.show-color .twister-hanzi {
+      color: var(--text) !important;
+    }
+    body.show-color .twister-pinyin {
+      color: #64748b !important;
+    }
+    body.show-color .twister-arti {
+      color: #475569 !important;
+      border-top-color: rgba(0, 0, 0, 0.12) !important;
+    }
+    body.show-color .dialog-line.right .bubble {
+      background: #ffffff !important;
+      color: var(--text) !important;
+      border: 1.5px solid var(--border) !important;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04) !important;
+    }
+    body.show-color .dialog-line.right .bubble .bubble-pinyin {
+      color: #64748b !important;
+    }
+    body.show-color .dialog-line.right .bubble .bubble-arti {
+      color: #475569 !important;
+      border-top-color: rgba(0, 0, 0, 0.12) !important;
+    }
+  
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: grid !important;
+      grid-template-columns: 1fr auto 1fr !important;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .nav-side-left {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+    .nav-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .nav-side-right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+  
+    /* ── TONGUE TWISTER SUB-BREAKDOWN (ARTI PER KATA) ── */
+    .twister-breakdown {
+      display: none;
+      margin-top: 1.25rem;
+      padding-top: 1.15rem;
+      border-top: 1px dashed rgba(255, 255, 255, 0.25);
+    }
+    body.show-vocab .twister-breakdown {
+      display: block;
+    }
+    body.show-color .twister-breakdown {
+      border-top-color: var(--border);
+    }
+    .twister-breakdown-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    body.show-color .twister-breakdown-title {
+      color: var(--primary);
+    }
+    .twister-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+      gap: 0.65rem;
+    }
+    .twister-grid .word-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-top: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: 0.75rem 0.5rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      color: #ffffff;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .twister-grid .word-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+    body.show-color .twister-grid .word-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      color: var(--text);
+    }
+    .twister-grid .word-char {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.1;
+    }
+    body.show-color .twister-grid .word-char {
+      color: var(--primary);
+    }
+    .twister-grid .word-pinyin {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.75);
+      margin-top: 0.35rem;
+      display: none;
+    }
+    body.show-pinyin .twister-grid .word-pinyin {
+      display: block;
+    }
+    body.show-color .twister-grid .word-pinyin {
+      color: var(--sub);
+    }
+    .twister-grid .word-arti {
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.9);
+      margin-top: 0.35rem;
+      line-height: 1.35;
+      display: none;
+    }
+    body.show-arti .twister-grid .word-arti {
+      display: block;
+    }
+    body.show-color .twister-grid .word-arti {
+      color: var(--text);
+    }
+    @media (max-width: 600px) {
+      .twister-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.5rem;
+      }
+    }
+
+    /* ── NEUTRAL TONE (轻声) SECTION ── */
+    .neutral-tone-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.6rem 1.8rem;
+      border: 1px solid rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 1.4rem;
+    }
+    .neutral-tone-intro {
+      font-size: 0.9rem;
+      color: var(--sub);
+      line-height: 1.7;
+      padding: 0.9rem 1.1rem;
+      background: rgba(192,57,43,0.05);
+      border-left: 4px solid var(--primary);
+      border-radius: 0 8px 8px 0;
+    }
+    .neutral-tone-rule {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      border-radius: 12px;
+      padding: 1.2rem 1.4rem;
+      color: #fff;
+    }
+    .neutral-tone-rule h4 {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--gold);
+      margin-bottom: 0.85rem;
+    }
+    .neutral-tone-rule p {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.65;
+    }
+    .neutral-tone-rule p strong {
+      color: var(--gold);
+    }
+    .neutral-tone-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+    @media (max-width: 600px) {
+      .neutral-tone-grid { grid-template-columns: 1fr; }
+    }
+    .neutral-tone-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .neutral-tone-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    }
+    .nt-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--sub);
+    }
+    .nt-tone-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.2rem 0.65rem;
+      border-radius: 20px;
+      width: fit-content;
+      margin-bottom: 0.2rem;
+    }
+    .nt-tone-1 { background: rgba(37,99,235,0.12); color: #1d4ed8; }
+    .nt-tone-2 { background: rgba(22,163,74,0.12); color: #15803d; }
+    .nt-tone-3 { background: rgba(124,58,237,0.12); color: #6d28d9; }
+    .nt-tone-4 { background: rgba(220,38,38,0.12); color: #b91c1c; }
+    .nt-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .nt-pinyin {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--primary);
+      display: none;
+    }
+    .nt-arti {
+      font-size: 0.8rem;
+      color: var(--sub);
+      display: none;
+    }
+    .nt-pitch-note {
+      font-size: 0.78rem;
+      padding: 0.3rem 0.7rem;
+      border-radius: 6px;
+      font-weight: 600;
+      width: fit-content;
+      margin-top: 0.2rem;
+    }
+    .nt-pitch-low  { background: rgba(220,38,38,0.1);  color: #b91c1c; }
+    .nt-pitch-high { background: rgba(22,163,74,0.1); color: #15803d; }
+
+  
+    /* Tone Sandhi pronunciation note */
+    .sandhi-pronun {
+      font-size: 0.78rem;
+      font-style: italic;
+      color: #64748b;
+    }
+    body.show-color .sandhi-pronun {
+      color: #e11d48;
+    }
+
+  
+    @media (max-width: 600px) {
+      .classroom-header {
+        align-items: flex-start;
+        gap: 0.65rem;
+      }
+      .classroom-item {
+        align-items: flex-start;
+        gap: 0.65rem;
+        padding: 0.75rem 0.6rem;
+      }
+      .item-number {
+        width: 24px;
+        height: 24px;
+        font-size: 0.75rem;
+        flex-shrink: 0;
+      }
+      .item-content {
+        min-width: 0;
+        flex: 1;
+        width: 100%;
+      }
+      .spok-formula {
+        font-size: 0.75rem;
+        padding: 0.5rem 0.5rem;
+        gap: 0.25rem;
+      }
+      .spok-chip {
+        font-size: 0.72rem;
+        padding: 0.15rem 0.4rem;
+      }
+      [style*="grid-template-columns"] {
+        max-width: 100%;
+      }
+    }
+
+      .sandhi-pronun, .bubble-pinyin, .word-pinyin, .speaker-pinyin, .twister-pinyin { font-style: normal !important; }
+      .bubble-pinyin, .speaker-pinyin, .word-pinyin, .twister-pinyin, .selection-pinyin, .obj-py, .inline-py, .inline-pinyin, .opt-py, .vocab-py, .dialog-py, .dialog5-pinyin, .soal-py, .dialog-soal-py, .soal-option-py, .erhua-py, .pair-py, .match-py, .cloze-py, .pair-box-py, .phonetic-pinyin, .phonetic-pinyin-toned, .tone-opt-pinyin, .quiz-options em, .comp-quiz-badge em { font-style: normal !important; }
+  </style>
+</head>
+<body class="show-pinyin show-arti show-vocab">
+
+<header>
+  <h1>🈶 Dialog Bahasa Mandarin</h1>
+  <p>Latihan percakapan · 对话练习</p>
+  <div class="bab">Bab 1 — AI小语，你好！ (AI Xiǎoyǔ, nǐ hǎo!) · AI Xiaoyu, Halo!</div>
+  <div style="margin-top:0.55rem;"><a href="../Workbookbab/WorkBookBab1.html" style="display:inline-flex;align-items:center;gap:0.35rem;background:rgba(255,255,255,0.22);color:#fff;text-decoration:none;padding:0.3rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:600;border:1px solid rgba(255,255,255,0.4);transition:all 0.2s ease;">📝 Buka Workbook Bab 1 (20 Kosakata) →</a></div>
+</header>
+
+<!-- nav bar -->
+<nav class="nav-bar">
+  <div class="nav">
+    <div class="nav-side-left">
+
+    </div>
+    <div class="nav-center">
+      <a href="../index.html" class="nav-home-btn" title="Kembali ke Daftar Bab">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        <span class="label">Menu Utama</span>
+      </a>
+    </div>
+    <div class="nav-side-right">
+      <a href="Bab2.html" class="nav-pager-btn next" title="Lanjut ke Bab 2">
+        <span>Bab 2</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ══ MATERI PENGANTAR: KOSAKATA DUA SUKU KATA ══ -->
+  <div>
+    <div class="section-title">🖼️ 看图读词 · Kosakata Dua Suku Kata (Disyllabic Words)</div>
+    <div class="classroom-box" style="margin-top:0.5rem; margin-bottom:1.5rem; border-left: 5px solid var(--primary);">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu" style="background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color:#fff;">词</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background:#fee2e2; color:var(--primary-dark);">Latihan Membaca Kosakata · 双音节词语</div>
+          <div class="classroom-desc">
+            Materi pembelajaran berikut menampilkan latihan melihat ilustrasi gambar dan membaca kosakata dua suku kata <em>(disyllabic words)</em> dalam bahasa Mandarin untuk melatih pelafalan nada dan inisial-final dasar:
+          </div>
+        </div>
+      </div>
+
+      <div class="classroom-list">
+        <div class="breakdown-grid" style="grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.9rem; margin-top:0.4rem;">
+          
+          <!-- 1. kāfēi -->
+          <div class="word-card" style="padding: 1rem 0.9rem; text-align: left; display: flex; flex-direction: column; justify-content: space-between; border-left: 4px solid #ea580c; background: #fff; border: 1px solid var(--border); border-left: 4px solid #ea580c; border-radius: 12px;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem;">
+                <span style="font-size: 1.6rem;">☕</span>
+                <span style="font-size: 0.72rem; font-weight: 700; color: #ea580c; background: #fff7ed; padding: 0.15rem 0.5rem; border-radius: 6px;">#1</span>
+              </div>
+              <div class="word-char" style="font-size: 1.45rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 0.15rem;">
+                咖啡
+              </div>
+              <div class="word-pinyin" style="font-size: 0.95rem; font-weight: 600; color: #ea580c; margin-bottom: 0.35rem;">
+                kāfēi
+              </div>
+            </div>
+            <div class="word-arti" style="font-size: 0.82rem; color: var(--text); border-top: 1px dashed var(--border); padding-top: 0.35rem; margin-top: 0.2rem; line-height: 1.35;">
+              <strong>Kopi</strong><br>
+              <span style="color: var(--sub); font-size: 0.78rem;">(Cangkir kopi di atas piring kecil yang dikelilingi biji kopi)</span>
+            </div>
+          </div>
+
+          <!-- 2. kělè -->
+          <div class="word-card" style="padding: 1rem 0.9rem; text-align: left; display: flex; flex-direction: column; justify-content: space-between; border-left: 4px solid #e11d48; background: #fff; border: 1px solid var(--border); border-left: 4px solid #e11d48; border-radius: 12px;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem;">
+                <span style="font-size: 1.6rem;">🥤</span>
+                <span style="font-size: 0.72rem; font-weight: 700; color: #e11d48; background: #fff1f2; padding: 0.15rem 0.5rem; border-radius: 6px;">#2</span>
+              </div>
+              <div class="word-char" style="font-size: 1.45rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 0.15rem;">
+                可乐
+              </div>
+              <div class="word-pinyin" style="font-size: 0.95rem; font-weight: 600; color: #e11d48; margin-bottom: 0.35rem;">
+                kělè
+              </div>
+            </div>
+            <div class="word-arti" style="font-size: 0.82rem; color: var(--text); border-top: 1px dashed var(--border); padding-top: 0.35rem; margin-top: 0.2rem; line-height: 1.35;">
+              <strong>Kola / Minuman Bersoda</strong><br>
+              <span style="color: var(--sub); font-size: 0.78rem;">(Segelas minuman bersoda atau cola)</span>
+            </div>
+          </div>
+
+          <!-- 3. kǎoyā -->
+          <div class="word-card" style="padding: 1rem 0.9rem; text-align: left; display: flex; flex-direction: column; justify-content: space-between; border-left: 4px solid #ca8a04; background: #fff; border: 1px solid var(--border); border-left: 4px solid #ca8a04; border-radius: 12px;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem;">
+                <span style="font-size: 1.6rem;">🍗</span>
+                <span style="font-size: 0.72rem; font-weight: 700; color: #ca8a04; background: #fefce8; padding: 0.15rem 0.5rem; border-radius: 6px;">#3</span>
+              </div>
+              <div class="word-char" style="font-size: 1.45rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 0.15rem;">
+                烤鸭
+              </div>
+              <div class="word-pinyin" style="font-size: 0.95rem; font-weight: 600; color: #ca8a04; margin-bottom: 0.35rem;">
+                kǎoyā
+              </div>
+            </div>
+            <div class="word-arti" style="font-size: 0.82rem; color: var(--text); border-top: 1px dashed var(--border); padding-top: 0.35rem; margin-top: 0.2rem; line-height: 1.35;">
+              <strong>Bebek Panggang</strong><br>
+              <span style="color: var(--sub); font-size: 0.78rem;">(Hidangan bebek panggang khas)</span>
+            </div>
+          </div>
+
+          <!-- 4. huǒguō -->
+          <div class="word-card" style="padding: 1rem 0.9rem; text-align: left; display: flex; flex-direction: column; justify-content: space-between; border-left: 4px solid #dc2626; background: #fff; border: 1px solid var(--border); border-left: 4px solid #dc2626; border-radius: 12px;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem;">
+                <span style="font-size: 1.6rem;">🍲</span>
+                <span style="font-size: 0.72rem; font-weight: 700; color: #dc2626; background: #fef2f2; padding: 0.15rem 0.5rem; border-radius: 6px;">#4</span>
+              </div>
+              <div class="word-char" style="font-size: 1.45rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 0.15rem;">
+                火锅
+              </div>
+              <div class="word-pinyin" style="font-size: 0.95rem; font-weight: 600; color: #dc2626; margin-bottom: 0.35rem;">
+                huǒguō
+              </div>
+            </div>
+            <div class="word-arti" style="font-size: 0.82rem; color: var(--text); border-top: 1px dashed var(--border); padding-top: 0.35rem; margin-top: 0.2rem; line-height: 1.35;">
+              <strong>Hot Pot / Steamboat</strong><br>
+              <span style="color: var(--sub); font-size: 0.78rem;">(Hidangan sup panas dengan aneka isian)</span>
+            </div>
+          </div>
+
+          <!-- 5. dìtú -->
+          <div class="word-card" style="padding: 1rem 0.9rem; text-align: left; display: flex; flex-direction: column; justify-content: space-between; border-left: 4px solid #0891b2; background: #fff; border: 1px solid var(--border); border-left: 4px solid #0891b2; border-radius: 12px;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem;">
+                <span style="font-size: 1.6rem;">🗺️</span>
+                <span style="font-size: 0.72rem; font-weight: 700; color: #0891b2; background: #ecfeff; padding: 0.15rem 0.5rem; border-radius: 6px;">#5</span>
+              </div>
+              <div class="word-char" style="font-size: 1.45rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 0.15rem;">
+                地图
+              </div>
+              <div class="word-pinyin" style="font-size: 0.95rem; font-weight: 600; color: #0891b2; margin-bottom: 0.35rem;">
+                dìtú
+              </div>
+            </div>
+            <div class="word-arti" style="font-size: 0.82rem; color: var(--text); border-top: 1px dashed var(--border); padding-top: 0.35rem; margin-top: 0.2rem; line-height: 1.35;">
+              <strong>Peta</strong><br>
+              <span style="color: var(--sub); font-size: 0.78rem;">(Peta wilayah dengan peniti penanda lokasi)</span>
+            </div>
+          </div>
+
+          <!-- 6. fēijī -->
+          <div class="word-card" style="padding: 1rem 0.9rem; text-align: left; display: flex; flex-direction: column; justify-content: space-between; border-left: 4px solid #0284c7; background: #fff; border: 1px solid var(--border); border-left: 4px solid #0284c7; border-radius: 12px;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem;">
+                <span style="font-size: 1.6rem;">✈️</span>
+                <span style="font-size: 0.72rem; font-weight: 700; color: #0284c7; background: #f0f9ff; padding: 0.15rem 0.5rem; border-radius: 6px;">#6</span>
+              </div>
+              <div class="word-char" style="font-size: 1.45rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 0.15rem;">
+                飞机
+              </div>
+              <div class="word-pinyin" style="font-size: 0.95rem; font-weight: 600; color: #0284c7; margin-bottom: 0.35rem;">
+                fēijī
+              </div>
+            </div>
+            <div class="word-arti" style="font-size: 0.82rem; color: var(--text); border-top: 1px dashed var(--border); padding-top: 0.35rem; margin-top: 0.2rem; line-height: 1.35;">
+              <strong>Pesawat Terbang</strong><br>
+              <span style="color: var(--sub); font-size: 0.78rem;">(Pesawat terbang yang sedang mengudara)</span>
+            </div>
+          </div>
+
+          <!-- 7. máobǐ -->
+          <div class="word-card" style="padding: 1rem 0.9rem; text-align: left; display: flex; flex-direction: column; justify-content: space-between; border-left: 4px solid #7c3aed; background: #fff; border: 1px solid var(--border); border-left: 4px solid #7c3aed; border-radius: 12px;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem;">
+                <span style="font-size: 1.6rem;">🖌️</span>
+                <span style="font-size: 0.72rem; font-weight: 700; color: #7c3aed; background: #f5f3ff; padding: 0.15rem 0.5rem; border-radius: 6px;">#7</span>
+              </div>
+              <div class="word-char" style="font-size: 1.45rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 0.15rem;">
+                毛笔
+              </div>
+              <div class="word-pinyin" style="font-size: 0.95rem; font-weight: 600; color: #7c3aed; margin-bottom: 0.35rem;">
+                máobǐ
+              </div>
+            </div>
+            <div class="word-arti" style="font-size: 0.82rem; color: var(--text); border-top: 1px dashed var(--border); padding-top: 0.35rem; margin-top: 0.2rem; line-height: 1.35;">
+              <strong>Kuas Tulis / Kaligrafi</strong><br>
+              <span style="color: var(--sub); font-size: 0.78rem;">(Kuas tulis atau kaligrafi Tiongkok tradisional)</span>
+            </div>
+          </div>
+
+          <!-- 8. ěrjī -->
+          <div class="word-card" style="padding: 1rem 0.9rem; text-align: left; display: flex; flex-direction: column; justify-content: space-between; border-left: 4px solid #db2777; background: #fff; border: 1px solid var(--border); border-left: 4px solid #db2777; border-radius: 12px;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem;">
+                <span style="font-size: 1.6rem;">🎧</span>
+                <span style="font-size: 0.72rem; font-weight: 700; color: #db2777; background: #fdf2f8; padding: 0.15rem 0.5rem; border-radius: 6px;">#8</span>
+              </div>
+              <div class="word-char" style="font-size: 1.45rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 0.15rem;">
+                耳机
+              </div>
+              <div class="word-pinyin" style="font-size: 0.95rem; font-weight: 600; color: #db2777; margin-bottom: 0.35rem;">
+                ěrjī
+              </div>
+            </div>
+            <div class="word-arti" style="font-size: 0.82rem; color: var(--text); border-top: 1px dashed var(--border); padding-top: 0.35rem; margin-top: 0.2rem; line-height: 1.35;">
+              <strong>Headphone / Earphone</strong><br>
+              <span style="color: var(--sub); font-size: 0.78rem;">(Perangkat headphone atau peredam telinga)</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ MATERI FONETIK: PERUBAHAN NADA KETIGA (TONE SANDHI) ══ -->
+  <div>
+    <div class="section-title">🎵 语音规则 · Perubahan Nada Ketiga (Tone Sandhi)</div>
+    <div class="classroom-box" style="margin-top:0.5rem; margin-bottom:1.5rem; border-left: 5px solid #d97706;">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu" style="background: linear-gradient(135deg, #d97706, #b45309); color:#fff;">音</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge" style="background:#fef3c7; color:#b45309;">Aturan Fonetik · 三声音变 (Tone Sandhi)</div>
+          <div class="classroom-desc">
+            Dalam bahasa Mandarin, terdapat aturan perubahan nada <em>(Tone Sandhi)</em> ketika dua suku kata bernada ketiga (3rd tone) bertemu dan dibaca secara berurutan.
+          </div>
+        </div>
+      </div>
+
+      <div class="classroom-list">
+
+        <!-- Penjelasan Aturan Utama -->
+        <div class="classroom-item" style="border-left: 4px solid #d97706;">
+          <div class="item-number" style="background:#d97706; color:#fff;">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:var(--primary-dark);">
+              Aturan Utama &amp; Penulisan Pinyin
+            </div>
+            <div class="bubble-arti" style="font-size:0.86rem; color:var(--text); margin-top:0.3rem; line-height:1.55;">
+              • <strong>Aturan Perubahan Pelafalan:</strong> Ketika dua suku kata bernada ketiga (3rd tone) dibaca secara berurutan, suku kata pertama <strong>berubah menjadi nada kedua</strong> (2nd tone).<br>
+              <div style="display:inline-block; margin:0.4rem 0; padding:0.35rem 0.85rem; background:#fffbeb; border:1.5px dashed #f59e0b; border-radius:8px; font-weight:700; font-size:0.95rem; color:#b45309;">
+                Pola: 3rd tone + 3rd tone &nbsp;➔&nbsp; <span style="color:#e11d48;">2nd tone</span> + 3rd tone &nbsp;( 3 + 3 ➔ 2 + 3 )
+              </div><br>
+              • <strong>Penulisan Pinyin:</strong> Meskipun cara bacanya berubah menjadi nada kedua, dalam bentuk tulisan pinyin <strong>tanda nada aslinya tetap dipertahankan</strong> (tetap ditulis nada ketiga).
+            </div>
+
+            <!-- Contoh Inti -->
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:0.6rem; margin-top:0.75rem;">
+              <div style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.6rem 0.8rem;">
+                <div style="font-size:1.05rem; font-weight:700;">
+                  <span style="color:#0284c7; font-weight:700;">你</span> (nǐ) + <span style="color:#16a34a; font-weight:700;">好</span> (hǎo)
+                </div>
+                <div style="font-size:0.84rem; color:#b45309; font-weight:600; margin-top:0.15rem;">
+                  Dibaca: <span style="color:#e11d48; font-weight:700;">ní hǎo</span>
+                </div>
+                <div class="bubble-arti" style="font-size:0.8rem; color:var(--sub); margin-top:0.1rem; border-top:none; padding-top:0;">
+                  Arti: Halo / Hai
+                </div>
+              </div>
+
+              <div style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.6rem 0.8rem;">
+                <div style="font-size:1.05rem; font-weight:700;">
+                  <span style="color:#e11d48; font-weight:700;">可</span> (kě) + <span style="color:#0891b2; font-weight:700;">以</span> (yǐ)
+                </div>
+                <div style="font-size:0.84rem; color:#b45309; font-weight:600; margin-top:0.15rem;">
+                  Dibaca: <span style="color:#e11d48; font-weight:700;">ké yǐ</span>
+                </div>
+                <div class="bubble-arti" style="font-size:0.8rem; color:var(--sub); margin-top:0.1rem; border-top:none; padding-top:0;">
+                  Arti: Boleh / Bisa
+                </div>
+              </div>
+
+              <div style="background:#fff; border:1px solid var(--border); border-radius:8px; padding:0.6rem 0.8rem;">
+                <div style="font-size:1.05rem; font-weight:700;">
+                  <span style="color:#7c3aed; font-weight:700;">辅</span> (fǔ) + <span style="color:#ca8a04; font-weight:700;">导</span> (dǎo)
+                </div>
+                <div style="font-size:0.84rem; color:#b45309; font-weight:600; margin-top:0.15rem;">
+                  Dibaca: <span style="color:#e11d48; font-weight:700;">fú dǎo</span>
+                </div>
+                <div class="bubble-arti" style="font-size:0.8rem; color:var(--sub); margin-top:0.1rem; border-top:none; padding-top:0;">
+                  Arti: Membimbing / Bimbingan
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Latihan Membaca Kosakata (3 Baris) -->
+        <div class="classroom-item" style="border-left: 4px solid #059669;">
+          <div class="item-number" style="background:#059669; color:#fff;">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi" style="font-size:1.15rem; font-weight:700; color:var(--primary-dark);">
+              Daftar Latihan Membaca Kosakata (3+3 ➔ 2+3)
+            </div>
+            <div class="bubble-arti" style="font-size:0.84rem; color:var(--text); margin-top:0.25rem;">
+              Bacalah kosakata dua suku kata di bawah ini dengan mengubah suku kata pertama menjadi nada kedua:
+            </div>
+
+            <!-- Baris 1 -->
+            <div style="margin-top:0.75rem;">
+              <div style="font-size:0.8rem; font-weight:700; color:#059669; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:0.35rem;">
+                📌 Baris 1:
+              </div>
+              <div class="breakdown-grid tone-sandhi-grid" style="grid-template-columns: repeat(4, 1fr); gap: 0.65rem;">
+                <!-- nǐ hǎo -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    你好
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    nǐ hǎo <em class="sandhi-pronun">(dibaca: ní hǎo)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Halo / Hai
+                  </div>
+                </div>
+
+                <!-- kěyǐ -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    可以
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    kěyǐ <em class="sandhi-pronun">(dibaca: ké yǐ)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Boleh / Bisa
+                  </div>
+                </div>
+
+                <!-- fǔdǎo -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    辅导
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    fǔdǎo <em class="sandhi-pronun">(dibaca: fú dǎo)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Membimbing / Mengajar
+                  </div>
+                </div>
+
+                <!-- xiǎojiě -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    小姐
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    xiǎojiě <em class="sandhi-pronun">(dibaca: xiáo jiě)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Nona / Saudari
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Baris 2 -->
+            <div style="margin-top:0.85rem;">
+              <div style="font-size:0.8rem; font-weight:700; color:#059669; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:0.35rem;">
+                📌 Baris 2:
+              </div>
+              <div class="breakdown-grid tone-sandhi-grid" style="grid-template-columns: repeat(4, 1fr); gap: 0.65rem;">
+                <!-- kǒuyǔ -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    口语
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    kǒuyǔ <em class="sandhi-pronun">(dibaca: kóu yǔ)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Bahasa lisan / Percakapan
+                  </div>
+                </div>
+
+                <!-- yǔfǎ -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    语法
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    yǔfǎ <em class="sandhi-pronun">(dibaca: yú fǎ)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Tata bahasa / Gramatika
+                  </div>
+                </div>
+
+                <!-- Fǎyǔ -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    法语
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    Fǎyǔ <em class="sandhi-pronun">(dibaca: Fá yǔ)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Bahasa Prancis
+                  </div>
+                </div>
+
+                <!-- tǎohǎo -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    讨好
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    tǎohǎo <em class="sandhi-pronun">(dibaca: táo hǎo)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Mencari muka / Menyenangkan orang
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Baris 3 -->
+            <div style="margin-top:0.85rem;">
+              <div style="font-size:0.8rem; font-weight:700; color:#059669; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:0.35rem;">
+                📌 Baris 3:
+              </div>
+              <div class="breakdown-grid tone-sandhi-grid" style="grid-template-columns: repeat(4, 1fr); gap: 0.65rem;">
+                <!-- liǎojiě -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    了解
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    liǎojiě <em class="sandhi-pronun">(dibaca: liáo jiě)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Memahami / Mengerti
+                  </div>
+                </div>
+
+                <!-- yǒuhǎo -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    友好
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    yǒuhǎo <em class="sandhi-pronun">(dibaca: yóu hǎo)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Ramah / Bersahabat
+                  </div>
+                </div>
+
+                <!-- yǔsǎn -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    雨伞
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    yǔsǎn <em class="sandhi-pronun">(dibaca: yú sǎn)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Payung
+                  </div>
+                </div>
+
+                <!-- shǒubiǎo -->
+                <div class="word-card" style="padding:0.65rem 0.75rem; text-align:left; background:#fff; border:1px solid var(--border); border-radius:10px;">
+                  <div class="word-char" style="font-size:1.25rem; font-weight:700;">
+                    手表
+                  </div>
+                  <div class="word-pinyin" style="font-size:0.88rem; font-weight:600;">
+                    shǒubiǎo <em class="sandhi-pronun">(dibaca: shóu biǎo)</em>
+                  </div>
+                  <div class="word-arti" style="font-size:0.8rem; color:var(--text); margin-top:0.2rem;">
+                    Jam tangan
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ PROFIL TOKOH UTAMA ══ -->
+  <div>
+    <div class="section-title">👥 主要人物 · Tokoh &amp; Karakter Utama</div>
+    <div class="character-box">
+      <div class="char-intro-header">
+        <span class="char-intro-badge">💡 Pengantar Tokoh · 教程角色导览</span>
+        <div class="char-intro-desc">Kenali tokoh-tokoh utama dalam buku ajar ini beserta latar belakang dan perannya:</div>
+      </div>
+
+      <!-- Grup 1: Asisten AI -->
+      <div class="char-group-title">
+        <span>🤖 Asisten Cerdas · 智慧导学助教</span>
+      </div>
+      <div class="char-list">
+        <!-- AI小语 -->
+        <div class="char-card">
+          <div class="avatar av-xiaoyu">语</div>
+          <div class="char-content">
+            <div class="char-header">
+              <div class="char-name-group">
+                <span class="char-name-hanzi">AI小语</span>
+                <span class="char-name-pinyin">(AI Xiǎoyǔ)</span>
+              </div>
+              <span class="char-badge">智慧助教 · Asisten Pemandu</span>
+            </div>
+            <div class="char-desc-hanzi">新教程智慧导学助教。</div>
+            <div class="char-desc-pinyin">Xīn jiàochéng zhìhuì dǎoxué zhùjiào.</div>
+            <div class="char-desc-arti">Asisten pemandu belajar pintar untuk buku ajar baru.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">新</div>
+                  <div class="word-pinyin">xīn</div>
+                  <div class="word-arti">baru</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">教程</div>
+                  <div class="word-pinyin">jiàochéng</div>
+                  <div class="word-arti">buku ajar, materi ajar</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">智慧</div>
+                  <div class="word-pinyin">zhìhuì</div>
+                  <div class="word-arti">cerdas, pintar (AI)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">导学</div>
+                  <div class="word-pinyin">dǎoxué</div>
+                  <div class="word-arti">pemandu belajar</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">助教</div>
+                  <div class="word-pinyin">zhùjiào</div>
+                  <div class="word-arti">asisten pengajar, asisten</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grup 2: Latar Luar Negeri (Kampus) -->
+      <div class="char-group-title">
+        <span>🌏 Latar Luar Negeri · 海外场景（高校与师生）</span>
+      </div>
+      <div class="char-list">
+        <!-- 王一飞 -->
+        <div class="char-card">
+          <div class="avatar av-wang">王</div>
+          <div class="char-content">
+            <div class="char-header">
+              <div class="char-name-group">
+                <span class="char-name-hanzi">王一飞</span>
+                <span class="char-name-pinyin">(Wáng Yīfēi)</span>
+              </div>
+              <span class="char-badge">中文教师 · Guru Mandarin</span>
+            </div>
+            <div class="char-desc-hanzi">女，北京人，30岁左右，中国派驻海外某国某高校的中文教师。</div>
+            <div class="char-desc-pinyin">Nǚ, Běijīng rén, 30 suì zuǒyòu, Zhōngguó pàizhù hǎiwài mǒu guó mǒu gāoxiào de zhōngwén jiàoshī.</div>
+            <div class="char-desc-arti">Perempuan, asal Beijing, usia sekitar 30 tahun, guru bahasa Mandarin yang ditugaskan Tiongkok di sebuah universitas di luar negeri.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">女</div>
+                  <div class="word-pinyin">nǚ</div>
+                  <div class="word-arti">perempuan, wanita</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">北京人</div>
+                  <div class="word-pinyin">Běijīng rén</div>
+                  <div class="word-arti">orang Beijing</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">岁</div>
+                  <div class="word-pinyin">suì</div>
+                  <div class="word-arti">tahun (usia, umur)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">左右</div>
+                  <div class="word-pinyin">zuǒyòu</div>
+                  <div class="word-arti">sekitar, kira-kira</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">中国</div>
+                  <div class="word-pinyin">Zhōngguó</div>
+                  <div class="word-arti">Tiongkok, Cina</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">派驻</div>
+                  <div class="word-pinyin">pàizhù</div>
+                  <div class="word-arti">menugaskan, ditempatkan di</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">海外</div>
+                  <div class="word-pinyin">hǎiwài</div>
+                  <div class="word-arti">luar negeri</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">某国</div>
+                  <div class="word-pinyin">mǒu guó</div>
+                  <div class="word-arti">suatu negara tertentu</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">高校</div>
+                  <div class="word-pinyin">gāoxiào</div>
+                  <div class="word-arti">perguruan tinggi, universitas</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">中文</div>
+                  <div class="word-pinyin">zhōngwén</div>
+                  <div class="word-arti">bahasa Mandarin</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">教师</div>
+                  <div class="word-pinyin">jiàoshī</div>
+                  <div class="word-arti">guru, pengajar</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 白家月 -->
+        <div class="char-card">
+          <div class="avatar av-bai">月</div>
+          <div class="char-content">
+            <div class="char-header">
+              <div class="char-name-group">
+                <span class="char-name-hanzi">白家月</span>
+                <span class="char-name-pinyin">(Bái Jiāyuè)</span>
+              </div>
+              <span class="char-badge">法国大学生 · Mahasiswi Prancis</span>
+            </div>
+            <div class="char-desc-hanzi">女，法国人，20多岁，某国某高校大学生，在王一飞班里学中文。</div>
+            <div class="char-desc-pinyin">Nǚ, Fǎguó rén, 20 duō suì, mǒu guó mǒu gāoxiào dàxuéshēng, zài Wáng Yīfēi bān li xué zhōngwén.</div>
+            <div class="char-desc-arti">Perempuan, orang Prancis, usia 20-an tahun, mahasiswi di universitas luar negeri, belajar bahasa Mandarin di kelas Wang Yifei.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">女</div>
+                  <div class="word-pinyin">nǚ</div>
+                  <div class="word-arti">perempuan, wanita</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">法国人</div>
+                  <div class="word-pinyin">Fǎguó rén</div>
+                  <div class="word-arti">orang Prancis</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">多</div>
+                  <div class="word-pinyin">duō</div>
+                  <div class="word-arti">lebih, sekian (20-an)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">岁</div>
+                  <div class="word-pinyin">suì</div>
+                  <div class="word-arti">tahun (usia)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">某国</div>
+                  <div class="word-pinyin">mǒu guó</div>
+                  <div class="word-arti">suatu negara</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">高校</div>
+                  <div class="word-pinyin">gāoxiào</div>
+                  <div class="word-arti">perguruan tinggi, universitas</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">大学生</div>
+                  <div class="word-pinyin">dàxuéshēng</div>
+                  <div class="word-arti">mahasiswa, mahasiswi</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">在</div>
+                  <div class="word-pinyin">zài</div>
+                  <div class="word-arti">di</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">班</div>
+                  <div class="word-pinyin">bān</div>
+                  <div class="word-arti">kelas</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">里</div>
+                  <div class="word-pinyin">li</div>
+                  <div class="word-arti">di dalam, dalam</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">学</div>
+                  <div class="word-pinyin">xué</div>
+                  <div class="word-arti">belajar</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">中文</div>
+                  <div class="word-pinyin">zhōngwén</div>
+                  <div class="word-arti">bahasa Mandarin</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 安妮 -->
+        <div class="char-card">
+          <div class="avatar av-anni">安</div>
+          <div class="char-content">
+            <div class="char-header">
+              <div class="char-name-group">
+                <span class="char-name-hanzi">安妮</span>
+                <span class="char-name-pinyin">(Ānnī)</span>
+              </div>
+              <span class="char-badge">加拿大大学生 · Mahasiswi Kanada</span>
+            </div>
+            <div class="char-desc-hanzi">女，加拿大人，20多岁，某国某高校大学生，在王一飞班里学中文。</div>
+            <div class="char-desc-pinyin">Nǚ, Jiānádà rén, 20 duō suì, mǒu guó mǒu gāoxiào dàxuéshēng, zài Wáng Yīfēi bān li xué zhōngwén.</div>
+            <div class="char-desc-arti">Perempuan, orang Kanada, usia 20-an tahun, mahasiswi di universitas luar negeri, belajar bahasa Mandarin di kelas Wang Yifei.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">女</div>
+                  <div class="word-pinyin">nǚ</div>
+                  <div class="word-arti">perempuan, wanita</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">加拿大人</div>
+                  <div class="word-pinyin">Jiānádà rén</div>
+                  <div class="word-arti">orang Kanada</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">多</div>
+                  <div class="word-pinyin">duō</div>
+                  <div class="word-arti">lebih, sekian (20-an)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">岁</div>
+                  <div class="word-pinyin">suì</div>
+                  <div class="word-arti">tahun (usia)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">某国</div>
+                  <div class="word-pinyin">mǒu guó</div>
+                  <div class="word-arti">suatu negara</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">高校</div>
+                  <div class="word-pinyin">gāoxiào</div>
+                  <div class="word-arti">perguruan tinggi, universitas</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">大学生</div>
+                  <div class="word-pinyin">dàxuéshēng</div>
+                  <div class="word-arti">mahasiswa, mahasiswi</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">在</div>
+                  <div class="word-pinyin">zài</div>
+                  <div class="word-arti">di</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">班</div>
+                  <div class="word-pinyin">bān</div>
+                  <div class="word-arti">kelas</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">里</div>
+                  <div class="word-pinyin">li</div>
+                  <div class="word-arti">di dalam, dalam</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">学</div>
+                  <div class="word-pinyin">xué</div>
+                  <div class="word-arti">belajar</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">中文</div>
+                  <div class="word-pinyin">zhōngwén</div>
+                  <div class="word-arti">bahasa Mandarin</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 陈天中 -->
+        <div class="char-card">
+          <div class="avatar av-chen">陈</div>
+          <div class="char-content">
+            <div class="char-header">
+              <div class="char-name-group">
+                <span class="char-name-hanzi">陈天中</span>
+                <span class="char-name-pinyin">(Chén Tiānzhōng)</span>
+              </div>
+              <span class="char-badge">泰国大学生 · Mahasiswa Thailand</span>
+            </div>
+            <div class="char-desc-hanzi">男，泰国人，20多岁，某国某高校大学生，在王一飞班里学中文。</div>
+            <div class="char-desc-pinyin">Nán, Tàiguó rén, 20 duō suì, mǒu guó mǒu gāoxiào dàxuéshēng, zài Wáng Yīfēi bān li xué zhōngwén.</div>
+            <div class="char-desc-arti">Laki-laki, orang Thailand, usia 20-an tahun, mahasiswa di universitas luar negeri, belajar bahasa Mandarin di kelas Wang Yifei.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">男</div>
+                  <div class="word-pinyin">nán</div>
+                  <div class="word-arti">laki-laki, pria</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">泰国人</div>
+                  <div class="word-pinyin">Tàiguó rén</div>
+                  <div class="word-arti">orang Thailand</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">多</div>
+                  <div class="word-pinyin">duō</div>
+                  <div class="word-arti">lebih, sekian (20-an)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">岁</div>
+                  <div class="word-pinyin">suì</div>
+                  <div class="word-arti">tahun (usia)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">某国</div>
+                  <div class="word-pinyin">mǒu guó</div>
+                  <div class="word-arti">suatu negara</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">高校</div>
+                  <div class="word-pinyin">gāoxiào</div>
+                  <div class="word-arti">perguruan tinggi, universitas</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">大学生</div>
+                  <div class="word-pinyin">dàxuéshēng</div>
+                  <div class="word-arti">mahasiswa</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">在</div>
+                  <div class="word-pinyin">zài</div>
+                  <div class="word-arti">di</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">班</div>
+                  <div class="word-pinyin">bān</div>
+                  <div class="word-arti">kelas</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">里</div>
+                  <div class="word-pinyin">li</div>
+                  <div class="word-arti">di dalam, dalam</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">学</div>
+                  <div class="word-pinyin">xué</div>
+                  <div class="word-arti">belajar</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">中文</div>
+                  <div class="word-pinyin">zhōngwén</div>
+                  <div class="word-arti">bahasa Mandarin</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 李文 -->
+        <div class="char-card">
+          <div class="avatar av-li">李</div>
+          <div class="char-content">
+            <div class="char-header">
+              <div class="char-name-group">
+                <span class="char-name-hanzi">李文</span>
+                <span class="char-name-pinyin">(Lǐ Wén)</span>
+              </div>
+              <span class="char-badge">留学生·医学生 · Mahasiswa Kedokteran</span>
+            </div>
+            <div class="char-desc-hanzi">男，北京人，20多岁，某国某高校中国留学生，学医。与白家月、安妮和陈天中在同一所学校，和他们是好朋友。</div>
+            <div class="char-desc-pinyin">Nán, Běijīng rén, 20 duō suì, mǒu guó mǒu gāoxiào Zhōngguó liúxuéshēng, xué yī. Yǔ Bái Jiāyuè, Ānnī hé Chén Tiānzhōng zài tóng yī suǒ xuéxiào, hé tāmen shì hǎo péngyou.</div>
+            <div class="char-desc-arti">Laki-laki, asal Beijing, usia 20-an tahun, mahasiswa internasional asal Tiongkok yang kuliah kedokteran di universitas luar negeri. Berada di universitas yang sama dengan Bai Jiayue, Anni, dan Chen Tianzhong, serta berteman baik dengan mereka.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">男</div>
+                  <div class="word-pinyin">nán</div>
+                  <div class="word-arti">laki-laki, pria</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">北京人</div>
+                  <div class="word-pinyin">Běijīng rén</div>
+                  <div class="word-arti">orang Beijing</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">多</div>
+                  <div class="word-pinyin">duō</div>
+                  <div class="word-arti">lebih, sekian (20-an)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">岁</div>
+                  <div class="word-pinyin">suì</div>
+                  <div class="word-arti">tahun (usia)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">中国</div>
+                  <div class="word-pinyin">Zhōngguó</div>
+                  <div class="word-arti">Tiongkok</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">留学生</div>
+                  <div class="word-pinyin">liúxuéshēng</div>
+                  <div class="word-arti">mahasiswa internasional, perantau</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">学</div>
+                  <div class="word-pinyin">xué</div>
+                  <div class="word-arti">belajar</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">医</div>
+                  <div class="word-pinyin">yī</div>
+                  <div class="word-arti">kedokteran, medis</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">与</div>
+                  <div class="word-pinyin">yǔ</div>
+                  <div class="word-arti">dengan, bersama</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">和</div>
+                  <div class="word-pinyin">hé</div>
+                  <div class="word-arti">dan, dengan</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">同一</div>
+                  <div class="word-pinyin">tóng yī</div>
+                  <div class="word-arti">yang sama</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">所</div>
+                  <div class="word-pinyin">suǒ</div>
+                  <div class="word-arti">buah (kata bantu bilangan sekolah)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">学校</div>
+                  <div class="word-pinyin">xuéxiào</div>
+                  <div class="word-arti">sekolah, kampus</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">他们</div>
+                  <div class="word-pinyin">tāmen</div>
+                  <div class="word-arti">mereka</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">是</div>
+                  <div class="word-pinyin">shì</div>
+                  <div class="word-arti">adalah</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">好朋友</div>
+                  <div class="word-pinyin">hǎo péngyou</div>
+                  <div class="word-arti">sahabat baik, teman baik</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grup 3: Latar Domestik Beijing (Keluarga & Rekan Kerja) -->
+      <div class="char-group-title">
+        <span>🏙️ Latar Beijing (Keluarga &amp; Rekan Kerja) · 国内场景（家庭与职场）</span>
+      </div>
+      <div class="char-list">
+        <!-- 王一雪 -->
+        <div class="char-card">
+          <div class="avatar av-xue">雪</div>
+          <div class="char-content">
+            <div class="char-header">
+              <div class="char-name-group">
+                <span class="char-name-hanzi">王一雪</span>
+                <span class="char-name-pinyin">(Wáng Yīxuě)</span>
+              </div>
+              <span class="char-badge">公司职员 · Staf Kantor (Kakak Sepupu)</span>
+            </div>
+            <div class="char-desc-hanzi">女，北京人，30多岁，某跨国公司北京分公司办公室工作人员，王一飞的堂姐。</div>
+            <div class="char-desc-pinyin">Nǚ, Běijīng rén, 30 duō suì, mǒu kuàguó gōngsī Běijīng fēn gōngsī bàngōngshì gōngzuò rényuán, Wáng Yīfēi de tángjiě.</div>
+            <div class="char-desc-arti">Perempuan, asal Beijing, usia 30-an tahun, staf kantor di kantor cabang Beijing sebuah perusahaan multinasional, kakak sepupu Wang Yifei.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">女</div>
+                  <div class="word-pinyin">nǚ</div>
+                  <div class="word-arti">perempuan, wanita</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">北京人</div>
+                  <div class="word-pinyin">Běijīng rén</div>
+                  <div class="word-arti">orang Beijing</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">多</div>
+                  <div class="word-pinyin">duō</div>
+                  <div class="word-arti">lebih, sekian (30-an)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">岁</div>
+                  <div class="word-pinyin">suì</div>
+                  <div class="word-arti">tahun (usia)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">某</div>
+                  <div class="word-pinyin">mǒu</div>
+                  <div class="word-arti">suatu, tertentu</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">跨国</div>
+                  <div class="word-pinyin">kuàguó</div>
+                  <div class="word-arti">multinasional, lintas negara</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">公司</div>
+                  <div class="word-pinyin">gōngsī</div>
+                  <div class="word-arti">perusahaan</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">分公司</div>
+                  <div class="word-pinyin">fēn gōngsī</div>
+                  <div class="word-arti">kantor cabang</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">办公室</div>
+                  <div class="word-pinyin">bàngōngshì</div>
+                  <div class="word-arti">kantor, ruang kerja</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">工作人员</div>
+                  <div class="word-pinyin">gōngzuò rényuán</div>
+                  <div class="word-arti">staf, pegawai</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">职员</div>
+                  <div class="word-pinyin">zhíyuán</div>
+                  <div class="word-arti">karyawan, staf</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">的</div>
+                  <div class="word-pinyin">de</div>
+                  <div class="word-arti">kepemilikan (milik)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">堂姐</div>
+                  <div class="word-pinyin">tángjiě</div>
+                  <div class="word-arti">kakak sepupu perempuan</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 刘明 -->
+        <div class="char-card">
+          <div class="avatar av-liu">刘</div>
+          <div class="char-content">
+            <div class="char-header">
+              <div class="char-name-group">
+                <span class="char-name-hanzi">刘明</span>
+                <span class="char-name-pinyin">(Liú Míng)</span>
+              </div>
+              <span class="char-badge">医生 · Dokter (Suami Yixue)</span>
+            </div>
+            <div class="char-desc-hanzi">男，北京人，40岁左右，医生，王一雪的丈夫。</div>
+            <div class="char-desc-pinyin">Nán, Běijīng rén, 40 suì zuǒyòu, yīshēng, Wáng Yīxuě de zhàngfu.</div>
+            <div class="char-desc-arti">Laki-laki, asal Beijing, usia sekitar 40 tahun, dokter, suami Wang Yixue.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">男</div>
+                  <div class="word-pinyin">nán</div>
+                  <div class="word-arti">laki-laki, pria</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">北京人</div>
+                  <div class="word-pinyin">Běijīng rén</div>
+                  <div class="word-arti">orang Beijing</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">岁</div>
+                  <div class="word-pinyin">suì</div>
+                  <div class="word-arti">tahun (usia)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">左右</div>
+                  <div class="word-pinyin">zuǒyòu</div>
+                  <div class="word-arti">sekitar, kira-kira</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">医生</div>
+                  <div class="word-pinyin">yīshēng</div>
+                  <div class="word-arti">dokter</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">的</div>
+                  <div class="word-pinyin">de</div>
+                  <div class="word-arti">kepemilikan (milik)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">丈夫</div>
+                  <div class="word-pinyin">zhàngfu</div>
+                  <div class="word-arti">suami</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 刘小雪 -->
+        <div class="char-card">
+          <div class="avatar av-xiaoxue">雪</div>
+          <div class="char-content">
+            <div class="char-header">
+              <div class="char-name-group">
+                <span class="char-name-hanzi">刘小雪</span>
+                <span class="char-name-pinyin">(Liú Xiǎoxuě)</span>
+              </div>
+              <span class="char-badge">小学生 · Murid SD (Putri)</span>
+            </div>
+            <div class="char-desc-hanzi">女，北京人，12岁，小学生，刘明和王一雪的女儿。</div>
+            <div class="char-desc-pinyin">Nǚ, Běijīng rén, 12 suì, xiǎoxuéshēng, Liú Míng hé Wáng Yīxuě de nǚ'ér.</div>
+            <div class="char-desc-arti">Perempuan, asal Beijing, usia 12 tahun, murid SD, putri dari Liu Ming dan Wang Yixue.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">女</div>
+                  <div class="word-pinyin">nǚ</div>
+                  <div class="word-arti">perempuan</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">北京人</div>
+                  <div class="word-pinyin">Běijīng rén</div>
+                  <div class="word-arti">orang Beijing</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">岁</div>
+                  <div class="word-pinyin">suì</div>
+                  <div class="word-arti">tahun (usia)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">小学生</div>
+                  <div class="word-pinyin">xiǎoxuéshēng</div>
+                  <div class="word-arti">murid SD, siswa sekolah dasar</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">和</div>
+                  <div class="word-pinyin">hé</div>
+                  <div class="word-arti">dan</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">的</div>
+                  <div class="word-pinyin">de</div>
+                  <div class="word-arti">kepemilikan (milik)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">女儿</div>
+                  <div class="word-pinyin">nǚ'ér</div>
+                  <div class="word-arti">anak perempuan, putri</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 刘小明 -->
+        <div class="char-card">
+          <div class="avatar av-xiaoming">明</div>
+          <div class="char-content">
+            <div class="char-header">
+              <div class="char-name-group">
+                <span class="char-name-hanzi">刘小明</span>
+                <span class="char-name-pinyin">(Liú Xiǎomíng)</span>
+              </div>
+              <span class="char-badge">幼儿园学生 · Murid TK (Putra)</span>
+            </div>
+            <div class="char-desc-hanzi">男，北京人，5岁，幼儿园学生，刘明和王一雪的儿子。</div>
+            <div class="char-desc-pinyin">Nán, Běijīng rén, 5 suì, yòuéryuán xuésheng, Liú Míng hé Wáng Yīxuě de érzi.</div>
+            <div class="char-desc-arti">Laki-laki, asal Beijing, usia 5 tahun, murid TK, putra dari Liu Ming dan Wang Yixue.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">男</div>
+                  <div class="word-pinyin">nán</div>
+                  <div class="word-arti">laki-laki</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">北京人</div>
+                  <div class="word-pinyin">Běijīng rén</div>
+                  <div class="word-arti">orang Beijing</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">岁</div>
+                  <div class="word-pinyin">suì</div>
+                  <div class="word-arti">tahun (usia)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">幼儿园</div>
+                  <div class="word-pinyin">yòuéryuán</div>
+                  <div class="word-arti">taman kanak-kanak (TK)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">学生</div>
+                  <div class="word-pinyin">xuésheng</div>
+                  <div class="word-arti">murid, pelajar</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">和</div>
+                  <div class="word-pinyin">hé</div>
+                  <div class="word-arti">dan</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">的</div>
+                  <div class="word-pinyin">de</div>
+                  <div class="word-arti">kepemilikan (milik)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">儿子</div>
+                  <div class="word-pinyin">érzi</div>
+                  <div class="word-arti">anak laki-laki, putra</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 杨同乐 -->
+        <div class="char-card">
+          <div class="avatar av-yang">乐</div>
+          <div class="char-content">
+            <div class="char-header">
+              <div class="char-name-group">
+                <span class="char-name-hanzi">杨同乐</span>
+                <span class="char-name-pinyin">(Yáng Tónglè)</span>
+              </div>
+              <span class="char-badge">同事 · Rekan Kerja</span>
+            </div>
+            <div class="char-desc-hanzi">男，上海人，30多岁，王一雪的同事。</div>
+            <div class="char-desc-pinyin">Nán, Shànghǎi rén, 30 duō suì, Wáng Yīxuě de tóngshì.</div>
+            <div class="char-desc-arti">Laki-laki, asal Shanghai, usia 30-an tahun, rekan kerja Wang Yixue.</div>
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">男</div>
+                  <div class="word-pinyin">nán</div>
+                  <div class="word-arti">laki-laki, pria</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">上海人</div>
+                  <div class="word-pinyin">Shànghǎi rén</div>
+                  <div class="word-arti">orang Shanghai</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">多</div>
+                  <div class="word-pinyin">duō</div>
+                  <div class="word-arti">lebih, sekian (30-an)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">岁</div>
+                  <div class="word-pinyin">suì</div>
+                  <div class="word-arti">tahun (usia)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">的</div>
+                  <div class="word-pinyin">de</div>
+                  <div class="word-arti">kepemilikan (milik)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">同事</div>
+                  <div class="word-pinyin">tóngshì</div>
+                  <div class="word-arti">rekan kerja, teman sekantor</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ KOSAKATA KUNCI (SEBELUM TEKS 1) ══ -->
+  <div class="shenci-section">
+    <div class="section-title">📚 Kosakata Kunci · 生词 (Shēncí)</div>
+    <div class="classroom-box">
+      <div class="classroom-header">
+        <div class="avatar av-xiaoyu">词</div>
+        <div class="classroom-intro">
+          <div class="classroom-badge">Kata Ganti Orang &amp; Salam Sapaan · 人称代词与日常问候</div>
+          <div class="classroom-desc">Pelajari kata ganti orang tunggal, jamak, serta sapaan sehari-hari ini sebelum membaca teks percakapan!</div>
+        </div>
+      </div>
+
+      <div class="classroom-list">
+        <!-- Grup 1: Kata Ganti Orang Tunggal -->
+        <div class="classroom-group-title">
+          <span>👤 1. Kata Ganti Orang Tunggal · 单数人称代词</span>
+        </div>
+        <div class="breakdown-grid" style="margin-bottom:0.75rem;">
+          <div class="word-card">
+            <div class="word-char">你</div>
+            <div class="word-pinyin">nǐ</div>
+            <div class="word-arti">Kamu / Engkau</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我</div>
+            <div class="word-pinyin">wǒ</div>
+            <div class="word-arti">Saya / Aku</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">他</div>
+            <div class="word-pinyin">tā</div>
+            <div class="word-arti">Dia (laki-laki)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">她</div>
+            <div class="word-pinyin">tā</div>
+            <div class="word-arti">Dia (perempuan)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">它</div>
+            <div class="word-pinyin">tā</div>
+            <div class="word-arti">Dia / Itu (benda / hewan)</div>
+          </div>
+        </div>
+
+        <!-- Grup 2: Kata Ganti Orang Jamak -->
+        <div class="classroom-group-title">
+          <span>👥 2. Kata Ganti Orang Jamak · 复数人称代词</span>
+        </div>
+        <div class="breakdown-grid" style="margin-bottom:0.75rem;">
+          <div class="word-card">
+            <div class="word-char">你们</div>
+            <div class="word-pinyin">nǐmen</div>
+            <div class="word-arti">Kalian / Kamu sekalian</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我们</div>
+            <div class="word-pinyin">wǒmen</div>
+            <div class="word-arti">Kami / Kita</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">他们</div>
+            <div class="word-pinyin">tāmen</div>
+            <div class="word-arti">Mereka (laki-laki / umum)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">她们</div>
+            <div class="word-pinyin">tāmen</div>
+            <div class="word-arti">Mereka (perempuan)</div>
+          </div>
+        </div>
+
+        <!-- Grup 3: Sapaan & Salam Sehari-hari -->
+        <div class="classroom-group-title">
+          <span>👋 3. Sapaan &amp; Salam Sehari-hari · 日常问候语</span>
+        </div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">哈喽</div>
+            <div class="word-pinyin">hālóu</div>
+            <div class="word-arti">Halo / Hello (kasual)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">嗨</div>
+            <div class="word-pinyin">hāi</div>
+            <div class="word-arti">Hai / Hi</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">你好吗</div>
+            <div class="word-pinyin">nǐ hǎo ma</div>
+            <div class="word-arti">Apa kabarmu? / Bagaimana kabarmu?</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我很好</div>
+            <div class="word-pinyin">wǒ hěn hǎo</div>
+            <div class="word-arti">Saya sangat baik / Kabar saya baik</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ TEXT 1 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 1</div>
+    <div class="dialog-box">
+
+      <!-- 王一飞: AI小语，你好！ -->
+      <div class="dialog-line">
+        <div class="avatar av-wang">王</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">王一飞</span><span class="speaker-pinyin"> (Wáng Yīfēi)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">AI小语，你好！</div>
+            <div class="bubble-pinyin">AI Xiǎoyǔ, nǐ hǎo!</div>
+            <div class="bubble-arti">AI Xiaoyu, halo!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 小语: 王老师，你好！ -->
+      <div class="dialog-line right">
+        <div class="avatar av-xiaoyu">语</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">小语</span><span class="speaker-pinyin"> (Xiǎoyǔ)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">王老师，你好！</div>
+            <div class="bubble-pinyin">Wáng lǎoshī, nǐ hǎo!</div>
+            <div class="bubble-arti">Guru Wang, halo!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arti Per Kata Teks 1 -->
+      <div class="sub-breakdown">
+        <div class="sub-breakdown-title">📖 Arti Per Kata · Teks 1</div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">你好</div>
+            <div class="word-pinyin">nǐ hǎo</div>
+            <div class="word-arti">Halo / Hai</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">老师</div>
+            <div class="word-pinyin">lǎoshī</div>
+            <div class="word-arti">Guru / Pengajar</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">王老师</div>
+            <div class="word-pinyin">Wáng lǎoshī</div>
+            <div class="word-arti">Guru Wang</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">小语</div>
+            <div class="word-pinyin">Xiǎoyǔ</div>
+            <div class="word-arti">Nama AI (小=kecil, 语=bahasa)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">王一飞</div>
+            <div class="word-pinyin">Wáng Yīfēi</div>
+            <div class="word-arti">Nama orang (王=marga Wang)</div>
+          </div>
+
+          <!-- Kata Ganti Orang Tunggal (Singular Pronouns) -->
+          <div class="word-card">
+            <div class="word-char">你</div>
+            <div class="word-pinyin">nǐ</div>
+            <div class="word-arti">Kamu / Engkau</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我</div>
+            <div class="word-pinyin">wǒ</div>
+            <div class="word-arti">Saya / Aku</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">他</div>
+            <div class="word-pinyin">tā</div>
+            <div class="word-arti">Dia (laki-laki)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">她</div>
+            <div class="word-pinyin">tā</div>
+            <div class="word-arti">Dia (perempuan)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">它</div>
+            <div class="word-pinyin">tā</div>
+            <div class="word-arti">Dia / Itu (benda / hewan)</div>
+          </div>
+
+          <!-- Kata Ganti Orang Jamak (Plural Pronouns) -->
+          <div class="word-card">
+            <div class="word-char">你们</div>
+            <div class="word-pinyin">nǐmen</div>
+            <div class="word-arti">Kalian (kamu sekalian)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我们</div>
+            <div class="word-pinyin">wǒmen</div>
+            <div class="word-arti">Kami / Kita</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">他们</div>
+            <div class="word-pinyin">tāmen</div>
+            <div class="word-arti">Mereka (laki-laki / campuran)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">她们</div>
+            <div class="word-pinyin">tāmen</div>
+            <div class="word-arti">Mereka (semua perempuan)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">它们</div>
+            <div class="word-pinyin">tāmen</div>
+            <div class="word-arti">Mereka (benda-benda / hewan-hewan)</div>
+          </div>
+
+          <!-- Variasi Sapaan & Tanya Kabar Tambahan -->
+          <div class="word-card">
+            <div class="word-char">哈啰</div>
+            <div class="word-pinyin">hāluō</div>
+            <div class="word-arti">Halo (kata serapan "hello")</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">嗨</div>
+            <div class="word-pinyin">hāi</div>
+            <div class="word-arti">Hai (kata serapan "hi")</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">你好吗</div>
+            <div class="word-pinyin">nǐ hǎo ma</div>
+            <div class="word-arti">Apa kabar? / Bagaimana kabarmu?</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我很好</div>
+            <div class="word-pinyin">wǒ hěn hǎo</div>
+            <div class="word-arti">Saya sangat baik / Kabar saya baik</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ TEXT 2 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 2</div>
+    <div class="dialog-box">
+
+      <!-- 王一飞: 大家好！ -->
+      <div class="dialog-line">
+        <div class="avatar av-wang">王</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">王一飞</span><span class="speaker-pinyin"> (Wáng Yīfēi)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">大家好！</div>
+            <div class="bubble-pinyin">Dàjiā hǎo!</div>
+            <div class="bubble-arti">Halo semuanya!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 学生们: 老师，您好！ -->
+      <div class="dialog-line right stu-right">
+        <div class="avatar av-stu">学</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">学生们</span><span class="speaker-pinyin"> (xuéshengmen)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">老师，您好！</div>
+            <div class="bubble-pinyin">Lǎoshī, nín hǎo!</div>
+            <div class="bubble-arti">Guru, halo!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 小语: 你们好！ -->
+      <div class="dialog-line">
+        <div class="avatar av-xiaoyu">语</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">小语</span><span class="speaker-pinyin"> (Xiǎoyǔ)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">你们好！</div>
+            <div class="bubble-pinyin">Nǐmen hǎo!</div>
+            <div class="bubble-arti">Halo kalian semua!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 学生们: 你好，小语！ -->
+      <div class="dialog-line right stu-right">
+        <div class="avatar av-stu">学</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">学生们</span><span class="speaker-pinyin"> (xuéshengmen)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">你好，小语！</div>
+            <div class="bubble-pinyin">Nǐ hǎo, Xiǎoyǔ!</div>
+            <div class="bubble-arti">Halo, Xiaoyu!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arti Per Kata Teks 2 -->
+      <div class="sub-breakdown">
+        <div class="sub-breakdown-title">📖 Arti Per Kata · Teks 2</div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">大家</div>
+            <div class="word-pinyin">dàjiā</div>
+            <div class="word-arti">Semua orang / Semuanya</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">好</div>
+            <div class="word-pinyin">hǎo</div>
+            <div class="word-arti">Baik / Bagus</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">大家好</div>
+            <div class="word-pinyin">dàjiā hǎo</div>
+            <div class="word-arti">Halo semua!</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">您</div>
+            <div class="word-pinyin">nín</div>
+            <div class="word-arti">Anda (lebih sopan dari 你)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">您好</div>
+            <div class="word-pinyin">nín hǎo</div>
+            <div class="word-arti">Halo (lebih sopan/hormat)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">你们</div>
+            <div class="word-pinyin">nǐmen</div>
+            <div class="word-arti">Kalian semua</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">你们好</div>
+            <div class="word-pinyin">nǐmen hǎo</div>
+            <div class="word-arti">Halo kalian semua!</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">学生</div>
+            <div class="word-pinyin">xuésheng</div>
+            <div class="word-arti">Siswa / Murid</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">们</div>
+            <div class="word-pinyin">men</div>
+            <div class="word-arti">Akhiran penanda jamak</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">学生们</div>
+            <div class="word-pinyin">xuéshengmen</div>
+            <div class="word-arti">Para siswa (jamak)</div>
+          </div>
+<!-- b1_t2_added -->
+          <div class="word-card">
+            <div class="word-char">老师</div>
+            <div class="word-pinyin">lǎoshī</div>
+            <div class="word-arti">Guru / Pengajar</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">你好</div>
+            <div class="word-pinyin">nǐ hǎo</div>
+            <div class="word-arti">Halo / Hai</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">小语</div>
+            <div class="word-pinyin">Xiǎoyǔ</div>
+            <div class="word-arti">Nama AI (小=kecil, 语=bahasa)</div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ TEXT 3 ══ -->
+  <div>
+    <div class="section-title">💬 Teks 3</div>
+    <div class="dialog-box">
+
+      <!-- 学生们: 谢谢！ -->
+      <div class="dialog-line right stu-right">
+        <div class="avatar av-stu">学</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">学生们</span><span class="speaker-pinyin"> (xuéshengmen)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">谢谢！</div>
+            <div class="bubble-pinyin">Xièxie!</div>
+            <div class="bubble-arti">Terima kasih!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 小语: 不客气！ -->
+      <div class="dialog-line">
+        <div class="avatar av-xiaoyu">语</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">小语</span><span class="speaker-pinyin"> (Xiǎoyǔ)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">不客气！</div>
+            <div class="bubble-pinyin">Bú kèqi!</div>
+            <div class="bubble-arti">Sama-sama!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 王一飞: 同学们，再见！ -->
+      <div class="dialog-line">
+        <div class="avatar av-wang">王</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">王一飞</span><span class="speaker-pinyin"> (Wáng Yīfēi)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">同学们，再见！</div>
+            <div class="bubble-pinyin">Tóngxuémen, zàijiàn!</div>
+            <div class="bubble-arti">Murid-murid, sampai jumpa!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 学生们: 老师，再见！ -->
+      <div class="dialog-line right stu-right">
+        <div class="avatar av-stu">学</div>
+        <div class="bubble-wrap">
+          <span class="speaker-name"><span class="speaker-hanzi">学生们</span><span class="speaker-pinyin"> (xuéshengmen)</span></span>
+          <div class="bubble">
+            <div class="bubble-hanzi">老师，再见！</div>
+            <div class="bubble-pinyin">Lǎoshī, zàijiàn!</div>
+            <div class="bubble-arti">Guru, sampai jumpa!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arti Per Kata Teks 3 -->
+      <div class="sub-breakdown">
+        <div class="sub-breakdown-title">📖 Arti Per Kata · Teks 3</div>
+        <div class="breakdown-grid">
+          <div class="word-card">
+            <div class="word-char">谢谢</div>
+            <div class="word-pinyin">xièxie</div>
+            <div class="word-arti">Terima kasih</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">不客气</div>
+            <div class="word-pinyin">bú kèqi</div>
+            <div class="word-arti">Sama-sama / Tidak perlu sungkan</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">同学</div>
+            <div class="word-pinyin">tóngxué</div>
+            <div class="word-arti">Teman sekelas</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">同学们</div>
+            <div class="word-pinyin">tóngxuémen</div>
+            <div class="word-arti">Para teman sekelas (jamak)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">再见</div>
+            <div class="word-pinyin">zàijiàn</div>
+            <div class="word-arti">Sampai jumpa / Selamat tinggal</div>
+          </div>
+<!-- b1_t3_added -->
+          <div class="word-card">
+            <div class="word-char">老师</div>
+            <div class="word-pinyin">lǎoshī</div>
+            <div class="word-arti">Guru / Pengajar</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">不谢</div>
+            <div class="word-pinyin">búxiè</div>
+            <div class="word-arti">Sama-sama / Jangan sungkan (singkat dari 不客气)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">不用谢</div>
+            <div class="word-pinyin">bú yòng xiè</div>
+            <div class="word-arti">Tidak usah berterima kasih / Sama-sama</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">没事</div>
+            <div class="word-pinyin">méi shì</div>
+            <div class="word-arti">Tidak apa-apa / Bukan masalah</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">感谢</div>
+            <div class="word-pinyin">gǎnxiè</div>
+            <div class="word-arti">Berterima kasih / Rasa syukur (lebih formal)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">谢啦</div>
+            <div class="word-pinyin">xiè la</div>
+            <div class="word-arti">Makasih ya! / Thanks! (akrab / santai)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">多谢</div>
+            <div class="word-pinyin">duōxiè</div>
+            <div class="word-arti">Banyak terima kasih / Terima kasih banyak</div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ TONGUE TWISTER ══ -->
+  <div>
+    <div class="section-title">👅 Tongue Twister · 绕口令</div>
+    <div class="twister-box">
+      <div class="twister-line">
+        <div class="twister-hanzi">妈种麻，我放马。</div>
+        <div class="twister-pinyin">Mā zhòng má, wǒ fàng mǎ.</div>
+        <div class="twister-arti">Ibu menanam rami, saya menggembalakan kuda.</div>
+      </div>
+      <div class="twister-line">
+        <div class="twister-hanzi">马吃麻，妈骂马。</div>
+
+      <div class="twister-pinyin">Mǎ chī má, mā mà mǎ.</div>
+        <div class="twister-arti">Kuda memakan rami, ibu memarahi kuda.</div>
+      </div>
+
+      <!-- Sub-Breakdown Kosakata Tongue Twister -->
+      <div class="twister-breakdown">
+        <div class="twister-breakdown-title">
+          <span>📖 Arti per Kata · 词汇拆解</span>
+        </div>
+        <div class="twister-grid">
+          <div class="word-card">
+            <div class="word-char">妈</div>
+            <div class="word-pinyin">mā</div>
+            <div class="word-arti">ibu, mama</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">种</div>
+            <div class="word-pinyin">zhòng</div>
+            <div class="word-arti">menanam</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">麻</div>
+            <div class="word-pinyin">má</div>
+            <div class="word-arti">rami (tanaman serat)</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">我</div>
+            <div class="word-pinyin">wǒ</div>
+            <div class="word-arti">saya, aku</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">放</div>
+            <div class="word-pinyin">fàng</div>
+            <div class="word-arti">menggembala, melepas</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">马</div>
+            <div class="word-pinyin">mǎ</div>
+            <div class="word-arti">kuda</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">吃</div>
+            <div class="word-pinyin">chī</div>
+            <div class="word-arti">memakan, makan</div>
+          </div>
+          <div class="word-card">
+            <div class="word-char">骂</div>
+            <div class="word-pinyin">mà</div>
+            <div class="word-arti">memarahi, mengomeli</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ XIAOYU'S CLASSROOM (课堂用语) ══ -->
+  <div>
+    <div class="section-title">🎓 Xiaoyu's Classroom · 课堂用语</div>
+    <div class="classroom-box">
+      <div class="classroom-header">
+        <div>
+          <span class="classroom-badge">Xiaoyu's Classroom · 课堂常用表达</span>
+          <div class="classroom-desc">Ungkapan umum bahasa Mandarin yang sering digunakan guru dan siswa di dalam kelas:</div>
+        </div>
+      </div>
+
+      <!-- Bagian 1: Teacher Language -->
+      <div class="classroom-group-title">
+        <span>👩‍🏫 Bahasa Guru di Kelas · 教师课堂用语 (Classroom Language for Teacher)</span>
+      </div>
+      <div class="classroom-list">
+        <!-- Item 1: 现在上课。 -->
+        <div class="classroom-item">
+          <div class="item-number">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">现在上课。</div>
+            <div class="bubble-pinyin">Xiànzài shàngkè.</div>
+            <div class="bubble-arti">Sekarang kita mulai pelajaran / Kelas dimulai sekarang.</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">现在</div>
+                  <div class="word-pinyin">xiànzài</div>
+                  <div class="word-arti">sekarang, saat ini</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">上课</div>
+                  <div class="word-pinyin">shàngkè</div>
+                  <div class="word-arti">mulai pelajaran, masuk kelas</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: 请打开书，第×页。 -->
+        <div class="classroom-item">
+          <div class="item-number">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">请打开书，第×页。</div>
+            <div class="bubble-pinyin">Qǐng dǎkāi shū, dì × yè.</div>
+            <div class="bubble-arti">Silakan buka buku, halaman... (ke-x).</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">请</div>
+                  <div class="word-pinyin">qǐng</div>
+                  <div class="word-arti">silakan, tolong</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">打开</div>
+                  <div class="word-pinyin">dǎkāi</div>
+                  <div class="word-arti">buka, membuka</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">书</div>
+                  <div class="word-pinyin">shū</div>
+                  <div class="word-arti">buku</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">第</div>
+                  <div class="word-pinyin">dì</div>
+                  <div class="word-arti">ke- (penanda urutan)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">×</div>
+                  <div class="word-pinyin">×</div>
+                  <div class="word-arti">(angka halaman)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">页</div>
+                  <div class="word-pinyin">yè</div>
+                  <div class="word-arti">halaman</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3: 今天学习第×课。 -->
+        <div class="classroom-item">
+          <div class="item-number">3</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">今天学习第×课。</div>
+            <div class="bubble-pinyin">Jīntiān xuéxí dì × kè.</div>
+            <div class="bubble-arti">Hari ini kita belajar pelajaran ke-... (ke-x).</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">今天</div>
+                  <div class="word-pinyin">jīntiān</div>
+                  <div class="word-arti">hari ini</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">学习</div>
+                  <div class="word-pinyin">xuéxí</div>
+                  <div class="word-arti">belajar, mempelajari</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">第</div>
+                  <div class="word-pinyin">dì</div>
+                  <div class="word-arti">ke- (penanda urutan)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">×</div>
+                  <div class="word-pinyin">×</div>
+                  <div class="word-arti">(angka pelajaran)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">课</div>
+                  <div class="word-pinyin">kè</div>
+                  <div class="word-arti">pelajaran, mata pelajaran</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4: 这是什么？ -->
+        <div class="classroom-item">
+          <div class="item-number">4</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">这是什么？</div>
+            <div class="bubble-pinyin">Zhè shì shénme?</div>
+            <div class="bubble-arti">Ini apa?</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">这</div>
+                  <div class="word-pinyin">zhè</div>
+                  <div class="word-arti">ini</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">是</div>
+                  <div class="word-pinyin">shì</div>
+                  <div class="word-arti">adalah</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">什么</div>
+                  <div class="word-pinyin">shénme</div>
+                  <div class="word-arti">apa</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5: 请跟我读。 -->
+        <div class="classroom-item">
+          <div class="item-number">5</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">请跟我读。</div>
+            <div class="bubble-pinyin">Qǐng gēn wǒ dú.</div>
+            <div class="bubble-arti">Silakan baca ikuti saya.</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">请</div>
+                  <div class="word-pinyin">qǐng</div>
+                  <div class="word-arti">silakan, tolong</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">跟</div>
+                  <div class="word-pinyin">gēn</div>
+                  <div class="word-arti">ikuti, mengikuti</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">我</div>
+                  <div class="word-pinyin">wǒ</div>
+                  <div class="word-arti">saya, aku</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">读</div>
+                  <div class="word-pinyin">dú</div>
+                  <div class="word-arti">membaca (nyaring)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6: 请你读。 -->
+        <div class="classroom-item">
+          <div class="item-number">6</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">请你读。</div>
+            <div class="bubble-pinyin">Qǐng nǐ dú.</div>
+            <div class="bubble-arti">Silakan kamu baca.</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">请</div>
+                  <div class="word-pinyin">qǐng</div>
+                  <div class="word-arti">silakan, tolong</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">你</div>
+                  <div class="word-pinyin">nǐ</div>
+                  <div class="word-arti">kamu, Anda</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">读</div>
+                  <div class="word-pinyin">dú</div>
+                  <div class="word-arti">membaca (nyaring)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 7: 请再读一遍。 -->
+        <div class="classroom-item">
+          <div class="item-number">7</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">请再读一遍。</div>
+            <div class="bubble-pinyin">Qǐng zài dú yí biàn.</div>
+            <div class="bubble-arti">Silakan baca sekali lagi.</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">请</div>
+                  <div class="word-pinyin">qǐng</div>
+                  <div class="word-arti">silakan, tolong</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">再</div>
+                  <div class="word-pinyin">zài</div>
+                  <div class="word-arti">lagi, sekali lagi</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">读</div>
+                  <div class="word-pinyin">dú</div>
+                  <div class="word-arti">membaca (nyaring)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">一遍</div>
+                  <div class="word-pinyin">yí biàn</div>
+                  <div class="word-arti">satu kali, sekali</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 8: 请你问，他/她回答。 -->
+        <div class="classroom-item">
+          <div class="item-number">8</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">请你问，他/她回答。</div>
+            <div class="bubble-pinyin">Qǐng nǐ wèn, tā / tā huídá.</div>
+            <div class="bubble-arti">Silakan kamu bertanya, dia menjawab.</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">请</div>
+                  <div class="word-pinyin">qǐng</div>
+                  <div class="word-arti">silakan, tolong</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">你</div>
+                  <div class="word-pinyin">nǐ</div>
+                  <div class="word-arti">kamu, Anda</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">问</div>
+                  <div class="word-pinyin">wèn</div>
+                  <div class="word-arti">bertanya</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">他</div>
+                  <div class="word-pinyin">tā</div>
+                  <div class="word-arti">dia (laki-laki)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">她</div>
+                  <div class="word-pinyin">tā</div>
+                  <div class="word-arti">dia (perempuan)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">回答</div>
+                  <div class="word-pinyin">huídá</div>
+                  <div class="word-arti">menjawab, jawaban</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 9: 请坐。 -->
+        <div class="classroom-item">
+          <div class="item-number">9</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">请坐。</div>
+            <div class="bubble-pinyin">Qǐng zuò.</div>
+            <div class="bubble-arti">Silakan duduk.</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">请</div>
+                  <div class="word-pinyin">qǐng</div>
+                  <div class="word-arti">silakan, tolong</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">坐</div>
+                  <div class="word-pinyin">zuò</div>
+                  <div class="word-arti">duduk</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 10: 下课。 -->
+        <div class="classroom-item">
+          <div class="item-number">10</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">下课。</div>
+            <div class="bubble-pinyin">Xiàkè.</div>
+            <div class="bubble-arti">Kelas selesai / Pelajaran berakhir.</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">下</div>
+                  <div class="word-pinyin">xià</div>
+                  <div class="word-arti">selesai, turun, keluar</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">课</div>
+                  <div class="word-pinyin">kè</div>
+                  <div class="word-arti">pelajaran, kelas</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 11: 有问题吗？ -->
+        <div class="classroom-item">
+          <div class="item-number">11</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">有问题吗？</div>
+            <div class="bubble-pinyin">Yǒu wèntí ma?</div>
+            <div class="bubble-arti">Apakah ada pertanyaan? / Ada yang ingin ditanyakan?</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">有</div>
+                  <div class="word-pinyin">yǒu</div>
+                  <div class="word-arti">ada, memiliki</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">问题</div>
+                  <div class="word-pinyin">wèntí</div>
+                  <div class="word-arti">pertanyaan, masalah</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">吗</div>
+                  <div class="word-pinyin">ma</div>
+                  <div class="word-arti">? (kata tanya ya/tidak)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 12: 没有。 -->
+        <div class="classroom-item">
+          <div class="item-number">12</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">没有。</div>
+            <div class="bubble-pinyin">Méiyǒu.</div>
+            <div class="bubble-arti">Tidak ada (pertanyaan) / Tidak punya.</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">没</div>
+                  <div class="word-pinyin">méi</div>
+                  <div class="word-arti">tidak (negasi untuk ada/punya)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">有</div>
+                  <div class="word-pinyin">yǒu</div>
+                  <div class="word-arti">ada, memiliki</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bagian 2: Student Language -->
+      <div class="classroom-group-title">
+        <span>👨‍🎓 Bahasa Siswa di Kelas · 学生课堂用语 (Classroom Language for Student)</span>
+      </div>
+      <div class="classroom-list">
+        <!-- Item 1: 请再说一遍。 -->
+        <div class="classroom-item">
+          <div class="item-number">1</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">请再说一遍。</div>
+            <div class="bubble-pinyin">Qǐng zài shuō yí biàn.</div>
+            <div class="bubble-arti">Tolong ucapkan sekali lagi.</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">请</div>
+                  <div class="word-pinyin">qǐng</div>
+                  <div class="word-arti">tolong, silakan</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">再</div>
+                  <div class="word-pinyin">zài</div>
+                  <div class="word-arti">lagi, sekali lagi</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">说</div>
+                  <div class="word-pinyin">shuō</div>
+                  <div class="word-arti">berbicara, mengucapkan</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">一遍</div>
+                  <div class="word-pinyin">yí biàn</div>
+                  <div class="word-arti">satu kali, sekali</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: 请再读一遍。 -->
+        <div class="classroom-item">
+          <div class="item-number">2</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">请再读一遍。</div>
+            <div class="bubble-pinyin">Qǐng zài dú yí biàn.</div>
+            <div class="bubble-arti">Tolong baca sekali lagi.</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">请</div>
+                  <div class="word-pinyin">qǐng</div>
+                  <div class="word-arti">tolong, silakan</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">再</div>
+                  <div class="word-pinyin">zài</div>
+                  <div class="word-arti">lagi, sekali lagi</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">读</div>
+                  <div class="word-pinyin">dú</div>
+                  <div class="word-arti">membaca (nyaring)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">一遍</div>
+                  <div class="word-pinyin">yí biàn</div>
+                  <div class="word-arti">satu kali, sekali</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3: 老师，请慢点儿说。 -->
+        <div class="classroom-item">
+          <div class="item-number">3</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">老师，请慢点儿说。</div>
+            <div class="bubble-pinyin">Lǎoshī, qǐng màn diǎn er shuō.</div>
+            <div class="bubble-arti">Guru, tolong bicara lebih pelan sedikit.</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">老师</div>
+                  <div class="word-pinyin">lǎoshī</div>
+                  <div class="word-arti">guru, pengajar</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">请</div>
+                  <div class="word-pinyin">qǐng</div>
+                  <div class="word-arti">tolong, silakan</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">慢</div>
+                  <div class="word-pinyin">màn</div>
+                  <div class="word-arti">pelan, lambat</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">点儿</div>
+                  <div class="word-pinyin">diǎn er</div>
+                  <div class="word-arti">sedikit, agak</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">说</div>
+                  <div class="word-pinyin">shuō</div>
+                  <div class="word-arti">berbicara, bicara</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4: 这个是什么意思？ -->
+        <div class="classroom-item">
+          <div class="item-number">4</div>
+          <div class="item-content">
+            <div class="bubble-hanzi">这个是什么意思？</div>
+            <div class="bubble-pinyin">Zhè ge shì shénme yìsi?</div>
+            <div class="bubble-arti">Apa arti/maksud dari yang ini?</div>
+          
+            <div class="char-breakdown">
+              <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
+              <div class="breakdown-grid char-breakdown-grid">
+                <div class="word-card">
+                  <div class="word-char">这个</div>
+                  <div class="word-pinyin">zhè ge</div>
+                  <div class="word-arti">yang ini, ini (benda)</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">是</div>
+                  <div class="word-pinyin">shì</div>
+                  <div class="word-arti">adalah</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">什么</div>
+                  <div class="word-pinyin">shénme</div>
+                  <div class="word-arti">apa</div>
+                </div>
+                <div class="word-card">
+                  <div class="word-char">意思</div>
+                  <div class="word-pinyin">yìsi</div>
+                  <div class="word-arti">arti, makna, maksud</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ══ PANDUAN ATURAN PELAFALAN VOKAL (FINALS / 韵母) PINYIN ══ -->
+      <div class="pinyin-guide-box">
+        <div class="guide-header">
+          <span class="guide-badge">💡 Catatan Fonetik · 拼音韵母发音规则</span>
+          <div class="guide-title">Rangkuman Aturan Pelafalan Vokal (Finals / 韵母) Pinyin</div>
+          <div class="guide-desc">Berikut adalah rangkuman dan penjelasan dari catatan aturan pelafalan vokal (finals/韵母) Pinyin:</div>
+        </div>
+
+        <div class="guide-grid">
+          <!-- Poin 1 -->
+          <div class="guide-card">
+            <div class="guide-card-title">
+              <span>1️⃣ Pelafalan Akhiran -an (ian, yan, dian)</span>
+            </div>
+            <div class="guide-card-content">
+              <div class="guide-item">
+                <div class="guide-item-title">📌 Aturan Utama:</div>
+                <ul style="padding-left:1.15rem; margin-top:0.2rem;">
+                  <li>Konsonan umum dengan <strong>-an</strong> tetap dibaca <strong>"an"</strong> (contoh: <span class="guide-pill">man</span> dibaca <span class="guide-pronounce">"man"</span>).</li>
+                  <li>Bentuk <strong>yan</strong> dibaca menjadi <span class="guide-pronounce">"yen"</span>.</li>
+                  <li>Bentuk <strong>ian</strong> dibaca menjadi <span class="guide-pronounce">"ien"</span> (contoh: <span class="guide-pill">dian</span> dibaca <span class="guide-pronounce">"tien"</span>).</li>
+                </ul>
+              </div>
+              <div class="guide-item">
+                <div class="guide-item-title">🔍 Catatan Tambahan (iu):</div>
+                <ul style="padding-left:1.15rem; margin-top:0.2rem;">
+                  <li>Bentuk <strong>iu</strong> (asalnya <em>iou</em>) dibaca menjadi <span class="guide-pronounce">"iou" / "tiou"</span> (contoh: <span class="guide-pill">diu</span> dibaca <span class="guide-pronounce">"tiou"</span>).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Poin 2 -->
+          <div class="guide-card">
+            <div class="guide-card-title">
+              <span>2️⃣ Aturan Khusus j, q, x, y + uan</span>
+            </div>
+            <div class="guide-card-content">
+              <div class="guide-item">
+                <p>Ketika konsonan <strong>x, y, j, q</strong> bertemu dengan <strong>uan</strong>, huruf <em>u</em> sebenarnya berubah menjadi <em>ü</em> dan <strong>uan</strong> dibaca <span class="guide-pronounce">"üen"</span>:</p>
+                <p style="margin-top:0.25rem;">Contoh: <span class="guide-pill">xuan</span> <span class="guide-arrow">➔</span> dibaca <span class="guide-pronounce">"süen"</span>.</p>
+              </div>
+              <div class="guide-item">
+                <p>Konsonan lain bertemu <strong>uan</strong> tetap dibaca biasa:</p>
+                <p style="margin-top:0.25rem;">Contoh: <span class="guide-pill">suan</span> <span class="guide-arrow">➔</span> dibaca <span class="guide-pronounce">"suan"</span>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Poin 3 -->
+          <div class="guide-card">
+            <div class="guide-card-title">
+              <span>3️⃣ Aturan Pelafalan Akhiran -un</span>
+            </div>
+            <div class="guide-card-content">
+              <div class="guide-item">
+                <div class="guide-item-title">📌 Dengan Konsonan x, y, j, q:</div>
+                <p>Dibaca sebagai <span class="guide-pronounce">"ün"</span> (suara <em>ü</em> dibulatkan/ditipiskan).</p>
+                <p style="margin-top:0.25rem;">Contoh: <span class="guide-pill">xun</span> <span class="guide-arrow">➔</span> dibaca <span class="guide-pronounce">"sün"</span>.</p>
+              </div>
+              <div class="guide-item">
+                <div class="guide-item-title">📌 Dengan Konsonan Lainnya:</div>
+                <p>Dibaca sebagai <span class="guide-pronounce">"uen"</span> (karena singkatan dari <em>uen</em>).</p>
+                <p style="margin-top:0.25rem;">Contoh: <span class="guide-pill">sun</span> <span class="guide-arrow">➔</span> dibaca <span class="guide-pronounce">"suen"</span>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ══ GAMBAR 1: KOSAKATA SATU SUKU KATA (MONOSYLLABIC) ══ -->
+      <div class="classroom-group-title" style="margin-top:1.8rem;">
+        <span>🖼️ Gambar 1: Kosakata Satu Suku Kata · 单音节词 (Monosyllabic Words)</span>
+      </div>
+      <div class="photo-grid-2">
+        <!-- Baris 1 -->
+        <div class="word-card photo-card">
+          <div class="photo-icon">3️⃣</div>
+          <div class="word-char">三</div>
+          <div class="word-pinyin">sān</div>
+          <div class="word-arti">tiga</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">⛰️</div>
+          <div class="word-char">山</div>
+          <div class="word-pinyin">shān</div>
+          <div class="word-arti">gunung</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">🔔</div>
+          <div class="word-char">钟</div>
+          <div class="word-pinyin">zhōng</div>
+          <div class="word-arti">jam / lonceng</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">🐑</div>
+          <div class="word-char">羊</div>
+          <div class="word-pinyin">yáng</div>
+          <div class="word-arti">kambing / domba</div>
+        </div>
+
+        <!-- Baris 2 -->
+        <div class="word-card photo-card">
+          <div class="photo-icon">0️⃣</div>
+          <div class="word-char">零</div>
+          <div class="word-pinyin">líng</div>
+          <div class="word-arti">nol</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">🥗</div>
+          <div class="word-char">菜</div>
+          <div class="word-pinyin">cài</div>
+          <div class="word-arti">hidangan / sayuran</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">✋</div>
+          <div class="word-char">手</div>
+          <div class="word-pinyin">shǒu</div>
+          <div class="word-arti">tangan</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">🐻</div>
+          <div class="word-char">熊</div>
+          <div class="word-pinyin">xióng</div>
+          <div class="word-arti">beruang</div>
+        </div>
+
+        <!-- Baris 3 -->
+        <div class="word-card photo-card">
+          <div class="photo-icon">☁️</div>
+          <div class="word-char">云</div>
+          <div class="word-pinyin">yún</div>
+          <div class="word-arti">awan</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">⭐</div>
+          <div class="word-char">星</div>
+          <div class="word-pinyin">xīng</div>
+          <div class="word-arti">bintang</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">🪙</div>
+          <div class="word-char">元</div>
+          <div class="word-pinyin">yuán</div>
+          <div class="word-arti">yuan (mata uang)</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">👤</div>
+          <div class="word-char">人</div>
+          <div class="word-pinyin">rén</div>
+          <div class="word-arti">orang</div>
+        </div>
+
+        <!-- Baris 4 -->
+        <div class="word-card photo-card">
+          <div class="photo-icon">🚢</div>
+          <div class="word-char">船</div>
+          <div class="word-pinyin">chuán</div>
+          <div class="word-arti">perahu / kapal</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">🛏️</div>
+          <div class="word-char">床</div>
+          <div class="word-pinyin">chuáng</div>
+          <div class="word-arti">tempat tidur</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">🍚</div>
+          <div class="word-char">吃</div>
+          <div class="word-pinyin">chī</div>
+          <div class="word-arti">makan</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">♨️</div>
+          <div class="word-char">热</div>
+          <div class="word-pinyin">rè</div>
+          <div class="word-arti">panas</div>
+        </div>
+      </div>
+
+      <!-- ══ GAMBAR 2: KOSAKATA DUA SUKU KATA (BISYLLABIC) ══ -->
+      <div class="classroom-group-title" style="margin-top:1.8rem;">
+        <span>🖼️ Gambar 2: Kosakata Dua Suku Kata · 双音节词 (Bisyllabic Words)</span>
+      </div>
+      <div class="photo-grid-2">
+        <!-- Baris 1 -->
+        <div class="word-card photo-card">
+          <div class="photo-icon">🧊</div>
+          <div class="word-char">冰箱</div>
+          <div class="word-pinyin">bīngxiāng</div>
+          <div class="word-arti">kulkas / lemari es</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">🥚</div>
+          <div class="word-char">鸡蛋</div>
+          <div class="word-pinyin">jīdàn</div>
+          <div class="word-arti">telur ayam</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">🚗</div>
+          <div class="word-char">司机</div>
+          <div class="word-pinyin">sījī</div>
+          <div class="word-arti">sopir / pengemudi</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">⚽</div>
+          <div class="word-char">足球</div>
+          <div class="word-pinyin">zúqiú</div>
+          <div class="word-arti">sepak bola</div>
+        </div>
+
+        <!-- Baris 2 -->
+        <div class="word-card photo-card">
+          <div class="photo-icon">✈️</div>
+          <div class="word-char">机场</div>
+          <div class="word-pinyin">jīchǎng</div>
+          <div class="word-arti">bandara</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">🧗</div>
+          <div class="word-char">爬山</div>
+          <div class="word-pinyin">pá shān</div>
+          <div class="word-arti">mendaki gunung</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">⌚</div>
+          <div class="word-char">手表</div>
+          <div class="word-pinyin">shǒubiǎo</div>
+          <div class="word-arti">jam tangan</div>
+        </div>
+        <div class="word-card photo-card">
+          <div class="photo-icon">🐼</div>
+          <div class="word-char">熊猫</div>
+          <div class="word-pinyin">xióngmāo</div>
+          <div class="word-arti">panda</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ PINYIN: NADA NETRAL (轻声) ══ -->
+  <div>
+    <div class="section-title">🔉 Pinyin: Nada Netral · 轻声音节</div>
+    <div class="neutral-tone-box">
+
+      <!-- Intro -->
+      <p class="neutral-tone-intro">
+        Suku kata bernada <strong>netral (轻声 / qīngshēng)</strong> adalah suku kata yang diucapkan dengan <strong>ringan dan pendek</strong>, tanpa nada yang jelas. Cara pengucapannya bergantung pada <strong>nada suku kata yang ada di depannya</strong>.
+      </p>
+
+      <!-- Aturan -->
+      <div class="neutral-tone-rule">
+        <h4>📐 Aturan Pengucapan</h4>
+        <p>
+          • Setelah <strong>Nada 1, 2, atau 4</strong> → suku kata netral dibaca dengan pitch yang <strong>lebih rendah</strong> dari suku kata sebelumnya.<br>
+          • Setelah <strong>Nada 3</strong> → suku kata netral dibaca dengan pitch yang <strong>lebih tinggi</strong> dari suku kata sebelumnya.
+        </p>
+      </div>
+
+      <!-- Contoh Grid -->
+      <div>
+        <div class="nt-label" style="margin-bottom:0.75rem;">🧪 Contoh Berdasarkan Kombinasi Nada</div>
+        <div class="neutral-tone-grid">
+
+          <!-- Nada 1 + Netral -->
+          <div class="neutral-tone-card">
+            <div class="nt-tone-badge nt-tone-1">Nada 1 + Nada Netral · 一声 + 轻声</div>
+            <div class="nt-hanzi">桌子</div>
+            <div class="nt-pinyin">zhuōzi</div>
+            <div class="nt-arti">🪑 Meja</div>
+            <div class="nt-pitch-note nt-pitch-low">↘ Pitch netral lebih rendah</div>
+          </div>
+
+          <!-- Nada 2 + Netral -->
+          <div class="neutral-tone-card">
+            <div class="nt-tone-badge nt-tone-2">Nada 2 + Nada Netral · 二声 + 轻声</div>
+            <div class="nt-hanzi">盘子</div>
+            <div class="nt-pinyin">pánzi</div>
+            <div class="nt-arti">🍽️ Piring</div>
+            <div class="nt-pitch-note nt-pitch-low">↘ Pitch netral lebih rendah</div>
+          </div>
+
+          <!-- Nada 3 + Netral -->
+          <div class="neutral-tone-card">
+            <div class="nt-tone-badge nt-tone-3">Nada 3 + Nada Netral · 三声 + 轻声</div>
+            <div class="nt-hanzi">椅子</div>
+            <div class="nt-pinyin">yǐzi</div>
+            <div class="nt-arti">🪑 Kursi</div>
+            <div class="nt-pitch-note nt-pitch-high">↗ Pitch netral lebih tinggi</div>
+          </div>
+
+          <!-- Nada 4 + Netral -->
+          <div class="neutral-tone-card">
+            <div class="nt-tone-badge nt-tone-4">Nada 4 + Nada Netral · 四声 + 轻声</div>
+            <div class="nt-hanzi">裤子</div>
+            <div class="nt-pinyin">kùzi</div>
+            <div class="nt-arti">👖 Celana</div>
+            <div class="nt-pitch-note nt-pitch-low">↘ Pitch netral lebih rendah</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ TOGGLE CONTROLS (DI PALING BAWAH) ══ -->
+  <div class="dialog-toolbar">
+    <div class="toolbar-title">
+      <span class="icon">⚙️</span>
+      <span>Bantuan:</span>
+    </div>
+    <div class="toolbar-buttons">
+      <button id="btnPinyin" class="toggle-switch-btn active" onclick="togglePinyin()" title="Tampilkan / Sembunyikan Pinyin">🔤</button>
+      <button id="btnArti" class="toggle-switch-btn active" onclick="toggleArti()" title="Tampilkan / Sembunyikan Arti Kalimat">🇮🇩</button>
+      <button id="btnVocab" class="toggle-switch-btn active" onclick="toggleVocab()" title="Tampilkan / Sembunyikan Arti Per Kata">📖</button>
+      <button id="btnColor" class="toggle-switch-btn" onclick="toggleColor()" title="Warna-warni Hanzi &amp; Pinyin">🎨</button>
+    </div>
+  </div>
+</div><!-- /wrap -->
+
+<script>
+  // Palet warna kontras & cerah untuk karakter per kata
+  const COLOR_PALETTE = [
+    '#e11d48', // Merah (seperti pada "你 / nǐ")
+    '#16a34a', // Hijau (seperti pada "好 / hǎo")
+    '#2563eb', // Biru royal
+    '#ea580c', // Oranye
+    '#7c3aed', // Ungu
+    '#0891b2', // Cyan / Teal
+    '#c026d3', // Magenta / Pink fuchsia
+    '#ca8a04', // Kuning emas
+    '#4f46e5', // Indigo
+    '#059669', // Zamrud
+    '#d97706', // Amber
+    '#db2777', // Pink cerah
+    '#0284c7', // Sky blue
+    '#9333ea', // Deep violet
+    '#65a30d'  // Lime green
+  ];
+
+  // Finals dan Regex Pinyin untuk mencocokkan suku kata (syllable) Mandarin
+  // ⚡ ERHUA (儿化) AWARE: suku kata berakhiran -r yang BUKAN "er/ér/ěr/èr" dianggap
+  //    sebagai fusion dengan karakter 儿 berikutnya. Contoh: nǎr = 哪+儿, tiáor = 条+儿
+  const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+  const _finals = [
+    _I+_A+'ng', _I+_O+'ng', _U+_A+'ng', _U+_E+'ng',
+    _I+_A+'n', _I+_A+_O, _I+'ng', _U+_A+'i', _U+_A+'n', _U+_E+'n',
+    _A+'ng', _E+'ng', _O+'ng',
+    _A+'i', _E+'i', _A+_O, _O+_U, _A+'n', _E+'n',
+    _I+_A, _I+_E, _I+'n', _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+'n',
+    '[üÜv]'+_E, 'er',
+    _A, _O, _E, _I, _U, _V
+  ].join('|');
+  const PINYIN_SYLL_RE = new RegExp('^(?:zh|ch|sh|[bpmfdtnlgkhjqxzcsywr])?(?:' + _finals + ')' + '(?:r(?![a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv]))?', 'i');
+
+  function isHanziChar(ch) {
+    return /[\u3007\u4e00-\u9fa5]/.test(ch);
+  }
+
+  // Mewarnai pasangan teks Hanzi dan Pinyin per-karakter / per-kata
+  // ✅ ERHUA AWARE: suku kata berakhir -r (bukan "er/ér/ěr/èr") + Hanzi berikutnya = 儿
+  //    → root silabel dipasangkan ke Hanzi sebelum 儿, huruf 'r' dipasangkan ke 儿
+  function colorizePair(hanziText, pinyinText, charColorMap) {
+    if (!hanziText || !pinyinText) return { hanzi: hanziText, pinyin: pinyinText };
+
+    // 1. Ekstrak semua karakter Hanzi dan pastikan punya warna (hindari warna sama saat bersebelahan)
+    const hzList = [];
+    for (const ch of hanziText) {
+      if (isHanziChar(ch)) {
+        hzList.push(ch);
+      }
+    }
+
+    for (let i = 0; i < hzList.length; i++) {
+      const ch = hzList[i];
+      const prevCh = i > 0 ? hzList[i - 1] : null;
+      const nextCh = i < hzList.length - 1 ? hzList[i + 1] : null;
+
+      if (!charColorMap[ch]) {
+        let colorIdx = Object.keys(charColorMap).length % COLOR_PALETTE.length;
+        let candidate = COLOR_PALETTE[colorIdx];
+        let offset = 0;
+        while (
+          (prevCh && charColorMap[prevCh] === candidate) ||
+          (nextCh && charColorMap[nextCh] === candidate)
+        ) {
+          offset++;
+          candidate = COLOR_PALETTE[(colorIdx + offset) % COLOR_PALETTE.length];
+        }
+        charColorMap[ch] = candidate;
+      } else {
+        // Jika karakter sudah terdaftar namun warnanya sama persis dengan karakter sebelum atau sesudahnya
+        if (
+          (prevCh && charColorMap[prevCh] === charColorMap[ch]) ||
+          (nextCh && charColorMap[nextCh] === charColorMap[ch])
+        ) {
+          let currentIdx = COLOR_PALETTE.indexOf(charColorMap[ch]);
+          let offset = 1;
+          let candidate = COLOR_PALETTE[(currentIdx + offset) % COLOR_PALETTE.length];
+          while (
+            (prevCh && candidate === charColorMap[prevCh]) ||
+            (nextCh && candidate === charColorMap[nextCh])
+          ) {
+            offset++;
+            candidate = COLOR_PALETTE[(currentIdx + offset) % COLOR_PALETTE.length];
+          }
+          charColorMap[ch] = candidate;
+        }
+      }
+    }
+
+    // 2a. Pastikan posisi bersebelahan (termasuk karakter kembar seperti 谢谢/妈妈) tidak pernah sama warna
+    const hzColors = [];
+    let _prevCol = null;
+    for (let i = 0; i < hzList.length; i++) {
+      let col = charColorMap[hzList[i]];
+      if (col === _prevCol) {
+        const baseIdx = Math.max(0, COLOR_PALETTE.indexOf(col));
+        let off = 1;
+        while (off < COLOR_PALETTE.length && COLOR_PALETTE[(baseIdx + off) % COLOR_PALETTE.length] === _prevCol) {
+          off++;
+        }
+        col = COLOR_PALETTE[(baseIdx + off) % COLOR_PALETTE.length];
+      }
+      hzColors.push(col);
+      _prevCol = col;
+    }
+
+    // 2. Beri warna pada tiap karakter Hanzi
+    let outHz = '';
+    let _hzPos = 0;
+    for (const ch of hanziText) {
+      if (isHanziChar(ch)) {
+        outHz += '<span style="color:' + hzColors[_hzPos++] + ';font-weight:700;">' + ch + '</span>';
+      } else {
+        outHz += ch;
+      }
+    }
+
+    // 3. Beri warna pada tiap suku kata Pinyin yang bersesuaian
+    let outPy = '';
+    let hzIdx = 0;
+    let remaining = pinyinText;
+
+    while (remaining.length > 0) {
+      // Lewati tag HTML (seperti <br>)
+      const tagMatch = remaining.match(/^<[^>]+>/);
+      if (tagMatch) {
+        outPy += tagMatch[0];
+        remaining = remaining.substring(tagMatch[0].length);
+        continue;
+      }
+
+      // Lewati label dialog berupa huruf latin tunggal (seperti "A:", "B:", "A：", "B：")
+      const labelMatch = remaining.match(/^[A-Z][：:]\s*/);
+      if (labelMatch) {
+        outPy += labelMatch[0];
+        remaining = remaining.substring(labelMatch[0].length);
+        continue;
+      }
+
+      // Lewati akronim alfabetik kapital (seperti "AI")
+      const acronymMatch = remaining.match(/^[A-Z]{2,}(?=[^a-zāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜv]|$)/);
+      if (acronymMatch) {
+        outPy += acronymMatch[0];
+        remaining = remaining.substring(acronymMatch[0].length);
+        continue;
+      }
+
+      // Lewati spasi dan tanda baca
+      const nonLetterMatch = remaining.match(/^[^a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv<]+/);
+      if (nonLetterMatch) {
+        outPy += nonLetterMatch[0];
+        remaining = remaining.substring(nonLetterMatch[0].length);
+        continue;
+      }
+
+      // Cocokkan suku kata pinyin
+      const match = remaining.match(PINYIN_SYLL_RE);
+      if (match) {
+        const syll = match[0];
+        // ✅ Erhua detection: suku kata berakhir -r (bukan standalone "er/ér/ěr/èr")
+        //    DAN Hanzi berikutnya adalah 儿 → split r ke 儿
+        const isErhua = /r$/i.test(syll) &&
+                        !/^[eēéěè]r$/i.test(syll) &&
+                        hzIdx + 1 < hzList.length &&
+                        hzList[hzIdx + 1] === '儿';
+        if (isErhua) {
+          const rootSyll = syll.slice(0, -1);
+          const rootHz = hzList[hzIdx];
+          const erHz = hzList[hzIdx + 1];
+          outPy += '<span style="color:' + hzColors[hzIdx] + ';font-weight:700;">' + rootSyll + '</span>' +
+                   '<span style="color:' + (hzColors[hzIdx + 1] || hzColors[hzIdx]) + ';font-weight:700;">r</span>';
+          hzIdx += 2;
+        } else {
+          const pairedColor = hzColors[hzIdx];
+          if (pairedColor) {
+            outPy += '<span style="color:' + pairedColor + ';font-weight:700;">' + syll + '</span>';
+            hzIdx++;
+          } else {
+            outPy += syll;
+          }
+        }
+        remaining = remaining.substring(syll.length);
+      } else {
+        outPy += remaining[0];
+        remaining = remaining.substring(1);
+      }
+    }
+
+    return { hanzi: outHz, pinyin: outPy };
+  }
+
+
+  function applyColors() {
+    // Inisialisasi peta warna dengan 你 (merah) dan 好 (hijau) sebagai acuan
+    const charColorMap = {
+      '你': '#e11d48', // Merah
+      '好': '#16a34a', // Hijau
+      '现': '#2563eb', // Biru Royal (Xiàn)
+      '在': '#ea580c', // Oranye Terang (zài)
+      '他': '#2563eb', // Biru (tā)
+      '们': '#0891b2'  // Teal / Cyan (men) - dipastikan beda warna dengan 他
+    };
+
+    // 1. Warnai dialog bubbles
+    document.querySelectorAll('.bubble').forEach(bubble => {
+      const hzEl = bubble.querySelector('.bubble-hanzi');
+      const pyEl = bubble.querySelector('.bubble-pinyin');
+      if (!hzEl || !pyEl) return;
+
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 2. Warnai word cards (arti per kata)
+    document.querySelectorAll('.word-card').forEach(card => {
+      const charEl = card.querySelector('.word-char');
+      const pyEl = card.querySelector('.word-pinyin');
+      if (!charEl || !pyEl) return;
+
+      if (!charEl.dataset.origHtml) charEl.dataset.origHtml = charEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(charEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      charEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 3. Warnai nama pembicara (speaker name)
+    document.querySelectorAll('.speaker-name').forEach(spk => {
+      const hzEl = spk.querySelector('.speaker-hanzi');
+      const pyEl = spk.querySelector('.speaker-pinyin');
+      if (!hzEl || !pyEl) return;
+
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+
+    // 4. Tongue Twister (jika ada)
+    document.querySelectorAll('.twister-box').forEach(box => {
+      const hzs = box.querySelectorAll('.twister-hanzi');
+      const pys = box.querySelectorAll('.twister-pinyin');
+      hzs.forEach((hzEl, i) => {
+        const pyEl = pys[i];
+        if (!hzEl || !pyEl) return;
+
+        if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+        if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+    });
+
+    // 5. Warnai Character cards (主要人物)
+    document.querySelectorAll('.character-box').forEach(box => {
+      box.querySelectorAll('.char-card').forEach(card => {
+        // a. Nama Karakter
+        const nameHz = card.querySelector('.char-name-hanzi');
+        const namePy = card.querySelector('.char-name-pinyin');
+        if (nameHz && namePy) {
+          if (!nameHz.dataset.origText) nameHz.dataset.origText = nameHz.textContent;
+          if (!namePy.dataset.origText) namePy.dataset.origText = namePy.textContent;
+          const resName = colorizePair(nameHz.dataset.origText, namePy.dataset.origText, charColorMap);
+          nameHz.innerHTML = resName.hanzi;
+          namePy.innerHTML = resName.pinyin;
+        }
+        // b. Deskripsi Karakter
+        const descHz = card.querySelector('.char-desc-hanzi');
+        const descPy = card.querySelector('.char-desc-pinyin');
+        if (descHz && descPy) {
+          if (!descHz.dataset.origText) descHz.dataset.origText = descHz.textContent;
+          if (!descPy.dataset.origText) descPy.dataset.origText = descPy.textContent;
+          const resDesc = colorizePair(descHz.dataset.origText, descPy.dataset.origText, charColorMap);
+          descHz.innerHTML = resDesc.hanzi;
+          descPy.innerHTML = resDesc.pinyin;
+        }
+      });
+    });
+
+    // 6. Warnai Xiaoyu Classroom items (classroom-item)
+    document.querySelectorAll('.classroom-box').forEach(box => {
+      box.querySelectorAll('.item-content').forEach(item => {
+        const hzEl = item.querySelector('.bubble-hanzi');
+        const pyEl = item.querySelector('.bubble-pinyin');
+        if (!hzEl || !pyEl) return;
+
+        if (!hzEl.dataset.origText) hzEl.dataset.origText = hzEl.textContent;
+        if (!pyEl.dataset.origText) pyEl.dataset.origText = pyEl.textContent;
+
+        const res = colorizePair(hzEl.dataset.origText, pyEl.dataset.origText, charColorMap);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+    });
+
+    // 7. Warnai Neutral Tone cards (.neutral-tone-card)
+    document.querySelectorAll('.neutral-tone-card').forEach(card => {
+      const hzEl = card.querySelector('.nt-hanzi');
+      const pyEl = card.querySelector('.nt-pinyin');
+      if (!hzEl || !pyEl) return;
+
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML.trim();
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML.trim();
+
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    });
+  }
+
+  function removeColors() {
+    // Kembalikan semua teks ke kondisi asli tanpa span warna
+    const selector = '.bubble-hanzi, .bubble-pinyin, .word-char, .word-pinyin, .speaker-hanzi, .speaker-pinyin, .twister-hanzi, .twister-pinyin, .char-name-hanzi, .char-name-pinyin, .char-desc-hanzi, .char-desc-pinyin, .nt-hanzi, .nt-pinyin';
+    document.querySelectorAll(selector).forEach(el => {
+      if (el.dataset.origHtml) {
+        el.innerHTML = el.dataset.origHtml;
+      } else if (el.dataset.origText) {
+        el.textContent = el.dataset.origText;
+      }
+      el.style.color = '';
+      el.style.fontWeight = '';
+    });
+  }
+
+  function updateToggleUI() {
+    const s = cl => document.body.classList.contains(cl);
+    const set = (id, cls) => {
+      const b = document.getElementById(id);
+      if (!b) return;
+      b.classList.toggle('active', s(cls));
+    };
+    set('btnPinyin', 'show-pinyin');
+    set('btnArti', 'show-arti');
+    set('btnVocab', 'show-vocab');
+    set('btnColor', 'show-color');
+  }
+
+  function togglePinyin() {
+    document.body.classList.toggle('show-pinyin');
+    localStorage.setItem('mandarin_show_pinyin', document.body.classList.contains('show-pinyin') ? '1' : '0');
+    updateToggleUI();
+  }
+
+  function toggleArti() {
+    document.body.classList.toggle('show-arti');
+    localStorage.setItem('mandarin_show_arti', document.body.classList.contains('show-arti') ? '1' : '0');
+    updateToggleUI();
+  }
+
+  function toggleVocab() {
+    // Pilih elemen yang saat ini terlihat di tengah-atas viewport
+    const anchor = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 3);
+    // Simpan posisi viewport-nya (jarak dari atas layar)
+    const viewportOffset = anchor ? anchor.getBoundingClientRect().top : 0;
+    // Simpan posisi absolut dalam dokumen sebelum toggle
+    const docOffsetBefore = anchor ? anchor.getBoundingClientRect().top + window.scrollY : window.scrollY;
+
+    document.body.classList.toggle('show-vocab');
+    localStorage.setItem('mandarin_show_vocab', document.body.classList.contains('show-vocab') ? '1' : '0');
+    updateToggleUI();
+
+    // Setelah DOM berubah, hitung posisi absolut baru elemen tersebut
+    // lalu scroll agar elemen kembali ke viewport offset yang sama
+    if (anchor) {
+      const docOffsetAfter = anchor.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({ top: docOffsetAfter - viewportOffset, behavior: 'instant' });
+    }
+  }
+
+  function toggleColor() {
+    document.body.classList.toggle('show-color');
+    const on = document.body.classList.contains('show-color');
+    localStorage.setItem('mandarin_show_color', on ? '1' : '0');
+    on ? applyColors() : removeColors();
+    updateToggleUI();
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('mandarin_show_pinyin') === '1' || localStorage.getItem('mandarin_show_pinyin') === null) {
+      document.body.classList.add('show-pinyin');
+    } else {
+      document.body.classList.remove('show-pinyin');
+    }
+    if (localStorage.getItem('mandarin_show_arti') === '1' || localStorage.getItem('mandarin_show_arti') === null) {
+      document.body.classList.add('show-arti');
+    } else {
+      document.body.classList.remove('show-arti');
+    }
+    if (localStorage.getItem('mandarin_show_vocab') !== '0') {
+      document.body.classList.add('show-vocab');
+    } else {
+      document.body.classList.remove('show-vocab');
+    }if (localStorage.getItem('mandarin_show_color') === '1') {
+      document.body.classList.add('show-color');
+      applyColors();
+    }
+    updateToggleUI();
+    initBabAudio();
+  });
+
+  // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+  let chineseVoice = null;
+  function getChineseVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    if (chineseVoice) return chineseVoice;
+    const voices = window.speechSynthesis.getVoices();
+    const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+    chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                || voices.find(v => isMainland(v))
+                || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+    return chineseVoice;
+  }
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.onvoiceschanged = () => {
+      chineseVoice = null;
+      getChineseVoice();
+    };
+  }
+
+  function playWord(hanzi, pinyin) {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const textToSpeak = (hanzi || pinyin || '').trim();
+    if (!textToSpeak) return;
+    const u = new SpeechSynthesisUtterance(textToSpeak);
+    u.lang = 'zh-CN';
+    u.rate = 0.75;
+    const v = getChineseVoice();
+    if (v) u.voice = v;
+    window.speechSynthesis.speak(u);
+  }
+
+  function playPinyin(text) {
+    playWord(text, text);
+  }
+  function initBabAudio() {
+    const bind = (el, getText) => {
+      if (!el || el.dataset.audioBound || el.hasAttribute('onclick')) return;
+      const txt = getText();
+      if (!txt || !/[\u4e00-\u9fff]/.test(txt)) return;
+      el.dataset.audioBound = '1';
+      el.style.cursor = 'pointer';
+      if (!el.title) el.title = 'Klik untuk mendengar audio';
+      el.addEventListener('click', (e) => {
+        e.stopPropagation();
+        playWord(getText());
+      });
+    };
+
+    document.querySelectorAll('.bubble').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.word-card').forEach(el => {
+      const hz = el.querySelector('.word-char');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.number-card').forEach(el => {
+      const hz = el.querySelector('.bubble-hanzi');
+      if (hz) bind(el, () => hz.textContent.trim());
+    });
+    document.querySelectorAll('.bubble-hanzi').forEach(el => {
+      if (!el.closest('.bubble') && !el.closest('.number-card')) {
+        bind(el, () => el.textContent.trim());
+      }
+    });
+  }
+</script>
+
+</body>
+</html>
