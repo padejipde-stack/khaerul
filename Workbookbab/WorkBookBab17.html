@@ -3564,7 +3564,7 @@
         <div class="classroom-header">
           <div class="avatar" style="background: linear-gradient(135deg, #2563eb, #1d4ed8); font-size: 1.15rem; font-weight: 700; color: #fff;">听</div>
           <div class="classroom-intro">
-            <div class="classroom-badge" style="background: #2563eb; color: #fff;">Simulated Practice · 听力 Part 1 (第 1—3 题)</div>
+            <div class="classroom-badge" style="background: #2563eb; color: #fff;">Listening Part 1 · 第一部分 (第 1—3 题)</div>
             <div class="classroom-desc">Mendengarkan satu kalimat (setiap nomor diputar dua kali) dan memilih gambar yang tepat (A, B, atau C).</div>
           </div>
         </div>
@@ -3639,20 +3639,21 @@
             <div class="matching-header">
               <span class="matching-num" style="background:#2563eb;">1</span>
               <div style="flex:1;"><span style="font-size:0.92rem; font-weight:700; color:#1e293b;">Nomor 1: Suasana Ruang Kelas</span></div>
-              <button type="button" class="audio-btn-pill" onclick="playWord('下课了，学生们都去外边玩了。', 'Xiàkè le, xuéshēngmen dōu qù wàibian wán le.')">🔊 Putar Audio 1</button>
+              <button type="button" class="audio-btn-pill" onclick="playWord('教室里有十多名学生。', 'Jiàoshì lǐ yǒu shí duō míng xuéshēng.')">🔊 Putar Audio 1</button>
             </div>
-            <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('下课了，学生们都去外边玩了。', 'Xiàkè le, xuéshēngmen dōu qù wàibian wán le.')">
-              <div class="dialog-hz">下课了，学生们都去外边玩了。</div>
-              <div class="dialog-py" style="color:#1d4ed8;">Xiàkè le, xuéshēngmen dōu qù wàibian wán le.</div>
-              <div class="dialog-arti">Kelas sudah selesai, para siswa semuanya pergi bermain di luar.</div>
+            <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('教室里有十多名学生。', 'Jiàoshì lǐ yǒu shí duō míng xuéshēng.')">
+              <div class="dialog-hz">教室里有十多名学生。</div>
+              <div class="dialog-py" style="color:#1d4ed8;">Jiàoshì lǐ yǒu shí duō míng xuéshēng.</div>
+              <div class="dialog-arti">Di dalam ruang kelas ada lebih dari sepuluh orang siswa.</div>
             </div>
             <div class="matching-grid" style="grid-template-columns: repeat(3, 1fr);">
-              <div class="match-choice selected-wrong" onclick="playWord('在教室上课', 'zài jiàoshì shàngkè')">
+              <div class="match-choice check-reference" onclick="playWord('在教室上课', 'zài jiàoshì shàngkè')">
                 <span class="choice-badge-letter">Pilihan A</span>
                 <div class="match-icon">👩‍🏫🏫</div>
                 <div class="match-hz">在教室上课</div>
                 <div class="match-py">zài jiàoshì shàngkè</div>
-                <div class="match-arti">Belajar di kelas</div>
+                <div class="match-arti">Banyak siswa di kelas</div>
+                <span class="match-badge" style="background:#dcfce7; color:#15803d; border:1px solid #86efac;">✓ Kunci Jawaban (A)</span>
               </div>
               <div class="match-choice selected-wrong" onclick="playWord('教室里没人', 'jiàoshì lǐ méi rén')">
                 <span class="choice-badge-letter">Pilihan B</span>
@@ -3661,17 +3662,16 @@
                 <div class="match-py">jiàoshì lǐ méi rén</div>
                 <div class="match-arti">Kelas kosong</div>
               </div>
-              <div class="match-choice check-reference" onclick="playWord('去外边玩', 'qù wàibian wán')">
+              <div class="match-choice selected-wrong" onclick="playWord('去外边玩', 'qù wàibian wán')">
                 <span class="choice-badge-letter">Pilihan C</span>
                 <div class="match-icon">🏃‍♂️🏫</div>
                 <div class="match-hz">去外边玩</div>
                 <div class="match-py">qù wàibian wán</div>
                 <div class="match-arti">Bermain di luar</div>
-                <span class="match-badge" style="background:#dcfce7; color:#15803d; border:1px solid #86efac;">✓ Kunci Latihan (C)</span>
               </div>
             </div>
             <div class="matching-explanation">
-              <strong>Pembahasan Soal 1:</strong> Kalimat menyatakan <strong>下课了，学生们都去外边玩了</strong> (jam pelajaran selesai, murid-murid keluar bermain), cocok dengan <strong>Gambar C</strong> yang memperlihatkan para siswa berlarian di halaman luar sekolah.
+              <strong>Pembahasan Soal 1:</strong> Kalimat menyatakan <strong>教室里有十多名学生</strong> (di dalam kelas ada lebih dari sepuluh orang siswa, memakai pola perkiraan <strong>十多名</strong>), cocok dengan <strong>Gambar A</strong> yang memperlihatkan ruang kelas berisi guru dan banyak siswa.
             </div>
           </div>
 
@@ -3679,22 +3679,21 @@
           <div class="matching-item">
             <div class="matching-header">
               <span class="matching-num" style="background:#2563eb;">2</span>
-              <div style="flex:1;"><span style="font-size:0.92rem; font-weight:700; color:#1e293b;">Nomor 2: Memanggil / Naik Taksi</span></div>
-              <button type="button" class="audio-btn-pill" onclick="playWord('我们还是打车去吧。', 'Wǒmen háishi dǎchē qù ba.')">🔊 Putar Audio 2</button>
+              <div style="flex:1;"><span style="font-size:0.92rem; font-weight:700; color:#1e293b;">Nomor 2: Memilih Transportasi</span></div>
+              <button type="button" class="audio-btn-pill" onclick="playWord('我们还是开车去吧。', 'Wǒmen háishi kāichē qù ba.')">🔊 Putar Audio 2</button>
             </div>
-            <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('我们还是打车去吧。', 'Wǒmen háishi dǎchē qù ba.')">
-              <div class="dialog-hz">我们还是打车去吧。</div>
-              <div class="dialog-py" style="color:#1d4ed8;">Wǒmen háishi dǎchē qù ba.</div>
-              <div class="dialog-arti">Sebaiknya kita naik taksi saja pergi ke sana.</div>
+            <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('我们还是开车去吧。', 'Wǒmen háishi kāichē qù ba.')">
+              <div class="dialog-hz">我们还是开车去吧。</div>
+              <div class="dialog-py" style="color:#1d4ed8;">Wǒmen háishi kāichē qù ba.</div>
+              <div class="dialog-arti">Sebaiknya kita menyetir mobil saja pergi ke sana.</div>
             </div>
             <div class="matching-grid" style="grid-template-columns: repeat(3, 1fr);">
-              <div class="match-choice check-reference" onclick="playWord('打车', 'dǎchē')">
+              <div class="match-choice selected-wrong" onclick="playWord('打车', 'dǎchē')">
                 <span class="choice-badge-letter">Pilihan A</span>
                 <div class="match-icon">🚕🙋‍♀️</div>
                 <div class="match-hz">打车</div>
                 <div class="match-py">dǎchē</div>
                 <div class="match-arti">Memanggil taksi</div>
-                <span class="match-badge" style="background:#dcfce7; color:#15803d; border:1px solid #86efac;">✓ Kunci Latihan (A)</span>
               </div>
               <div class="match-choice selected-wrong" onclick="playWord('坐公交车', 'zuò gōngjiāochē')">
                 <span class="choice-badge-letter">Pilihan B</span>
@@ -3703,16 +3702,17 @@
                 <div class="match-py">zuò gōngjiāochē</div>
                 <div class="match-arti">Naik bus umum</div>
               </div>
-              <div class="match-choice selected-wrong" onclick="playWord('开车', 'kāichē')">
+              <div class="match-choice check-reference" onclick="playWord('开车', 'kāichē')">
                 <span class="choice-badge-letter">Pilihan C</span>
                 <div class="match-icon">🚗👩</div>
                 <div class="match-hz">开车</div>
                 <div class="match-py">kāichē</div>
                 <div class="match-arti">Menyetir mobil</div>
+                <span class="match-badge" style="background:#dcfce7; color:#15803d; border:1px solid #86efac;">✓ Kunci Jawaban (C)</span>
               </div>
             </div>
             <div class="matching-explanation">
-              <strong>Pembahasan Soal 2:</strong> Menggunakan pola utama Bab 17 <strong>还是……吧</strong> dengan kata kerja <strong>打车 (dǎchē = memanggil/naik taksi)</strong>. Gambar <strong>A</strong> memperlihatkan seorang wanita melambaikan tangan menyetop taksi kuning.
+              <strong>Pembahasan Soal 2:</strong> Menggunakan pola utama Bab 17 <strong>还是……吧</strong> dengan kata kerja <strong>开车 (kāichē = mengemudi/menyetir mobil)</strong>. Gambar <strong>C</strong> memperlihatkan seorang wanita sedang menyetir mobil.
             </div>
           </div>
 
@@ -3720,13 +3720,13 @@
           <div class="matching-item">
             <div class="matching-header">
               <span class="matching-num" style="background:#2563eb;">3</span>
-              <div style="flex:1;"><span style="font-size:0.92rem; font-weight:700; color:#1e293b;">Nomor 3: Kegiatan Mengajar di Kelas</span></div>
-              <button type="button" class="audio-btn-pill" onclick="playWord('王老师正在教室里上课呢。', 'Wáng lǎoshī zhèngzài jiàoshì lǐ shàngkè ne.')">🔊 Putar Audio 3</button>
+              <div style="flex:1;"><span style="font-size:0.92rem; font-weight:700; color:#1e293b;">Nomor 3: Usia Putra Guru Wang</span></div>
+              <button type="button" class="audio-btn-pill" onclick="playWord('王老师的儿子六岁多了。', 'Wáng lǎoshī de érzi liù suì duō le.')">🔊 Putar Audio 3</button>
             </div>
-            <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('王老师正在教室里上课呢。', 'Wáng lǎoshī zhèngzài jiàoshì lǐ shàngkè ne.')">
-              <div class="dialog-hz">王老师正在教室里上课呢。</div>
-              <div class="dialog-py" style="color:#1d4ed8;">Wáng lǎoshī zhèngzài jiàoshì lǐ shàngkè ne.</div>
-              <div class="dialog-arti">Guru Wang sedang mengajar di dalam ruang kelas.</div>
+            <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('王老师的儿子六岁多了。', 'Wáng lǎoshī de érzi liù suì duō le.')">
+              <div class="dialog-hz">王老师的儿子六岁多了。</div>
+              <div class="dialog-py" style="color:#1d4ed8;">Wáng lǎoshī de érzi liù suì duō le.</div>
+              <div class="dialog-arti">Putra Guru Wang sudah berumur enam tahun lebih.</div>
             </div>
             <div class="matching-grid" style="grid-template-columns: repeat(3, 1fr);">
               <div class="match-choice selected-wrong" onclick="playWord('跑步', 'pǎobù')">
@@ -3736,24 +3736,24 @@
                 <div class="match-py">pǎobù</div>
                 <div class="match-arti">Berlari di taman</div>
               </div>
-              <div class="match-choice check-reference" onclick="playWord('上课', 'shàngkè')">
+              <div class="match-choice selected-wrong" onclick="playWord('上课', 'shàngkè')">
                 <span class="choice-badge-letter">Pilihan B</span>
                 <div class="match-icon">👨‍🏫🎓</div>
                 <div class="match-hz">上课</div>
                 <div class="match-py">shàngkè</div>
                 <div class="match-arti">Mengajar / kuliah</div>
-                <span class="match-badge" style="background:#dcfce7; color:#15803d; border:1px solid #86efac;">✓ Kunci Latihan (B)</span>
               </div>
-              <div class="match-choice selected-wrong" onclick="playWord('画画', 'huàhuà')">
+              <div class="match-choice check-reference" onclick="playWord('六岁多的儿子', 'liù suì duō de érzi')">
                 <span class="choice-badge-letter">Pilihan C</span>
                 <div class="match-icon">🎨👦</div>
-                <div class="match-hz">画画</div>
-                <div class="match-py">huàhuà</div>
-                <div class="match-arti">Melukis di taman</div>
+                <div class="match-hz">六岁多的儿子</div>
+                <div class="match-py">liù suì duō de érzi</div>
+                <div class="match-arti">Anak laki-laki 6 tahun lebih</div>
+                <span class="match-badge" style="background:#dcfce7; color:#15803d; border:1px solid #86efac;">✓ Kunci Jawaban (C)</span>
               </div>
             </div>
             <div class="matching-explanation">
-              <strong>Pembahasan Soal 3:</strong> Kalimat menjelaskan <strong>王老师正在教室里上课</strong> (Guru Wang sedang mengajar di ruang kelas), sesuai dengan <strong>Gambar B</strong> yang menampilkan seorang pengajar di depan kelas.
+              <strong>Pembahasan Soal 3:</strong> Kalimat menjelaskan <strong>王老师的儿子六岁多了</strong> (putra Guru Wang berusia enam tahun lebih, memakai <strong>多</strong> untuk perkiraan usia), sesuai dengan <strong>Gambar C</strong> yang menampilkan seorang anak laki-laki kecil sedang melukis.
             </div>
           </div>
         </div>
@@ -3799,22 +3799,22 @@
           <div style="font-size:0.85rem; font-weight:700; color:#1d4ed8; text-transform:uppercase; margin-bottom:0.55rem;">🖼️ Pilihan Gambar Acuan (A, B, C, D):</div>
           <div class="reading-pic-grid" style="grid-template-columns: repeat(2, 1fr); max-width: 680px; margin: 0 auto 1.25rem; gap: 1rem;">
             <div class="reading-pic-card" onclick="playWord('在网上买电影票', 'zài wǎngshang mǎi diànyǐngpiào')" style="border:1.5px solid #bfdbfe; background:#eff6ff; cursor:pointer;">
-              <span class="reading-pic-letter" style="background:#2563eb;">Gambar A ✓ (Soal 4)</span>
+              <span class="reading-pic-letter" style="background:#2563eb;">Gambar A ✓ (Soal 5)</span>
               <div class="reading-pic-icon" style="font-size:2.6rem;">🍿📱</div>
               <div class="reading-pic-label"><span class="reading-pic-hz">网上买票</span> <span class="reading-pic-py">(wǎngshang mǎi piào)</span></div>
               <div class="reading-pic-desc">Membeli tiket bioskop secara daring lewat ponsel sambil membawa popcorn</div>
             </div>
-            <div class="reading-pic-card" onclick="playWord('打车去火车站', 'dǎchē qù huǒchēzhàn')" style="border:1.5px solid #bfdbfe; background:#eff6ff; cursor:pointer;">
-              <span class="reading-pic-letter" style="background:#2563eb;">Gambar B ✓ (Soal 5)</span>
+            <div class="reading-pic-card" onclick="playWord('打车', 'dǎchē')" style="border:1.5px solid #bfdbfe; background:#eff6ff; cursor:pointer;">
+              <span class="reading-pic-letter" style="background:#2563eb;">Gambar B ✓ (Soal 4)</span>
               <div class="reading-pic-icon" style="font-size:2.6rem;">🚕🧳</div>
               <div class="reading-pic-label"><span class="reading-pic-hz">打车</span> <span class="reading-pic-py">(dǎchē)</span></div>
               <div class="reading-pic-desc">Pria membawa koper membuka pintu taksi</div>
             </div>
-            <div class="reading-pic-card" onclick="playWord('在教室看书', 'zài jiàoshì kàn shū')" style="border:1.5px solid #bfdbfe; background:#eff6ff; cursor:pointer;">
+            <div class="reading-pic-card" onclick="playWord('在教室', 'zài jiàoshì')" style="border:1.5px solid #bfdbfe; background:#eff6ff; cursor:pointer;">
               <span class="reading-pic-letter" style="background:#2563eb;">Gambar C ✓ (Soal 6)</span>
               <div class="reading-pic-icon" style="font-size:2.6rem;">📖💻</div>
-              <div class="reading-pic-label"><span class="reading-pic-hz">教室看书</span> <span class="reading-pic-py">(jiàoshì kàn shū)</span></div>
-              <div class="reading-pic-desc">Membaca catatan di meja ruang kelas/belajar</div>
+              <div class="reading-pic-label"><span class="reading-pic-hz">在教室</span> <span class="reading-pic-py">(zài jiàoshì)</span></div>
+              <div class="reading-pic-desc">Guru berada di meja ruang kelas</div>
             </div>
             <div class="reading-pic-card" onclick="playWord('踢足球', 'tī zúqiú')" style="border:1.5px solid #cbd5e1; background:#f8fafc; cursor:pointer;">
               <span class="reading-pic-letter" style="background:#64748b;">Gambar D (Contoh)</span>
@@ -3854,26 +3854,26 @@
             <div class="item-number" style="background:#2563eb; font-size:0.85rem; width:28px; height:28px; border-radius:50%; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; flex-shrink:0;">4</div>
             <div class="item-content">
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
-                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 4: Membeli Tiket Bioskop Online</span>
+                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 4: Memilih Naik Taksi</span>
                 <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-                  <span class="match-pic-badge" style="background:#eff6ff; border-color:#bfdbfe; color:#1d4ed8;">🍿 Kunci Latihan: Gambar A ✓</span>
-                  <button type="button" class="audio-btn-pill" onclick="playWord('你在网上买电影票了吗？买了，我买了两张。', 'Nǐ zài wǎngshang mǎi diànyǐngpiào le ma? Mǎile, wǒ mǎile liǎng zhāng.')">🔊 Putar Dialog 4</button>
+                  <span class="match-pic-badge" style="background:#eff6ff; border-color:#bfdbfe; color:#1d4ed8;">🚕 Kunci Jawaban: Gambar B ✓</span>
+                  <button type="button" class="audio-btn-pill" onclick="playWord('我们还是打车去吧。好，打车能早一点儿到。', 'Wǒmen háishi dǎchē qù ba. Hǎo, dǎchē néng zǎo yìdiǎnr dào.')">🔊 Putar Dialog 4</button>
                 </div>
               </div>
               <div style="display:flex; flex-direction:column; gap:0.5rem;">
-                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('你在网上买电影票了吗？', 'Nǐ zài wǎngshang mǎi diànyǐngpiào le ma?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">你在网上买电影票了吗？</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Nǐ zài wǎngshang mǎi diànyǐngpiào le ma?</div>
-                  <div class="dialog-arti">Laki-laki: Apakah kamu sudah membeli tiket film di internet?</div>
+                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('我们还是打车去吧。', 'Wǒmen háishi dǎchē qù ba.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">我们还是打车去吧。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Wǒmen háishi dǎchē qù ba.</div>
+                  <div class="dialog-arti">Perempuan: Sebaiknya kita naik taksi saja pergi ke sana.</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('买了，我买了两张。', 'Mǎile, wǒ mǎile liǎng zhāng.')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">买了，我买了两张。</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Mǎile, wǒ mǎile liǎng zhāng.</div>
-                  <div class="dialog-arti">Perempuan: Sudah beli, saya membeli dua lembar.</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('好，打车能早一点儿到。', 'Hǎo, dǎchē néng zǎo yìdiǎnr dào.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">好，打车能早一点儿到。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Hǎo, dǎchē néng zǎo yìdiǎnr dào.</div>
+                  <div class="dialog-arti">Laki-laki: Baik, naik taksi bisa sampai sedikit lebih cepat.</div>
                 </div>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 4:</strong> Kata kunci adalah <strong>在网上买电影票</strong> (membeli tiket bioskop secara daring). Gambar <strong>A</strong> menampilkan ponsel dengan layar pemesanan di samping kotak popcorn bioskop.
+                <strong>Pembahasan Soal 4:</strong> Dialog menyepakati <strong>我们还是打车去吧</strong> (naik taksi agar lebih cepat sampai), sesuai dengan <strong>Gambar B</strong> yang memperlihatkan seseorang hendak masuk ke dalam taksi.
               </div>
             </div>
           </div>
@@ -3883,26 +3883,26 @@
             <div class="item-number" style="background:#2563eb; font-size:0.85rem; width:28px; height:28px; border-radius:50%; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; flex-shrink:0;">5</div>
             <div class="item-content">
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
-                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 5: Memilih Naik Taksi</span>
+                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 5: Membeli Tiket Bioskop Online</span>
                 <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-                  <span class="match-pic-badge" style="background:#eff6ff; border-color:#bfdbfe; color:#1d4ed8;">🚕 Kunci Latihan: Gambar B ✓</span>
-                  <button type="button" class="audio-btn-pill" onclick="playWord('去火车站还有点儿远，我们怎么去？我们还是打车去吧。', 'Qù huǒchēzhàn hái yǒudiǎnr yuǎn, wǒmen zěnme qù? Wǒmen háishi dǎchē qù ba.')">🔊 Putar Dialog 5</button>
+                  <span class="match-pic-badge" style="background:#eff6ff; border-color:#bfdbfe; color:#1d4ed8;">🍿 Kunci Jawaban: Gambar A ✓</span>
+                  <button type="button" class="audio-btn-pill" onclick="playWord('电影票贵不贵？不太贵，我是在网上买的。', 'Diànyǐngpiào guì bu guì? Bú tài guì, wǒ shì zài wǎngshang mǎi de.')">🔊 Putar Dialog 5</button>
                 </div>
               </div>
               <div style="display:flex; flex-direction:column; gap:0.5rem;">
-                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('去火车站还有点儿远，我们怎么去？', 'Qù huǒchēzhàn hái yǒudiǎnr yuǎn, wǒmen zěnme qù?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">去火车站还有点儿远，我们怎么去？</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Qù huǒchēzhàn hái yǒudiǎnr yuǎn, wǒmen zěnme qù?</div>
-                  <div class="dialog-arti">Perempuan: Pergi ke stasiun kereta masih agak jauh, bagaimana kita perginya?</div>
+                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('电影票贵不贵？', 'Diànyǐngpiào guì bu guì?')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">电影票贵不贵？</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Diànyǐngpiào guì bu guì?</div>
+                  <div class="dialog-arti">Laki-laki: Tiket filmnya mahal atau tidak?</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('我们还是打车去吧。', 'Wǒmen háishi dǎchē qù ba.')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">我们还是打车去吧。</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Wǒmen háishi dǎchē qù ba.</div>
-                  <div class="dialog-arti">Laki-laki: Sebaiknya kita naik taksi saja.</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('不太贵，我是在网上买的。', 'Bú tài guì, wǒ shì zài wǎngshang mǎi de.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">不太贵，我是在网上买的。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Bú tài guì, wǒ shì zài wǎngshang mǎi de.</div>
+                  <div class="dialog-arti">Perempuan: Tidak terlalu mahal, saya membelinya secara online (di internet).</div>
                 </div>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 5:</strong> Dialog membahas perjalanan dengan koper dan memutuskan <strong>我们还是打车去吧</strong> (naik taksi saja), sesuai dengan <strong>Gambar B</strong>.
+                <strong>Pembahasan Soal 5:</strong> Kata kunci adalah <strong>电影票</strong> (tiket film) dan <strong>在网上买的</strong> (membeli secara daring). <strong>Gambar A</strong> menampilkan ponsel dengan layar pemesanan di samping kotak popcorn bioskop.
               </div>
             </div>
           </div>
@@ -3912,26 +3912,26 @@
             <div class="item-number" style="background:#2563eb; font-size:0.85rem; width:28px; height:28px; border-radius:50%; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; flex-shrink:0;">6</div>
             <div class="item-content">
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
-                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 6: Membaca di Ruang Kelas</span>
+                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 6: Menemui Guru di Ruang Kelas</span>
                 <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-                  <span class="match-pic-badge" style="background:#eff6ff; border-color:#bfdbfe; color:#1d4ed8;">📖 Kunci Latihan: Gambar C ✓</span>
-                  <button type="button" class="audio-btn-pill" onclick="playWord('下课了，你怎么不去外边玩？外边太冷了，我还是在教室里看书吧。', 'Xiàkè le, nǐ zěnme bú qù wàibian wán? Wàibian tài lěng le, wǒ háishi zài jiàoshì lǐ kàn shū ba.')">🔊 Putar Dialog 6</button>
+                  <span class="match-pic-badge" style="background:#eff6ff; border-color:#bfdbfe; color:#1d4ed8;">🏫 Kunci Jawaban: Gambar C ✓</span>
+                  <button type="button" class="audio-btn-pill" onclick="playWord('老师，您在哪儿？我有事找您。我在教室，你过来吧。', 'Lǎoshī, nín zài nǎr? Wǒ yǒu shì zhǎo nín. Wǒ zài jiàoshì, nǐ guòlai ba.')">🔊 Putar Dialog 6</button>
                 </div>
               </div>
               <div style="display:flex; flex-direction:column; gap:0.5rem;">
-                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('下课了，你怎么不去外边玩？', 'Xiàkè le, nǐ zěnme bú qù wàibian wán?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">下课了，你怎么不去外边玩？</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Xiàkè le, nǐ zěnme bú qù wàibian wán?</div>
-                  <div class="dialog-arti">Perempuan: Sudah selesai kelas, kenapa kamu tidak pergi bermain di luar?</div>
+                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('老师，您在哪儿？我有事找您。', 'Lǎoshī, nín zài nǎr? Wǒ yǒu shì zhǎo nín.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">老师，您在哪儿？我有事找您。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Lǎoshī, nín zài nǎr? Wǒ yǒu shì zhǎo nín.</div>
+                  <div class="dialog-arti">Perempuan: Guru, Anda di mana? Saya ada perlu mencari Anda.</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('外边太冷了，我还是在教室里看书吧。', 'Wàibian tài lěng le, wǒ háishi zài jiàoshì lǐ kàn shū ba.')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">外边太冷了，我还是在教室里看书吧。</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Wàibian tài lěng le, wǒ háishi zài jiàoshì lǐ kàn shū ba.</div>
-                  <div class="dialog-arti">Laki-laki: Di luar terlalu dingin, sebaiknya saya membaca buku di dalam kelas saja.</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('我在教室，你过来吧。', 'Wǒ zài jiàoshì, nǐ guòlai ba.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">我在教室，你过来吧。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Wǒ zài jiàoshì, nǐ guòlai ba.</div>
+                  <div class="dialog-arti">Laki-laki: Saya berada di ruang kelas, silakan kamu kemari.</div>
                 </div>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 6:</strong> Ia memilih tetap <strong>在教室里看书</strong> (membaca di ruang kelas), cocok dengan <strong>Gambar C</strong> yang menunjukkan seseorang membaca materi di meja kelas.
+                <strong>Pembahasan Soal 6:</strong> Guru menyatakan <strong>我在教室</strong> (saya berada di ruang kelas), cocok dengan <strong>Gambar C</strong> yang menunjukkan seorang guru pria di meja ruang kelas.
               </div>
             </div>
           </div>
@@ -4018,24 +4018,24 @@
             <div class="item-number" style="background:#2563eb; font-size:0.85rem; width:28px; height:28px; border-radius:50%; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; flex-shrink:0;">7</div>
             <div class="item-content">
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
-                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 7: Lokasi Menunggu di Halte / Transportasi</span>
-                <button type="button" class="audio-btn-pill" onclick="playWord('喂，你到了吗？你在哪儿呢？我已经到公交站了，正在这儿等你呢。男的现在在哪儿？', 'Wèi, nǐ dào le ma? Nǐ zài nǎr ne? Wǒ yǐjīng dào gōngjiāozhàn le, zhèngzài zhèr děng nǐ ne. Nán de xiànzài zài nǎr?')">🔊 Putar Audio 7</button>
+                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 7: Menunggu Bus yang Belum Datang</span>
+                <button type="button" class="audio-btn-pill" onclick="playWord('已经二十多分钟了，公交车还没来。是啊，我们还是坐出租车吧。他们现在在哪儿？', 'Yǐjīng èrshí duō fēnzhōng le, gōngjiāochē hái méi lái. Shì a, wǒmen háishi zuò chūzūchē ba. Tāmen xiànzài zài nǎr?')">🔊 Putar Audio 7</button>
               </div>
               <div style="display:flex; flex-direction:column; gap:0.45rem; margin-bottom:0.65rem;">
-                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('喂，你到了吗？你在哪儿呢？', 'Wèi, nǐ dào le ma? Nǐ zài nǎr ne?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">喂，你到了吗？你在哪儿呢？</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Wèi, nǐ dào le ma? Nǐ zài nǎr ne?</div>
-                  <div class="dialog-arti">Perempuan: Halo, kamu sudah sampai? Kamu ada di mana?</div>
+                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('已经二十多分钟了，公交车还没来。', 'Yǐjīng èrshí duō fēnzhōng le, gōngjiāochē hái méi lái.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">已经二十多分钟了，公交车还没来。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Yǐjīng èrshí duō fēnzhōng le, gōngjiāochē hái méi lái.</div>
+                  <div class="dialog-arti">Perempuan: Sudah dua puluh menit lebih, busnya belum datang juga.</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('我已经到公交站了，正在这儿等你呢。', 'Wǒ yǐjīng dào gōngjiāozhàn le, zhèngzài zhèr děng nǐ ne.')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">我已经到公交站了，正在这儿等你呢。</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Wǒ yǐjīng dào gōngjiāozhàn le, zhèngzài zhèr děng nǐ ne.</div>
-                  <div class="dialog-arti">Laki-laki: Saya sudah sampai di halte bus, sedang menunggumu di sini.</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('是啊，我们还是坐出租车吧。', 'Shì a, wǒmen háishi zuò chūzūchē ba.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">是啊，我们还是坐出租车吧。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Shì a, wǒmen háishi zuò chūzūchē ba.</div>
+                  <div class="dialog-arti">Laki-laki: Iya, sebaiknya kita naik taksi saja.</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('男的现在在哪儿？', 'Nán de xiànzài zài nǎr?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">男的现在在哪儿？</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Nán de xiànzài zài nǎr?</div>
-                  <div class="dialog-arti">Pertanyaan: Laki-laki itu sekarang berada di mana?</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('他们现在在哪儿？', 'Tāmen xiànzài zài nǎr?')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">他们现在在哪儿？</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Tāmen xiànzài zài nǎr?</div>
+                  <div class="dialog-arti">Pertanyaan: Mereka sekarang berada di mana?</div>
                 </div>
               </div>
               <div class="quiz-options">
@@ -4050,7 +4050,7 @@
                 </span>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 7:</strong> Opsi A, B, C menguji perbedaan kata tempat terkait transportasi: <strong>公交站</strong> (halte bus), <strong>出租车里</strong> (di dalam taksi), dan <strong>公交车上</strong> (di dalam bus). Pada dialog latihan ini, pria tersebut sudah berada di <strong>A. 公交站</strong>.
+                <strong>Pembahasan Soal 7:</strong> Mereka mengatakan sudah menunggu <strong>二十多分钟</strong> dan bus belum datang (<strong>公交车还没来</strong>), menandakan mereka masih berada di halte bus → <strong>A. 公交站 (gōngjiāozhàn)</strong>.
               </div>
             </div>
           </div>
@@ -4060,24 +4060,24 @@
             <div class="item-number" style="background:#2563eb; font-size:0.85rem; width:28px; height:28px; border-radius:50%; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; flex-shrink:0;">8</div>
             <div class="item-content">
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
-                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 8: Memilih Makanan di Restoran</span>
-                <button type="button" class="audio-btn-pill" onclick="playWord('中午我们吃米饭还是吃饺子？我不想吃米饭，我们还是吃饺子吧。女的想吃什么？', 'Zhōngwǔ wǒmen chī mǐfàn háishi chī jiǎozi? Wǒ bù xiǎng chī mǐfàn, wǒmen háishi chī jiǎozi ba. Nǚ de xiǎng chī shénme?')">🔊 Putar Audio 8</button>
+                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 8: Rencana Makan Hari Ini &amp; Besok</span>
+                <button type="button" class="audio-btn-pill" onclick="playWord('今天别吃饺子了，我买了很多菜，还是吃米饭吧。好，那明天再吃饺子。明天他们吃什么？', 'Jīntiān bié chī jiǎozi le, wǒ mǎile hěn duō cài, háishi chī mǐfàn ba. Hǎo, nà míngtiān zài chī jiǎozi. Míngtiān tāmen chī shénme?')">🔊 Putar Audio 8</button>
               </div>
               <div style="display:flex; flex-direction:column; gap:0.45rem; margin-bottom:0.65rem;">
-                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('中午我们吃米饭还是吃饺子？', 'Zhōngwǔ wǒmen chī mǐfàn háishi chī jiǎozi?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">中午我们吃米饭还是吃饺子？</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Zhōngwǔ wǒmen chī mǐfàn háishi chī jiǎozi?</div>
-                  <div class="dialog-arti">Laki-laki: Siang ini kita makan nasi atau makan pangsit?</div>
+                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('今天别吃饺子了，我买了很多菜，还是吃米饭吧。', 'Jīntiān bié chī jiǎozi le, wǒ mǎile hěn duō cài, háishi chī mǐfàn ba.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">今天别吃饺子了，我买了很多菜，还是吃米饭吧。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Jīntiān bié chī jiǎozi le, wǒ mǎile hěn duō cài, háishi chī mǐfàn ba.</div>
+                  <div class="dialog-arti">Laki-laki: Hari ini jangan makan pangsit dulu, saya sudah membeli banyak lauk, sebaiknya makan nasi saja.</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('我不想吃米饭，我们还是吃饺子吧。', 'Wǒ bù xiǎng chī mǐfàn, wǒmen háishi chī jiǎozi ba.')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">我不想吃米饭，我们还是吃饺子吧。</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Wǒ bù xiǎng chī mǐfàn, wǒmen háishi chī jiǎozi ba.</div>
-                  <div class="dialog-arti">Perempuan: Saya tidak ingin makan nasi, sebaiknya kita makan pangsit saja.</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('好，那明天再吃饺子。', 'Hǎo, nà míngtiān zài chī jiǎozi.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">好，那明天再吃饺子。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Hǎo, nà míngtiān zài chī jiǎozi.</div>
+                  <div class="dialog-arti">Perempuan: Baik, kalau begitu besok baru makan pangsit.</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('女的想吃什么？', 'Nǚ de xiǎng chī shénme?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">女的想吃什么？</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Nǚ de xiǎng chī shénme?</div>
-                  <div class="dialog-arti">Pertanyaan: Apa yang ingin dimakan wanita itu?</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('明天他们吃什么？', 'Míngtiān tāmen chī shénme?')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">明天他们吃什么？</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Míngtiān tāmen chī shénme?</div>
+                  <div class="dialog-arti">Pertanyaan: Besok mereka makan apa?</div>
                 </div>
               </div>
               <div class="quiz-options">
@@ -4092,7 +4092,7 @@
                 </span>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 8:</strong> Wanita tersebut menolak makan nasi dan memutuskan <strong>我们还是吃饺子吧</strong> → <strong>C. 饺子 (jiǎozi)</strong>.
+                <strong>Pembahasan Soal 8:</strong> Hari ini mereka makan nasi (<strong>还是吃米饭吧</strong>), sedangkan untuk besok disepakati <strong>明天再吃饺子</strong> → <strong>C. 饺子 (jiǎozi)</strong>.
               </div>
             </div>
           </div>
@@ -4102,24 +4102,34 @@
             <div class="item-number" style="background:#2563eb; font-size:0.85rem; width:28px; height:28px; border-radius:50%; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; flex-shrink:0;">9</div>
             <div class="item-content">
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
-                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 9: Memilih Cara Pergi ke Kampus</span>
-                <button type="button" class="audio-btn-pill" onclick="playWord('去北京大学坐公交车要一个多小时，太远了。那我们还是打车去吧。他们怎么去北京大学？', 'Qù Běijīng Dàxué zuò gōngjiāochē yào yí gè duō xiǎoshí, tài yuǎn le. Nà wǒmen háishi dǎchē qù ba. Tāmen zěnme qù Běijīng Dàxué?')">🔊 Putar Audio 9</button>
+                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 9: Saran Cara Pergi ke Universitas Peking</span>
+                <button type="button" class="audio-btn-pill" onclick="playWord('我们去北京大学了，北京大学真大啊！你们是怎么去的？坐公交车去的，去那儿的公交车很多。北京大学太远了，下次你们还是打车吧。男的让女的下次怎么去北京大学？', 'Wǒmen qù Běijīng Dàxué le, Běijīng Dàxué zhēn dà a! Nǐmen shì zěnme qù de? Zuò gōngjiāochē qù de, qù nàr de gōngjiāochē hěn duō. Běijīng Dàxué tài yuǎn le, xià cì nǐmen háishi dǎchē ba. Nán de ràng nǚ de xià cì zěnme qù Běijīng Dàxué?')">🔊 Putar Audio 9</button>
               </div>
               <div style="display:flex; flex-direction:column; gap:0.45rem; margin-bottom:0.65rem;">
-                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('去北京大学坐公交车要一个多小时，太远了。', 'Qù Běijīng Dàxué zuò gōngjiāochē yào yí gè duō xiǎoshí, tài yuǎn le.')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">去北京大学坐公交车要一个多小时，太远了。</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Qù Běijīng Dàxué zuò gōngjiāochē yào yí gè duō xiǎoshí, tài yuǎn le.</div>
-                  <div class="dialog-arti">Perempuan: Pergi ke Universitas Peking naik bus butuh satu jam lebih, terlalu jauh.</div>
+                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('我们去北京大学了，北京大学真大啊！', 'Wǒmen qù Běijīng Dàxué le, Běijīng Dàxué zhēn dà a!')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">我们去北京大学了，北京大学真大啊！</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Wǒmen qù Běijīng Dàxué le, Běijīng Dàxué zhēn dà a!</div>
+                  <div class="dialog-arti">Perempuan: Kami sudah pergi ke Universitas Peking, Universitas Peking sungguh besar!</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('那我们还是打车去吧。', 'Nà wǒmen háishi dǎchē qù ba.')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">那我们还是打车去吧。</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Nà wǒmen háishi dǎchē qù ba.</div>
-                  <div class="dialog-arti">Laki-laki: Kalau begitu sebaiknya kita naik taksi saja.</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('你们是怎么去的？', 'Nǐmen shì zěnme qù de?')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">你们是怎么去的？</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Nǐmen shì zěnme qù de?</div>
+                  <div class="dialog-arti">Laki-laki: Bagaimana kalian pergi ke sana?</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('他们怎么去北京大学？', 'Tāmen zěnme qù Běijīng Dàxué?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">他们怎么去北京大学？</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Tāmen zěnme qù Běijīng Dàxué?</div>
-                  <div class="dialog-arti">Pertanyaan: Bagaimana mereka pergi ke Universitas Peking?</div>
+                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('坐公交车去的，去那儿的公交车很多。', 'Zuò gōngjiāochē qù de, qù nàr de gōngjiāochē hěn duō.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">坐公交车去的，去那儿的公交车很多。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Zuò gōngjiāochē qù de, qù nàr de gōngjiāochē hěn duō.</div>
+                  <div class="dialog-arti">Perempuan: Naik bus umum ke sana, bus yang menuju ke sana sangat banyak.</div>
+                </div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('北京大学太远了，下次你们还是打车吧。', 'Běijīng Dàxué tài yuǎn le, xià cì nǐmen háishi dǎchē ba.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">北京大学太远了，下次你们还是打车吧。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Běijīng Dàxué tài yuǎn le, xià cì nǐmen háishi dǎchē ba.</div>
+                  <div class="dialog-arti">Laki-laki: Universitas Peking terlalu jauh, lain kali sebaiknya kalian naik taksi saja.</div>
+                </div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('男的让女的下次怎么去北京大学？', 'Nán de ràng nǚ de xià cì zěnme qù Běijīng Dàxué?')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">男的让女的下次怎么去北京大学？</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Nán de ràng nǚ de xià cì zěnme qù Běijīng Dàxué?</div>
+                  <div class="dialog-arti">Pertanyaan: Laki-laki menyarankan perempuan lain kali pergi ke Universitas Peking naik apa?</div>
                 </div>
               </div>
               <div class="quiz-options">
@@ -4134,7 +4144,7 @@
                 </span>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 9:</strong> Karena naik bus memakan waktu lama, mereka akhirnya memutuskan <strong>还是打车去吧</strong> → <strong>A. 打车 (dǎchē)</strong>.
+                <strong>Pembahasan Soal 9:</strong> Meskipun sebelumnya mereka pergi naik bus, laki-laki menyarankan <strong>下次你们还是打车吧</strong> (lain kali sebaiknya naik taksi saja) → <strong>A. 打车 (dǎchē)</strong>.
               </div>
             </div>
           </div>
@@ -4144,39 +4154,49 @@
             <div class="item-number" style="background:#2563eb; font-size:0.85rem; width:28px; height:28px; border-radius:50%; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; flex-shrink:0;">10</div>
             <div class="item-content">
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
-                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 10: Menanyakan Siapa yang Dihubungi</span>
-                <button type="button" class="audio-btn-pill" onclick="playWord('明天下午去看电影，你问一下老师去不去？好的，我一会儿给老师打个电话。女的要给谁打电话？', 'Míngtiān xiàwǔ qù kàn diànyǐng, nǐ wèn yíxià lǎoshī qù bú qù? Hǎo de, wǒ yíhuìr gěi lǎoshī dǎ gè diànhuà. Nǚ de yào gěi shéi dǎ diànhuà?')">🔊 Putar Audio 10</button>
+                <span style="font-size:0.95rem; font-weight:700; color:#1d4ed8;">Soal No. 10: Menjemput Anak di Sekolah</span>
+                <button type="button" class="audio-btn-pill" onclick="playWord('您是小明妈妈吧？您什么时候来接孩子？李老师，今天我有事，他爸爸去接了。他爸爸没来啊！您还是打个电话问一下吧。不好意思，我现在就打电话。谁去接孩子了？', 'Nín shì Xiǎomíng māma ba? Nín shénme shíhou lái jiē háizi? Lǐ lǎoshī, jīntiān wǒ yǒu shì, tā bàba qù jiē le. Tā bàba méi lái a! Nín háishi dǎ gè diànhuà wèn yíxià ba. Bù hǎoyìsi, wǒ xiànzài jiù dǎ diànhuà. Shéi qù jiē háizi le?')">🔊 Putar Audio 10</button>
               </div>
               <div style="display:flex; flex-direction:column; gap:0.45rem; margin-bottom:0.65rem;">
-                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('明天下午去看电影，你问一下老师去不去？', 'Míngtiān xiàwǔ qù kàn diànyǐng, nǐ wèn yíxià lǎoshī qù bú qù?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">明天下午去看电影，你问一下老师去不去？</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Míngtiān xiàwǔ qù kàn diànyǐng, nǐ wèn yíxià lǎoshī qù bú qù?</div>
-                  <div class="dialog-arti">Laki-laki: Besok sore pergi menonton film, coba kamu tanya guru ikut atau tidak?</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('您是小明妈妈吧？您什么时候来接孩子？', 'Nín shì Xiǎomíng māma ba? Nín shénme shíhou lái jiē háizi?')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">您是小明妈妈吧？您什么时候来接孩子？</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Nín shì Xiǎomíng māma ba? Nín shénme shíhou lái jiē háizi?</div>
+                  <div class="dialog-arti">Laki-laki: Anda ibunya Xiaoming ya? Kapan Anda datang menjemput anak?</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('好的，我一会儿给老师打个电话。', 'Hǎo de, wǒ yíhuìr gěi lǎoshī dǎ gè diànhuà.')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">好的，我一会儿给老师打个电话。</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Hǎo de, wǒ yíhuìr gěi lǎoshī dǎ gè diànhuà.</div>
-                  <div class="dialog-arti">Perempuan: Baik, sebentar lagi saya menelepon guru.</div>
+                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('李老师，今天我有事，他爸爸去接了。', 'Lǐ lǎoshī, jīntiān wǒ yǒu shì, tā bàba qù jiē le.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">李老师，今天我有事，他爸爸去接了。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Lǐ lǎoshī, jīntiān wǒ yǒu shì, tā bàba qù jiē le.</div>
+                  <div class="dialog-arti">Perempuan: Guru Li, hari ini saya ada urusan, ayahnya yang pergi menjemput.</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('女的要给谁打电话？', 'Nǚ de yào gěi shéi dǎ diànhuà?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">女的要给谁打电话？</span></div>
-                  <div class="dialog-py" style="color:#1d4ed8;">Nǚ de yào gěi shéi dǎ diànhuà?</div>
-                  <div class="dialog-arti">Pertanyaan: Siapa yang akan ditelepon wanita itu?</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #1d4ed8;" onclick="playWord('他爸爸没来啊！您还是打个电话问一下吧。', 'Tā bàba méi lái a! Nín háishi dǎ gè diànhuà wèn yíxià ba.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">他爸爸没来啊！您还是打个电话问一下吧。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Tā bàba méi lái a! Nín háishi dǎ gè diànhuà wèn yíxià ba.</div>
+                  <div class="dialog-arti">Laki-laki: Ayahnya belum datang! Sebaiknya Anda menelepon untuk menanyakannya.</div>
+                </div>
+                <div class="dialog-line-row" style="background:#eff6ff; border-left:4px solid #2563eb;" onclick="playWord('不好意思，我现在就打电话。', 'Bù hǎoyìsi, wǒ xiànzài jiù dǎ diànhuà.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#dbeafe; color:#1d4ed8;">女:</span><span class="dialog-hz">不好意思，我现在就打电话。</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Bù hǎoyìsi, wǒ xiànzài jiù dǎ diànhuà.</div>
+                  <div class="dialog-arti">Perempuan: Maaf, saya sekarang langsung menelepon.</div>
+                </div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('谁去接孩子了？', 'Shéi qù jiē háizi le?')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">谁去接孩子了？</span></div>
+                  <div class="dialog-py" style="color:#1d4ed8;">Shéi qù jiē háizi le?</div>
+                  <div class="dialog-arti">Pertanyaan: Siapa yang pergi menjemput anak?</div>
                 </div>
               </div>
               <div class="quiz-options">
-                <span class="quiz-option-btn" onclick="playWord('爸爸', 'bàba')">
-                  <span class="opt-letter">A</span> <span class="opt-hz">爸爸</span> <span class="opt-py">(bàba)</span> <span class="opt-trans">= ayah</span>
+                <span class="quiz-option-btn correct" onclick="playWord('爸爸', 'bàba')">
+                  <span class="opt-letter">A</span> <span class="opt-hz">爸爸</span> <span class="opt-py">(bàba)</span> <span class="opt-trans">= ayah</span> <span class="quiz-check">✓</span>
                 </span>
                 <span class="quiz-option-btn" onclick="playWord('妈妈', 'māma')">
                   <span class="opt-letter">B</span> <span class="opt-hz">妈妈</span> <span class="opt-py">(māma)</span> <span class="opt-trans">= ibu</span>
                 </span>
-                <span class="quiz-option-btn correct" onclick="playWord('老师', 'lǎoshī')">
-                  <span class="opt-letter">C</span> <span class="opt-hz">老师</span> <span class="opt-py">(lǎoshī)</span> <span class="opt-trans">= guru</span> <span class="quiz-check">✓</span>
+                <span class="quiz-option-btn" onclick="playWord('老师', 'lǎoshī')">
+                  <span class="opt-letter">C</span> <span class="opt-hz">老师</span> <span class="opt-py">(lǎoshī)</span> <span class="opt-trans">= guru</span>
                 </span>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 10:</strong> Wanita itu berkata <strong>我一会儿给老师打个电话</strong> (sebentar lagi saya menelepon guru) → <strong>C. 老师 (lǎoshī)</strong>.
+                <strong>Pembahasan Soal 10:</strong> Ibu Xiaoming menjelaskan kepada Guru Li bahwa <strong>他爸爸去接了</strong> (ayahnya yang pergi menjemput anak) → <strong>A. 爸爸 (bàba)</strong>.
               </div>
             </div>
           </div>
