@@ -100,7 +100,7 @@ Setiap file bab buku teks adalah dokumen mandiri (*self-contained*) dengan struk
     /* CSS Variables & Global Resets */
     :root { ... }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Poppins', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; padding-bottom: 3rem; }
+    body { font-family: 'Poppins', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; padding-bottom: 5.5rem; }
     
     /* Header, Nav, Wrap, Dialog, Classroom, Cards, Toolbar Styles */
     ...
@@ -312,8 +312,8 @@ Untuk menjamin konsistensi visual di seluruh bab, seluruh ukuran dimensi, tinggi
 | Komponen | Properti CSS | Nilai Standar Baku | Keterangan & Deskripsi |
 | :--- | :--- | :--- | :--- |
 | **Header Resmi (`header`)** | `padding` / `font-size h1` / `p` / `.bab` | `2.5rem 1rem 2rem` / `1.9rem` / `0.88rem` / `0.8rem` | Gradien bab 135deg, background watermark `对话` (11rem), badge bab `margin-top: 0.65rem` |
-| **Kontainer Utama (`.wrap`)** | `max-width` / `margin` / `gap` | `860px` / `1.5rem auto 2.5rem` / `1.8rem` | Padding samping `0 1rem` |
-| **Spasi Body Bawah (`body`)** | `padding-bottom` | `3rem` | Jarak standar baku Bab 10 antara viewport bawah/dock toolbar dengan konten akhir |
+| **Kontainer Utama (`.wrap`)** | `max-width` / `margin` / `gap` | `860px` / `1.5rem auto 0` / `1.8rem` | Padding samping `0 1rem`; **tanpa `margin-bottom`** (`0`, mobile: `1.2rem auto 0`) |
+| **Spasi Body Bawah (`body`)** | `padding-bottom` | `5.5rem` | Jarak standar agar konten akhir tidak tertutup dock toolbar melayang (tanpa memakai `margin-bottom` di `.wrap`) |
 | **Navigasi Atas (`.nav-bar .nav`)** | `padding` / `border-radius` | `0.65rem 1rem` / `gap: 0.6rem` | Sticky dock dengan backdrop-filter `blur(10px)`, z-index: `1000`, padding tombol pager `0.45rem 0.95rem` |
 | **Avatar Karakter (`.avatar`)** | `width` / `height` / `font-size` | `44px` / `44px` / `1rem` (font-weight: 700) | Lingkaran `border-radius: 50%`, bayangan `0 3px 8px rgba(0,0,0,0.12)` |
 | **Kotak Dialog (`.dialog-box`)** | `padding` / `gap` / `border-radius` | `1.5rem` / `1.25rem` / `var(--radius)` (16px) | Header `padding-bottom: 0.85rem`, border-bottom dashed `1.5px` |
@@ -958,12 +958,12 @@ Wajib menggunakan desain dock semi-transparan (*frosted glass* / `backdrop-filte
 ```
 
 #### C. Standar Jarak Baku `.wrap` terhadap `.dialog-toolbar`
-Untuk menjaga tampilan yang konsisten dan rapi (mengikuti standar baku **Bab 10**):
-1. **Margin Bawah `.wrap`**: `margin: 1.5rem auto 2.5rem;` (pada mobile layar `< 640px`: `margin: 1.2rem auto 2rem;`).
-2. **Padding Bawah `body`**: `padding-bottom: 3rem;`.
+Untuk menjaga tampilan yang konsisten dan rapi tanpa ruang kosong berlebih di bawah konten:
+1. **Margin `.wrap` (Tanpa `margin-bottom`)**: `margin: 1.5rem auto 0;` (pada mobile layar `< 640px`: `margin: 1.2rem auto 0;`). **DILARANG** memberi `margin-bottom` pada `.wrap`.
+2. **Padding Bawah `body`**: `padding-bottom: 5.5rem;` (menyediakan ruang aman di bagian paling bawah dokumen tanpa perlu `margin-bottom` di `.wrap`).
 3. **Floating Toolbar**: `bottom: 1.2rem;` (pada mobile layar `< 640px`: `bottom: 0.8rem;`).
 
-Kombinasi nilai di atas memastikan bahwa ketika pengguna melakukan *scroll* hingga bagian paling bawah halaman, elemen konten terakhir di dalam `.wrap` memiliki jarak visual yang pas, nyaman dipandang, dan tidak tertutup maupun berjarak terlalu renggang terhadap dock toolbar melayang `⚙️ Bantuan`.
+Kombinasi nilai di atas memastikan bahwa ketika pengguna melakukan *scroll* hingga bagian paling bawah halaman, elemen konten terakhir di dalam `.wrap` tetap aman dari dock toolbar melayang `⚙️ Tampilan`, sekaligus menjaga `.wrap` bersih tanpa `margin-bottom`.
 
 ---
 
@@ -1394,6 +1394,8 @@ Mengikuti standar baku struktur **`WorkBookBab11.html`**:
 - **Alasan Teknis**: Jarak vertikal antar bagian diatur sepenuhnya secara otomatis dan seragam oleh properti CSS kontainer induk:
   ```css
   .wrap {
+    max-width: 860px;
+    margin: 1.5rem auto 0; /* mobile: 1.2rem auto 0 — wajib tanpa margin-bottom */
     display: flex;
     flex-direction: column;
     gap: 1.8rem; /* Pada mobile: gap: 1.25rem */
@@ -1675,6 +1677,7 @@ Sebelum menyerahkan pekerjaan atau melakukan `git push`, lakukan langkah verifik
 - [ ] **Jalankan Audit Simulasi colorizePair**:
   Setelah menambahkan konten baru, jalankan skrip `deep_audit_v3.js` di folder scratch dan pastikan semua file menunjukkan "0 bug – colorizePair engine sinkron 100%".
 - [ ] **Tampilan Tidak Rusak**: Pastikan `.dialog-box` dan `.classroom-box` berada di dalam `.wrap` (tidak meluber ke tepi layar selebar 100vw).
+- [ ] **Margin `.wrap` Tanpa `margin-bottom`**: Pastikan `.wrap` menggunakan `margin: 1.5rem auto 0;` (mobile `1.2rem auto 0;`) tanpa `margin-bottom`, serta jarak bawah ke floating toolbar diatur lewat `body { padding-bottom: 5.5rem; }`.
 - [ ] **Git Synchronization**:
   ```bash
   cd C:\laragon\www\Power\khaerul

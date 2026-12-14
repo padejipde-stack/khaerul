@@ -1,0 +1,2893 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buku Latihan (Workbook) Mandarin — Bab 23: 虽然你忘了，但是我记得 (Suīrán nǐ wàng le, dànshì wǒ jìde)</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    :root {
+      --primary:      #ea580c; /* Sunset Copper (HSK 2 Lesson 8) */
+      --primary-dark: #c2410c;
+      --primary-soft: rgba(234, 88, 12, 0.08);
+      --gold:         #f59e0b;
+      --bg:           #f4f6f9;
+      --card-bg:      #ffffff;
+      --text:         #2d3436;
+      --sub:          #636e72;
+      --border:       #e2e8f0;
+      --radius:       16px;
+      --shadow:       0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 5.5rem;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '练习';
+      position: absolute;
+      font-size: 11rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.05);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      position: relative;
+    }
+    header p {
+      margin-top: 0.35rem;
+      font-size: 0.88rem;
+      opacity: 0.88;
+      position: relative;
+    }
+    header .bab {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      border-radius: 20px;
+      padding: 0.2rem 0.95rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-top: 0.65rem;
+      position: relative;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    /* ── MODERN STICKY NAVBAR ── */
+    .nav-bar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: grid !important;
+      grid-template-columns: 1fr auto 1fr !important;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .nav-side-left {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+    .nav-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .nav-side-right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+    .nav-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 0.45rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .nav-home-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .nav-pager-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+    .nav-pager-btn.next {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    .nav-pager-btn.next:hover {
+      background: var(--primary-dark);
+      transform: translateX(2px);
+    }
+    .nav-pager-btn.prev {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid var(--border);
+    }
+    .nav-pager-btn.prev:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      transform: translateX(-2px);
+    }
+
+    /* ── WRAPPER (TANPA MARGIN-BOTTOM) ── */
+    .wrap {
+      max-width: 860px;
+      margin: 1.5rem auto 0;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+
+    /* ── SECTION TITLE ── */
+    .section-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* ── AVATARS ── */
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    }
+
+    /* ── WORD BREAKDOWN GRID ── */
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+      gap: 0.85rem;
+    }
+    .word-card {
+      background: #f8fafc;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      padding: 0.95rem 0.75rem;
+      text-align: center;
+      border-top: 4px solid var(--primary);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .word-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+      background: #ffffff;
+    }
+    .word-char {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.1;
+    }
+    .word-pinyin {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--sub);
+      margin-top: 0.35rem;
+      display: none;
+    }
+    body.show-pinyin .word-pinyin { display: block; }
+    .word-arti {
+      font-size: 0.8rem;
+      color: var(--text);
+      margin-top: 0.35rem;
+      line-height: 1.35;
+      display: none;
+    }
+    body.show-arti .word-arti { display: block; }
+
+    /* ── XIAOYU CLASSROOM / WORKBOOK BOX ── */
+    .classroom-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      border-left: 5px solid var(--primary);
+    }
+    .classroom-header {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+    }
+    .classroom-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #fff;
+      background: var(--primary);
+      padding: 0.2rem 0.65rem;
+      border-radius: 12px;
+      margin-bottom: 0.25rem;
+    }
+    .classroom-desc {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* ── INSTRUCTION BANNER ── */
+    .instruction-banner {
+      background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+      border: 1.5px solid #fed7aa;
+      border-left: 5px solid #ea580c;
+      border-radius: 14px;
+      padding: 1.1rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      box-shadow: 0 4px 15px rgba(234, 88, 12, 0.06);
+      position: relative;
+    }
+    .instruction-banner-top {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #c2410c;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .classroom-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .classroom-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 0.85rem 1.1rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .classroom-item:hover {
+      border-color: #fed7aa;
+      transform: translateX(3px);
+    }
+    .item-number {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+    .item-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      flex: 1;
+      min-width: 0;
+    }
+
+    /* ── ATURAN BLOCK ── */
+    .aturan-block {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 1.1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    }
+    .classroom-box .aturan-block {
+      margin-bottom: 0;
+    }
+    .aturan-block-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #1e293b;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+    }
+    .aturan-block-badge {
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 3px 11px;
+      border-radius: 6px;
+    }
+
+    /* ── DIALOG TOOLBAR (FIXED FLOATING DOCK) ── */
+    .dialog-toolbar {
+      position: fixed;
+      bottom: 1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 2rem);
+      max-width: 720px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.04);
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      border: 1px solid rgba(226, 232, 240, 0.95);
+    }
+    .toolbar-title {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .toolbar-buttons {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex: 1;
+      justify-content: flex-end;
+    }
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.45rem 0.75rem;
+      border-radius: 12px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+    .toggle-switch-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      border-color: #94a3b8;
+      transform: translateY(-1px);
+    }
+    .toggle-switch-btn.active {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #10b981;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
+    }
+    .toggle-switch-btn#btnColor.active {
+      background: #fef3c7;
+      color: #b45309;
+      border-color: #f59e0b;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+    }
+
+    .btn-text-mobile { display: none; }
+
+    /* ── LISTENING & READING CARDS ── */
+    .matching-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-top: 0.85rem;
+    }
+    .matching-item {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      transition: all 0.2s ease;
+    }
+    .matching-item:hover {
+      border-color: #fed7aa;
+      box-shadow: 0 4px 14px rgba(234, 88, 12, 0.05);
+    }
+    .matching-header {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 0.55rem;
+      flex-wrap: wrap;
+    }
+    .matching-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .matching-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+    }
+    @media (max-width: 700px) {
+      .matching-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .match-choice {
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 0.85rem 0.75rem;
+      background: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.35rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      position: relative;
+    }
+    .match-choice:hover {
+      border-color: var(--primary);
+      background: #fff7ed;
+      transform: translateY(-2px);
+    }
+    .match-choice.check-reference {
+      border: 2px solid #16a34a !important;
+      background: #f0fdf4 !important;
+      box-shadow: 0 0 0 1px #16a34a inset;
+    }
+    .choice-badge-letter {
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 0.15rem 0.55rem;
+      border-radius: 20px;
+      background: #e2e8f0;
+      color: #334155;
+    }
+    .match-choice.check-reference .choice-badge-letter {
+      background: #16a34a;
+      color: #fff;
+    }
+    .match-icon {
+      font-size: 2.2rem;
+      line-height: 1;
+      margin: 0.2rem 0;
+    }
+    .match-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #1e293b;
+      letter-spacing: 0.02em;
+    }
+    .match-py {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #c2410c;
+    }
+    .match-arti {
+      font-size: 0.8rem;
+      color: var(--sub);
+      line-height: 1.35;
+      margin-top: 0.15rem;
+    }
+    .audio-btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 20px;
+      background: #ffedd5;
+      color: #c2410c;
+      border: 1px solid #fed7aa;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .audio-btn-pill:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    /* ── DIALOG LINES ── */
+    .dialog-line-row {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.7rem 1rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .dialog-line-row:hover {
+      background: #fff7ed;
+      transform: translateX(3px);
+    }
+    .dialog-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.45;
+    }
+    .dialog-py {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #c2410c;
+    }
+    .dialog-arti {
+      font-size: 0.82rem;
+      color: #475569;
+      margin-top: 0.2rem;
+      padding-top: 0.2rem;
+      border-top: 1px dashed rgba(0,0,0,0.06);
+      line-height: 1.4;
+    }
+    .dialog-role-badge {
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    /* ── READING PICTURES GRID ── */
+    .reading-pic-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      max-width: 680px;
+      margin: 0 auto 1.25rem;
+    }
+    @media (max-width: 640px) {
+      .reading-pic-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .reading-pic-card {
+      background: #ffffff;
+      border: 1.5px solid #fed7aa;
+      border-radius: 12px;
+      padding: 0.85rem 0.75rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.35rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .reading-pic-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.08);
+    }
+    .reading-pic-letter {
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 0.15rem 0.6rem;
+      border-radius: 20px;
+      background: var(--primary);
+      color: #fff;
+    }
+    .reading-pic-icon {
+      font-size: 2.5rem;
+      line-height: 1;
+      margin: 0.25rem 0;
+    }
+    .reading-pic-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: #1e293b;
+    }
+    .reading-pic-py {
+      font-weight: 600;
+      color: #c2410c;
+      margin-left: 0.25rem;
+    }
+    .reading-pic-desc {
+      font-size: 0.76rem;
+      color: #64748b;
+      line-height: 1.35;
+    }
+    .match-pic-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #f0fdf4;
+      border: 1px solid #86efac;
+      color: #15803d;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.32rem 0.72rem;
+      border-radius: 8px;
+    }
+
+    /* ── READING PART 2 (CLOZE) ── */
+    .cloze-option-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.65rem;
+    }
+    @media (max-width: 640px) {
+      .cloze-option-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .cloze-pill {
+      background: #ffffff;
+      border: 1.5px solid #fed7aa;
+      border-radius: 8px;
+      padding: 0.6rem 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .cloze-pill:hover {
+      background: #fff7ed;
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+    .cloze-sentence-display {
+      text-align: center;
+      padding: 0.95rem 0.75rem;
+      background: #fff7ed;
+      border-radius: 10px;
+      border: 1.5px solid #fed7aa;
+      margin-bottom: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .cloze-sentence-display:hover {
+      background: #ffedd5;
+      border-color: #fb923c;
+      transform: translateY(-2px);
+    }
+    .cloze-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.45rem;
+      color: #1e293b;
+    }
+    .cloze-py {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #c2410c;
+      margin-bottom: 0.25rem;
+    }
+    .cloze-arti {
+      font-size: 0.84rem;
+      color: #475569;
+      margin-top: 0.35rem;
+      font-style: italic;
+      border-top: 1px dashed #fed7aa;
+      padding-top: 0.35rem;
+    }
+    .cloze-blank-tag {
+      color: #c2410c;
+      text-decoration: underline;
+      font-weight: 700;
+    }
+    .soal-pembahasan {
+      font-size: 0.82rem;
+      color: #334155;
+      background: #ffffff;
+      border-left: 3.5px solid #10b981;
+      border-radius: 0 8px 8px 0;
+      padding: 0.55rem 0.85rem;
+      margin-top: 0.65rem;
+      line-height: 1.55;
+    }
+
+    /* ── READING PART 3 (PAIRING) ── */
+    .pair-choice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+    }
+    @media (max-width: 640px) {
+      .pair-choice-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .pair-choice-card {
+      background: #ffffff;
+      border: 1.5px solid #fed7aa;
+      border-radius: 10px;
+      padding: 0.65rem 0.95rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .pair-choice-card:hover {
+      background: #fff7ed;
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+    .pair-sentence-box {
+      background: #fff7ed;
+      border: 1.5px solid #fed7aa;
+      border-radius: 10px;
+      padding: 0.95rem 1rem;
+      margin-bottom: 0.85rem;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .pair-sentence-box:hover {
+      background: #ffedd5;
+      border-color: #fb923c;
+      transform: translateY(-2px);
+    }
+    .pair-box-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.45rem;
+      color: #1e293b;
+    }
+    .pair-box-py {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #c2410c;
+      margin-bottom: 0.25rem;
+    }
+    .pair-box-arti {
+      font-size: 0.84rem;
+      color: #475569;
+      text-align: center;
+      border-top: 1px dashed #fed7aa;
+      padding-top: 0.4rem;
+    }
+
+    /* ── QUIZ OPTIONS (PART 3 & READING PART 4) ── */
+    .quiz-options {
+      margin-top: 0.65rem;
+      font-size: 0.92rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+    .quiz-option-btn {
+      width: 100%;
+      padding: 0.55rem 0.95rem;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.9rem;
+      color: #1e293b;
+      transition: all 0.2s ease;
+      box-sizing: border-box;
+      text-align: left;
+      flex-wrap: wrap;
+    }
+    .quiz-option-btn:hover {
+      border-color: var(--primary);
+      background: #fff7ed;
+      transform: translateX(2px);
+    }
+    .quiz-option-btn.correct {
+      background: #ecfdf5 !important;
+      border: 1.5px solid #10b981 !important;
+      color: #065f46 !important;
+      font-weight: 700;
+    }
+    .quiz-check {
+      color: #059669;
+      font-weight: 800;
+      margin-left: auto;
+    }
+    .opt-letter {
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      background: #e2e8f0;
+      color: #334155;
+      flex-shrink: 0;
+    }
+    .quiz-option-btn.correct .opt-letter {
+      background: #10b981;
+      color: #ffffff;
+    }
+    .opt-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+    }
+    .opt-py {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #c2410c;
+    }
+    .opt-trans {
+      font-size: 0.82rem;
+      color: var(--sub);
+      margin-left: 0.25rem;
+    }
+
+    /* ── WRITING & MATCH ITEM CARDS ── */
+    .match-item-card {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 0.75rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      height: auto;
+      min-height: 76px;
+      box-sizing: border-box;
+    }
+    .match-item-card:hover {
+      border-color: var(--primary);
+      background: #fff7ed;
+      transform: translateY(-2px);
+      box-shadow: 0 3px 8px rgba(234, 88, 12, 0.08);
+    }
+    .match-left-content {
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+    }
+    .match-num-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #ffedd5;
+      color: #c2410c;
+      font-weight: 800;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+    }
+    .match-input-slot {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 48px;
+      height: 32px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      border: 1.5px dashed #cbd5e1;
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: #c2410c;
+      padding: 0 0.5rem;
+    }
+    .match-input-slot.filled {
+      background: #ecfdf5;
+      border: 1.5px solid #10b981;
+      color: #047857;
+    }
+
+    /* ── EXTRA STYLES (RADICAL TABLE, WORD EXPANSION & WRITING) ── */
+    .radical-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1.5px solid #fed7aa;
+      box-shadow: 0 2px 8px rgba(234, 88, 12, 0.06);
+    }
+    .radical-table th {
+      background: linear-gradient(135deg, #ea580c, #c2410c);
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.65rem 0.75rem;
+      text-align: center;
+    }
+    .radical-table td {
+      padding: 0.75rem;
+      border-top: 1px dashed #fed7aa;
+      text-align: center;
+      vertical-align: middle;
+    }
+    .radical-char-big {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #c2410c;
+      display: inline-block;
+      padding: 0.2rem 0.65rem;
+      background: #fff7ed;
+      border: 1.5px solid #fed7aa;
+      border-radius: 10px;
+    }
+    .radical-ex-chip {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0.4rem 0.75rem;
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      margin: 0.2rem;
+    }
+    .radical-ex-chip:hover {
+      border-color: var(--primary);
+      background: #fff7ed;
+      transform: translateY(-2px);
+    }
+    .exp-formula-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+    @media (max-width: 680px) {
+      .exp-formula-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .exp-formula-card {
+      background: #ffffff;
+      border: 1.5px solid #fed7aa;
+      border-radius: 12px;
+      padding: 0.85rem;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .exp-formula-card:hover {
+      border-color: var(--primary);
+      background: #fff7ed;
+      transform: translateY(-2px);
+    }
+    .comp-pill-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.65rem;
+    }
+    @media (max-width: 640px) {
+      .comp-pill-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .comp-pill {
+      background: #ffffff;
+      border: 1.5px solid #fed7aa;
+      border-radius: 10px;
+      padding: 0.65rem 0.5rem;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .comp-pill:hover {
+      background: #fff7ed;
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    /* ── TIANZIGE INTERACTIVE TRACE BOARD ── */
+    .stroke-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.5rem;
+    }
+    .stroke-pill {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #c2410c;
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      padding: 0.16rem 0.55rem;
+      border-radius: 999px;
+    }
+    .tianzige-pad-wrap {
+      margin-top: 0.65rem;
+      background: #f8fafc;
+      border: 1.5px dashed #fed7aa;
+      border-radius: 12px;
+      padding: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+    .tianzige-box {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      background: #fff;
+      border: 2px solid #ea580c;
+      border-radius: 8px;
+      flex-shrink: 0;
+      overflow: hidden;
+      touch-action: none;
+    }
+    .tianzige-box::before,
+    .tianzige-box::after {
+      content: '';
+      position: absolute;
+      pointer-events: none;
+      border-color: rgba(234, 88, 12, 0.22);
+    }
+    .tianzige-box::before {
+      top: 50%; left: 0; right: 0; height: 0;
+      border-top: 1px dashed rgba(234, 88, 12, 0.3);
+    }
+    .tianzige-box::after {
+      left: 50%; top: 0; bottom: 0; width: 0;
+      border-left: 1px dashed rgba(234, 88, 12, 0.3);
+    }
+    .tianzige-ghost {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 4.5rem;
+      font-weight: 400;
+      color: rgba(234, 88, 12, 0.16);
+      pointer-events: none;
+      user-select: none;
+      line-height: 1;
+    }
+    .tianzige-canvas {
+      position: relative;
+      z-index: 2;
+      width: 112px;
+      height: 112px;
+      display: block;
+      cursor: crosshair;
+    }
+    .tianzige-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      flex: 1;
+      min-width: 180px;
+    }
+    .tianzige-hint {
+      font-size: 0.78rem;
+      color: #475569;
+      line-height: 1.45;
+    }
+    .tianzige-btn-row {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+    .tz-btn {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: #334155;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tz-btn:hover { background: #fff7ed; border-color: #ea580c; color: #c2410c; }
+
+    /* ── VISIBILITY TOGGLES (CSS CONTROLLED) ── */
+    body:not(.show-pinyin) .word-pinyin,
+    body:not(.show-pinyin) .bubble-pinyin,
+    body:not(.show-pinyin) .opt-py,
+    body:not(.show-pinyin) .match-py,
+    body:not(.show-pinyin) .dialog-py,
+    body:not(.show-pinyin) .reading-pic-py,
+    body:not(.show-pinyin) .pair-box-py,
+    body:not(.show-pinyin) .cloze-py,
+    body:not(.show-pinyin) .color-py { display: none !important; }
+
+    body:not(.show-arti) .word-arti,
+    body:not(.show-arti) .bubble-arti,
+    body:not(.show-arti) .match-arti,
+    body:not(.show-arti) .opt-trans,
+    body:not(.show-arti) .pair-box-arti,
+    body:not(.show-arti) .cloze-arti,
+    body:not(.show-arti) .reading-pic-desc,
+    body:not(.show-arti) .dialog-arti { display: none !important; }
+
+    body:not(.show-vocab) .match-badge,
+    body:not(.show-vocab) .matching-explanation,
+    body:not(.show-vocab) .soal-pembahasan,
+    body:not(.show-vocab) .quiz-check,
+    body:not(.show-vocab) .match-pic-badge,
+    body:not(.show-vocab) .match-input-slot { display: none !important; }
+
+    /* ── COLOR OVERRIDES ── */
+    body.show-color .word-char,
+    body.show-color .word-pinyin,
+    body.show-color .match-hz,
+    body.show-color .match-py,
+    body.show-color .dialog-hz,
+    body.show-color .dialog-py,
+    body.show-color .reading-pic-hz,
+    body.show-color .reading-pic-py,
+    body.show-color .opt-hz,
+    body.show-color .opt-py,
+    body.show-color .pair-box-hz,
+    body.show-color .pair-box-py,
+    body.show-color .cloze-hz,
+    body.show-color .cloze-py,
+    body.show-color .color-hz,
+    body.show-color .color-py { color: inherit !important; }
+
+    .word-pinyin, .opt-py, .dialog-py, .match-py, .cloze-py, .pair-box-py, .reading-pic-py, .color-py {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+      font-style: normal !important;
+    }
+
+    /* ── MOBILE GLOBAL OVERFLOW & TEXT PROTECTION ── */
+    html, body {
+      overflow-x: clip;
+      max-width: 100vw;
+    }
+    .classroom-item, .classroom-desc, .classroom-intro {
+      max-width: 100%;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 600px) {
+      .btn-text-desktop { display: none; }
+      .btn-text-mobile { display: inline; }
+      header {
+        padding: 1.8rem 0.8rem 1.4rem;
+      }
+      header h1 {
+        font-size: 1.4rem;
+      }
+      header p {
+        font-size: 0.8rem;
+      }
+      header .bab {
+        max-width: 95%;
+        font-size: 0.74rem;
+        padding: 0.25rem 0.75rem;
+        line-height: 1.4;
+        white-space: normal;
+        word-break: break-word;
+      }
+      header::before { font-size: 7.5rem; }
+      .wrap { margin: 1.2rem auto 0; padding: 0 0.8rem; gap: 1.25rem; }
+      .breakdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.65rem;
+      }
+      .word-card { padding: 0.75rem 0.5rem; }
+      .word-char { font-size: 1.45rem; }
+      .word-pinyin { font-size: 0.75rem; }
+      .word-arti { font-size: 0.72rem; }
+      .classroom-box { padding: 0.9rem 0.75rem; }
+      .classroom-item { padding: 0.75rem 0.65rem; gap: 0.65rem; }
+      .item-number { width: 24px; height: 24px; font-size: 0.75rem; }
+      .nav {
+        padding: 0.45rem 0.6rem !important;
+        gap: 0.35rem !important;
+      }
+      .nav-home-btn {
+        padding: 0.38rem 0.65rem;
+        font-size: 0.75rem;
+      }
+      .nav-home-btn span.label { display: none; }
+      .nav-pager-btn {
+        padding: 0.38rem 0.65rem;
+        font-size: 0.75rem;
+        gap: 0.25rem;
+      }
+      .dialog-toolbar {
+        bottom: 0.8rem;
+        width: calc(100% - 1.2rem);
+        padding: 0.5rem 0.6rem;
+      }
+      .toolbar-title { display: none; }
+      .toolbar-buttons {
+        width: 100%;
+        justify-content: space-between;
+        gap: 0.35rem;
+      }
+      .toggle-switch-btn {
+        flex: 1;
+        padding: 0.45rem 0.35rem;
+        font-size: 1.05rem;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .breakdown-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
+</head>
+<body class="show-pinyin show-arti show-vocab">
+
+  <!-- ══ HEADER ══ -->
+  <header style="background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);">
+    <h1>📝 Buku Latihan Mandarin · 练习册</h1>
+    <p>New HSK Course 2 学练手册 · Workbook Pelajaran 23 (HSK 2 · Pelajaran 8)</p>
+    <div class="bab" style="background: var(--gold); box-shadow: 0 2px 8px rgba(0,0,0,0.15);">Bab 23 — 虽然你忘了，但是我记得 (Suīrán nǐ wàng le, dànshì wǒ jìde) · Walaupun Kamu Lupa, Tetapi Saya Ingat</div>
+    <div style="margin-top:0.55rem;">
+      <a href="../Bab/Bab23.html" style="display:inline-flex;align-items:center;gap:0.35rem;background:rgba(255,255,255,0.22);color:#fff;text-decoration:none;padding:0.3rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:600;border:1px solid rgba(255,255,255,0.4);transition:all 0.2s ease;">
+        📖 Buka Buku Teks Bab 23 →
+      </a>
+    </div>
+  </header>
+
+  <!-- ══ MODERN STICKY NAVBAR 3-KOLOM SIMETRIS ══ -->
+  <div class="nav-bar">
+    <div class="nav">
+      <div class="nav-side-left">
+        <a href="WorkBookBab22.html" class="nav-pager-btn prev" title="Kembali ke Workbook Bab 22">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          <span class="btn-text-desktop">Workbook Bab 22</span>
+          <span class="btn-text-mobile">Bab 22</span>
+        </a>
+      </div>
+      <div class="nav-center">
+        <a href="../index.html" class="nav-home-btn" title="Kembali ke Daftar Bab">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          <span class="label">Menu Utama</span>
+        </a>
+      </div>
+      <div class="nav-side-right">
+        <a href="../Bab/Bab23.html" class="nav-pager-btn next" title="Buka Buku Teks Bab 23">
+          <span class="btn-text-desktop">Buku Teks Bab 23</span>
+          <span class="btn-text-mobile">Bab 23</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ WRAPPER KONTEN ══ -->
+  <div class="wrap">
+
+    <!-- ══════════════════════════════════════════════════
+         BAGIAN 1: 小语讲堂 · 一、汉字 Chinese Characters
+    ══════════════════════════════════════════════════ -->
+    <div>
+      <div class="section-title">📌 小语讲堂 · 一、汉字 Chinese Characters (Radikal &amp; Menulis)</div>
+      <div class="classroom-box" id="hanzi-section" style="border-left: 5px solid #ea580c;">
+        <div class="classroom-header">
+          <div class="avatar" style="background: linear-gradient(135deg, #ea580c, #c2410c); font-size: 1.15rem; font-weight: 700; color: #fff;">字</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background: #ea580c; color: #fff;">小语讲堂 · 一、汉字 Chinese Characters</div>
+            <div class="classroom-desc">Mempelajari radikal <strong>食字旁 (饣)</strong> dan <strong>火字底 (灬)</strong>, serta berlatih menulis aksara, frasa, dan kalimat Bab 23 (Hal. 071–072).</div>
+          </div>
+        </div>
+
+        <div style="margin: 0.85rem 0 1rem 0; display: flex; flex-direction: column; gap: 0.75rem; align-items: center;">
+          <img src="Image/bab23-wb-hanzi-p1.png" alt="Lembar Workbook Bab 23 - 小语讲堂 一、汉字 Halaman 1" style="max-width: 100%; width: 580px; height: auto; border-radius: 10px; border: 1px solid #cbd5e1; box-shadow: 0 4px 12px rgba(0,0,0,0.06);">
+        </div>
+
+        <!-- 1. 学习偏旁知识，认读例字 -->
+        <div class="aturan-block">
+          <div class="aturan-block-title" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem;">
+            <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+              <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">1. Radikal Aksara</span>
+              <span>🧱 学习偏旁知识，认读例字 · Learn Radicals &amp; Recognize Examples</span>
+            </div>
+            <button type="button" class="audio-btn-pill" style="background:#ea580c; color:#fff; border:none;" onclick="playWord('学习偏旁知识，认读例字。', 'Xuéxí piānpáng zhīshi, rèndú lìzì.')">
+              🔊 Putar Instruksi
+            </button>
+          </div>
+
+          <table class="radical-table">
+            <thead>
+              <tr>
+                <th>名称 · Nama Radikal</th>
+                <th>偏旁 · Radikal</th>
+                <th>例字 · Contoh Aksara</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="color-pair" style="cursor:pointer;" onclick="playWord('食字旁', 'shízìpáng')">
+                    <strong class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.1rem;">食字旁</strong><br/>
+                    <span class="color-py" style="font-size:0.82rem; color:#c2410c; font-weight:600;">shí zì páng</span>
+                  </div>
+                  <div class="match-arti" style="font-size:0.75rem; color:#64748b;">Radikal makanan (berkaitan dengan hidangan/makan: nasi, pangsit)</div>
+                </td>
+                <td><span class="radical-char-big">饣</span></td>
+                <td>
+                  <div class="radical-ex-chip" onclick="playWord('饭', 'fàn')">
+                    <span class="color-pair"><span class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.35rem; font-weight:700;">饭</span><br/><span class="color-py" style="font-size:0.8rem; color:#c2410c; font-weight:600;">fàn</span></span>
+                    <span class="match-arti" style="font-size:0.72rem; color:#475569;">nasi / makan</span>
+                  </div>
+                  <div class="radical-ex-chip" onclick="playWord('饺', 'jiǎo')">
+                    <span class="color-pair"><span class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.35rem; font-weight:700;">饺</span><br/><span class="color-py" style="font-size:0.8rem; color:#c2410c; font-weight:600;">jiǎo</span></span>
+                    <span class="match-arti" style="font-size:0.72rem; color:#475569;">pangsit (饺子)</span>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="color-pair" style="cursor:pointer;" onclick="playWord('火字底', 'huǒzìdǐ')">
+                    <strong class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.1rem;">火字底</strong><br/>
+                    <span class="color-py" style="font-size:0.82rem; color:#c2410c; font-weight:600;">huǒ zì dǐ</span>
+                  </div>
+                  <div class="match-arti" style="font-size:0.75rem; color:#64748b;">Radikal api di bagian bawah (panas, memasak, titik/memesan)</div>
+                </td>
+                <td><span class="radical-char-big">灬</span></td>
+                <td>
+                  <div class="radical-ex-chip" onclick="playWord('点', 'diǎn')">
+                    <span class="color-pair"><span class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.35rem; font-weight:700;">点</span><br/><span class="color-py" style="font-size:0.8rem; color:#c2410c; font-weight:600;">diǎn</span></span>
+                    <span class="match-arti" style="font-size:0.72rem; color:#475569;">memesan / titik</span>
+                  </div>
+                  <div class="radical-ex-chip" onclick="playWord('热', 'rè')">
+                    <span class="color-pair"><span class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.35rem; font-weight:700;">热</span><br/><span class="color-py" style="font-size:0.8rem; color:#c2410c; font-weight:600;">rè</span></span>
+                    <span class="match-arti" style="font-size:0.72rem; color:#475569;">panas</span>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 2. 摹写汉字、词语和句子 -->
+        <div class="aturan-block">
+          <div class="aturan-block-title" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem;">
+            <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+              <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">2. Latihan Goresan</span>
+              <span>✍️ 摹写汉字、词语和句子 · Trace Characters, Words &amp; Sentences</span>
+            </div>
+            <button type="button" class="audio-btn-pill" style="background:#ea580c; color:#fff; border:none;" onclick="playWord('摹写汉字、词语和句子。', 'Móxiě Hànzì, cíyǔ hé jùzi.')">
+              🔊 Putar Instruksi
+            </button>
+          </div>
+
+          <div style="margin: 0.75rem 0 1rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.75rem;">
+            <img src="Image/Stroke_Order_WBB23_1.jpg" alt="Lembar Menulis Bab 23 Halaman 071" style="width: 100%; border-radius: 10px; border: 1px solid #cbd5e1; box-shadow: 0 3px 10px rgba(0,0,0,0.05);">
+            <img src="Image/Stroke_Order_WBB23_2.jpg" alt="Lembar Menulis Bab 23 Halaman 072" style="width: 100%; border-radius: 10px; border: 1px solid #cbd5e1; box-shadow: 0 3px 10px rgba(0,0,0,0.05);">
+          </div>
+
+          <div class="classroom-list">
+            <!-- 1. 饭 -->
+            <div class="classroom-item">
+              <div class="item-number">1</div>
+              <div class="item-content">
+                <div class="stroke-meta-row">
+                  <span class="color-pair" style="cursor:pointer;" onclick="playWord('饭', 'fàn')">
+                    <strong class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.35rem;">饭</strong>
+                    <span class="color-py" style="font-weight:700; color:#c2410c; margin-left:0.25rem;">fàn</span>
+                  </span>
+                  <span class="stroke-pill">7 Goresan · Radikal 饣</span>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.35rem;">
+                  <span class="audio-btn-pill" onclick="playWord('饭馆', 'fànguǎn')">🔊 Kata: <span class="color-pair"><strong class="color-hz">饭馆</strong> <span class="color-py">fàn guǎn</span></span></span>
+                  <span class="audio-btn-pill" onclick="playWord('这家饭馆的菜很好吃。', 'Zhè jiā fànguǎn de cài hěn hǎochī.')">🔊 Kalimat: <span class="color-pair"><strong class="color-hz">这家饭馆的菜很好吃。</strong> <span class="color-py">Zhè jiā fàn guǎn de cài hěn hǎo chī.</span></span></span>
+                </div>
+                <div class="tianzige-pad-wrap">
+                  <div class="tianzige-box"><span class="tianzige-ghost">饭</span><canvas class="tianzige-canvas" width="224" height="224"></canvas></div>
+                  <div class="tianzige-controls">
+                    <div class="tianzige-hint">Ikuti kiri 饣 lalu kanan 反 untuk menulis <strong>饭</strong> (nasi/makan). Artinya: <em>Masakan restoran ini sangat enak.</em></div>
+                    <div class="tianzige-btn-row">
+                      <button type="button" class="tz-btn" onclick="clearTianzige(this)">🧹 Hapus</button>
+                      <button type="button" class="tz-btn" onclick="toggleGhost(this)">👁️ Sembunyikan Panduan</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. 饺 -->
+            <div class="classroom-item">
+              <div class="item-number">2</div>
+              <div class="item-content">
+                <div class="stroke-meta-row">
+                  <span class="color-pair" style="cursor:pointer;" onclick="playWord('饺', 'jiǎo')">
+                    <strong class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.35rem;">饺</strong>
+                    <span class="color-py" style="font-weight:700; color:#c2410c; margin-left:0.25rem;">jiǎo</span>
+                  </span>
+                  <span class="stroke-pill">9 Goresan · Radikal 饣</span>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.35rem;">
+                  <span class="audio-btn-pill" onclick="playWord('饺子', 'jiǎozi')">🔊 Kata: <span class="color-pair"><strong class="color-hz">饺子</strong> <span class="color-py">jiǎo zi</span></span></span>
+                  <span class="audio-btn-pill" onclick="playWord('我觉得饺子比包子好吃。', 'Wǒ juéde jiǎozi bǐ bāozi hǎochī.')">🔊 Kalimat: <span class="color-pair"><strong class="color-hz">我觉得饺子比包子好吃。</strong> <span class="color-py">Wǒ jué de jiǎo zi bǐ bāo zi hǎo chī.</span></span></span>
+                </div>
+                <div class="tianzige-pad-wrap">
+                  <div class="tianzige-box"><span class="tianzige-ghost">饺</span><canvas class="tianzige-canvas" width="224" height="224"></canvas></div>
+                  <div class="tianzige-controls">
+                    <div class="tianzige-hint">Ikuti kiri 饣 lalu kanan 交 untuk menulis <strong>饺</strong>. Artinya: <em>Menurutku pangsit lebih enak daripada bakpao.</em></div>
+                    <div class="tianzige-btn-row">
+                      <button type="button" class="tz-btn" onclick="clearTianzige(this)">🧹 Hapus</button>
+                      <button type="button" class="tz-btn" onclick="toggleGhost(this)">👁️ Sembunyikan Panduan</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. 点 -->
+            <div class="classroom-item">
+              <div class="item-number">3</div>
+              <div class="item-content">
+                <div class="stroke-meta-row">
+                  <span class="color-pair" style="cursor:pointer;" onclick="playWord('点', 'diǎn')">
+                    <strong class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.35rem;">点</strong>
+                    <span class="color-py" style="font-weight:700; color:#c2410c; margin-left:0.25rem;">diǎn</span>
+                  </span>
+                  <span class="stroke-pill">9 Goresan · Radikal 灬</span>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.35rem;">
+                  <span class="audio-btn-pill" onclick="playWord('点菜', 'diǎn cài')">🔊 Kata: <span class="color-pair"><strong class="color-hz">点菜</strong> <span class="color-py">diǎn cài</span></span></span>
+                  <span class="audio-btn-pill" onclick="playWord('我点了几个菜。', 'Wǒ diǎn le jǐ gè cài.')">🔊 Kalimat: <span class="color-pair"><strong class="color-hz">我点了几个菜。</strong> <span class="color-py">Wǒ diǎn le jǐ gè cài.</span></span></span>
+                </div>
+                <div class="tianzige-pad-wrap">
+                  <div class="tianzige-box"><span class="tianzige-ghost">点</span><canvas class="tianzige-canvas" width="224" height="224"></canvas></div>
+                  <div class="tianzige-controls">
+                    <div class="tianzige-hint">Ikuti atas 占 lalu empat titik bawah 灬 untuk menulis <strong>点</strong>. Artinya: <em>Saya sudah memesan beberapa hidangan.</em></div>
+                    <div class="tianzige-btn-row">
+                      <button type="button" class="tz-btn" onclick="clearTianzige(this)">🧹 Hapus</button>
+                      <button type="button" class="tz-btn" onclick="toggleGhost(this)">👁️ Sembunyikan Panduan</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. 热 -->
+            <div class="classroom-item">
+              <div class="item-number">4</div>
+              <div class="item-content">
+                <div class="stroke-meta-row">
+                  <span class="color-pair" style="cursor:pointer;" onclick="playWord('热', 'rè')">
+                    <strong class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.35rem;">热</strong>
+                    <span class="color-py" style="font-weight:700; color:#c2410c; margin-left:0.25rem;">rè</span>
+                  </span>
+                  <span class="stroke-pill">10 Goresan · Radikal 灬</span>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.35rem;">
+                  <span class="audio-btn-pill" onclick="playWord('很热', 'hěn rè')">🔊 Kata: <span class="color-pair"><strong class="color-hz">很热</strong> <span class="color-py">hěn rè</span></span></span>
+                  <span class="audio-btn-pill" onclick="playWord('房间里边很热，比外边还热。', 'Fángjiān lǐbian hěn rè, bǐ wàibian hái rè.')">🔊 Kalimat: <span class="color-pair"><strong class="color-hz">房间里边很热，比外边还热。</strong> <span class="color-py">Fáng jiān lǐ bian hěn rè, bǐ wài bian hái rè.</span></span></span>
+                </div>
+                <div class="tianzige-pad-wrap">
+                  <div class="tianzige-box"><span class="tianzige-ghost">热</span><canvas class="tianzige-canvas" width="224" height="224"></canvas></div>
+                  <div class="tianzige-controls">
+                    <div class="tianzige-hint">Ikuti atas 执 lalu empat titik bawah 灬 untuk menulis <strong>热</strong> (panas). Artinya: <em>Di dalam kamar sangat panas, bahkan lebih panas daripada di luar.</em></div>
+                    <div class="tianzige-btn-row">
+                      <button type="button" class="tz-btn" onclick="clearTianzige(this)">🧹 Hapus</button>
+                      <button type="button" class="tz-btn" onclick="toggleGhost(this)">👁️ Sembunyikan Panduan</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════
+         BAGIAN 2: 二、字词拓展 Familiar Words & New Expressions
+    ══════════════════════════════════════════════════ -->
+    <div>
+      <div class="section-title">📌 二、字词拓展 · Familiar Words &amp; New Expressions</div>
+      <div class="classroom-box" style="border-left: 5px solid #ea580c;">
+        <div class="classroom-header">
+          <div class="avatar" style="background: linear-gradient(135deg, #ea580c, #c2410c); font-size: 1.15rem; font-weight: 700; color: #fff;">词</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background: #ea580c; color: #fff;">二、字词拓展 · Penggabungan Kata</div>
+            <div class="classroom-desc">Mengenal komponen morfem pembentuk ungkapan baru: <strong>夫妻</strong>, <strong>桌椅</strong>, dan <strong>茶馆</strong> (Hal. 072).</div>
+          </div>
+        </div>
+
+        <div style="margin: 0.5rem 0 0.75rem; display: flex; justify-content: center;">
+          <img src="Image/bab23-wb-words.jpg" alt="Lembar Workbook Bab 23 - 二、字词拓展" style="max-width: 100%; width: 580px; height: auto; border-radius: 10px; border: 1px solid #cbd5e1; box-shadow: 0 4px 12px rgba(0,0,0,0.06);">
+        </div>
+
+        <!-- 1. 读一读 -->
+        <div class="aturan-block">
+          <div class="aturan-block-title">
+            <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">1. 读一读</span>
+            <span>Read the following · Baca kosakata dasar berikut (klik untuk audio):</span>
+          </div>
+          <div class="breakdown-grid">
+            <div class="word-card" onclick="playWord('丈夫', 'zhàngfu')">
+              <div class="word-char">丈夫</div>
+              <div class="word-pinyin">zhàng fu</div>
+              <div class="word-arti">suami</div>
+            </div>
+            <div class="word-card" onclick="playWord('妻子', 'qīzi')">
+              <div class="word-char">妻子</div>
+              <div class="word-pinyin">qī zi</div>
+              <div class="word-arti">istri</div>
+            </div>
+            <div class="word-card" onclick="playWord('桌子', 'zhuōzi')">
+              <div class="word-char">桌子</div>
+              <div class="word-pinyin">zhuō zi</div>
+              <div class="word-arti">meja</div>
+            </div>
+            <div class="word-card" onclick="playWord('椅子', 'yǐzi')">
+              <div class="word-char">椅子</div>
+              <div class="word-pinyin">yǐ zi</div>
+              <div class="word-arti">kursi</div>
+            </div>
+            <div class="word-card" onclick="playWord('茶', 'chá')">
+              <div class="word-char">茶</div>
+              <div class="word-pinyin">chá</div>
+              <div class="word-arti">teh</div>
+            </div>
+            <div class="word-card" onclick="playWord('饭馆', 'fànguǎn')">
+              <div class="word-char">饭馆</div>
+              <div class="word-pinyin">fàn guǎn</div>
+              <div class="word-arti">restoran</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2–4. 想一想 · 学一学 · 说一说 -->
+        <div class="aturan-block">
+          <div class="aturan-block-title">
+            <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">2–4. 想一想 · 学一学 · 说一说</span>
+            <span>Makna Morfem Pembentuk Kata Majemuk Baru</span>
+          </div>
+
+          <div class="soal-pembahasan" style="margin-top:0; margin-bottom:0.85rem; border-left-color:#ea580c;">
+            <strong>💡 想一想 (Think about the question):</strong><br/>
+            • <strong>夫 (fū)</strong> dalam 丈夫 berarti <em>suami</em>; <strong>妻 (qī)</strong> dalam 妻子 berarti <em>istri</em>.<br/>
+            • <strong>桌 (zhuō)</strong> dalam 桌子 berarti <em>meja</em>; <strong>椅 (yǐ)</strong> dalam 椅子 berarti <em>kursi</em>.<br/>
+            • <strong>馆 (guǎn)</strong> dalam 饭馆 berarti <em>tempat usaha / gedung layanan</em>.
+          </div>
+
+          <div class="exp-formula-grid">
+            <div class="exp-formula-card" onclick="playWord('夫妻', 'fūqī')">
+              <div style="font-size:0.82rem; color:#64748b; margin-bottom:0.25rem;">
+                <span class="color-pair"><strong class="color-hz">丈夫</strong> <span class="color-py">zhàng fu</span></span> +
+                <span class="color-pair"><strong class="color-hz">妻子</strong> <span class="color-py">qī zi</span></span>
+              </div>
+              <div class="color-pair">
+                <div class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.5rem; font-weight:700; color:#c2410c;">夫妻</div>
+                <div class="color-py" style="font-weight:700; color:#ea580c;">fū qī</div>
+              </div>
+              <div class="match-arti">pasangan suami istri</div>
+            </div>
+
+            <div class="exp-formula-card" onclick="playWord('桌椅', 'zhuōyǐ')">
+              <div style="font-size:0.82rem; color:#64748b; margin-bottom:0.25rem;">
+                <span class="color-pair"><strong class="color-hz">桌子</strong> <span class="color-py">zhuō zi</span></span> +
+                <span class="color-pair"><strong class="color-hz">椅子</strong> <span class="color-py">yǐ zi</span></span>
+              </div>
+              <div class="color-pair">
+                <div class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.5rem; font-weight:700; color:#c2410c;">桌椅</div>
+                <div class="color-py" style="font-weight:700; color:#ea580c;">zhuō yǐ</div>
+              </div>
+              <div class="match-arti">meja dan kursi (perabot kelas)</div>
+            </div>
+
+            <div class="exp-formula-card" onclick="playWord('茶馆', 'cháguǎn')">
+              <div style="font-size:0.82rem; color:#64748b; margin-bottom:0.25rem;">
+                <span class="color-pair"><strong class="color-hz">茶</strong> <span class="color-py">chá</span></span> +
+                <span class="color-pair"><strong class="color-hz">饭馆</strong> <span class="color-py">fàn guǎn</span></span>
+              </div>
+              <div class="color-pair">
+                <div class="color-hz" style="font-family:'Noto Sans SC',sans-serif; font-size:1.5rem; font-weight:700; color:#c2410c;">茶馆</div>
+                <div class="color-py" style="font-weight:700; color:#ea580c;">chá guǎn</div>
+              </div>
+              <div class="match-arti">kedai teh / rumah minum teh</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. 做一做 -->
+        <div class="aturan-block">
+          <div class="aturan-block-title">
+            <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">5. 做一做</span>
+            <span>Complete the sentences using the new expressions above · Lengkapi kalimat:</span>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:0.75rem;">
+            <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('今天下午我们去茶馆喝茶吧。', 'Jīntiān xiàwǔ wǒmen qù cháguǎn hē chá ba.')">
+              <div><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">(1)</span><span class="cloze-hz">今天下午我们去（<span class="cloze-blank-tag">茶馆</span>）喝茶吧。</span></div>
+              <div class="cloze-py">Jīntiān xiàwǔ wǒmen qù cháguǎn hē chá ba.</div>
+              <div class="cloze-arti">Sore ini ayo kita pergi ke kedai teh untuk minum teh.</div>
+            </div>
+            <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('教室里的桌椅都很新，也很舒服。', 'Jiàoshì lǐ de zhuōyǐ dōu hěn xīn, yě hěn shūfu.')">
+              <div><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">(2)</span><span class="cloze-hz">教室里的（<span class="cloze-blank-tag">桌椅</span>）都很新，也很舒服。</span></div>
+              <div class="cloze-py">Jiàoshì lǐ de zhuōyǐ dōu hěn xīn, yě hěn shūfu.</div>
+              <div class="cloze-arti">Meja dan kursi di dalam kelas semuanya masih baru dan juga sangat nyaman.</div>
+            </div>
+            <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('他们夫妻两个每星期都会来这家饭馆吃饭。', 'Tāmen fūqī liǎng gè měi xīngqī dōu huì lái zhè jiā fànguǎn chīfàn.')">
+              <div><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">(3)</span><span class="cloze-hz">他们（<span class="cloze-blank-tag">夫妻</span>）两个每星期都会来这家饭馆吃饭。</span></div>
+              <div class="cloze-py">Tāmen fūqī liǎng gè měi xīngqī dōu huì lái zhè jiā fànguǎn chīfàn.</div>
+              <div class="cloze-arti">Pasangan suami istri itu setiap minggu selalu datang makan ke restoran ini.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════
+         BAGIAN 3: 模拟测练 · 一、听力 Listening
+    ══════════════════════════════════════════════════ -->
+    <div>
+      <div class="section-title">🎧 模拟测练 · 一、听力 Listening</div>
+      <div class="classroom-box" style="border-left: 5px solid #ea580c;">
+        <div class="classroom-header">
+          <div class="avatar" style="background: linear-gradient(135deg, #ea580c, #c2410c); font-size: 1.15rem; font-weight: 700; color: #fff;">听</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background: #ea580c; color: #fff;">模拟测练 · 一、听力 (Bagian I – III)</div>
+            <div class="classroom-desc">Latihan menyimak Soal 1–10 (Hal. 073–075). Transkrip lengkap Bagian I–III bersumber dari naskah resmi <em>New HSK Course 2 Workbook Lesson 8</em> melalui pencarian Google (xinwayedu.com).</div>
+          </div>
+        </div>
+
+        <!-- Listening Part I (1-3) -->
+        <div class="aturan-block">
+          <div class="aturan-block-title" style="justify-content:space-between;">
+            <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+              <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">第一部分 Part I (第 1—3 题)</span>
+              <span>听一句话，选择正确图片 · Pilih gambar yang sesuai</span>
+            </div>
+            <button type="button" class="audio-btn-pill" onclick="playWord('第一部分。听一句话，选择正确图片。每题听两次。', 'Dì yī bùfen.')">🔊 Instruksi</button>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.75rem; align-items:center; margin-bottom:1rem;">
+            <img src="Image/bab23-wb-listening-p1a.png" alt="Listening Part I Halaman 073" style="max-width: 100%; width: 580px; border-radius: 10px; border: 1px solid #cbd5e1;">
+            <img src="Image/bab23-wb-listening-p1b.png" alt="Listening Part I Soal 3 Halaman 074" style="max-width: 100%; width: 580px; border-radius: 10px; border: 1px solid #cbd5e1;">
+          </div>
+
+          <div class="matching-list">
+            <!-- Contoh -->
+            <div class="matching-item" style="background:#f8fafc;">
+              <div class="matching-header">
+                <span class="matching-num" style="background:#64748b;">例</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('我每天坐公交车去上班。', 'Wǒ měi tiān zuò gōngjiāochē qù shàngbān.')">
+                  <div class="dialog-hz" style="font-size:1.08rem;">我每天坐公交车去上班。</div>
+                  <div class="dialog-py">Wǒ měi tiān zuò gōng jiāo chē qù shàng bān.</div>
+                  <div class="dialog-arti">Setiap hari saya naik bus umum pergi bekerja.</div>
+                </div>
+                <span class="match-pic-badge">Kunci: A ✓ (Bus)</span>
+              </div>
+            </div>
+
+            <!-- Soal 1 -->
+            <div class="matching-item">
+              <div class="matching-header">
+                <span class="matching-num">1</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('我们一到饭馆就开始点菜。', 'Wǒmen yí dào fànguǎn jiù kāishǐ diǎn cài.')">
+                  <div class="dialog-hz">我们一到饭馆就开始点菜。</div>
+                  <div class="dialog-py">Wǒ men yí dào fàn guǎn jiù kāi shǐ diǎn cài.</div>
+                  <div class="dialog-arti">Begitu tiba di restoran, kami langsung mulai memesan makanan.</div>
+                </div>
+                <button type="button" class="audio-btn-pill" onclick="playWord('我们一到饭馆就开始点菜。', 'Wǒmen yí dào fànguǎn jiù kāishǐ diǎn cài.')">🔊 Putar Audio 1</button>
+              </div>
+              <div class="matching-grid">
+                <div class="match-choice" onclick="playWord('做菜', 'zuò cài')">
+                  <span class="choice-badge-letter">A</span>
+                  <div class="match-icon">🥗</div>
+                  <div class="match-hz">一起做菜</div>
+                  <div class="match-py">yì qǐ zuò cài</div>
+                  <div class="match-arti">Teman-teman menyiapkan sayuran di dapur</div>
+                </div>
+                <div class="match-choice check-reference" onclick="playWord('点菜', 'diǎn cài')">
+                  <span class="choice-badge-letter">B ✓</span>
+                  <div class="match-icon">🍽️</div>
+                  <div class="match-hz">饭馆点菜</div>
+                  <div class="match-py">fàn guǎn diǎn cài</div>
+                  <div class="match-arti">Pelayan melayani tamu memesan menu di restoran</div>
+                </div>
+                <div class="match-choice" onclick="playWord('端菜', 'duān cài')">
+                  <span class="choice-badge-letter">C</span>
+                  <div class="match-icon">🍲</div>
+                  <div class="match-hz">端菜</div>
+                  <div class="match-py">duān cài</div>
+                  <div class="match-arti">Ibu menata hidangan di meja makan rumah</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Soal 2 -->
+            <div class="matching-item">
+              <div class="matching-header">
+                <span class="matching-num">2</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('我今天看了一个很有意思的电影。', 'Wǒ jīntiān kànle yí gè hěn yǒu yìsi de diànyǐng.')">
+                  <div class="dialog-hz">我今天看了一个很有意思的电影。</div>
+                  <div class="dialog-py">Wǒ jīn tiān kàn le yí gè hěn yǒu yì si de diàn yǐng.</div>
+                  <div class="dialog-arti">Hari ini saya menonton sebuah film yang sangat menarik.</div>
+                </div>
+                <button type="button" class="audio-btn-pill" onclick="playWord('我今天看了一个很有意思的电影。', 'Wǒ jīntiān kànle yí gè hěn yǒu yìsi de diànyǐng.')">🔊 Putar Audio 2</button>
+              </div>
+              <div class="matching-grid">
+                <div class="match-choice" onclick="playWord('拍照', 'pāizhào')">
+                  <span class="choice-badge-letter">A</span>
+                  <div class="match-icon">🤳</div>
+                  <div class="match-hz">拍照</div>
+                  <div class="match-py">pāi zhào</div>
+                  <div class="match-arti">Ibu dan anak berfoto selfie di sofa</div>
+                </div>
+                <div class="match-choice" onclick="playWord('写字画画', 'xiězì huàhuà')">
+                  <span class="choice-badge-letter">B</span>
+                  <div class="match-icon">🖌️</div>
+                  <div class="match-hz">看书画画</div>
+                  <div class="match-py">kàn shū huà huà</div>
+                  <div class="match-arti">Orang-orang berkumpul menggambar/menulis di meja</div>
+                </div>
+                <div class="match-choice check-reference" onclick="playWord('看电影', 'kàn diànyǐng')">
+                  <span class="choice-badge-letter">C ✓</span>
+                  <div class="match-icon">🎬</div>
+                  <div class="match-hz">看电影</div>
+                  <div class="match-py">kàn diàn yǐng</div>
+                  <div class="match-arti">Penonton tertawa gembira di dalam bioskop</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Soal 3 -->
+            <div class="matching-item">
+              <div class="matching-header">
+                <span class="matching-num">3</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('丈夫喜欢做菜，妻子也会过来帮忙。', 'Zhàngfu xǐhuan zuò cài, qīzi yě huì guòlái bāngmáng.')">
+                  <div class="dialog-hz">丈夫喜欢做菜，妻子也会过来帮忙。</div>
+                  <div class="dialog-py">Zhàng fu xǐ huan zuò cài, qī zi yě huì guò lái bāng máng.</div>
+                  <div class="dialog-arti">Suami suka memasak, dan istri juga datang membantu.</div>
+                </div>
+                <button type="button" class="audio-btn-pill" onclick="playWord('丈夫喜欢做菜，妻子也会过来帮忙。', 'Zhàngfu xǐhuan zuò cài, qīzi yě huì guòlái bāngmáng.')">🔊 Putar Audio 3</button>
+              </div>
+              <div class="matching-grid">
+                <div class="match-choice" onclick="playWord('坐飞机', 'zuò fēijī')">
+                  <span class="choice-badge-letter">A</span>
+                  <div class="match-icon">✈️</div>
+                  <div class="match-hz">坐飞机</div>
+                  <div class="match-py">zuò fēi jī</div>
+                  <div class="match-arti">Penumpang dilayani pramugari di pesawat</div>
+                </div>
+                <div class="match-choice" onclick="playWord('工作讨论', 'gōngzuò tǎolùn')">
+                  <span class="choice-badge-letter">B</span>
+                  <div class="match-icon">💼</div>
+                  <div class="match-hz">讨论工作</div>
+                  <div class="match-py">tǎo lùn gōng zuò</div>
+                  <div class="match-arti">Rekan kerja berdiskusi di kantor</div>
+                </div>
+                <div class="match-choice check-reference" onclick="playWord('夫妻做菜', 'fūqī zuò cài')">
+                  <span class="choice-badge-letter">C ✓</span>
+                  <div class="match-icon">👨‍🍳</div>
+                  <div class="match-hz">夫妻做菜</div>
+                  <div class="match-py">fū qī zuò cài</div>
+                  <div class="match-arti">Suami dan istri memasak bersama di dapur</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Listening Part II (4-6) -->
+        <div class="aturan-block">
+          <div class="aturan-block-title" style="justify-content:space-between;">
+            <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+              <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">第二部分 Part II (第 4—6 题)</span>
+              <span>听对话，选择最匹配的图片 · Cocokkan dialog ke gambar A–D</span>
+            </div>
+            <button type="button" class="audio-btn-pill" onclick="playWord('第二部分。听对话，选择最匹配的图片。', 'Dì èr bùfen.')">🔊 Instruksi</button>
+          </div>
+
+          <div style="display:flex; justify-content:center; margin-bottom:1rem;">
+            <img src="Image/bab23-wb-listening-p2.png" alt="Listening Part II Halaman 074" style="max-width: 100%; width: 580px; border-radius: 10px; border: 1px solid #cbd5e1;">
+          </div>
+
+          <div class="reading-pic-grid">
+            <div class="reading-pic-card" onclick="playWord('手表', 'shǒubiǎo')">
+              <span class="reading-pic-letter">A</span>
+              <div class="reading-pic-icon">⌚</div>
+              <div><span class="reading-pic-hz">两块手表</span> <span class="reading-pic-py">liǎng kuài shǒu biǎo</span></div>
+              <div class="reading-pic-desc">Memilih dua jam tangan kiri &amp; kanan (Jawaban No. 4)</div>
+            </div>
+            <div class="reading-pic-card" onclick="playWord('书', 'shū')">
+              <span class="reading-pic-letter">B</span>
+              <div class="reading-pic-icon">📖</div>
+              <div><span class="reading-pic-hz">看书</span> <span class="reading-pic-py">kàn shū</span></div>
+              <div class="reading-pic-desc">Buku terbuka di atas meja (Jawaban No. 6)</div>
+            </div>
+            <div class="reading-pic-card" onclick="playWord('打出租车', 'dǎ chūzūchē')">
+              <span class="reading-pic-letter">C</span>
+              <div class="reading-pic-icon">🚕</div>
+              <div><span class="reading-pic-hz">打车</span> <span class="reading-pic-py">dǎ chē</span></div>
+              <div class="reading-pic-desc">Memanggil taksi di jalan malam hari (Jawaban No. 5)</div>
+            </div>
+            <div class="reading-pic-card" onclick="playWord('踢足球', 'tī zúqiú')">
+              <span class="reading-pic-letter">D</span>
+              <div class="reading-pic-icon">⚽</div>
+              <div><span class="reading-pic-hz">踢足球</span> <span class="reading-pic-py">tī zú qiú</span></div>
+              <div class="reading-pic-desc">Bermain sepak bola (Contoh / 例如)</div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.75rem;">
+            <div class="dialog-line-row" onclick="playWord('你喜欢什么运动？我最喜欢踢足球。', 'Nǐ xǐhuan shénme yùndòng?')">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.25rem;">
+                <span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">例 · Contoh</span>
+                <span class="match-pic-badge">Jawaban: D ✓</span>
+              </div>
+              <div class="dialog-hz">男：你喜欢什么运动？ 女：我最喜欢踢足球。</div>
+              <div class="dialog-py">Nán: Nǐ xǐ huan shén me yùn dòng? Nǚ: Wǒ zuì xǐ huan tī zú qiú.</div>
+              <div class="dialog-arti">Pria: Kamu suka olahraga apa? Wanita: Saya paling suka bermain sepak bola.</div>
+            </div>
+
+            <div class="dialog-line-row" onclick="playWord('这两块手表怎么样？我喜欢左边这个，颜色好看，还不贵。', 'Zhè liǎng kuài shǒubiǎo zěnmeyàng?')">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.25rem;">
+                <span class="dialog-role-badge" style="background:#ffedd5; color:#c2410c;">Soal 4</span>
+                <span class="match-pic-badge">Jawaban: A ✓</span>
+              </div>
+              <div class="dialog-hz">女：这两块手表怎么样？ 男：我喜欢左边这个，颜色好看，还不贵。</div>
+              <div class="dialog-py">Nǚ: Zhè liǎng kuài shǒu biǎo zěn me yàng? Nán: Wǒ xǐ huan zuǒ bian zhè ge, yán sè hǎo kàn, hái bú guì.</div>
+              <div class="dialog-arti">Wanita: Bagaimana kedua jam tangan ini? Pria: Saya suka yang sebelah kiri, warnanya bagus dan tidak mahal.</div>
+            </div>
+
+            <div class="dialog-line-row" onclick="playWord('今天有点儿晚了，你怎么回去？打车吧，出租车比公交车快。', 'Jīntiān yǒudiǎnr wǎn le, nǐ zěnme huíqù?')">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.25rem;">
+                <span class="dialog-role-badge" style="background:#ffedd5; color:#c2410c;">Soal 5</span>
+                <span class="match-pic-badge">Jawaban: C ✓</span>
+              </div>
+              <div class="dialog-hz">男：今天有点儿晚了，你怎么回去？ 女：打车吧，出租车比公交车快。</div>
+              <div class="dialog-py">Nán: Jīn tiān yǒu diǎnr wǎn le, nǐ zěn me huí qù? Nǚ: Dǎ chē ba, chū zū chē bǐ gōng jiāo chē kuài.</div>
+              <div class="dialog-arti">Pria: Hari ini agak malam, bagaimana kamu pulang? Wanita: Naik taksi saja, taksi lebih cepat daripada bus.</div>
+            </div>
+
+            <div class="dialog-line-row" onclick="playWord('这本书很有意思，你想不想看看？虽然我很想看，但是没有时间。', 'Zhè běn shū hěn yǒu yìsi, nǐ xiǎng bu xiǎng kànkan?')">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.25rem;">
+                <span class="dialog-role-badge" style="background:#ffedd5; color:#c2410c;">Soal 6</span>
+                <span class="match-pic-badge">Jawaban: B ✓</span>
+              </div>
+              <div class="dialog-hz">女：这本书很有意思，你想不想看看？ 男：虽然我很想看，但是没有时间。</div>
+              <div class="dialog-py">Nǚ: Zhè běn shū hěn yǒu yì si, nǐ xiǎng bu xiǎng kàn kan? Nán: Suī rán wǒ hěn xiǎng kàn, dàn shì méi yǒu shí jiān.</div>
+              <div class="dialog-arti">Wanita: Buku ini sangat menarik, mau membacanya? Pria: Walaupun saya sangat ingin membaca, tetapi tidak ada waktu.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Listening Part III (7-10) -->
+        <div class="aturan-block">
+          <div class="aturan-block-title" style="justify-content:space-between;">
+            <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+              <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">第三部分 Part III (第 7—10 题)</span>
+              <span>听对话，选择正确答案 · Dengarkan dialog dan pilih jawaban tepat</span>
+            </div>
+            <button type="button" class="audio-btn-pill" onclick="playWord('第三部分。听对话，选择正确答案。', 'Dì sān bùfen.')">🔊 Instruksi</button>
+          </div>
+
+          <div style="display:flex; justify-content:center; margin-bottom:1rem;">
+            <img src="Image/bab23-wb-listening-p3.png" alt="Listening Part III Halaman 075" style="max-width: 100%; width: 580px; border-radius: 10px; border: 1px solid #cbd5e1;">
+          </div>
+
+          <!-- Contoh -->
+          <div class="dialog-line-row" style="margin-bottom:1rem;" onclick="playWord('给您笔，请在这儿写一下您的姓名。好的，是这儿吗？女的要写什么？', 'Gěi nín bǐ, qǐng zài zhèr xiě yíxià nín de xìngmíng.')">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.25rem;">
+              <span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">例如 · Contoh Buku</span>
+              <span class="match-pic-badge">Jawaban: A. 姓名 ✓</span>
+            </div>
+            <div class="dialog-hz">男：给您笔，请在这儿写一下您的姓名。 女：好的，是这儿吗？ 问：女的要写什么？</div>
+            <div class="dialog-py">Nán: Gěi nín bǐ, qǐng zài zhèr xiě yí xià nín de xìng míng. Nǚ: Hǎo de, shì zhèr ma? Wèn: Nǚ de yào xiě shén me?</div>
+            <div class="dialog-arti">Pria: Ini pulpennya, silakan tulis nama lengkap Anda di sini. Wanita: Baik, di sini? Tanya: Apa yang harus ditulis wanita itu? (A. Nama lengkap)</div>
+          </div>
+
+          <div class="matching-list" style="margin-top:0;">
+            <!-- Soal 7 -->
+            <div class="matching-item">
+              <div class="matching-header">
+                <span class="matching-num">7</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('我记得你喜欢吃鱼，今天怎么不吃啊？这个鱼做得不好吃。男的为什么没吃鱼？', 'Wǒ jìde nǐ xǐhuan chī yú...')">
+                  <div class="dialog-hz" style="font-size:1.05rem;">女：我记得你喜欢吃鱼，今天怎么不吃啊？ 男：这个鱼做得不好吃。 问：男的为什么没吃鱼？</div>
+                  <div class="dialog-py">Nǚ: Wǒ jì de nǐ xǐ huan chī yú, jīn tiān zěn me bù chī a? Nán: Zhè ge yú zuò de bù hǎo chī. Wèn: Nán de wèi shén me méi chī yú?</div>
+                  <div class="dialog-arti">Wanita: Aku ingat kamu suka makan ikan, kenapa hari ini tidak makan? Pria: Ikan ini dimasak tidak enak. Tanya: Mengapa pria itu tidak makan ikan?</div>
+                </div>
+                <button type="button" class="audio-btn-pill" onclick="playWord('我记得你喜欢吃鱼，今天怎么不吃啊？这个鱼做得不好吃。男的为什么没吃鱼？', '')">🔊 Putar Audio 7</button>
+              </div>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option-btn" onclick="playWord('不喜欢吃鱼', 'bù xǐhuan chī yú')"><span class="opt-letter">A</span> <span class="opt-hz">不喜欢吃鱼</span> <span class="opt-py">bù xǐ huan chī yú</span> <span class="opt-trans">— tidak suka makan ikan</span></button>
+                <button type="button" class="quiz-option-btn correct" onclick="playWord('鱼做得不好', 'yú zuò de bù hǎo')"><span class="opt-letter">B</span> <span class="opt-hz">鱼做得不好</span> <span class="opt-py">yú zuò de bù hǎo</span> <span class="opt-trans">— ikannya dimasak kurang enak</span> <span class="quiz-check">✓</span></button>
+                <button type="button" class="quiz-option-btn" onclick="playWord('不太想吃饭', 'bú tài xiǎng chīfàn')"><span class="opt-letter">C</span> <span class="opt-hz">不太想吃饭</span> <span class="opt-py">bú tài xiǎng chī fàn</span> <span class="opt-trans">— tidak terlalu ingin makan</span></button>
+              </div>
+            </div>
+
+            <!-- Soal 8 -->
+            <div class="matching-item">
+              <div class="matching-header">
+                <span class="matching-num">8</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('奶奶，今天晚上我们去饭馆吃饭吧。别去了，还是在家吃吧，你爷爷已经开始做饭了。晚上谁做饭？', 'Nǎinai, jīntiān wǎnshang wǒmen qù fànguǎn chīfàn ba.')">
+                  <div class="dialog-hz" style="font-size:1.05rem;">男：奶奶，今天晚上我们去饭馆吃饭吧。 女：别去了，还是在家吃吧，你爷爷已经开始做饭了。 问：晚上谁做饭？</div>
+                  <div class="dialog-py">Nán: Nǎi nai, jīn tiān wǎn shang wǒ men qù fàn guǎn chī fàn ba. Nǚ: Bié qù le, hái shi zài jiā chī ba, nǐ yé ye yǐ jīng kāi shǐ zuò fàn le. Wèn: Wǎn shang shéi zuò fàn?</div>
+                  <div class="dialog-arti">Pria: Nenek, malam ini ayo kita makan di restoran. Wanita: Tidak usah, makan di rumah saja, kakekmu sudah mulai memasak. Tanya: Siapa yang memasak malam ini?</div>
+                </div>
+                <button type="button" class="audio-btn-pill" onclick="playWord('奶奶，今天晚上我们去饭馆吃饭吧。别去了，还是在家吃吧，你爷爷已经开始做饭了。晚上谁做饭？', '')">🔊 Putar Audio 8</button>
+              </div>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option-btn" onclick="playWord('奶奶', 'nǎinai')"><span class="opt-letter">A</span> <span class="opt-hz">奶奶</span> <span class="opt-py">nǎi nai</span> <span class="opt-trans">— nenek</span></button>
+                <button type="button" class="quiz-option-btn correct" onclick="playWord('爷爷', 'yéye')"><span class="opt-letter">B</span> <span class="opt-hz">爷爷</span> <span class="opt-py">yé ye</span> <span class="opt-trans">— kakek</span> <span class="quiz-check">✓</span></button>
+                <button type="button" class="quiz-option-btn" onclick="playWord('爸爸', 'bàba')"><span class="opt-letter">C</span> <span class="opt-hz">爸爸</span> <span class="opt-py">bà ba</span> <span class="opt-trans">— ayah</span></button>
+              </div>
+            </div>
+
+            <!-- Soal 9 -->
+            <div class="matching-item">
+              <div class="matching-header">
+                <span class="matching-num">9</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('左边这间教室比右边那间大。但是右边那间教室里的桌椅更新。那我们去哪间教室学习？我们人不多，还是去右边那间吧。男的为什么想去右边的教室学习？', '')">
+                  <div class="dialog-hz" style="font-size:1.05rem;">女：左边这间教室比右边那间大。 男：但是右边那间教室里的桌椅更新。 女：那我们去哪间教室学习？ 男：我们人不多，还是去右边那间吧。 问：男的为什么想去右边的教室学习？</div>
+                  <div class="dialog-py">Nǚ: Zuǒ bian zhè jiān jiào shì bǐ yòu bian nà jiān dà. Nán: Dàn shì yòu bian nà jiān jiào shì lǐ de zhuō yǐ gèng xīn. Nǚ: Nà wǒ men qù nǎ jiān jiào shì xué xí? Nán: Wǒ men rén bù duō, hái shi qù yòu bian nà jiān ba. Wèn: Nán de wèi shén me xiǎng qù yòu bian de jiào shì xué xí?</div>
+                  <div class="dialog-arti">Wanita: Kelas kiri lebih besar dari kelas kanan. Pria: Tetapi meja dan kursi di kelas kanan lebih baru. Kita tidak banyak orang, ke kelas kanan saja. Tanya: Mengapa pria ingin belajar di kelas kanan?</div>
+                </div>
+                <button type="button" class="audio-btn-pill" onclick="playWord('左边这间教室比右边那间大。但是右边那间教室里的桌椅更新。那我们去哪间教室学习？我们人不多，还是去右边那间吧。男的为什么想去右边的教室学习？', '')">🔊 Putar Audio 9</button>
+              </div>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option-btn" onclick="playWord('教室大', 'jiàoshì dà')"><span class="opt-letter">A</span> <span class="opt-hz">教室大</span> <span class="opt-py">jiào shì dà</span> <span class="opt-trans">— ruang kelasnya besar</span></button>
+                <button type="button" class="quiz-option-btn correct" onclick="playWord('桌椅新', 'zhuōyǐ xīn')"><span class="opt-letter">B</span> <span class="opt-hz">桌椅新</span> <span class="opt-py">zhuō yǐ xīn</span> <span class="opt-trans">— meja &amp; kursinya baru</span> <span class="quiz-check">✓</span></button>
+                <button type="button" class="quiz-option-btn" onclick="playWord('他们人太多', 'tāmen rén tài duō')"><span class="opt-letter">C</span> <span class="opt-hz">他们人太多</span> <span class="opt-py">tā men rén tài duō</span> <span class="opt-trans">— orang mereka terlalu banyak</span></button>
+              </div>
+            </div>
+
+            <!-- Soal 10 -->
+            <div class="matching-item">
+              <div class="matching-header">
+                <span class="matching-num">10</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('我们这次怎么去上海？坐火车吧，火车票比飞机票便宜。但是坐飞机比坐火车快，两个多小时就到了。我们有时间，没关系的。男的为什么想坐飞机？', '')">
+                  <div class="dialog-hz" style="font-size:1.05rem;">男：我们这次怎么去上海？ 女：坐火车吧，火车票比飞机票便宜。 男：但是坐飞机比坐火车快，两个多小时就到了。 女：我们有时间，没关系的。 问：男的为什么想坐飞机？</div>
+                  <div class="dialog-py">Nán: Wǒ men zhè cì zěn me qù Shàng hǎi? Nǚ: Zuò huǒ chē ba, huǒ chē piào bǐ fēi jī piào pián yi. Nán: Dàn shì zuò fēi jī bǐ zuò huǒ chē kuài, liǎng gè duō xiǎo shí jiù dào le. Nǚ: Wǒ men yǒu shí jiān, méi guān xi de. Wèn: Nán de wèi shén me xiǎng zuò fēi jī?</div>
+                  <div class="dialog-arti">Pria: Kali ini bagaimana kita ke Shanghai? Wanita: Naik kereta saja, tiket kereta lebih murah dari pesawat. Pria: Tapi naik pesawat lebih cepat, dua jam lebih sudah sampai. Tanya: Mengapa pria ingin naik pesawat?</div>
+                </div>
+                <button type="button" class="audio-btn-pill" onclick="playWord('我们这次怎么去上海？坐火车吧，火车票比飞机票便宜。但是坐飞机比坐火车快，两个多小时就到了。我们有时间，没关系的。男的为什么想坐飞机？', '')">🔊 Putar Audio 10</button>
+              </div>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option-btn correct" onclick="playWord('飞机快', 'fēijī kuài')"><span class="opt-letter">A</span> <span class="opt-hz">飞机快</span> <span class="opt-py">fēi jī kuài</span> <span class="opt-trans">— pesawat cepat</span> <span class="quiz-check">✓</span></button>
+                <button type="button" class="quiz-option-btn" onclick="playWord('机票便宜', 'jīpiào piányi')"><span class="opt-letter">B</span> <span class="opt-hz">机票便宜</span> <span class="opt-py">jī piào pián yi</span> <span class="opt-trans">— tiket pesawat murah</span></button>
+                <button type="button" class="quiz-option-btn" onclick="playWord('火车票卖完了', 'huǒchēpiào màiwán le')"><span class="opt-letter">C</span> <span class="opt-hz">火车票卖完了</span> <span class="opt-py">huǒ chē piào mài wán le</span> <span class="opt-trans">— tiket kereta habis terjual</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════
+         BAGIAN 4: 二、阅读 Reading
+    ══════════════════════════════════════════════════ -->
+    <div>
+      <div class="section-title">📖 二、阅读 · Reading (Bagian I – IV)</div>
+      <div class="classroom-box" style="border-left: 5px solid #ea580c;">
+        <div class="classroom-header">
+          <div class="avatar" style="background: linear-gradient(135deg, #ea580c, #c2410c); font-size: 1.15rem; font-weight: 700; color: #fff;">读</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background: #ea580c; color: #fff;">二、阅读 · Soal 11–24</div>
+            <div class="classroom-desc">Mencocokkan gambar, melengkapi rumpang dengan kosakata, menjodohkan kalimat tanya-jawab, dan membaca teks pendek (Hal. 076–079).</div>
+          </div>
+        </div>
+
+        <!-- Reading Part I (11-13) -->
+        <div class="aturan-block">
+          <div class="aturan-block-title">
+            <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">第一部分 Part I (第 11—13 题)</span>
+            <span>选择与句子最匹配的图片 · Pilih gambar yang paling cocok</span>
+          </div>
+
+          <div style="display:flex; justify-content:center; margin-bottom:1rem;">
+            <img src="Image/bab23-wb-reading-p1.png" alt="Reading Part I Halaman 076" style="max-width: 100%; width: 580px; border-radius: 10px; border: 1px solid #cbd5e1;">
+          </div>
+
+          <div class="reading-pic-grid">
+            <div class="reading-pic-card" onclick="playWord('往左边走', 'wǎng zuǒbian zǒu')">
+              <span class="reading-pic-letter">A</span>
+              <div class="reading-pic-icon">⬅️</div>
+              <div><span class="reading-pic-hz">往左边</span> <span class="reading-pic-py">wǎng zuǒ bian</span></div>
+              <div class="reading-pic-desc">Rambu petunjuk belok kiri (Jawaban No. 13)</div>
+            </div>
+            <div class="reading-pic-card" onclick="playWord('看手表', 'kàn shǒubiǎo')">
+              <span class="reading-pic-letter">B</span>
+              <div class="reading-pic-icon">⌚</div>
+              <div><span class="reading-pic-hz">看看手表</span> <span class="reading-pic-py">kàn kan shǒu biǎo</span></div>
+              <div class="reading-pic-desc">Tangan melihat jam tangan (Jawaban No. 11)</div>
+            </div>
+            <div class="reading-pic-card" onclick="playWord('点菜和鱼', 'diǎn cài hé yú')">
+              <span class="reading-pic-letter">C</span>
+              <div class="reading-pic-icon">🐟</div>
+              <div><span class="reading-pic-hz">几个菜和一条鱼</span> <span class="reading-pic-py">jǐ gè cài hé yì tiáo yú</span></div>
+              <div class="reading-pic-desc">Hidangan beberapa lauk dan seekor ikan (Jawaban No. 12)</div>
+            </div>
+            <div class="reading-pic-card" onclick="playWord('打篮球', 'dǎ lánqiú')">
+              <span class="reading-pic-letter">D</span>
+              <div class="reading-pic-icon">🏀</div>
+              <div><span class="reading-pic-hz">打篮球</span> <span class="reading-pic-py">dǎ lán qiú</span></div>
+              <div class="reading-pic-desc">Pria bermain basket (Contoh / 例如)</div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.75rem;">
+            <div class="dialog-line-row" onclick="playWord('每个星期六，我都去打篮球。', 'Měi gè Xīngqīliù, wǒ dōu qù dǎ lánqiú.')">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                <span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">例</span>
+                <span class="match-pic-badge">D ✓</span>
+              </div>
+              <div class="dialog-hz">每个星期六，我都去打篮球。</div>
+              <div class="dialog-py">Měi gè Xīng qī liù, wǒ dōu qù dǎ lán qiú.</div>
+              <div class="dialog-arti">Setiap hari Sabtu, saya pergi bermain bola basket.</div>
+            </div>
+            <div class="dialog-line-row" onclick="playWord('你看看手表，都几点了？', 'Nǐ kànkan shǒubiǎo, dōu jǐ diǎn le?')">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                <span class="dialog-role-badge" style="background:#ffedd5; color:#c2410c;">11</span>
+                <span class="match-pic-badge">Jawaban: B ✓</span>
+              </div>
+              <div class="dialog-hz">你看看手表，都几点了？</div>
+              <div class="dialog-py">Nǐ kàn kan shǒu biǎo, dōu jǐ diǎn le?</div>
+              <div class="dialog-arti">Lihat jam tanganmu, sudah jam berapa sekarang? (Cocok dengan gambar jam tangan B)</div>
+            </div>
+            <div class="dialog-line-row" onclick="playWord('我点了几个菜，还要了一条鱼。', 'Wǒ diǎn le jǐ gè cài, hái yào le yì tiáo yú.')">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                <span class="dialog-role-badge" style="background:#ffedd5; color:#c2410c;">12</span>
+                <span class="match-pic-badge">Jawaban: C ✓</span>
+              </div>
+              <div class="dialog-hz">我点了几个菜，还要了一条鱼。</div>
+              <div class="dialog-py">Wǒ diǎn le jǐ gè cài, hái yào le yì tiáo yú.</div>
+              <div class="dialog-arti">Saya memesan beberapa hidangan, dan juga memesan seekor ikan. (Cocok dengan gambar C)</div>
+            </div>
+            <div class="dialog-line-row" onclick="playWord('你往左边走，一会儿就能看见那家商场。', 'Nǐ wǎng zuǒbian zǒu, yíhuìr jiù néng kànjiàn nà jiā shāngchǎng.')">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                <span class="dialog-role-badge" style="background:#ffedd5; color:#c2410c;">13</span>
+                <span class="match-pic-badge">Jawaban: A ✓</span>
+              </div>
+              <div class="dialog-hz">你往左边走，一会儿就能看见那家商场。</div>
+              <div class="dialog-py">Nǐ wǎng zuǒ bian zǒu, yí huìr jiù néng kàn jiàn nà jiā shāng chǎng.</div>
+              <div class="dialog-arti">Kamu berjalan ke arah kiri, sebentar lagi bisa melihat mal itu. (Cocok dengan gambar rambu kiri A)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reading Part II (14-17) -->
+        <div class="aturan-block">
+          <div class="aturan-block-title">
+            <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">第二部分 Part II (第 14—17 题)</span>
+            <span>选词填空 · Pilih kosakata A–E untuk mengisi bagian rumpang</span>
+          </div>
+
+          <div style="display:flex; justify-content:center; margin-bottom:1rem;">
+            <img src="Image/bab23-wb-reading-p2.png" alt="Reading Part II Halaman 077" style="max-width: 100%; width: 580px; border-radius: 10px; border: 1px solid #cbd5e1;">
+          </div>
+
+          <div class="cloze-option-grid" style="margin-bottom:1rem;">
+            <div class="cloze-pill" onclick="playWord('点', 'diǎn')"><span class="opt-letter">A</span> <span class="opt-hz">点</span> <span class="opt-py">diǎn</span> <span class="opt-trans">memesan (No. 16)</span></div>
+            <div class="cloze-pill" onclick="playWord('手表', 'shǒubiǎo')"><span class="opt-letter">B</span> <span class="opt-hz">手表</span> <span class="opt-py">shǒu biǎo</span> <span class="opt-trans">jam tangan (No. 17)</span></div>
+            <div class="cloze-pill" onclick="playWord('右边', 'yòubian')"><span class="opt-letter">C</span> <span class="opt-hz">右边</span> <span class="opt-py">yòu bian</span> <span class="opt-trans">sebelah kanan (No. 15)</span></div>
+            <div class="cloze-pill" onclick="playWord('饭馆', 'fànguǎn')"><span class="opt-letter">D</span> <span class="opt-hz">饭馆</span> <span class="opt-py">fàn guǎn</span> <span class="opt-trans">restoran (No. 14)</span></div>
+            <div class="cloze-pill" onclick="playWord('完', 'wán')"><span class="opt-letter">E</span> <span class="opt-hz">完</span> <span class="opt-py">wán</span> <span class="opt-trans">selesai (Contoh)</span></div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.75rem;">
+            <div class="cloze-sentence-display" style="margin-bottom:0; background:#f8fafc; border-color:#cbd5e1;" onclick="playWord('题太多了，所以我没做完。', 'Tí tài duō le, suǒyǐ wǒ méi zuòwán.')">
+              <div><span style="font-weight:800; color:#475569; margin-right:0.35rem;">(例)</span><span class="cloze-hz">题太多了，所以我没做（ <span class="cloze-blank-tag">完</span> ）。</span></div>
+              <div class="cloze-py" style="color:#475569;">Tí tài duō le, suǒ yǐ wǒ méi zuò wán.</div>
+              <div class="cloze-arti">Soalnya terlalu banyak, jadi saya tidak menyelesaikannya. · Jawaban: <strong>E. 完</strong></div>
+            </div>
+
+            <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('丈夫跟妻子看完电影就去饭馆吃饭了。', 'Zhàngfu gēn qīzi kànwán diànyǐng jiù qù fànguǎn chīfàn le.')">
+              <div><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">14.</span><span class="cloze-hz">丈夫跟妻子看完电影就去（ <span class="cloze-blank-tag">饭馆</span> ）吃饭了。</span></div>
+              <div class="cloze-py">Zhàng fu gēn qī zi kàn wán diàn yǐng jiù qù fàn guǎn chī fàn le.</div>
+              <div class="cloze-arti">Suami dan istri setelah selesai menonton film langsung pergi makan ke restoran. · Jawaban: <strong>D. 饭馆</strong></div>
+            </div>
+
+            <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('你看看，我右边这个人是不是你的中学同学？', 'Nǐ kànkan, wǒ yòubian zhège rén shì bu shì nǐ de zhōngxué tóngxué?')">
+              <div><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">15.</span><span class="cloze-hz">你看看，我（ <span class="cloze-blank-tag">右边</span> ）这个人是不是你的中学同学？</span></div>
+              <div class="cloze-py">Nǐ kàn kan, wǒ yòu bian zhè ge rén shì bu shì nǐ de zhōng xué tóng xué?</div>
+              <div class="cloze-arti">Coba lihat, orang di sebelah kananku ini teman sekolah menengahmu bukan? · Jawaban: <strong>C. 右边</strong></div>
+            </div>
+
+            <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('我点了一条鱼。好，我看看再要点儿什么。', 'Wǒ diǎn le yì tiáo yú. Hǎo, wǒ kànkan zài yào diǎnr shénme.')">
+              <div><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">16.</span><span class="cloze-hz">我（ <span class="cloze-blank-tag">点</span> ）了一条鱼。 → 好，我看看再要点儿什么。</span></div>
+              <div class="cloze-py">Wǒ diǎn le yì tiáo yú. Hǎo, wǒ kàn kan zài yào diǎnr shén me.</div>
+              <div class="cloze-arti">Wanita: Saya sudah memesan seekor ikan. Pria: Baik, biar kulihat mau tambah pesan apa lagi. · Jawaban: <strong>A. 点</strong></div>
+            </div>
+
+            <div class="cloze-sentence-display" style="margin-bottom:0;" onclick="playWord('你们今天做什么了？我们去新开的商场买了一块手表。', 'Nǐmen jīntiān zuò shénme le? Wǒmen qù xīn kāi de shāngchǎng mǎi le yí kuài shǒubiǎo.')">
+              <div><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">17.</span><span class="cloze-hz">你们今天做什么了？ → 我们去新开的商场买了一块（ <span class="cloze-blank-tag">手表</span> ）。</span></div>
+              <div class="cloze-py">Nǐ men jīn tiān zuò shén me le? Wǒ men qù xīn kāi de shāng chǎng mǎi le yí kuài shǒu biǎo.</div>
+              <div class="cloze-arti">Pria: Kalian hari ini melakukan apa? Wanita: Kami pergi ke mal baru dan membeli sebuah jam tangan. · Jawaban: <strong>B. 手表</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reading Part III (18-21) -->
+        <div class="aturan-block">
+          <div class="aturan-block-title">
+            <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">第三部分 Part III (第 18—21 题)</span>
+            <span>匹配句子 · Pasangkan kalimat pertanyaan dan jawaban A–E</span>
+          </div>
+
+          <div style="display:flex; justify-content:center; margin-bottom:1rem;">
+            <img src="Image/bab23-wb-reading-p3.png" alt="Reading Part III Halaman 078" style="max-width: 100%; width: 580px; border-radius: 10px; border: 1px solid #cbd5e1;">
+          </div>
+
+          <div class="pair-choice-grid" style="margin-bottom:1rem;">
+            <div class="pair-choice-card" onclick="playWord('我觉得比昨天冷。', 'Wǒ juéde bǐ zuótiān lěng.')">
+              <span class="opt-letter">A</span> <span class="opt-hz">我觉得比昨天冷。</span>
+              <div class="opt-py">Wǒ jué de bǐ zuó tiān lěng.</div>
+              <div class="opt-trans">Menurut saya lebih dingin daripada kemarin.</div>
+            </div>
+            <div class="pair-choice-card" onclick="playWord('是啊，网上的东西比超市的便宜。', 'Shì a, wǎngshang de dōngxi bǐ chāoshì de piányi.')">
+              <span class="opt-letter">B</span> <span class="opt-hz">是啊，网上的东西比超市的便宜。</span>
+              <div class="opt-py">Shì a, wǎng shang de dōng xi bǐ chāo shì de pián yi.</div>
+              <div class="opt-trans">Betul, barang online lebih murah daripada di supermarket.</div>
+            </div>
+            <div class="pair-choice-card" onclick="playWord('没事，你来了我们再点菜。', 'Méishì, nǐ lái le wǒmen zài diǎn cài.')">
+              <span class="opt-letter">C</span> <span class="opt-hz">没事，你来了我们再点菜。</span>
+              <div class="opt-py">Méi shì, nǐ lái le wǒ men zài diǎn cài.</div>
+              <div class="opt-trans">Tidak apa-apa, setelah kamu datang kita baru pesan makanan.</div>
+            </div>
+            <div class="pair-choice-card" onclick="playWord('我准备给她唱个歌，歌的名字叫爱你一万年。', 'Wǒ zhǔnbèi gěi tā chàng gè gē, gē de míngzi jiào Ài Nǐ Yíwàn Nián.')">
+              <span class="opt-letter">D</span> <span class="opt-hz">我准备给她唱个歌，歌的名字叫《爱你一万年》。</span>
+              <div class="opt-py">Wǒ zhǔn bèi gěi tā chàng gè gē, gē de míng zi jiào Ài Nǐ Yí wàn Nián.</div>
+              <div class="opt-trans">Saya bersiap menyanyikan lagu untuknya berjudul "Mencintaimu Sepuluh Ribu Tahun".</div>
+            </div>
+            <div class="pair-choice-card" onclick="playWord('他出去了，一会儿就回来。', 'Tā chūqù le, yíhuìr jiù huílái.')">
+              <span class="opt-letter">E</span> <span class="opt-hz">他出去了，一会儿就回来。</span>
+              <div class="opt-py">Tā chū qù le, yí huìr jiù huí lái.</div>
+              <div class="opt-trans">Beliau sedang keluar, sebentar lagi kembali.</div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.75rem;">
+            <div class="pair-sentence-box" style="margin-bottom:0; background:#f8fafc; border-color:#cbd5e1;" onclick="playWord('请问李老师在吗？他出去了，一会儿就回来。', 'Qǐngwèn Lǐ lǎoshī zài ma?')">
+              <div style="margin-bottom:0.45rem;"><span style="font-weight:800; color:#475569; margin-right:0.35rem;">(例)</span><span class="pair-box-hz">请问李老师在吗？ → 他出去了，一会儿就回来。</span></div>
+              <div class="pair-box-py" style="color:#475569;">Qǐng wèn Lǐ lǎo shī zài ma? → Tā chū qù le, yí huìr jiù huí lái.</div>
+              <div class="pair-box-arti">Permisi, apakah Guru Li ada? · Jawaban: <strong>E ✓</strong></div>
+            </div>
+            <div class="pair-sentence-box" style="margin-bottom:0;" onclick="playWord('这些都是在网上买的吗？是啊，网上的东西比超市的便宜。', 'Zhèxiē dōu shì zài wǎngshang mǎi de ma?')">
+              <div style="margin-bottom:0.45rem;"><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">(18)</span><span class="pair-box-hz">这些都是在网上买的吗？ → 是啊，网上的东西比超市的便宜。</span></div>
+              <div class="pair-box-py">Zhè xiē dōu shì zài wǎng shang mǎi de ma? → Shì a, wǎng shang de dōng xi bǐ chāo shì de pián yi.</div>
+              <div class="pair-box-arti">Apakah barang-barang ini semuanya dibeli secara online? · Jawaban: <strong>B ✓</strong></div>
+            </div>
+            <div class="pair-sentence-box" style="margin-bottom:0;" onclick="playWord('今天天气怎么样？我觉得比昨天冷。', 'Jīntiān tiānqì zěnmeyàng?')">
+              <div style="margin-bottom:0.45rem;"><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">(19)</span><span class="pair-box-hz">今天天气怎么样？ → 我觉得比昨天冷。</span></div>
+              <div class="pair-box-py">Jīn tiān tiān qì zěn me yàng? → Wǒ jué de bǐ zuó tiān lěng.</div>
+              <div class="pair-box-arti">Bagaimana cuaca hari ini? · Jawaban: <strong>A ✓</strong></div>
+            </div>
+            <div class="pair-sentence-box" style="margin-bottom:0;" onclick="playWord('不好意思，我一会儿就到。没事，你来了我们再点菜。', 'Bù hǎoyìsi, wǒ yíhuìr jiù dào.')">
+              <div style="margin-bottom:0.45rem;"><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">(20)</span><span class="pair-box-hz">不好意思，我一会儿就到。 → 没事，你来了我们再点菜。</span></div>
+              <div class="pair-box-py">Bù hǎo yì si, wǒ yí huìr jiù dào. → Méi shì, nǐ lái le wǒ men zài diǎn cài.</div>
+              <div class="pair-box-arti">Maaf ya, sebentar lagi saya sampai. · Jawaban: <strong>C ✓</strong></div>
+            </div>
+            <div class="pair-sentence-box" style="margin-bottom:0;" onclick="playWord('今天是我妻子的生日。我准备给她唱个歌，歌的名字叫爱你一万年。', 'Jīntiān shì wǒ qīzi de shēngrì.')">
+              <div style="margin-bottom:0.45rem;"><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">(21)</span><span class="pair-box-hz">今天是我妻子的生日。 → 我准备给她唱个歌，歌的名字叫《爱你一万年》。</span></div>
+              <div class="pair-box-py">Jīn tiān shì wǒ qī zi de shēng rì. → Wǒ zhǔn bèi gěi tā chàng gè gē, gē de míng zi jiào Ài Nǐ Yí wàn Nián.</div>
+              <div class="pair-box-arti">Hari ini adalah ulang tahun istri saya. · Jawaban: <strong>D ✓</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reading Part IV (22-24) -->
+        <div class="aturan-block">
+          <div class="aturan-block-title">
+            <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">第四部分 Part IV (第 22—24 题)</span>
+            <span>选择正确答案 · Baca teks singkat lalu pilih jawaban benar</span>
+          </div>
+
+          <div style="display:flex; justify-content:center; margin-bottom:1rem;">
+            <img src="Image/bab23-wb-reading-p4.png" alt="Reading Part IV Halaman 079" style="max-width: 100%; width: 580px; border-radius: 10px; border: 1px solid #cbd5e1;">
+          </div>
+
+          <div class="matching-list" style="margin-top:0;">
+            <!-- Contoh -->
+            <div class="matching-item" style="background:#f8fafc;">
+              <div class="matching-header">
+                <span class="matching-num" style="background:#64748b;">例</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('我爱跳舞，但跳得不太好。他？', 'Wǒ ài tiàowǔ, dàn tiào de bú tài hǎo.')">
+                  <div class="dialog-hz" style="font-size:1.05rem;">我爱跳舞，但跳得不太好。 ★ 他：</div>
+                  <div class="dialog-py">Wǒ ài tiào wǔ, dàn tiào de bú tài hǎo. ★ Tā:</div>
+                  <div class="dialog-arti">Saya suka menari, tetapi menari saya kurang bagus.</div>
+                </div>
+              </div>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option-btn" onclick="playWord('下课了', 'xiàkè le')"><span class="opt-letter">A</span> <span class="opt-hz">下课了</span> <span class="opt-py">xià kè le</span></button>
+                <button type="button" class="quiz-option-btn correct" onclick="playWord('喜欢跳舞', 'xǐhuan tiàowǔ')"><span class="opt-letter">B</span> <span class="opt-hz">喜欢跳舞</span> <span class="opt-py">xǐ huan tiào wǔ</span> <span class="quiz-check">✓</span></button>
+                <button type="button" class="quiz-option-btn" onclick="playWord('是小学生', 'shì xiǎoxuéshēng')"><span class="opt-letter">C</span> <span class="opt-hz">是小学生</span> <span class="opt-py">shì xiǎo xué shēng</span></button>
+              </div>
+            </div>
+
+            <!-- Soal 22 -->
+            <div class="matching-item">
+              <div class="matching-header">
+                <span class="matching-num">22</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('这几天天气都很冷，今天比昨天更冷。但是爸爸还是早早地叫我起床，让我跟他一起去跑步。爸爸早早叫他起床去做什么？', '')">
+                  <div class="dialog-hz" style="font-size:1.05rem;">这几天天气都很冷，今天比昨天更冷。但是爸爸还是早早地叫我起床，让我跟他一起去跑步。 ★ 爸爸早早叫他起床去做什么？</div>
+                  <div class="dialog-py">Zhè jǐ tiān tiān qì dōu hěn lěng, jīn tiān bǐ zuó tiān gèng lěng. Dàn shì bà ba hái shi zǎo zǎo de jiào wǒ qǐ chuáng, ràng wǒ gēn tā yì qǐ qù pǎo bù. ★ Bà ba zǎo zǎo jiào tā qǐ chuáng qù zuò shén me?</div>
+                  <div class="dialog-arti">Belakangan cuaca dingin dan hari ini lebih dingin lagi, tetapi ayah tetap membangunkannya pagi-pagi untuk ikut pergi berlari (去跑步).</div>
+                </div>
+              </div>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option-btn" onclick="playWord('看病', 'kànbìng')"><span class="opt-letter">A</span> <span class="opt-hz">看病</span> <span class="opt-py">kàn bìng</span></button>
+                <button type="button" class="quiz-option-btn correct" onclick="playWord('跑步', 'pǎobù')"><span class="opt-letter">B</span> <span class="opt-hz">跑步</span> <span class="opt-py">pǎo bù</span> <span class="quiz-check">✓</span></button>
+                <button type="button" class="quiz-option-btn" onclick="playWord('吃早饭', 'chī zǎofàn')"><span class="opt-letter">C</span> <span class="opt-hz">吃早饭</span> <span class="opt-py">chī zǎo fàn</span></button>
+              </div>
+            </div>
+
+            <!-- Soal 23 -->
+            <div class="matching-item">
+              <div class="matching-header">
+                <span class="matching-num">23</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('今天我是坐出租车去的公司，一个人坐在车上玩玩手机、听听歌，很快就到了。但是不能每天都坐出租车，因为坐出租车比坐公共汽车贵。他觉得坐出租车怎么样？', '')">
+                  <div class="dialog-hz" style="font-size:1.05rem;">今天我是坐出租车去的公司，一个人坐在车上玩玩手机、听听歌，很快就到了。但是不能每天都坐出租车，因为坐出租车比坐公共汽车贵。 ★ 他觉得坐出租车怎么样？</div>
+                  <div class="dialog-py">Jīn tiān wǒ shì zuò chū zū chē qù de gōng sī, yí gè rén zuò zài chē shang wán wan shǒu jī, tīng ting gē, hěn kuài jiù dào le. Dàn shì bù néng měi tiān dōu zuò chū zū chē, yīn wèi zuò chū zū chē bǐ zuò gōng jiāo chē guì. ★ Tā jué de zuò chū zū chē zěn me yàng?</div>
+                  <div class="dialog-arti">Hari ini naik taksi ke kantor memang cepat, tapi tidak bisa setiap hari karena naik taksi lebih mahal (比坐公共汽车贵) daripada bus.</div>
+                </div>
+              </div>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option-btn correct" onclick="playWord('很贵', 'hěn guì')"><span class="opt-letter">A</span> <span class="opt-hz">很贵</span> <span class="opt-py">hěn guì</span> <span class="quiz-check">✓</span></button>
+                <button type="button" class="quiz-option-btn" onclick="playWord('没意思', 'méi yìsi')"><span class="opt-letter">B</span> <span class="opt-hz">没意思</span> <span class="opt-py">méi yì si</span></button>
+                <button type="button" class="quiz-option-btn" onclick="playWord('不太快', 'bú tài kuài')"><span class="opt-letter">C</span> <span class="opt-hz">不太快</span> <span class="opt-py">bú tài kuài</span></button>
+              </div>
+            </div>
+
+            <!-- Soal 24 -->
+            <div class="matching-item">
+              <div class="matching-header">
+                <span class="matching-num">24</span>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('我喜欢请朋友们来家里吃饭，但是我不会做菜，所以每次我都在网上点好菜，让他们送家里来。鱼啊肉啊什么的都可以点，比自己做的还好吃。朋友来家里吃饭，他会？', '')">
+                  <div class="dialog-hz" style="font-size:1.05rem;">我喜欢请朋友们来家里吃饭，但是我不会做菜，所以每次我都在网上点好菜，让他们送家里来。鱼啊肉啊什么的都可以点，比自己做的还好吃。 ★ 朋友来家里吃饭，他会：</div>
+                  <div class="dialog-py">Wǒ xǐ huan qǐng péng you men lái jiā li chī fàn, dàn shì wǒ bú huì zuò cài, suǒ yǐ měi cì wǒ dōu zài wǎng shang diǎn hǎo cài, ràng tā men sòng jiā li lái. Yú a ròu a shén me de dōu kě yǐ diǎn, bǐ zì jǐ zuò de hái hǎo chī. ★ Péng you lái jiā li chī fàn, tā huì:</div>
+                  <div class="dialog-arti">Dia tidak bisa memasak, jadi setiap mengundang teman makan ke rumah dia selalu memesan makanan secara online (在网上点) untuk diantar ke rumah.</div>
+                </div>
+              </div>
+              <div class="quiz-options">
+                <button type="button" class="quiz-option-btn" onclick="playWord('自己做', 'zìjǐ zuò')"><span class="opt-letter">A</span> <span class="opt-hz">自己做</span> <span class="opt-py">zì jǐ zuò</span></button>
+                <button type="button" class="quiz-option-btn" onclick="playWord('去饭馆买', 'qù fànguǎn mǎi')"><span class="opt-letter">B</span> <span class="opt-hz">去饭馆买</span> <span class="opt-py">qù fàn guǎn mǎi</span></button>
+                <button type="button" class="quiz-option-btn correct" onclick="playWord('在网上点', 'zài wǎngshang diǎn')"><span class="opt-letter">C</span> <span class="opt-hz">在网上点</span> <span class="opt-py">zài wǎng shang diǎn</span> <span class="quiz-check">✓</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════
+         BAGIAN 5: 三、书写 Writing
+    ══════════════════════════════════════════════════ -->
+    <div>
+      <div class="section-title">✍️ 三、书写 · Writing (Bagian I &amp; II)</div>
+      <div class="classroom-box" style="border-left: 5px solid #ea580c;">
+        <div class="classroom-header">
+          <div class="avatar" style="background: linear-gradient(135deg, #ea580c, #c2410c); font-size: 1.15rem; font-weight: 700; color: #fff;">写</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background: #ea580c; color: #fff;">三、书写 · Soal 25–30</div>
+            <div class="classroom-desc">Menyusun aksara dari komponen radikal (25–27) dan menuliskan karakter Hanzi sesuai Pinyin (28–30) (Hal. 080).</div>
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:center; margin-bottom:0.5rem;">
+          <img src="Image/bab23-wb-writing.png" alt="Writing Section Halaman 080" style="max-width: 100%; width: 580px; border-radius: 10px; border: 1px solid #cbd5e1;">
+        </div>
+
+        <!-- Part I: 根据部件组字 -->
+        <div class="aturan-block">
+          <div class="aturan-block-title" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem;">
+            <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+              <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">Part I (第 25—27 题)</span>
+              <span>🧩 根据部件组字 · Susun karakter menggunakan komponen A–D</span>
+            </div>
+            <button type="button" class="audio-btn-pill" style="background:#ea580c; color:#fff; border:none;" onclick="playWord('根据部件组字。', 'Gēnjù bùjiàn zǔzì.')">🔊 Putar Instruksi</button>
+          </div>
+
+          <div class="comp-pill-grid" style="margin-bottom:0.9rem;">
+            <div class="comp-pill" onclick="playWord('火字底', 'huǒzìdǐ')"><strong>A. 灬</strong><br/><span style="font-size:0.74rem; color:#64748b;">Radikal api bawah</span></div>
+            <div class="comp-pill" onclick="playWord('草字头', 'cǎozìtóu')"><strong>B. 艹</strong><br/><span style="font-size:0.74rem; color:#64748b;">Radikal rumput</span></div>
+            <div class="comp-pill" onclick="playWord('食字旁', 'shízìpáng')"><strong>C. 饣</strong><br/><span style="font-size:0.74rem; color:#64748b;">Radikal makanan</span></div>
+            <div class="comp-pill" onclick="playWord('单人旁', 'dānrénpáng')"><strong>D. 亻</strong><br/><span style="font-size:0.74rem; color:#64748b;">Radikal orang</span></div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.65rem;">
+            <div class="match-item-card" style="background:#f8fafc; border-color:#cbd5e1;" onclick="playWord('什么', 'shénme')">
+              <div class="match-left-content">
+                <span class="match-num-badge" style="background:#e2e8f0; color:#334155;">例</span>
+                <div>
+                  <div class="match-hz">什么</div>
+                  <div class="match-py">shén me</div>
+                  <div class="match-arti">apa · gabungan: <strong>D. 亻 + 十 = 什</strong></div>
+                </div>
+              </div>
+              <div class="match-input-slot filled">D ✓</div>
+            </div>
+
+            <div class="match-item-card" style="border-color:#fed7aa;" onclick="playWord('虽然', 'suīrán')">
+              <div class="match-left-content">
+                <span class="match-num-badge">25</span>
+                <div>
+                  <div class="match-hz">虽然</div>
+                  <div class="match-py">suī rán</div>
+                  <div class="match-arti">walaupun · gabungan: <strong>A. 犬 + 灬 = 然</strong></div>
+                </div>
+              </div>
+              <div class="match-input-slot filled">A ✓</div>
+            </div>
+
+            <div class="match-item-card" style="border-color:#fed7aa;" onclick="playWord('花钱', 'huā qián')">
+              <div class="match-left-content">
+                <span class="match-num-badge">26</span>
+                <div>
+                  <div class="match-hz">花钱</div>
+                  <div class="match-py">huā qián</div>
+                  <div class="match-arti">menghabiskan uang · gabungan: <strong>B. 艹 + 化 = 花</strong></div>
+                </div>
+              </div>
+              <div class="match-input-slot filled">B ✓</div>
+            </div>
+
+            <div class="match-item-card" style="border-color:#fed7aa;" onclick="playWord('饭馆', 'fànguǎn')">
+              <div class="match-left-content">
+                <span class="match-num-badge">27</span>
+                <div>
+                  <div class="match-hz">饭馆</div>
+                  <div class="match-py">fàn guǎn</div>
+                  <div class="match-arti">restoran · gabungan: <strong>C. 饣 + 反 = 饭</strong></div>
+                </div>
+              </div>
+              <div class="match-input-slot filled">C ✓</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part II: 根据拼音写汉字 -->
+        <div class="aturan-block">
+          <div class="aturan-block-title" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem;">
+            <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+              <span class="aturan-block-badge" style="background:#ffedd5; color:#c2410c;">Part II (第 28—30 题)</span>
+              <span>✍️ 根据拼音写汉字 · Write the Chinese character for each Pinyin</span>
+            </div>
+            <button type="button" class="audio-btn-pill" style="background:#ea580c; color:#fff; border:none;" onclick="playWord('根据拼音写汉字。', 'Gēnjù pīnyīn xiě Hànzì.')">🔊 Putar Instruksi</button>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:0.75rem; margin-top:0.75rem;">
+            <!-- 例如 -->
+            <div class="cloze-sentence-display" style="background:#f8fafc; border-color:#cbd5e1;" onclick="playWord('你想喝茶还是喝咖啡？', 'Nǐ xiǎng hē chá hái shì hē kāfēi?')">
+              <div><span style="font-weight:800; color:#475569; margin-right:0.35rem;">(例)</span><span class="cloze-hz">你想喝茶还（ <span class="cloze-blank-tag">是</span> ）喝咖啡？</span></div>
+              <div class="cloze-py" style="color:#475569;">Nǐ xiǎng hē chá hái shì hē kā fēi?</div>
+              <div class="cloze-arti">Kamu ingin minum teh atau minum kopi? · Kunci: <strong>是 (shì)</strong></div>
+            </div>
+
+            <!-- 28 -->
+            <div class="cloze-sentence-display" style="background:#fff7ed; border-color:#fed7aa;" onclick="playWord('小王坐在小红的左边。', 'Xiǎo Wáng zuò zài Xiǎohóng de zuǒbian.')">
+              <div><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">28.</span><span class="cloze-hz">小王坐在小红的左（ <span class="cloze-blank-tag">边</span> ）。</span></div>
+              <div class="cloze-py">Xiǎo Wáng zuò zài Xiǎo hóng de zuǒ bian.</div>
+              <div class="cloze-arti">Xiao Wang duduk di sebelah kiri Xiaohong. · Kunci: <strong>边 (bian → 左边)</strong></div>
+            </div>
+
+            <!-- 29 -->
+            <div class="cloze-sentence-display" style="background:#fff7ed; border-color:#fed7aa;" onclick="playWord('今天他们点了很多菜。', 'Jīntiān tāmen diǎn le hěn duō cài.')">
+              <div><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">29.</span><span class="cloze-hz">今天他们（ <span class="cloze-blank-tag">点</span> ）了很多菜。</span></div>
+              <div class="cloze-py">Jīn tiān tā men diǎn le hěn duō cài.</div>
+              <div class="cloze-arti">Hari ini mereka memesan sangat banyak hidangan. · Kunci: <strong>点 (diǎn)</strong></div>
+            </div>
+
+            <!-- 30 -->
+            <div class="cloze-sentence-display" style="background:#fff7ed; border-color:#fed7aa;" onclick="playWord('红色的衣服比黑色的贵。', 'Hóngsè de yīfu bǐ hēisè de guì.')">
+              <div><span style="font-weight:800; color:#c2410c; margin-right:0.35rem;">30.</span><span class="cloze-hz">红色的衣服（ <span class="cloze-blank-tag">比</span> ）黑色的贵。</span></div>
+              <div class="cloze-py">Hóng sè de yī fu bǐ hēi sè de guì.</div>
+              <div class="cloze-arti">Baju berwarna merah lebih mahal daripada yang berwarna hitam. · Kunci: <strong>比 (bǐ)</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ══ FLOATING DIALOG TOOLBAR ══ -->
+  <div class="dialog-toolbar">
+    <div class="toolbar-title">
+      <span class="icon">⚙️</span>
+      <span>Bantuan:</span>
+    </div>
+    <div class="toolbar-buttons">
+      <button id="btnPinyin" class="toggle-switch-btn active" onclick="togglePinyin()" title="Tampilkan / Sembunyikan Pinyin">🔤</button>
+      <button id="btnArti" class="toggle-switch-btn active" onclick="toggleArti()" title="Tampilkan / Sembunyikan Arti Kalimat">🇮🇩</button>
+      <button id="btnVocab" class="toggle-switch-btn active" onclick="toggleVocab()" title="Tampilkan / Sembunyikan Pembahasan">📖</button>
+      <button id="btnColor" class="toggle-switch-btn" onclick="toggleColor()" title="Warna-warni Hanzi &amp; Pinyin">🎨</button>
+    </div>
+  </div>
+
+  <script>
+    const COLOR_PALETTE = [
+      '#e11d48', '#16a34a', '#2563eb', '#ea580c', '#7c3aed',
+      '#0891b2', '#c026d3', '#ca8a04', '#0d9488', '#059669',
+      '#d97706', '#db2777', '#0284c7', '#9333ea', '#65a30d'
+    ];
+
+    const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+    const _VOWEL_LOOK = '(?![aāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv])';
+    const _NG = 'ng' + _VOWEL_LOOK;
+    const _N  = 'n' + _VOWEL_LOOK;
+    const _R  = 'r' + _VOWEL_LOOK;
+    const _finals = [
+      _I+_A+_NG, _I+_O+_NG, _U+_A+_NG, _U+_E+_NG,
+      _I+_A+_N, _I+_A+_O, _I+_NG, _U+_A+'i', _U+_A+_N, _U+_E+_N,
+      _A+_NG, _E+_NG, _O+_NG,
+      _A+'i', _E+'i', _A+_O, _O+_U, _A+_N, _E+_N,
+      _I+_A, _I+_E, _I+_N, _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+_N,
+      '[üÜv]'+_E, _E+_R,
+      _A, _O, _E, _I, _U, _V
+    ].join('|');
+    const PINYIN_SYLL_RE = new RegExp(
+      '^(?:zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?(?:' + _finals + ')(?:' + _R + ')?',
+      'i'
+    );
+
+    function isHanziChar(ch) {
+      return /[\u3007\u4e00-\u9fa5]/.test(ch);
+    }
+
+    function colorizePair(hanziText, pinyinText) {
+      if (!hanziText || !pinyinText) return { hanzi: hanziText, pinyin: pinyinText };
+
+      const units = [];
+      let remHz = hanziText;
+      while (remHz.length > 0) {
+        const tagMatch = remHz.match(/^<[^>]+>/);
+        if (tagMatch) {
+          units.push({ text: tagMatch[0], isTag: true });
+          remHz = remHz.substring(tagMatch[0].length);
+          continue;
+        }
+        const ch = remHz[0];
+        if (isHanziChar(ch)) {
+          units.push({ text: ch, isHz: true });
+        } else {
+          units.push({ text: ch, isPunct: true });
+        }
+        remHz = remHz.substring(1);
+      }
+
+      const contentUnits = units.filter(u => u.isHz);
+      let prevColor = null;
+      for (let i = 0; i < contentUnits.length; i++) {
+        let candidate = COLOR_PALETTE[i % COLOR_PALETTE.length];
+        let offset = 0;
+        while (candidate === prevColor && offset < COLOR_PALETTE.length) {
+          offset++;
+          candidate = COLOR_PALETTE[(i + offset) % COLOR_PALETTE.length];
+        }
+        contentUnits[i].color = candidate;
+        prevColor = candidate;
+      }
+
+      let outHz = '';
+      for (const u of units) {
+        if (u.isTag || u.isPunct) {
+          outHz += u.text;
+        } else {
+          outHz += `<span style="color:${u.color};font-weight:700;">${u.text}</span>`;
+        }
+      }
+
+      let outPy = '';
+      let pyIdx = 0;
+      for (let k = 0; k < pinyinText.length; k++) {
+        const rem = pinyinText.substring(k);
+        const tagMatch = rem.match(/^<[^>]+>/);
+        if (tagMatch) {
+          outPy += tagMatch[0];
+          k += tagMatch[0].length - 1;
+          continue;
+        }
+        const ch = pinyinText[k];
+        if (/[a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv]/i.test(ch)) {
+          const sylMatch = rem.match(PINYIN_SYLL_RE);
+          if (sylMatch) {
+            const syl = sylMatch[0];
+            const isErhua = /r$/i.test(syl) &&
+                            !/^[eēéěè]r$/i.test(syl) &&
+                            pyIdx + 1 < contentUnits.length &&
+                            contentUnits[pyIdx + 1].text === '儿';
+            if (isErhua) {
+              const c1 = contentUnits[pyIdx].color;
+              const c2 = contentUnits[pyIdx + 1].color;
+              outPy += `<span style="color:${c1};font-weight:700;">${syl.slice(0, -1)}</span><span style="color:${c2};font-weight:700;">r</span>`;
+              k += syl.length - 1;
+              pyIdx += 2;
+            } else {
+              let color = '#c2410c';
+              if (pyIdx < contentUnits.length) {
+                color = contentUnits[pyIdx].color;
+              } else if (contentUnits.length > 0) {
+                color = contentUnits[contentUnits.length - 1].color;
+              }
+              outPy += `<span style="color:${color};font-weight:700;">${syl}</span>`;
+              k += syl.length - 1;
+              pyIdx++;
+            }
+          } else {
+            outPy += ch;
+          }
+        } else {
+          outPy += ch;
+        }
+      }
+
+      return { hanzi: outHz, pinyin: outPy };
+    }
+
+    function stripColorSpans(html) {
+      return html.replace(/<span\b[^>]*style\s*=\s*["'][^"']*color\s*:[^"']*["'][^>]*>([\s\S]*?)<\/span>/gi, '$1');
+    }
+
+    function saveOrigHtml(el) {
+      if (el && el.dataset.origHtml === undefined) {
+        el.dataset.origHtml = stripColorSpans(el.innerHTML);
+      }
+    }
+
+    function applyColors() {
+      document.querySelectorAll('.word-card').forEach(card => {
+        const hzEl = card.querySelector('.word-char');
+        const pyEl = card.querySelector('.word-pinyin');
+        if (!hzEl || !pyEl) return;
+        saveOrigHtml(hzEl);
+        saveOrigHtml(pyEl);
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+
+      document.querySelectorAll('.match-item-card').forEach(card => {
+        const hzEl = card.querySelector('.match-hz');
+        const pyEl = card.querySelector('.match-py');
+        if (!hzEl || !pyEl) return;
+        saveOrigHtml(hzEl);
+        saveOrigHtml(pyEl);
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+
+      document.querySelectorAll('.match-choice').forEach(choice => {
+        const hzEl = choice.querySelector('.match-hz');
+        const pyEl = choice.querySelector('.match-py');
+        if (!hzEl || !pyEl) return;
+        saveOrigHtml(hzEl);
+        saveOrigHtml(pyEl);
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+
+      document.querySelectorAll('.dialog-line-row').forEach(row => {
+        const hzEl = row.querySelector('.dialog-hz');
+        const pyEl = row.querySelector('.dialog-py');
+        if (!hzEl || !pyEl) return;
+        saveOrigHtml(hzEl);
+        saveOrigHtml(pyEl);
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+
+      document.querySelectorAll('.reading-pic-card').forEach(card => {
+        const hzEl = card.querySelector('.reading-pic-hz');
+        const pyEl = card.querySelector('.reading-pic-py');
+        if (!hzEl || !pyEl) return;
+        saveOrigHtml(hzEl);
+        saveOrigHtml(pyEl);
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+
+      document.querySelectorAll('.pair-choice-card, .cloze-pill, .quiz-option-btn').forEach(card => {
+        const hzEl = card.querySelector('.opt-hz');
+        const pyEl = card.querySelector('.opt-py');
+        if (!hzEl || !pyEl) return;
+        saveOrigHtml(hzEl);
+        saveOrigHtml(pyEl);
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+
+      document.querySelectorAll('.pair-sentence-box').forEach(box => {
+        const hzEl = box.querySelector('.pair-box-hz');
+        const pyEl = box.querySelector('.pair-box-py');
+        if (!hzEl || !pyEl) return;
+        saveOrigHtml(hzEl);
+        saveOrigHtml(pyEl);
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+
+      document.querySelectorAll('.cloze-sentence-display').forEach(box => {
+        const hzEl = box.querySelector('.cloze-hz');
+        const pyEl = box.querySelector('.cloze-py');
+        if (!hzEl || !pyEl) return;
+        saveOrigHtml(hzEl);
+        saveOrigHtml(pyEl);
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+
+      document.querySelectorAll('.color-pair').forEach(pair => {
+        const hzEl = pair.querySelector('.color-hz');
+        const pyEl = pair.querySelector('.color-py');
+        if (!hzEl || !pyEl) return;
+        saveOrigHtml(hzEl);
+        saveOrigHtml(pyEl);
+        const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml);
+        hzEl.innerHTML = res.hanzi;
+        pyEl.innerHTML = res.pinyin;
+      });
+    }
+
+    function removeColors() {
+      const selector = '.word-char, .word-pinyin, .match-hz, .match-py, .dialog-hz, .dialog-py, .reading-pic-hz, .reading-pic-py, .opt-hz, .opt-py, .pair-box-hz, .pair-box-py, .cloze-hz, .cloze-py, .color-hz, .color-py';
+      document.querySelectorAll(selector).forEach(el => {
+        saveOrigHtml(el);
+        el.innerHTML = el.dataset.origHtml;
+        el.style.color = '';
+        el.style.fontWeight = '';
+      });
+    }
+
+    function updateToggleUI() {
+      const s = cl => document.body.classList.contains(cl);
+      const set = (id, cls) => {
+        const b = document.getElementById(id);
+        if (!b) return;
+        b.classList.toggle('active', s(cls));
+      };
+      set('btnPinyin', 'show-pinyin');
+      set('btnArti', 'show-arti');
+      set('btnVocab', 'show-vocab');
+      set('btnColor', 'show-color');
+    }
+
+    function togglePinyin() {
+      document.body.classList.toggle('show-pinyin');
+      localStorage.setItem('wb23_show_pinyin', document.body.classList.contains('show-pinyin') ? '1' : '0');
+      updateToggleUI();
+    }
+
+    function toggleArti() {
+      document.body.classList.toggle('show-arti');
+      localStorage.setItem('wb23_show_arti', document.body.classList.contains('show-arti') ? '1' : '0');
+      updateToggleUI();
+    }
+
+    function toggleVocab() {
+      const anchor = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 3);
+      const viewportOffset = anchor ? anchor.getBoundingClientRect().top : 0;
+      document.body.classList.toggle('show-vocab');
+      localStorage.setItem('wb23_show_vocab', document.body.classList.contains('show-vocab') ? '1' : '0');
+      updateToggleUI();
+      if (anchor) {
+        const docOffsetAfter = anchor.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({ top: docOffsetAfter - viewportOffset, behavior: 'instant' });
+      }
+    }
+
+    function toggleColor() {
+      document.body.classList.toggle('show-color');
+      const on = document.body.classList.contains('show-color');
+      localStorage.setItem('wb23_show_color', on ? '1' : '0');
+      on ? applyColors() : removeColors();
+      updateToggleUI();
+    }
+
+    function clearTianzige(btn) {
+      const wrap = btn.closest('.tianzige-pad-wrap');
+      const canvas = wrap && wrap.querySelector('.tianzige-canvas');
+      if (canvas) {
+        const ctx = canvas.getContext('2d');
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+
+    function toggleGhost(btn) {
+      const wrap = btn.closest('.tianzige-pad-wrap');
+      const ghost = wrap && wrap.querySelector('.tianzige-ghost');
+      if (!ghost) return;
+      const hidden = ghost.style.opacity === '0';
+      ghost.style.opacity = hidden ? '' : '0';
+      btn.textContent = hidden ? '👁️ Sembunyikan Panduan' : '👁️ Tampilkan Panduan';
+    }
+
+    function initTianzigePads() {
+      document.querySelectorAll('.tianzige-canvas').forEach(canvas => {
+        const ctx = canvas.getContext('2d');
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = 10;
+        ctx.strokeStyle = '#0f172a';
+        let drawing = false;
+
+        const getPos = (e) => {
+          const rect = canvas.getBoundingClientRect();
+          const pt = e.touches ? e.touches[0] : e;
+          return {
+            x: (pt.clientX - rect.left) * (canvas.width / rect.width),
+            y: (pt.clientY - rect.top) * (canvas.height / rect.height)
+          };
+        };
+        const start = (e) => {
+          e.preventDefault();
+          drawing = true;
+          const p = getPos(e);
+          ctx.beginPath();
+          ctx.moveTo(p.x, p.y);
+        };
+        const move = (e) => {
+          if (!drawing) return;
+          e.preventDefault();
+          const p = getPos(e);
+          ctx.lineTo(p.x, p.y);
+          ctx.stroke();
+        };
+        const stop = () => { drawing = false; };
+
+        canvas.addEventListener('pointerdown', start);
+        canvas.addEventListener('pointermove', move);
+        window.addEventListener('pointerup', stop);
+        canvas.addEventListener('pointercancel', stop);
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      initTianzigePads();
+      if (localStorage.getItem('wb23_show_pinyin') === '0') document.body.classList.remove('show-pinyin');
+      if (localStorage.getItem('wb23_show_arti') === '0') document.body.classList.remove('show-arti');
+      if (localStorage.getItem('wb23_show_vocab') === '0') document.body.classList.remove('show-vocab');
+      if (localStorage.getItem('wb23_show_color') === '1') {
+        document.body.classList.add('show-color');
+        applyColors();
+      } else {
+        removeColors();
+      }
+      updateToggleUI();
+    });
+
+    // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+    let chineseVoice = null;
+    function getChineseVoice() {
+      if (!('speechSynthesis' in window)) return null;
+      if (chineseVoice) return chineseVoice;
+      const voices = window.speechSynthesis.getVoices();
+      const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+      chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                  || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                  || voices.find(v => isMainland(v))
+                  || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+      return chineseVoice;
+    }
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = () => {
+        chineseVoice = null;
+        getChineseVoice();
+      };
+    }
+
+    function playWord(hanzi, pinyin) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const textToSpeak = hanzi || pinyin;
+      if (!textToSpeak) return;
+      const u = new SpeechSynthesisUtterance(textToSpeak);
+      u.lang = 'zh-CN';
+      u.rate = 0.78;
+      const v = getChineseVoice();
+      if (v) u.voice = v;
+      window.speechSynthesis.speak(u);
+    }
+
+    function playPinyin(text) {
+      playWord(text, text);
+    }
+  </script>
+</body>
+</html>

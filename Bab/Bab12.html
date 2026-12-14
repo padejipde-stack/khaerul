@@ -736,7 +736,7 @@
         </div>
 
         <!-- Penjelasan Judul & Pengantar -->
-        <div style="background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); border: 1px solid #bae6fd; border-radius: 12px; padding: 1.2rem;">
+        <div style="background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); border: 1px solid #bae6fd; border-radius: 12px; padding: 1.2rem; cursor: pointer;" onclick="playWord('昨天下雪了', 'Zuótiān xià xuě le.')" title="Klik dengar judul Bab 12">
           <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem;">
             <span style="background: #c2410c; color: #fff; font-size: 0.85rem; font-weight: 700; padding: 0.2rem 0.7rem; border-radius: 20px;">Judul Bab 12</span>
             <h3 style="margin: 0; font-size: 1.2rem; font-weight: 700;">
@@ -746,10 +746,16 @@
               </span>
             </h3>
           </div>
-          <p style="margin: 0; font-size: 0.95rem; color: #334155; line-height: 1.6;">
+          <div style="margin: 0; font-size: 0.95rem; color: #334155; line-height: 1.6;">
             <div class="bubble-arti" style="margin-top:0; padding-top:0; border-top:none; margin-bottom:0.3rem; font-size:0.95rem; color:#334155;"><strong>Arti:</strong> "Kemarin turun salju / It snowed yesterday."</div>
-            Kosakata <strong><span style="color:#2563eb; font-weight:700;">昨</span><span style="color:#ea580c; font-weight:700;">天</span></strong> <span class="obj-py"><span style="color:#2563eb; font-weight:600;">zuó</span><span style="color:#ea580c; font-weight:600;">tiān</span></span> berarti kemarin, kata <strong><span style="color:#16a34a; font-weight:700;">下</span></strong> <span class="obj-py"><span style="color:#16a34a; font-weight:600;">xià</span></span> berarti turun / bawah (kebalikan dari <span class="color-pair"><strong class="obj-hz">上</strong> <span class="obj-py">shàng</span></span> = atas/naik), kata <strong><span style="color:#0284c7; font-weight:700;">雪</span></strong> <span class="obj-py"><span style="color:#0284c7; font-weight:600;">xuě</span></span> adalah salju, dan <strong><span style="color:#d97706; font-weight:700;">了</span></strong> <span class="obj-py"><span style="color:#d97706; font-weight:600;">le</span></span> adalah partikel penanda perubahan kondisi atau peristiwa yang telah terjadi.
-          </p>
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem 0.8rem; align-items:center;">
+              <strong class="opt-arti">💡 Bedah Kata Judul:</strong>
+              <span style="cursor:pointer;" onclick="event.stopPropagation(); playWord('昨天','zuótiān')"><strong><span style="color:#2563eb; font-weight:700;">昨</span><span style="color:#ea580c; font-weight:700;">天</span></strong> <span class="obj-py"><span style="color:#2563eb; font-weight:600;">zuó</span><span style="color:#ea580c; font-weight:600;">tiān</span></span> <span class="opt-arti">= kemarin</span></span>
+              <span style="cursor:pointer;" onclick="event.stopPropagation(); playWord('下','xià')"><strong><span style="color:#16a34a; font-weight:700;">下</span></strong> <span class="obj-py"><span style="color:#16a34a; font-weight:600;">xià</span></span> <span class="opt-arti">= turun / bawah (kebalikan dari <span class="color-pair"><strong class="obj-hz">上</strong> <span class="obj-py">shàng</span></span>)</span></span>
+              <span style="cursor:pointer;" onclick="event.stopPropagation(); playWord('雪','xuě')"><strong><span style="color:#0284c7; font-weight:700;">雪</span></strong> <span class="obj-py"><span style="color:#0284c7; font-weight:600;">xuě</span></span> <span class="opt-arti">= salju</span></span>
+              <span style="cursor:pointer;" onclick="event.stopPropagation(); playWord('了','le')"><strong><span style="color:#d97706; font-weight:700;">了</span></strong> <span class="obj-py"><span style="color:#d97706; font-weight:600;">le</span></span> <span class="opt-arti">= partikel penanda perubahan kondisi / telah terjadi</span></span>
+            </div>
+          </div>
         </div>
 
         <!-- Catatan Kunci Perubahan & Penggunaan 了 -->
@@ -860,43 +866,43 @@
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">1</span> Gambar Payung di Tengah Hujan</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> A. <strong><span style="color:#2563eb;">下</span><span style="color:#ea580c;">雨</span></strong> <em>(<span style="color:#2563eb;">xià</span> <span style="color:#ea580c;">yǔ</span> = turun hujan)</em></p>
-              <p><strong>Penjelasan:</strong> Menampilkan butiran air hujan yang turun membasahi payung transparan.</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> A. <strong><span style="color:#2563eb;">下</span><span style="color:#ea580c;">雨</span></strong> <span class="inline-py"><span style="color:#2563eb;">xià</span> <span style="color:#ea580c;">yǔ</span></span> <span class="opt-arti">= turun hujan</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Menampilkan butiran air hujan yang turun membasahi payung transparan.</p>
             </div>
           </div>
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">2</span> Gambar Orang Menggigil Kedinginan</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> B. <strong><span style="color:#0891b2;">冷</span></strong> <em>(<span style="color:#0891b2;">lěng</span> = dingin)</em></p>
-              <p><strong>Penjelasan:</strong> Seseorang mengenakan jaket tebal dan bersedekap menahan hawa dingin.</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> B. <strong><span style="color:#0891b2;">冷</span></strong> <span class="inline-py"><span style="color:#0891b2;">lěng</span></span> <span class="opt-arti">= dingin</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Seseorang mengenakan jaket tebal dan bersedekap menahan hawa dingin.</p>
             </div>
           </div>
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">3</span> Gambar Orang Terbaring Sakit di Tempat Tidur</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> C. <strong><span style="color:#16a34a;">生</span><span style="color:#9333ea;">病</span></strong> <em>(<span style="color:#16a34a;">shēng</span> <span style="color:#9333ea;">bìng</span> = sakit)</em></p>
-              <p><strong>Penjelasan:</strong> Pasien yang sedang berbaring lemas dengan kantung es/kompres penurun demam di sampingnya.</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> C. <strong><span style="color:#16a34a;">生</span><span style="color:#9333ea;">病</span></strong> <span class="inline-py"><span style="color:#16a34a;">shēng</span> <span style="color:#9333ea;">bìng</span></span> <span class="opt-arti">= sakit</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Pasien yang sedang berbaring lemas dengan kantung es/kompres penurun demam di sampingnya.</p>
             </div>
           </div>
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">4</span> Gambar Pasien Konsultasi dengan Dokter</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> D. <strong><span style="color:#d97706;">看</span><span style="color:#9333ea;">病</span></strong> <em>(<span style="color:#d97706;">kàn</span> <span style="color:#9333ea;">bìng</span> = berobat / berkonsultasi ke dokter)</em></p>
-              <p><strong>Penjelasan:</strong> Pasien yang duduk di ruang praktik sedang berkonsultasi mengenai keluhan kesehatannya kepada dokter berpakaian medis putih.</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> D. <strong><span style="color:#d97706;">看</span><span style="color:#9333ea;">病</span></strong> <span class="inline-py"><span style="color:#d97706;">kàn</span> <span style="color:#9333ea;">bìng</span></span> <span class="opt-arti">= berobat / berkonsultasi ke dokter</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Pasien yang duduk di ruang praktik sedang berkonsultasi mengenai keluhan kesehatannya kepada dokter berpakaian medis putih.</p>
             </div>
           </div>
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">5</span> Gambar Pemandangan Jembatan &amp; Pohon Bersalju</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> E. <strong><span style="color:#0284c7;">雪</span></strong> <em>(<span style="color:#0284c7;">xuě</span> = salju)</em></p>
-              <p><strong>Penjelasan:</strong> Lanskap jembatan kayu dan rumah yang terselimuti butiran salju putih tebal (昨天下雪了).</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> E. <strong><span style="color:#0284c7;">雪</span></strong> <span class="inline-py"><span style="color:#0284c7;">xuě</span></span> <span class="opt-arti">= salju</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Lanskap jembatan kayu dan rumah yang terselimuti butiran salju putih tebal (昨天下雪了).</p>
             </div>
           </div>
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">6</span> Gambar Percikan Air di Dalam Gelas</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> F. <strong><span style="color:#2563eb;">水</span></strong> <em>(<span style="color:#2563eb;">shuǐ</span> = air)</em></p>
-              <p><strong>Penjelasan:</strong> Segelas air minum bersih dengan percikan segar yang disarankan banyak diminum saat cuaca dingin atau kurang sehat (多喝水).</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> F. <strong><span style="color:#2563eb;">水</span></strong> <span class="inline-py"><span style="color:#2563eb;">shuǐ</span></span> <span class="opt-arti">= air</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Segelas air minum bersih dengan percikan segar yang disarankan banyak diminum saat cuaca dingin atau kurang sehat (多喝水).</p>
             </div>
           </div>
         </div>

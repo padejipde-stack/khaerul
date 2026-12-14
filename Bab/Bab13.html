@@ -702,7 +702,7 @@
         </div>
 
         <!-- Penjelasan Judul & Pengantar -->
-        <div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border: 1px solid #86efac; border-radius: 12px; padding: 1.2rem; cursor: pointer;" onclick="playPinyin('Qǐng gěi wǒ yì bēi chá.')" title="Klik dengar judul Bab 13">
+        <div style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border: 1px solid #86efac; border-radius: 12px; padding: 1.2rem; cursor: pointer;" onclick="playWord('请给我一杯茶', 'Qǐng gěi wǒ yì bēi chá.')" title="Klik dengar judul Bab 13">
           <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem; flex-wrap: wrap;">
             <span style="background: #15803d; color: #fff; font-size: 0.85rem; font-weight: 700; padding: 0.2rem 0.7rem; border-radius: 20px;">Judul Bab 13</span>
             <h3 style="margin: 0; font-size: 1.2rem; font-weight: 700;">
@@ -712,15 +712,20 @@
               </span>
             </h3>
           </div>
-          <p style="margin: 0; font-size: 0.95rem; color: #334155; line-height: 1.6;">
-            <div class="bubble-arti" style="margin-top:0; padding-top:0; border-top:none; margin-bottom:0.3rem; font-size:0.95rem; color:#334155;"><strong>Arti:</strong> "I'll have a cup of tea, please." / "Tolong beri saya secangkir teh."</div>
-            Kalimat ini adalah ungkapan sopan saat memesan minuman atau meminta sesuatu:
-            <strong><span style="color:#e11d48; font-weight:700;">请</span></strong> (<span style="color:#e11d48; font-weight:600;">qǐng</span> = tolong / silakan),
-            <strong><span style="color:#2563eb; font-weight:700;">给</span></strong> (<span style="color:#2563eb; font-weight:600;">gěi</span> = memberi),
-            <strong><span style="color:#16a34a; font-weight:700;">我</span></strong> (<span style="color:#16a34a; font-weight:600;">wǒ</span> = saya),
-            <strong><span style="color:#ea580c; font-weight:700;">一</span><span style="color:#7c3aed; font-weight:700;">杯</span></strong> (<span style="color:#ea580c; font-weight:600;">yì</span> <span style="color:#7c3aed; font-weight:600;">bēi</span> = secangkir / segelas), dan
-            <strong><span style="color:#0891b2; font-weight:700;">茶</span></strong> (<span style="color:#0891b2; font-weight:600;">chá</span> = teh).
-          </p>
+          <div style="margin: 0; font-size: 0.95rem; color: #334155; line-height: 1.6;">
+            <div class="bubble-arti" style="margin-top:0; padding-top:0; border-top:none; margin-bottom:0.35rem; font-size:0.95rem; color:#334155;">
+              <strong>Arti:</strong> "I'll have a cup of tea, please." / "Tolong beri saya secangkir teh."<br/>
+              Kalimat ini adalah ungkapan sopan saat memesan minuman atau meminta sesuatu:
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem 0.8rem; align-items:center;">
+              <strong class="opt-arti">💡 Bedah Kata Judul:</strong>
+              <span style="cursor:pointer;" onclick="event.stopPropagation(); playWord('请','qǐng')"><strong><span style="color:#e11d48; font-weight:700;">请</span></strong> <span class="inline-py"><span style="color:#e11d48; font-weight:600;">qǐng</span></span> <span class="opt-arti">= tolong / silakan</span></span>
+              <span style="cursor:pointer;" onclick="event.stopPropagation(); playWord('给','gěi')"><strong><span style="color:#2563eb; font-weight:700;">给</span></strong> <span class="inline-py"><span style="color:#2563eb; font-weight:600;">gěi</span></span> <span class="opt-arti">= memberi</span></span>
+              <span style="cursor:pointer;" onclick="event.stopPropagation(); playWord('我','wǒ')"><strong><span style="color:#16a34a; font-weight:700;">我</span></strong> <span class="inline-py"><span style="color:#16a34a; font-weight:600;">wǒ</span></span> <span class="opt-arti">= saya</span></span>
+              <span style="cursor:pointer;" onclick="event.stopPropagation(); playWord('一杯','yì bēi')"><strong><span style="color:#ea580c; font-weight:700;">一</span><span style="color:#7c3aed; font-weight:700;">杯</span></strong> <span class="inline-py"><span style="color:#ea580c; font-weight:600;">yì</span> <span style="color:#7c3aed; font-weight:600;">bēi</span></span> <span class="opt-arti">= secangkir / segelas</span></span>
+              <span style="cursor:pointer;" onclick="event.stopPropagation(); playWord('茶','chá')"><strong><span style="color:#0891b2; font-weight:700;">茶</span></strong> <span class="inline-py"><span style="color:#0891b2; font-weight:600;">chá</span></span> <span class="opt-arti">= teh</span></span>
+            </div>
+          </div>
         </div>
 
         <!-- Catatan Kunci Pola Kalimat Bab 13 -->
@@ -833,43 +838,43 @@
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">1</span> Gambar Kiri Atas — Dua Tangan Menyerahkan Buku</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> C. <strong><span style="color:#16a34a;">给</span></strong> <em>(<span style="color:#16a34a;">gěi</span> = memberi)</em></p>
-              <p><strong>Penjelasan:</strong> Menampilkan seseorang yang sedang menyerahkan/memberikan sebuah buku kepada orang lain.</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> C. <strong><span style="color:#16a34a;">给</span></strong> <span class="inline-py"><span style="color:#16a34a;">gěi</span></span> <span class="opt-arti">= memberi</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Menampilkan seseorang yang sedang menyerahkan/memberikan sebuah buku kepada orang lain.</p>
             </div>
           </div>
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">2</span> Gambar Tengah Atas — Roti Utuh</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> A. <strong><span style="color:#2563eb;">面</span><span style="color:#ea580c;">包</span></strong> <em>(<span style="color:#2563eb;">miàn</span> <span style="color:#ea580c;">bāo</span> = roti)</em></p>
-              <p><strong>Penjelasan:</strong> Menampilkan sebongkah roti panggang. <strong>Catatan tambahan:</strong> bedakan dengan <strong><span style="color:#7c3aed;">蛋</span><span style="color:#e11d48;">糕</span></strong> <em>(<span style="color:#7c3aed;">dàn</span> <span style="color:#e11d48;">gāo</span>)</em> yang berarti <strong>kue</strong>.</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> A. <strong><span style="color:#2563eb;">面</span><span style="color:#ea580c;">包</span></strong> <span class="inline-py"><span style="color:#2563eb;">miàn</span> <span style="color:#ea580c;">bāo</span></span> <span class="opt-arti">= roti</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Menampilkan sebongkah roti panggang. <strong>Catatan tambahan:</strong> bedakan dengan <strong><span style="color:#7c3aed;">蛋</span><span style="color:#e11d48;">糕</span></strong> <span class="inline-py"><span style="color:#7c3aed;">dàn</span> <span style="color:#e11d48;">gāo</span></span> yang berarti <strong>kue</strong>.</p>
             </div>
           </div>
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">3</span> Gambar Kanan Atas — Pelayan Mempersilakan</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> F. <strong><span style="color:#7c3aed;">请</span></strong> <em>(<span style="color:#7c3aed;">qǐng</span> = silakan / mohon)</em></p>
-              <p><strong>Penjelasan:</strong> Seorang pelayan berpakaian rapi dengan gestur tangan terbuka mempersilakan tamu masuk atau duduk.</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> F. <strong><span style="color:#7c3aed;">请</span></strong> <span class="inline-py"><span style="color:#7c3aed;">qǐng</span></span> <span class="opt-arti">= silakan / mohon</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Seorang pelayan berpakaian rapi dengan gestur tangan terbuka mempersilakan tamu masuk atau duduk.</p>
             </div>
           </div>
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">4</span> Gambar Kiri Bawah — Dua Orang Berbincang</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> B. <strong><span style="color:#0891b2;">说</span></strong> <em>(<span style="color:#0891b2;">shuō</span> = berbicara)</em></p>
-              <p><strong>Penjelasan:</strong> Dua wanita sedang duduk berhadapan dan berkomunikasi / berbicara satu sama lain.</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> B. <strong><span style="color:#0891b2;">说</span></strong> <span class="inline-py"><span style="color:#0891b2;">shuō</span></span> <span class="opt-arti">= berbicara</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Dua wanita sedang duduk berhadapan dan berkomunikasi / berbicara satu sama lain.</p>
             </div>
           </div>
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">5</span> Gambar Tengah Bawah — Segelas Teh Hijau</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> D. <strong><span style="color:#d97706;">茶</span></strong> <em>(<span style="color:#d97706;">chá</span> = teh)</em></p>
-              <p><strong>Penjelasan:</strong> Segelas teh hijau seduh yang masih terlihat daun tehnya di dalam gelas bening.</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> D. <strong><span style="color:#d97706;">茶</span></strong> <span class="inline-py"><span style="color:#d97706;">chá</span></span> <span class="opt-arti">= teh</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Segelas teh hijau seduh yang masih terlihat daun tehnya di dalam gelas bening.</p>
             </div>
           </div>
           <div class="classroom-item">
             <div class="item-title"><span class="item-number">6</span> Gambar Kanan Bawah — Setengah Buah Apel</div>
             <div class="item-body">
-              <p><strong>Jawaban yang tepat:</strong> E. <strong><span style="color:#e11d48;">一</span><span style="color:#2563eb;">半</span></strong> <em>(<span style="color:#e11d48;">yí</span> <span style="color:#2563eb;">bàn</span> = setengah)</em></p>
-              <p><strong>Penjelasan:</strong> Buah apel merah yang dibelah dua sehingga tersisa setengah bagian. <strong>Catatan tambahan pada gambar:</strong> dapat disebut <strong><span style="color:#16a34a;">半</span><span style="color:#ea580c;">个</span><span style="color:#2563eb;">苹</span><span style="color:#7c3aed;">果</span></strong> <em>(<span style="color:#16a34a;">bàn</span> <span style="color:#ea580c;">gè</span> <span style="color:#2563eb;">píng</span><span style="color:#7c3aed;">guǒ</span>)</em> atau <strong><span style="color:#e11d48;">一</span><span style="color:#2563eb;">半</span><span style="color:#16a34a;">苹</span><span style="color:#7c3aed;">果</span></strong> <em>(<span style="color:#e11d48;">yí</span><span style="color:#2563eb;">bàn</span> <span style="color:#16a34a;">píng</span><span style="color:#7c3aed;">guǒ</span>)</em> = setengah buah apel.</p>
+              <p><strong class="opt-arti">Jawaban yang tepat:</strong> E. <strong><span style="color:#e11d48;">一</span><span style="color:#2563eb;">半</span></strong> <span class="inline-py"><span style="color:#e11d48;">yí</span> <span style="color:#2563eb;">bàn</span></span> <span class="opt-arti">= setengah</span></p>
+              <p class="bubble-arti" style="border-top:none; padding-top:0;"><strong>Penjelasan:</strong> Buah apel merah yang dibelah dua sehingga tersisa setengah bagian. <strong>Catatan tambahan pada gambar:</strong> dapat disebut <strong><span style="color:#16a34a;">半</span><span style="color:#ea580c;">个</span><span style="color:#2563eb;">苹</span><span style="color:#7c3aed;">果</span></strong> <span class="inline-py"><span style="color:#16a34a;">bàn</span> <span style="color:#ea580c;">gè</span> <span style="color:#2563eb;">píng</span><span style="color:#7c3aed;">guǒ</span></span> atau <strong><span style="color:#e11d48;">一</span><span style="color:#2563eb;">半</span><span style="color:#16a34a;">苹</span><span style="color:#7c3aed;">果</span></strong> <span class="inline-py"><span style="color:#e11d48;">yí</span><span style="color:#2563eb;">bàn</span> <span style="color:#16a34a;">píng</span><span style="color:#7c3aed;">guǒ</span></span> = setengah buah apel.</p>
             </div>
           </div>
         </div>
@@ -1005,8 +1010,8 @@
                   <strong>C.</strong> <span class="color-pair"><strong class="obj-hz">这个问题</strong> <span class="obj-py">zhège wèntí</span></span> <span class="opt-arti">= pertanyaan ini</span>
                 </span>
               </div>
-              <div style="font-size:0.78rem; color:#059669; margin-top:0.35rem; font-weight:600;">
-                💡 <strong>Catatan &amp; Kunci:</strong> Jawaban yang tepat adalah <strong>A. <span style="color:#16a34a;">一</span><span style="color:#7c3aed;">个</span><span style="color:#0891b2;">问</span><span style="color:#e11d48;">题</span></strong>. Perhatikan kata <strong><span style="color:#e11d48;">再</span></strong> (<em><span style="color:#e11d48;">zài</span></em>) = <strong>lagi</strong> — sehingga <strong><span style="color:#7c3aed;">想</span><span style="color:#e11d48;">再</span><span style="color:#0891b2;">问</span></strong> (<em><span style="color:#7c3aed;">xiǎng</span> <span style="color:#e11d48;">zài</span> <span style="color:#0891b2;">wèn</span></em>) berarti "ingin bertanya lagi".
+              <div class="bubble-arti" style="font-size:0.78rem; color:#059669; margin-top:0.35rem; font-weight:600; border-top:none; padding-top:0;">
+                💡 <strong>Catatan &amp; Kunci:</strong> Jawaban yang tepat adalah <strong>A. <span style="color:#16a34a;">一</span><span style="color:#7c3aed;">个</span><span style="color:#0891b2;">问</span><span style="color:#e11d48;">题</span></strong>. Perhatikan kata <strong><span style="color:#e11d48;">再</span></strong> <span class="inline-py"><span style="color:#e11d48;">zài</span></span> = <strong>lagi</strong> — sehingga <strong><span style="color:#7c3aed;">想</span><span style="color:#e11d48;">再</span><span style="color:#0891b2;">问</span></strong> <span class="inline-py"><span style="color:#7c3aed;">xiǎng</span> <span style="color:#e11d48;">zài</span> <span style="color:#0891b2;">wèn</span></span> berarti "ingin bertanya lagi".
               </div>
             </div>
           </div>
@@ -1039,8 +1044,8 @@
                   <strong>C.</strong> <span class="color-pair"><strong class="obj-hz">也想知道</strong> <span class="obj-py">yě xiǎng zhīdào</span></span> <span class="opt-arti">= juga ingin tahu</span>
                 </span>
               </div>
-              <div style="font-size:0.78rem; color:#059669; margin-top:0.35rem; font-weight:600;">
-                💡 <strong>Catatan &amp; Kunci:</strong> Jawaban yang tepat adalah <strong>B. <span style="color:#e11d48;">不</span><span style="color:#16a34a;">知</span><span style="color:#7c3aed;">道</span></strong>. Bentuk tanya <strong><span style="color:#ea580c;">卖</span><span style="color:#d97706;">不</span><span style="color:#16a34a;">卖</span></strong> (<em><span style="color:#ea580c;">mài</span> <span style="color:#d97706;">bu</span> <span style="color:#16a34a;">mài</span></em>) berarti "menjual atau tidak".
+              <div class="bubble-arti" style="font-size:0.78rem; color:#059669; margin-top:0.35rem; font-weight:600; border-top:none; padding-top:0;">
+                💡 <strong>Catatan &amp; Kunci:</strong> Jawaban yang tepat adalah <strong>B. <span style="color:#e11d48;">不</span><span style="color:#16a34a;">知</span><span style="color:#7c3aed;">道</span></strong>. Bentuk tanya <strong><span style="color:#ea580c;">卖</span><span style="color:#d97706;">不</span><span style="color:#16a34a;">卖</span></strong> <span class="inline-py"><span style="color:#ea580c;">mài</span> <span style="color:#d97706;">bu</span> <span style="color:#16a34a;">mài</span></span> berarti "menjual atau tidak".
               </div>
             </div>
           </div>

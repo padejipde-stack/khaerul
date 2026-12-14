@@ -1,0 +1,2194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kisi Pilihan Ganda · 选择题复习 (HSK 2: Bab 16 – 18)</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎯</text></svg>" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+    :root {
+      --primary:      #6d28d9;
+      --primary-dark: #4c1d95;
+      --primary-soft: rgba(109, 40, 217, 0.08);
+      --gold:         #f59e0b;
+      --bg:           #f4f6f9;
+      --card-bg:      #ffffff;
+      --text:         #2d3436;
+      --sub:          #636e72;
+      --border:       #e2e8f0;
+      --radius:       16px;
+      --shadow:       0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 5.5rem;
+    }
+
+    /* ── HEADER RESMI ── */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '选择';
+      position: absolute;
+      font-size: 11rem;
+      font-family: 'Noto Sans SC', sans-serif;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.05);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      user-select: none;
+      line-height: 1;
+    }
+    header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      position: relative;
+    }
+    header p {
+      margin-top: 0.35rem;
+      font-size: 0.88rem;
+      opacity: 0.9;
+      position: relative;
+    }
+    header .bab {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      border-radius: 20px;
+      padding: 0.2rem 0.95rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-top: 0.65rem;
+      position: relative;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* ── MODERN STICKY NAVBAR ── */
+    .nav-bar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: grid !important;
+      grid-template-columns: 1fr auto 1fr !important;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .nav-side-left { display: flex; justify-content: flex-start; align-items: center; }
+    .nav-center { display: flex; justify-content: center; align-items: center; }
+    .nav-side-right { display: flex; justify-content: flex-end; align-items: center; }
+    .nav-home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 0.45rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .nav-home-btn:hover { background: #e2e8f0; color: #0f172a; }
+    .nav-pager-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+    .nav-pager-btn.prev {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid var(--border);
+    }
+    .nav-pager-btn.prev:hover { background: #e2e8f0; color: #0f172a; transform: translateX(-2px); }
+    .nav-pager-btn.next {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    .nav-pager-btn.next:hover { background: var(--primary-dark); transform: translateX(2px); }
+
+    /* ── LAYOUT WRAP ── */
+    .wrap {
+      max-width: 860px;
+      margin: 1.5rem auto 0;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+
+    .section-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* ── CLASSROOM BOX ── */
+    .classroom-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      border-left: 5px solid var(--primary);
+    }
+    .classroom-header {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      border-bottom: 1.5px dashed var(--border);
+      padding-bottom: 0.85rem;
+    }
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+      font-family: 'Noto Sans SC', sans-serif;
+    }
+    .av-kahoot { background: linear-gradient(135deg, #7c3aed, #4c1d95); }
+
+    .classroom-intro { display: flex; flex-direction: column; gap: 0.2rem; }
+    .classroom-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: #f5f3ff;
+      color: #5b21b6;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.65rem;
+      border-radius: 6px;
+      align-self: flex-start;
+      letter-spacing: 0.3px;
+      border: 1px solid #ddd6fe;
+    }
+    .classroom-desc {
+      font-size: 0.85rem;
+      color: var(--sub);
+      line-height: 1.5;
+    }
+
+    /* ── QUIZ DASHBOARD ── */
+    .quiz-dashboard {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      background: #f8fafc;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+    }
+    .score-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 0.4rem 0.85rem;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #1e293b;
+    }
+    .score-pill .score-num {
+      color: var(--primary);
+      font-size: 1rem;
+    }
+    .dash-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      border: 1.5px solid #cbd5e1;
+      background: #ffffff;
+      color: #334155;
+      border-radius: 10px;
+      padding: 0.45rem 0.85rem;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .action-btn:hover { background: #f1f5f9; border-color: #94a3b8; }
+    .action-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 2px 8px rgba(109, 40, 217, 0.25);
+    }
+
+    /* ── QUESTION CARD ── */
+    .quiz-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+    .q-card {
+      background: linear-gradient(180deg, #faf5ff 0%, #ffffff 100%);
+      border: 2px solid #c4b5fd;
+      box-shadow: 0 4px 14px rgba(109, 40, 217, 0.08);
+      border-radius: 14px;
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .q-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .q-num-group {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .item-number {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .q-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.18rem 0.6rem;
+      border-radius: 999px;
+      background: #ede9fe;
+      color: #5b21b6;
+      border: 1px solid #ddd6fe;
+    }
+    .q-badge.kahoot-orig {
+      background: #fef3c7;
+      color: #92400e;
+      border-color: #fcd34d;
+    }
+    .q-audio-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      background: #ffffff;
+      color: var(--primary-dark);
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 0.28rem 0.65rem;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .q-audio-btn:hover { background: #f5f3ff; border-color: var(--primary); }
+
+    .q-scene {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: #ffffff;
+      border: 1px dashed #cbd5e1;
+      border-radius: 10px;
+      padding: 0.55rem 0.85rem;
+      font-size: 0.8rem;
+      color: #475569;
+    }
+    .q-scene-icon { font-size: 1.65rem; line-height: 1; }
+
+    .q-prompt-box {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 0.9rem 1.05rem;
+      cursor: pointer;
+      transition: border-color 0.2s ease;
+    }
+    .q-prompt-box:hover { border-color: #a78bfa; }
+
+    .bubble-hanzi {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+    .bubble-pinyin {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #64748b;
+      margin-bottom: 0.2rem;
+      font-style: normal !important;
+    }
+    .bubble-arti {
+      font-size: 0.82rem;
+      color: #475569;
+      margin-top: 0.35rem;
+      padding-top: 0.35rem;
+      border-top: 1px dashed rgba(0, 0, 0, 0.12);
+      line-height: 1.45;
+    }
+    .q-prompt-id {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.45;
+    }
+
+    /* ── KAHOOT 2x2 OPTIONS GRID ── */
+    .kahoot-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.65rem;
+    }
+    @media (max-width: 640px) {
+      .kahoot-grid { grid-template-columns: 1fr; }
+    }
+    .k-opt {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      background: #ffffff;
+      border: 2px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 0.7rem 0.9rem;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.18s ease;
+      position: relative;
+      font-family: 'Poppins', sans-serif;
+    }
+    .k-opt:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    }
+    .k-opt.shape-tri { border-left: 5px solid #dc2626; }
+    .k-opt.shape-dia { border-left: 5px solid #1d4ed8; }
+    .k-opt.shape-cir { border-left: 5px solid #d97706; }
+    .k-opt.shape-sqr { border-left: 5px solid #15803d; }
+
+    .k-shape {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .shape-tri .k-shape { background: #dc2626; }
+    .shape-dia .k-shape { background: #1d4ed8; }
+    .shape-cir .k-shape { background: #d97706; }
+    .shape-sqr .k-shape { background: #15803d; }
+
+    .k-opt-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.12rem;
+      flex: 1;
+      min-width: 0;
+    }
+    .k-opt-main {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .obj-hz {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .obj-py {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #64748b;
+      font-style: normal !important;
+    }
+    body.show-pinyin .obj-py::before { content: "("; }
+    body.show-pinyin .obj-py::after { content: ")"; }
+
+    .opt-arti {
+      font-size: 0.77rem;
+      color: #64748b;
+      line-height: 1.35;
+    }
+    .k-status-icon {
+      font-size: 1rem;
+      font-weight: 800;
+      margin-left: auto;
+      display: none;
+      flex-shrink: 0;
+    }
+
+    /* Interactive States */
+    .q-card.revealed .k-opt[data-correct="true"],
+    body.show-all-answers .k-opt[data-correct="true"] {
+      background: #ecfdf5 !important;
+      border-color: #10b981 !important;
+      box-shadow: 0 2px 10px rgba(16, 185, 129, 0.18);
+    }
+    .q-card.revealed .k-opt[data-correct="true"] .k-status-icon,
+    body.show-all-answers .k-opt[data-correct="true"] .k-status-icon {
+      display: inline-flex;
+      color: #059669;
+    }
+    .q-card.revealed .k-opt.user-wrong {
+      background: #fef2f2 !important;
+      border-color: #ef4444 !important;
+      opacity: 0.92;
+    }
+    .q-card.revealed .k-opt.user-wrong .k-status-icon {
+      display: inline-flex;
+      color: #dc2626;
+    }
+    .q-card.revealed .k-opt:not([data-correct="true"]):not(.user-wrong),
+    body.show-all-answers .k-opt:not([data-correct="true"]) {
+      opacity: 0.68;
+    }
+
+    /* ── EXPLANATION BOX ── */
+    .q-explain {
+      display: none;
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 4px solid #10b981;
+      border-radius: 0 10px 10px 0;
+      padding: 0.8rem 1rem;
+      font-size: 0.83rem;
+      color: #1e293b;
+      line-height: 1.55;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .q-card.revealed .q-explain,
+    body.show-all-answers .q-explain {
+      display: flex;
+    }
+    body:not(.show-vocab) .q-explain {
+      display: none !important;
+    }
+    .q-explain-title {
+      font-weight: 700;
+      color: #065f46;
+      font-size: 0.84rem;
+    }
+
+    /* ── RINGKASAN KOSAKATA DARI SOAL ── */
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 0.85rem;
+    }
+    .word-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 0.95rem 0.75rem;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .word-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+      background: #ffffff;
+    }
+    .word-char {
+      font-family: 'Noto Sans SC', sans-serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.25;
+    }
+    .word-pinyin {
+      font-size: 0.78rem;
+      color: #64748b;
+      font-weight: 600;
+      margin-top: 0.25rem;
+      display: none;
+    }
+    body.show-pinyin .word-pinyin { display: block; }
+    .word-arti {
+      font-size: 0.79rem;
+      color: var(--text);
+      margin-top: 0.35rem;
+      line-height: 1.35;
+      display: none;
+    }
+    body.show-arti .word-arti { display: block; }
+    .sub-breakdown { display: block; }
+    body:not(.show-vocab) .sub-breakdown { display: none; }
+
+    /* ── VISIBILITY TOGGLES ── */
+    body:not(.show-pinyin) .bubble-pinyin,
+    body:not(.show-pinyin) .obj-py,
+    body:not(.show-pinyin) .word-pinyin { display: none !important; }
+
+    body:not(.show-arti) .bubble-arti,
+    body:not(.show-arti) .opt-arti,
+    body:not(.show-arti) .word-arti { display: none !important; }
+
+    /* ── DIALOG TOOLBAR (FIXED FLOATING DOCK) ── */
+    .dialog-toolbar {
+      position: fixed;
+      bottom: 1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 2rem);
+      max-width: 720px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.04);
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      border: 1px solid rgba(226, 232, 240, 0.95);
+    }
+    .toolbar-title {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .toolbar-buttons {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex: 1;
+      justify-content: flex-end;
+    }
+    .toggle-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1.5px solid #cbd5e1;
+      padding: 0.45rem 0.75rem;
+      border-radius: 12px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+    .toggle-switch-btn:hover { background: #e2e8f0; color: #0f172a; border-color: #94a3b8; transform: translateY(-1px); }
+    .toggle-switch-btn.active { background: #ecfdf5; color: #047857; border-color: #10b981; box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25); }
+    .toggle-switch-btn#btnColor.active { background: #fef3c7; color: #b45309; border-color: #f59e0b; box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3); }
+
+    @media (max-width: 640px) {
+      header h1 { font-size: 1.4rem; }
+      .wrap { margin: 1.2rem auto 0; gap: 1.35rem; }
+      .dialog-toolbar { bottom: 0.8rem; width: calc(100% - 1.2rem); padding: 0.5rem 0.6rem; }
+      .toolbar-title { display: none; }
+      .toolbar-buttons { width: 100%; justify-content: space-between; gap: 0.35rem; }
+      .toggle-switch-btn { flex: 1; padding: 0.45rem 0.35rem; font-size: 1.05rem; }
+    }
+  </style>
+</head>
+<body class="show-pinyin show-arti show-vocab show-all-answers">
+
+  <!-- ══ HEADER RESMI ══ -->
+  <header>
+    <h1>🎯 Kisi Pilihan Ganda · 选择题复习</h1>
+    <p>Materi Kuis Kahoot · HSK 2 (Setelah Bab 18)</p>
+    <div class="bab">15 Soal Pilihan Ganda Kahoot · CETTA Mandarin</div>
+    <div style="margin-top:0.55rem;">
+      <a href="xinchuji_vocab.html" style="display:inline-flex;align-items:center;gap:0.35rem;background:rgba(255,255,255,0.22);color:#fff;text-decoration:none;padding:0.3rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:600;border:1px solid rgba(255,255,255,0.4);transition:all 0.2s ease;">
+        📙 Buka Xin Chuji Vocab Book (Lesson 1–8) →
+      </a>
+    </div>
+  </header>
+
+  <!-- ══ STICKY NAVBAR ══ -->
+  <nav class="nav-bar">
+    <div class="nav">
+      <div class="nav-side-left">
+        <a href="Bab18.html" class="nav-pager-btn prev" title="Kembali ke Bab 18">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          <span>Bab 18</span>
+        </a>
+      </div>
+
+      <div class="nav-center">
+        <a href="../index.html" class="nav-home-btn" title="Kembali ke Menu Utama">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          <span class="label">Menu Utama</span>
+        </a>
+      </div>
+
+      <div class="nav-side-right">
+        <a href="Bab19.html" class="nav-pager-btn next" title="Lanjut ke Bab 19">
+          <span>Bab 19</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ KONTEN UTAMA ══ -->
+  <div class="wrap">
+
+    <!-- ── SOAL PILIHAN GANDA KAHOOT ── -->
+    <div>
+      <div class="section-title">📸 Kisi Pilihan Ganda · Soal Kuis Kahoot (1 – 15)</div>
+      <div class="classroom-box">
+        <div class="classroom-header">
+          <div class="avatar av-kahoot">题</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge">Materi Gambar Kahoot · Bab 16 &amp; Bab 17</div>
+            <div class="classroom-desc">
+              Lima belas soal pilihan ganda &amp; True/False sesuai materi gambar Kahoot yang diberikan, lengkap dengan pelafalan audio Mandarin, arti per opsi, dan pembahasan pembeda antara jawaban benar dan pengecohnya.
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz-dashboard">
+          <div class="score-pill">
+            <span>🏆 Skor Latihan:</span>
+            <span id="scoreDisplay" class="score-num">0 / 15</span>
+            <span id="answeredDisplay" style="font-weight:500; color:#64748b; font-size:0.78rem;">(0 terjawab)</span>
+          </div>
+          <div class="dash-actions">
+            <button id="btnModeAnswer" type="button" class="action-btn active" onclick="toggleShowAllAnswers()">👁️ Kunci &amp; Pembahasan: TAMPIL</button>
+            <button type="button" class="action-btn" onclick="resetQuiz()">🔄 Reset Latihan</button>
+          </div>
+        </div>
+
+        <div class="quiz-list">
+
+          <!-- SOAL 1 -->
+          <div class="q-card" data-qid="1">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">1</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #1</span>
+                <span class="q-badge">Bab 16 &amp; 17 · 还是……吧</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('你第一次来北京，我还是去接你吧。','Nǐ dì-yī cì lái Běijīng, wǒ háishi qù jiē nǐ ba.')">🔊 Dengar Kalimat Utuh</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">🏯</span>
+              <div><strong>Ilustrasi Soal:</strong> Pemandangan Istana Terlarang / Kota Beijing (<span class="color-pair"><strong class="obj-hz">北京故宫</strong> <span class="obj-py">Běi jīng Gù gōng</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('你第一次来北京，我还是去接你吧。','Nǐ dì-yī cì lái Běijīng, wǒ háishi qù jiē nǐ ba.')" title="Klik untuk mendengar kalimat">
+              <div class="bubble-pinyin">Nǐ dì-yī cì lái Běi jīng, wǒ ________ qù jiē nǐ ba.</div>
+              <div class="bubble-hanzi">你第一次来北京，我________去接你吧。</div>
+              <div class="bubble-arti"><strong>Arti:</strong> Ini pertama kalinya kamu datang ke Beijing, ________ aku pergi menjemputmu ya.</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="false" data-hz="已经" data-py="yǐ jīng" onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">已经</strong> <span class="obj-py">yǐ jīng</span></span></div>
+                  <div class="opt-arti">= sudah / telah</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="true" data-hz="还是" data-py="hái shi" onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">还是</strong> <span class="obj-py">hái shi</span></span></div>
+                  <div class="opt-arti">= sebaiknya / lebih baik</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="false" data-hz="有时" data-py="yǒu shí" onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">有时</strong> <span class="obj-py">yǒu shí</span></span></div>
+                  <div class="opt-arti">= terkadang / kadang-kadang</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="不好意思" data-py="bù hǎo yì si" onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">不好意思</strong> <span class="obj-py">bù hǎo yì si</span></span></div>
+                  <div class="opt-arti">= sungkan / maaf</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ◆ 还是 (hái shi) — “sebaiknya / lebih baik”</div>
+              <div>
+                • <strong>Pola Tata Bahasa (Bab 17):</strong> <span class="color-pair"><strong class="obj-hz">还是……吧</strong> <span class="obj-py">hái shi ... ba</span></span> dipakai untuk mengajukan saran atau pilihan yang dianggap paling tepat. Karena teman baru <em>pertama kali datang ke Beijing</em> (<span class="color-pair"><strong class="obj-hz">第一次</strong> <span class="obj-py">dì-yī cì</span></span>), pembicara menawarkan solusi: <em>“sebaiknya aku pergi menjemputmu ya”</em> (<span class="color-pair"><strong class="obj-hz">我还是去接你吧</strong> <span class="obj-py">wǒ hái shi qù jiē nǐ ba</span></span>).<br/>
+                • <strong>Kenapa opsi lain salah?</strong> <strong>已经</strong> (sudah) biasanya berpasangan dengan 了 untuk hal lampau, bukan saran berakhiran 吧; <strong>有时</strong> (terkadang) menyatakan kebiasaan berulang; <strong>不好意思</strong> (sungkan/maaf) tidak bisa diselipkan di antara subjek 我 dan kata kerja 去接.
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 2 -->
+          <div class="q-card" data-qid="2">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">2</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #2</span>
+                <span class="q-badge">Bab 16 · 兼语句 (让 vs 请 vs 给)</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('妈妈让我吃面包和苹果。','Māma ràng wǒ chī miànbāo hé píngguǒ.')">🔊 Dengar Jawaban Benar</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">🥪🍎</span>
+              <div><strong>Ilustrasi Soal:</strong> Anak laki-laki makan roti lapis (<span class="color-pair"><strong class="obj-hz">面包</strong> <span class="obj-py">miàn bāo</span></span>) dan buah apel merah (<span class="color-pair"><strong class="obj-hz">苹果</strong> <span class="obj-py">píng guǒ</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('妈妈让我吃面包和苹果。','Māma ràng wǒ chī miànbāo hé píngguǒ.')">
+              <div style="font-size:0.75rem; font-weight:700; color:#6d28d9; margin-bottom:0.2rem;">TERJEMAHKAN KE BAHASA MANDARIN:</div>
+              <div class="q-prompt-id">“Mama menyuruhku makan roti dan apel.”</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="true" data-hz="妈妈让我吃面包和苹果。" data-py="Mā ma ràng wǒ chī miàn bāo hé píng guǒ." onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">妈妈让我吃面包和苹果。</strong> <span class="obj-py">Mā ma ràng wǒ chī miàn bāo hé píng guǒ.</span></span></div>
+                  <div class="opt-arti">= Mama menyuruhku makan roti dan apel.</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="妈妈给我吃面包和苹果。" data-py="Mā ma gěi wǒ chī miàn bāo hé píng guǒ." onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">妈妈给我吃面包和苹果。</strong> <span class="obj-py">Mā ma gěi wǒ chī miàn bāo hé píng guǒ.</span></span></div>
+                  <div class="opt-arti">= Mama memberiku roti dan apel untuk dimakan.</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="false" data-hz="妈妈说我吃面包和苹果。" data-py="Mā ma shuō wǒ chī miàn bāo hé píng guǒ." onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">妈妈说我吃面包和苹果。</strong> <span class="obj-py">Mā ma shuō wǒ chī miàn bāo hé píng guǒ.</span></span></div>
+                  <div class="opt-arti">= Mama bilang aku makan roti dan apel.</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="妈妈请我吃面包和苹果。" data-py="Mā ma qǐng wǒ chī miàn bāo hé píng guǒ." onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">妈妈请我吃面包和苹果。</strong> <span class="obj-py">Mā ma qǐng wǒ chī miàn bāo hé píng guǒ.</span></span></div>
+                  <div class="opt-arti">= Mama mentraktir / mengundangku makan roti dan apel.</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ▲ 妈妈让我吃面包和苹果。</div>
+              <div>
+                • <strong>Pola Kalimat Berantai (兼语句 · Bab 16):</strong> <code>S1 + 让/叫/请 + O1(S2) + V2</code>. Kata <strong>让</strong> (<span class="color-pair"><strong class="obj-hz">让</strong> <span class="obj-py">ràng</span></span>) bermakna <strong>menyuruh / meminta / membiarkan</strong> orang lain melakukan sesuatu.<br/>
+                • <strong>Jebakan Opsi Lain:</strong> <strong>给</strong> (memberi), <strong>说</strong> (berkata/bilang), dan <strong>请</strong> (mengundang dengan sopan / mentraktir, seperti <em>请吃北京烤鸭</em>). Untuk kata “menyuruh” dari ibu ke anak, pilihan paling tepat adalah <strong>让</strong>!
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 3 -->
+          <div class="q-card" data-qid="3">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">3</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #3</span>
+                <span class="q-badge">Bab 16 · Partikel Modal “吧” (2)</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('这些书都是你的吧？','Zhèxiē shū dōu shì nǐ de ba?')">🔊 Dengar Jawaban Benar</button>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('这些书都是你的吧？','Zhèxiē shū dōu shì nǐ de ba?')">
+              <div style="font-size:0.75rem; font-weight:700; color:#6d28d9; margin-bottom:0.2rem;">PILIH KALIMAT MANDARIN YANG TEPAT:</div>
+              <div class="q-prompt-id">Jika ingin bertanya dengan nada spekulasi <em>“Buku-buku ini semuanya milikmu kan?”</em>:</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="false" data-hz="这些书都是你的吗？" data-py="Zhè xiē shū dōu shì nǐ de ma?" onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">这些书都是你的吗？</strong> <span class="obj-py">Zhè xiē shū dōu shì nǐ de ma?</span></span></div>
+                  <div class="opt-arti">= Apakah buku-buku ini semuanya milikmu? (tanya netral 吗)</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="这些书还是你的吗？" data-py="Zhè xiē shū hái shi nǐ de ma?" onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">这些书还是你的吗？</strong> <span class="obj-py">Zhè xiē shū hái shi nǐ de ma?</span></span></div>
+                  <div class="opt-arti">= Apakah buku-buku ini masih milikmu?</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="true" data-hz="这些书都是你的吧？" data-py="Zhè xiē shū dōu shì nǐ de ba?" onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">这些书都是你的吧？</strong> <span class="obj-py">Zhè xiē shū dōu shì nǐ de ba?</span></span></div>
+                  <div class="opt-arti">= Buku-buku ini semuanya milikmu kan? (nada spekulasi 吧)</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="这些书不是你的吧？" data-py="Zhè xiē shū bú shì nǐ de ba?" onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">这些书不是你的吧？</strong> <span class="obj-py">Zhè xiē shū bú shì nǐ de ba?</span></span></div>
+                  <div class="opt-arti">= Buku-buku ini bukan milikmu kan? (kalimat negatif)</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ● 这些书都是你的吧？</div>
+              <div>
+                • <strong>Partikel Modal “吧” (2) · Bab 16:</strong> Partikel <strong>吧</strong> (<span class="color-pair"><strong class="obj-hz">吧</strong> <span class="obj-py">ba</span></span>) di akhir kalimat tanya menyatakan <strong>spekulasi / dugaan / meminta konfirmasi</strong> (“... kan?”), berbeda dengan <strong>吗</strong> yang merupakan pertanyaan netral murni (“apakah ...?”).<br/>
+                • <strong>Kenapa opsi lain salah?</strong> <strong>▲</strong> memakai <em>吗</em> (tanya netral tanpa nada spekulasi); <strong>◆</strong> memakai <em>还是</em> (“masih”) dan <em>吗</em>; <strong>■</strong> menggunakan bentuk negatif <em>不是</em> (“bukan milikmu kan?”). Untuk <em>“semuanya milikmu kan?”</em>, padanan tepatnya adalah <strong>都 + 是 + 你的 + 吧？</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 4 -->
+          <div class="q-card" data-qid="4">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">4</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #4</span>
+                <span class="q-badge">Bab 17 · Kata Larangan “别”</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('下雨了，你别去电影院了。','Xiàyǔ le, nǐ bié qù diànyǐngyuàn le.')">🔊 Dengar Kalimat Utuh</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">🌧️☂️</span>
+              <div><strong>Ilustrasi Soal:</strong> Orang-orang berteduh dan memakai payung di tengah hujan deras (<span class="color-pair"><strong class="obj-hz">下雨</strong> <span class="obj-py">xià yǔ</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('下雨了，你别去电影院了。','Xiàyǔ le, nǐ bié qù diànyǐngyuàn le.')" title="Klik untuk mendengar kalimat">
+              <div class="bubble-pinyin">Xià yǔ le, nǐ ________ qù diàn yǐng yuàn le.</div>
+              <div class="bubble-hanzi">下雨了，你________去电影院了。</div>
+              <div class="bubble-arti"><strong>Arti:</strong> Sudah turun hujan, kamu ________ pergi ke bioskop ya.</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="false" data-hz="让" data-py="ràng" onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">让</strong> <span class="obj-py">ràng</span></span></div>
+                  <div class="opt-arti">= menyuruh / membiarkan</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="请" data-py="qǐng" onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">请</strong> <span class="obj-py">qǐng</span></span></div>
+                  <div class="opt-arti">= mengundang / tolong / silakan</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="false" data-hz="就" data-py="jiù" onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">就</strong> <span class="obj-py">jiù</span></span></div>
+                  <div class="opt-arti">= langsung / memang / tepat</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="true" data-hz="别" data-py="bié" onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">别</strong> <span class="obj-py">bié</span></span></div>
+                  <div class="opt-arti">= jangan (tidak usah)</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ■ 别 (bié) — “jangan / tidak usah”</div>
+              <div>
+                • <strong>Pola Larangan / Anjuran (Bab 17):</strong> <span class="color-pair"><strong class="obj-hz">别……了</strong> <span class="obj-py">bié ... le</span></span> dipakai untuk melarang atau menyarankan agar seseorang menghentikan/tidak melakukan suatu kegiatan (<em>下雨了，你别去电影院了</em> = “Sudah turun hujan, kamu jangan/tidak usah pergi ke bioskop”).<br/>
+                • <strong>Kenapa opsi lain salah?</strong> <strong>让</strong> (menyuruh) &amp; <strong>请</strong> (mengundang) harus diikuti objek orang sebelum kata kerja kedua (misal <em>让我去</em>), bukan langsung <em>去电影院</em> setelah <em>你</em>; <strong>就</strong> (langsung/memang) berlawanan konteks dengan ilustrasi hujan deras yang menghalangi keberangkatan.
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 5 -->
+          <div class="q-card" data-qid="5">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">5</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #5</span>
+                <span class="q-badge">Bab 16 · 不好意思 (Sungkan / Maaf)</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('不好意思，我今天不能去接你。','Bù hǎoyìsi, wǒ jīntiān bù néng qù jiē nǐ.')">🔊 Dengar Kalimat Utuh</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">📱✈️🙁</span>
+              <div><strong>Ilustrasi Soal:</strong> Wanita menelepon dengan ekspresi meminta maaf (<em>Sorry!</em>) karena tidak bisa menjemput temannya di bandara.</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('不好意思，我今天不能去接你。','Bù hǎoyìsi, wǒ jīntiān bù néng qù jiē nǐ.')" title="Klik untuk mendengar kalimat">
+              <div class="bubble-pinyin">________, wǒ jīn tiān bù néng qù jiē nǐ.</div>
+              <div class="bubble-hanzi">________，我今天不能去接你。</div>
+              <div class="bubble-arti"><strong>Arti:</strong> ________, hari ini saya tidak bisa pergi menjemputmu.</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="true" data-hz="不好意思" data-py="bù hǎo yì si" onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">不好意思</strong> <span class="obj-py">bù hǎo yì si</span></span></div>
+                  <div class="opt-arti">= maaf / tidak enak hati (sungkan)</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="有时候" data-py="yǒu shí hou" onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">有时候</strong> <span class="obj-py">yǒu shí hou</span></span></div>
+                  <div class="opt-arti">= terkadang / kadang-kadang</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="false" data-hz="没意思" data-py="méi yì si" onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">没意思</strong> <span class="obj-py">méi yì si</span></span></div>
+                  <div class="opt-arti">= membosankan / tidak menarik</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="请问" data-py="qǐng wèn" onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">请问</strong> <span class="obj-py">qǐng wèn</span></span></div>
+                  <div class="opt-arti">= permisi, mau tanya</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ▲ 不好意思 (bù hǎo yì si) — “maaf / sungkan”</div>
+              <div>
+                • <strong>Ungkapan Sopan &amp; Permintaan Maaf (Bab 16):</strong> <span class="color-pair"><strong class="obj-hz">不好意思</strong> <span class="obj-py">bù hǎo yì si</span></span> digunakan saat merasa sungkan atau meminta maaf karena merepotkan / menolak sesuatu (<em>不好意思，我今天不能去接你</em> = “Maaf, hari ini aku tidak bisa menjemputmu”).<br/>
+                • <strong>Kenapa opsi lain salah?</strong> <strong>有时候</strong> berarti “terkadang”; <strong>没意思</strong> berarti “membosankan/tidak seru” (bukan minta maaf meski sama-sama mengandung kata <em>意思</em>); <strong>请问</strong> dipakai untuk mengawali pertanyaan (“permisi mau tanya”), bukan kalimat permintaan maaf.
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 6 -->
+          <div class="q-card" data-qid="6">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">6</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #6</span>
+                <span class="q-badge">Bab 16 · 第一次 + 来 (Pertama Kali)</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('我第一次来中国。','Wǒ dì-yī cì lái Zhōngguó.')">🔊 Dengar Kalimat</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">🏯⛰️</span>
+              <div><strong>Ilustrasi Soal:</strong> Pemandangan Tembok Besar Tiongkok (<span class="color-pair"><strong class="obj-hz">长城</strong> <span class="obj-py">Cháng chéng</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('我第一次来中国。','Wǒ dì-yī cì lái Zhōngguó.')" title="Klik untuk mendengar kalimat">
+              <div style="font-size:0.75rem; font-weight:700; color:#6d28d9; margin-bottom:0.2rem;">TERJEMAHKAN KE BAHASA INDONESIA:</div>
+              <div class="bubble-pinyin">Wǒ dì-yī cì lái Zhōng guó.</div>
+              <div class="bubble-hanzi">我第一次来中国。</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="false" data-hz="我第一次来中国。" data-py="Wǒ dì-yī cì lái Zhōng guó." onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.95rem;">Saya pernah sekali pergi ke China.</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="我第一次来中国。" data-py="Wǒ dì-yī cì lái Zhōng guó." onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.95rem;">Saya pertama kali pergi ke China.</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="true" data-hz="我第一次来中国。" data-py="Wǒ dì-yī cì lái Zhōng guó." onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.95rem;">Saya pertama kali datang ke China.</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="我第一次来中国。" data-py="Wǒ dì-yī cì lái Zhōng guó." onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.95rem;">Saya pernah sekali datang ke China.</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ● Saya pertama kali datang ke China.</div>
+              <div>
+                • <strong>Bedah Kosakata (Bab 16):</strong> <span class="color-pair"><strong class="obj-hz">第一次</strong> <span class="obj-py">dì-yī cì</span></span> = <strong>pertama kali</strong> (bilangan tingkat <em>第</em> + kata satuan frekuensi <em>次</em>), dan kata kerja <span class="color-pair"><strong class="obj-hz">来</strong> <span class="obj-py">lái</span></span> = <strong>datang</strong>.<br/>
+                • <strong>Kenapa opsi lain salah?</strong> Opsi <strong>▲</strong> &amp; <strong>■</strong> menerjemahkan <em>第一次</em> sebagai “pernah sekali” (yang seharusnya <em>……过一次</em>); opsi <strong>◆</strong> menerjemahkan <em>来</em> sebagai “pergi” (yang seharusnya <em>去</em>).
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 7 -->
+          <div class="q-card" data-qid="7">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">7</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #7</span>
+                <span class="q-badge">Bab 16 · Pola 已经……了</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('我已经到北京了。','Wǒ yǐjīng dào Běijīng le.')">🔊 Dengar Kalimat Utuh</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">🛬🏢</span>
+              <div><strong>Ilustrasi Soal:</strong> Terminal kedatangan internasional di bandara (<span class="color-pair"><strong class="obj-hz">国际到达</strong> <span class="obj-py">guó jì dào dá</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('我已经到北京了。','Wǒ yǐjīng dào Běijīng le.')" title="Klik untuk mendengar kalimat">
+              <div class="bubble-pinyin">Wǒ ________ dào Běi jīng le.</div>
+              <div class="bubble-hanzi">我________到北京了。</div>
+              <div class="bubble-arti"><strong>Arti:</strong> Saya ________ sampai di Beijing.</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="false" data-hz="还是" data-py="hái shi" onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">还是</strong> <span class="obj-py">hái shi</span></span></div>
+                  <div class="opt-arti">= sebaiknya / lebih baik</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="true" data-hz="已经" data-py="yǐ jīng" onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">已经</strong> <span class="obj-py">yǐ jīng</span></span></div>
+                  <div class="opt-arti">= sudah / telah</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="false" data-hz="有时" data-py="yǒu shí" onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">有时</strong> <span class="obj-py">yǒu shí</span></span></div>
+                  <div class="opt-arti">= terkadang</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="旅游" data-py="lǚ yóu" onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">旅游</strong> <span class="obj-py">lǚ yóu</span></span></div>
+                  <div class="opt-arti">= berwisata / liburan</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ◆ 已经 (yǐ jīng) — “sudah”</div>
+              <div>
+                • <strong>Pola Bab 16 (Teks 3):</strong> <span class="color-pair"><strong class="obj-hz">已经……了</strong> <span class="obj-py">yǐ jīng ... le</span></span> menyatakan tindakan atau kondisi yang <strong>sudah</strong> tercapai: <em>我已经到北京了。</em> (“Saya sudah tiba di Beijing.”).<br/>
+                • <strong>Kenapa opsi lain salah?</strong> <strong>还是</strong> (sebaiknya) tidak berpasangan dengan pernyataan lampau berakhiran 了 seperti ini; <strong>有时</strong> (terkadang) tidak cocok dengan kondisi baru mendarat di bandara; <strong>旅游</strong> (berwisata) bukan kata keterangan di depan <em>到北京了</em>.
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 8 -->
+          <div class="q-card" data-qid="8">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">8</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #8</span>
+                <span class="q-badge">Bab 16 &amp; 17 · Pola 是……的 + Transportasi</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('你们是怎么来学校的？坐出租车来的。','Nǐmen shì zěnme lái xuéxiào de? Zuò chūzūchē lái de.')">🔊 Dengar Tanya &amp; Jawab</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">🚕</span>
+              <div><strong>Ilustrasi Soal:</strong> Gambar mobil taksi kuning bertuliskan <strong>TAXI</strong> (<span class="color-pair"><strong class="obj-hz">出租车</strong> <span class="obj-py">chū zū chē</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('你们是怎么来学校的？','Nǐmen shì zěnme lái xuéxiào de?')" title="Klik untuk mendengar pertanyaan">
+              <div class="bubble-pinyin">Nǐ men shì zěn me lái xué xiào de?</div>
+              <div class="bubble-hanzi">你们是怎么来学校的？</div>
+              <div class="bubble-arti"><strong>Arti:</strong> Kalian datang ke sekolah naik apa (bagaimana cara datangnya)?</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="false" data-hz="开车来的" data-py="kāi chē lái de" onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">开车来的</strong> <span class="obj-py">kāi chē lái de</span></span></div>
+                  <div class="opt-arti">= datang dengan menyetir mobil</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="坐火车来的" data-py="zuò huǒ chē lái de" onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">坐火车来的</strong> <span class="obj-py">zuò huǒ chē lái de</span></span></div>
+                  <div class="opt-arti">= datang dengan naik kereta api</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="true" data-hz="坐出租车来的" data-py="zuò chū zū chē lái de" onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">坐出租车来的</strong> <span class="obj-py">zuò chū zū chē lái de</span></span></div>
+                  <div class="opt-arti">= datang dengan naik taksi</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="坐公交车来的" data-py="zuò gōng jiāo chē lái de" onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">坐公交车来的</strong> <span class="obj-py">zuò gōng jiāo chē lái de</span></span></div>
+                  <div class="opt-arti">= datang dengan naik bus umum</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ● 坐出租车来的 (zuò chū zū chē lái de)</div>
+              <div>
+                • <strong>Pola Penekanan Cara (是……的 · Bab 16):</strong> Pertanyaan <em>你们是怎么来学校的？</em> menanyakan cara kedatangan menggunakan bingkai <strong>是……的</strong>. Karena gambar menunjukkan taksi (<strong>TAXI</strong> = <span class="color-pair"><strong class="obj-hz">出租车</strong> <span class="obj-py">chū zū chē</span></span>), jawabannya adalah <strong>坐出租车来的</strong>.<br/>
+                • <strong>Kenapa opsi lain salah?</strong> <strong>开车</strong> = menyetir mobil sendiri; <strong>火车</strong> = kereta api; <strong>公交车</strong> = bus umum (Bab 17).
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 9 -->
+          <div class="q-card" data-qid="9">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">9</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #9</span>
+                <span class="q-badge">Bab 17 · Kosakata 电影票 &amp; Aksara Mirip</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('他们买的电影票很便宜。','Tāmen mǎi de diànyǐngpiào hěn piányi.')">🔊 Dengar Kalimat Utuh</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">🎟️</span>
+              <div><strong>Ilustrasi Soal:</strong> Dua lembar tiket bioskop (<em>CINEMA TICKET</em> = <span class="color-pair"><strong class="obj-hz">电影票</strong> <span class="obj-py">diàn yǐng piào</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('他们买的电影票很便宜。','Tāmen mǎi de diànyǐngpiào hěn piányi.')" title="Klik untuk mendengar kalimat">
+              <div class="bubble-pinyin">Tā men mǎi de diàn yǐng ________ hěn pián yi.</div>
+              <div class="bubble-hanzi">他们买的电影________很便宜。</div>
+              <div class="bubble-arti"><strong>Arti:</strong> ________ film (bioskop) yang mereka beli sangat murah.</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="true" data-hz="票" data-py="piào" onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">票</strong> <span class="obj-py">piào</span></span></div>
+                  <div class="opt-arti">= tiket / karcis (电影票)</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="需" data-py="xū" onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">需</strong> <span class="obj-py">xū</span></span></div>
+                  <div class="opt-arti">= perlu / butuh (需要)</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="false" data-hz="漂" data-py="piào" onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">漂</strong> <span class="obj-py">piào</span></span></div>
+                  <div class="opt-arti">= cantik (dalam 漂亮) / mengapung</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="要" data-py="yào" onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">要</strong> <span class="obj-py">yào</span></span></div>
+                  <div class="opt-arti">= mau / harus</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ▲ 票 (piào) — “tiket / karcis”</div>
+              <div>
+                • <strong>Kosakata Bab 17 &amp; Pembeda Hanzi Mirip:</strong> Kata benda <span class="color-pair"><strong class="obj-hz">电影票</strong> <span class="obj-py">diàn yǐng piào</span></span> berarti <strong>tiket bioskop</strong> (<em>票</em> = <em>覀</em> di atas + <em>示</em> di bawah).<br/>
+                • <strong>Jebakan Opsi Lain:</strong> <strong>需</strong> (perlu, radikal hujan <em>雨</em>); <strong>漂</strong> (memiliki radikal air <em>氵</em> di kiri seperti pada <em>漂亮</em>); <strong>要</strong> (mau, bagian bawahnya <em>女</em>, bukan <em>示</em>).
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 10 -->
+          <div class="q-card" data-qid="10">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">10</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #10</span>
+                <span class="q-badge">Bab 17 &amp; 18 · 不到 (Kurang Dari)</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('电影票很便宜，不到二十块。','Diànyǐngpiào hěn piányi, bú dào èrshí kuài.')">🔊 Dengar Kalimat Utuh</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">📱🎟️</span>
+              <div><strong>Ilustrasi Soal:</strong> Tiket bioskop Cinema XXI dan pemesanan kursi lewat ponsel (<span class="color-pair"><strong class="obj-hz">电影票</strong> <span class="obj-py">diàn yǐng piào</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('电影票很便宜，不到二十块。','Diànyǐngpiào hěn piányi, bú dào èrshí kuài.')" title="Klik untuk mendengar kalimat">
+              <div class="bubble-pinyin">Diàn yǐng piào hěn pián yi, ________ èr shí kuài.</div>
+              <div class="bubble-hanzi">电影票很便宜，________二十块。</div>
+              <div class="bubble-arti"><strong>Arti:</strong> Tiket bioskop sangat murah, ________ dua puluh yuan.</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="true" data-hz="不到" data-py="bú dào" onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">不到</strong> <span class="obj-py">bú dào</span></span></div>
+                  <div class="opt-arti">= tidak sampai / kurang dari</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="到" data-py="dào" onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">到</strong> <span class="obj-py">dào</span></span></div>
+                  <div class="opt-arti">= sampai / mencapai</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="false" data-hz="还到" data-py="hái dào" onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">还到</strong> <span class="obj-py">hái dào</span></span></div>
+                  <div class="opt-arti">= tidak lazim / salah struktur</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="还没" data-py="hái méi" onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">还没</strong> <span class="obj-py">hái méi</span></span></div>
+                  <div class="opt-arti">= belum (tanpa kata kerja 到)</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ▲ 不到 (bú dào) — “kurang dari / tidak sampai”</div>
+              <div>
+                • <strong>Ungkapan Perkiraan Harga &amp; Jumlah:</strong> <span class="color-pair"><strong class="obj-hz">不到</strong> <span class="obj-py">bú dào</span></span> + Angka/Waktu berarti <strong>kurang dari / belum mencapai</strong> (<em>不到二十块</em> = “kurang dari 20 yuan”, selaras dengan <em>很便宜</em> = sangat murah).<br/>
+                • <strong>Kenapa opsi lain salah?</strong> <strong>到</strong> berarti “mencapai/sampai” tanpa makna “kurang dari”; <strong>还到</strong> bukan ungkapan yang valid; <strong>还没</strong> (“belum”) butuh kata kerja setelahnya seperti <em>还没到</em> (belum sampai/tiba), bukan langsung diikuti <em>二十块</em>.
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 11 -->
+          <div class="q-card" data-qid="11">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">11</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #11 (True/False)</span>
+                <span class="q-badge">Bab 17 · Posisi Kata Perkiraan “多”</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('这两个包子五块多钱。','Zhè liǎng gè bāozi wǔ kuài duō qián.')">🔊 Dengar Bentuk Benar</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">🥟</span>
+              <div><strong>Ilustrasi Soal:</strong> Dua buah bakpao di atas piring (<span class="color-pair"><strong class="obj-hz">包子</strong> <span class="obj-py">bāo zi</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('这两个包子五块多钱。','Zhè liǎng gè bāozi wǔ kuài duō qián.')" title="Klik untuk mendengar bentuk kalimat yang benar">
+              <div style="font-size:0.75rem; font-weight:700; color:#6d28d9; margin-bottom:0.25rem;">TRUE OR FALSE · CEK POSISI KATA “多”:</div>
+              <div class="q-prompt-id" style="margin-bottom:0.4rem;">Apakah posisi <strong>多</strong> di kalimat ini benar?:</div>
+              <div class="bubble-pinyin">Zhè liǎng gè bāo zi wǔ duō kuài qián.</div>
+              <div class="bubble-hanzi">这两个包子五多块钱。</div>
+              <div class="bubble-arti"><strong>Arti yang dimaksud:</strong> Dua bakpao ini harganya lima yuan lebih.</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="这两个包子五块多钱。" data-py="Zhè liǎng gè bāo zi wǔ kuài duō qián." onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.98rem;">True (Benar)</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-tri" data-correct="true" data-hz="这两个包子五块多钱。" data-py="Zhè liǎng gè bāo zi wǔ kuài duō qián." onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.98rem;">False (Salah)</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ▲ False (Salah) — Seharusnya: 这两个包子五块多钱。</div>
+              <div>
+                • <strong>Aturan Posisi “多” (Bab 17):</strong> Angka <strong>五</strong> (5) adalah angka satuan di bawah 10 (<em>&lt; 10</em>). Untuk angka 1–9, kata perkiraan <span class="color-pair"><strong class="obj-hz">多</strong> <span class="obj-py">duō</span></span> wajib diletakkan <strong>SETELAH kata satuan</strong> (<code>Angka + Satuan + 多</code>), bukan sebelum kata satuan!<br/>
+                • <strong>Bentuk Benar:</strong> <span class="color-pair"><strong class="obj-hz">五块多钱</strong> <span class="obj-py">wǔ kuài duō qián</span></span> (bukan <em>五多块钱</em>). Bandingkan dengan angka kelipatan 10/100/1000/10000 yang menaruh <strong>多</strong> sebelum kata satuan (misal <em>二十多块钱</em>, <em>四万多名学生</em>).
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 12 -->
+          <div class="q-card" data-qid="12">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">12</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #12</span>
+                <span class="q-badge">Bab 17 · 北大 (Universitas Peking) &amp; 怎么样</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('北大怎么样？很漂亮！','Běidà zěnmeyàng? Hěn piàoliang!')">🔊 Dengar Tanya &amp; Jawab</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">🏛️🎓</span>
+              <div><strong>Ilustrasi Soal:</strong> Mahasiswi berkata kagum <em>“哇!”</em> memandang gerbang &amp; prasasti batu <span class="color-pair"><strong class="obj-hz">北京大学</strong> <span class="obj-py">Běi jīng Dà xué</span></span> (<span class="color-pair"><strong class="obj-hz">北大</strong> <span class="obj-py">Běi dà</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('北大怎么样？','Běidà zěnmeyàng?')" title="Klik untuk mendengar pertanyaan">
+              <div class="bubble-pinyin">Běi dà zěn me yàng?</div>
+              <div class="bubble-hanzi">北大怎么样？</div>
+              <div class="bubble-arti"><strong>Arti:</strong> Bagaimana (kesan/keadaan) Universitas Peking (Beida)?</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="true" data-hz="很漂亮" data-py="hěn piào liang" onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">很漂亮</strong> <span class="obj-py">hěn piào liang</span></span></div>
+                  <div class="opt-arti">= sangat indah / cantik</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="很多" data-py="hěn duō" onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">很多</strong> <span class="obj-py">hěn duō</span></span></div>
+                  <div class="opt-arti">= sangat banyak</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="false" data-hz="很少" data-py="hěn shǎo" onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">很少</strong> <span class="obj-py">hěn shǎo</span></span></div>
+                  <div class="opt-arti">= sangat sedikit</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="很远" data-py="hěn yuǎn" onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">很远</strong> <span class="obj-py">hěn yuǎn</span></span></div>
+                  <div class="opt-arti">= sangat jauh</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ▲ 很漂亮 (hěn piào liang) — “sangat indah / cantik”</div>
+              <div>
+                • <strong>Konteks Bab 17:</strong> <span class="color-pair"><strong class="obj-hz">北大</strong> <span class="obj-py">Běi dà</span></span> adalah singkatan dari <span class="color-pair"><strong class="obj-hz">北京大学</strong> <span class="obj-py">Běi jīng Dà xué</span></span> (Universitas Peking). Pertanyaan <strong>……怎么样？</strong> menanyakan kesan/penilaian. Sesuai ekspresi kagum mahasiswi di depan gerbang kampus yang megah, jawaban yang tepat adalah <strong>很漂亮</strong>.<br/>
+                • <strong>Kenapa opsi lain salah?</strong> <strong>很多</strong> (sangat banyak) dan <strong>很少</strong> (sangat sedikit) dipakai untuk jumlah (misal siswa/gedung), bukan menilai pemandangan kampus; <strong>很远</strong> (sangat jauh) menyatakan jarak, padahal gambarnya sedang berdiri tepat di depan gerbang Beida.
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 13 -->
+          <div class="q-card" data-qid="13">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">13</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #13</span>
+                <span class="q-badge">Bab 17 · Pola 好 + Kata Kerja (好打车)</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('这儿好打车吗？','Zhèr hǎo dǎchē ma?')">🔊 Dengar Kalimat</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">🚕📱</span>
+              <div><strong>Ilustrasi Soal:</strong> Pemandangan dari dalam taksi dengan aplikasi peta di jalan raya (<span class="color-pair"><strong class="obj-hz">打车</strong> <span class="obj-py">dǎ chē</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('这儿好打车吗？','Zhèr hǎo dǎchē ma?')" title="Klik untuk mendengar kalimat">
+              <div style="font-size:0.75rem; font-weight:700; color:#6d28d9; margin-bottom:0.2rem;">PILIH ARTI YANG TEPAT (…… artinya adalah ________):</div>
+              <div class="bubble-pinyin">Zhèr hǎo dǎ chē ma?</div>
+              <div class="bubble-hanzi">这儿好打车吗？</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="false" data-hz="这儿好打车吗？" data-py="Zhèr hǎo dǎ chē ma?" onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.95rem;">Apakah di sini ada mobil bagus?</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="这儿好打车吗？" data-py="Zhèr hǎo dǎ chē ma?" onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.95rem;">Apakah di sini mobilnya?</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="true" data-hz="这儿好打车吗？" data-py="Zhèr hǎo dǎ chē ma?" onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.95rem;">Apakah di sini mudah mendapatkan taksi?</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="这儿好打车吗？" data-py="Zhèr hǎo dǎ chē ma?" onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.95rem;">Apakah di sini boleh memukul mobil?</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ● Apakah di sini mudah mendapatkan taksi?</div>
+              <div>
+                • <strong>Pola Xiaoyu's Tip (Bab 17):</strong> <span class="color-pair"><strong class="obj-hz">好</strong> <span class="obj-py">hǎo</span></span> sebelum kata kerja bermakna <strong>mudah / gampang (容易)</strong>, dan <span class="color-pair"><strong class="obj-hz">打车</strong> <span class="obj-py">dǎ chē</span></span> adalah satu kata majemuk yang berarti <strong>memanggil / naik taksi</strong> (bukan “memukul mobil” secara harfiah!).<br/>
+                • <strong>Arti Utuh:</strong> <span class="color-pair"><strong class="obj-hz">这儿</strong> <span class="obj-py">Zhèr</span></span> (di sini) + <strong>好打车</strong> (mudah cari taksi) + <strong>吗？</strong> = “Apakah di sini mudah mendapatkan taksi?”
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 14 -->
+          <div class="q-card" data-qid="14">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">14</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #14 (True/False)</span>
+                <span class="q-badge">Bab 16 · 帮忙 (离合词)</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('请你帮我。','Qǐng nǐ bāng wǒ.')">🔊 Dengar Bentuk Benar</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">🆘📝</span>
+              <div><strong>Ilustrasi Soal:</strong> Pekerja kelelahan menempelkan kertas bertuliskan <em>“HELP”</em> di dahi.</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('请你帮我。','Qǐng nǐ bāng wǒ.')" title="Klik untuk mendengar bentuk kalimat yang benar">
+              <div style="font-size:0.75rem; font-weight:700; color:#6d28d9; margin-bottom:0.25rem;">TRUE OR FALSE · CEK POLA KATA KERJA TERPISAH (离合词):</div>
+              <div class="q-prompt-id" style="margin-bottom:0.4rem;">Apakah kalimat ini benar?</div>
+              <div class="bubble-pinyin">Qǐng nǐ bāng máng wǒ.</div>
+              <div class="bubble-hanzi">请你帮忙我</div>
+              <div class="bubble-arti"><strong>Arti yang dimaksud:</strong> Tolong bantu saya.</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-dia" data-correct="false" data-hz="请你帮我。" data-py="Qǐng nǐ bāng wǒ." onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.98rem;">True (Benar)</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-tri" data-correct="true" data-hz="请你帮我。" data-py="Qǐng nǐ bāng wǒ." onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="q-prompt-id" style="font-size:0.98rem;">False (Salah)</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ▲ False (Salah) — Seharusnya: 请你帮我 / 请你帮我一个忙</div>
+              <div>
+                • <strong>Alasan (Tata Bahasa Bab 16):</strong> <span class="color-pair"><strong class="obj-hz">帮忙</strong> <span class="obj-py">bāng máng</span></span> adalah <strong>kata kerja terpisah (离合词 / separable verb)</strong> yang sudah terdiri dari kata kerja <span class="color-pair"><strong class="obj-hz">帮</strong> <span class="obj-py">bāng</span></span> (membantu) + objek <span class="color-pair"><strong class="obj-hz">忙</strong> <span class="obj-py">máng</span></span> (bantuan/kesibukan). Karena posisi objeknya sudah terisi, tidak boleh langsung diikuti objek orang seperti <strong>帮忙我</strong> ❌.<br/>
+                • <strong>Bentuk yang Benar:</strong> Gunakan <span class="color-pair"><strong class="obj-hz">请你帮我</strong> <span class="obj-py">Qǐng nǐ bāng wǒ</span></span> (Tolong bantu saya), <span class="color-pair"><strong class="obj-hz">请你帮我一个忙</strong> <span class="obj-py">Qǐng nǐ bāng wǒ yí ge máng</span></span>, atau <span class="color-pair"><strong class="obj-hz">请你帮我的忙</strong> <span class="obj-py">Qǐng nǐ bāng wǒ de máng</span></span>.
+              </div>
+            </div>
+          </div>
+
+          <!-- SOAL 15 -->
+          <div class="q-card" data-qid="15">
+            <div class="q-card-top">
+              <div class="q-num-group">
+                <span class="item-number">15</span>
+                <span class="q-badge kahoot-orig">📸 Gambar Kahoot · Soal #15</span>
+                <span class="q-badge">Bab 16 · Preposisi 给 (untuk) vs 让 / 送 / 接</span>
+              </div>
+              <button type="button" class="q-audio-btn" onclick="playWord('我要给妈妈买一本书。','Wǒ yào gěi māma mǎi yì běn shū.')">🔊 Dengar Kalimat Utuh</button>
+            </div>
+
+            <div class="q-scene">
+              <span class="q-scene-icon">📚👧🏻</span>
+              <div><strong>Ilustrasi Soal:</strong> Anak membeli buku di toko buku (<span class="color-pair"><strong class="obj-hz">买一本书</strong> <span class="obj-py">mǎi yì běn shū</span></span>).</div>
+            </div>
+
+            <div class="q-prompt-box" onclick="playWord('我要给妈妈买一本书。','Wǒ yào gěi māma mǎi yì běn shū.')" title="Klik untuk mendengar kalimat lengkap">
+              <div class="bubble-pinyin">Wǒ yào ________ mā ma mǎi yì běn shū.</div>
+              <div class="bubble-hanzi">我要________妈妈买一本书。</div>
+              <div class="bubble-arti"><strong>Arti:</strong> Saya mau membelikan sebuah buku ________ Ibu.</div>
+            </div>
+
+            <div class="kahoot-grid">
+              <button type="button" class="k-opt shape-tri" data-correct="false" data-hz="接" data-py="jiē" onclick="selectOption(this)">
+                <span class="k-shape">▲</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">接</strong> <span class="obj-py">jiē</span></span></div>
+                  <div class="opt-arti">= menjemput / menerima</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-dia" data-correct="true" data-hz="给" data-py="gěi" onclick="selectOption(this)">
+                <span class="k-shape">◆</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">给</strong> <span class="obj-py">gěi</span></span></div>
+                  <div class="opt-arti">= untuk / kepada (benefaktif)</div>
+                </div>
+                <span class="k-status-icon">✓</span>
+              </button>
+
+              <button type="button" class="k-opt shape-cir" data-correct="false" data-hz="送" data-py="sòng" onclick="selectOption(this)">
+                <span class="k-shape">●</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">送</strong> <span class="obj-py">sòng</span></span></div>
+                  <div class="opt-arti">= mengantar / menghadiahkan</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+
+              <button type="button" class="k-opt shape-sqr" data-correct="false" data-hz="让" data-py="ràng" onclick="selectOption(this)">
+                <span class="k-shape">■</span>
+                <div class="k-opt-content">
+                  <div class="k-opt-main"><span class="color-pair"><strong class="obj-hz">让</strong> <span class="obj-py">ràng</span></span></div>
+                  <div class="opt-arti">= menyuruh / meminta</div>
+                </div>
+                <span class="k-status-icon">✗</span>
+              </button>
+            </div>
+
+            <div class="q-explain">
+              <div class="q-explain-title">✅ Kunci Jawaban: ◆ 给 (gěi) — “untuk / kepada”</div>
+              <div>
+                • <strong>Pola Preposisi 给 (Bab 16):</strong> <code>Subjek + 要 + 给 + Penerima + Kata Kerja + Objek</code> menyatakan melakukan sesuatu <strong>untuk</strong> seseorang. Jadi <span class="color-pair"><strong class="obj-hz">我要给妈妈买一本书</strong> <span class="obj-py">Wǒ yào gěi mā ma mǎi yì běn shū</span></span> berarti <em>“Saya mau membelikan sebuah buku untuk Ibu.”</em><br/>
+                • <strong>Kenapa opsi lain salah / pengecoh?</strong> <strong>让</strong> (menyuruh) berarti <em>“Saya menyuruh Ibu membeli buku”</em>, bertolak belakang dengan maksud si anak yang membelikan buku untuk Ibu; <strong>送</strong> tidak diletakkan sebelum <em>妈妈买一本书</em> (jika ingin menghadiahkan, polanya <em>买一本书送给妈妈</em> atau <em>送给妈妈一本书</em>); <strong>接</strong> (menjemput/menerima) tidak berpasangan dengan <em>买书</em>.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ── KOSAKATA KUNCI DARI 15 SOAL ── -->
+    <div>
+      <div class="section-title">📖 Kosakata Kunci dalam Soal · 重点生词</div>
+      <div class="classroom-box" style="border-left: 5px solid var(--gold);">
+        <div class="sub-breakdown">
+          <div class="breakdown-grid">
+            <div class="word-card" onclick="playWord('帮忙','bāngmáng')">
+              <div class="word-char">帮忙</div>
+              <div class="word-pinyin">bāng máng</div>
+              <div class="word-arti">membantu (kata kerja terpisah)</div>
+            </div>
+            <div class="word-card" onclick="playWord('还是','háishi')">
+              <div class="word-char">还是</div>
+              <div class="word-pinyin">hái shi</div>
+              <div class="word-arti">sebaiknya / lebih baik</div>
+            </div>
+            <div class="word-card" onclick="playWord('已经','yǐjīng')">
+              <div class="word-char">已经</div>
+              <div class="word-pinyin">yǐ jīng</div>
+              <div class="word-arti">sudah</div>
+            </div>
+            <div class="word-card" onclick="playWord('有时','yǒushí')">
+              <div class="word-char">有时</div>
+              <div class="word-pinyin">yǒu shí</div>
+              <div class="word-arti">terkadang</div>
+            </div>
+            <div class="word-card" onclick="playWord('不好意思','bù hǎoyìsi')">
+              <div class="word-char">不好意思</div>
+              <div class="word-pinyin">bù hǎo yì si</div>
+              <div class="word-arti">sungkan / maaf</div>
+            </div>
+            <div class="word-card" onclick="playWord('让','ràng')">
+              <div class="word-char">让</div>
+              <div class="word-pinyin">ràng</div>
+              <div class="word-arti">menyuruh / membiarkan</div>
+            </div>
+            <div class="word-card" onclick="playWord('请','qǐng')">
+              <div class="word-char">请</div>
+              <div class="word-pinyin">qǐng</div>
+              <div class="word-arti">mengundang / silakan</div>
+            </div>
+            <div class="word-card" onclick="playWord('给','gěi')">
+              <div class="word-char">给</div>
+              <div class="word-pinyin">gěi</div>
+              <div class="word-arti">memberi / kepada</div>
+            </div>
+            <div class="word-card" onclick="playWord('接','jiē')">
+              <div class="word-char">接</div>
+              <div class="word-pinyin">jiē</div>
+              <div class="word-arti">menjemput</div>
+            </div>
+            <div class="word-card" onclick="playWord('吧','ba')">
+              <div class="word-char">吧</div>
+              <div class="word-pinyin">ba</div>
+              <div class="word-arti">partikel dugaan / ajakan</div>
+            </div>
+            <div class="word-card" onclick="playWord('别','bié')">
+              <div class="word-char">别</div>
+              <div class="word-pinyin">bié</div>
+              <div class="word-arti">jangan</div>
+            </div>
+            <div class="word-card" onclick="playWord('第一次','dì-yī cì')">
+              <div class="word-char">第一次</div>
+              <div class="word-pinyin">dì-yī cì</div>
+              <div class="word-arti">pertama kali</div>
+            </div>
+            <div class="word-card" onclick="playWord('出租车','chūzūchē')">
+              <div class="word-char">出租车</div>
+              <div class="word-pinyin">chū zū chē</div>
+              <div class="word-arti">taksi</div>
+            </div>
+            <div class="word-card" onclick="playWord('票','piào')">
+              <div class="word-char">票</div>
+              <div class="word-pinyin">piào</div>
+              <div class="word-arti">tiket / karcis</div>
+            </div>
+            <div class="word-card" onclick="playWord('不到','bú dào')">
+              <div class="word-char">不到</div>
+              <div class="word-pinyin">bú dào</div>
+              <div class="word-arti">kurang dari / tidak sampai</div>
+            </div>
+            <div class="word-card" onclick="playWord('多','duō')">
+              <div class="word-char">多</div>
+              <div class="word-pinyin">duō</div>
+              <div class="word-arti">lebih dari (perkiraan)</div>
+            </div>
+            <div class="word-card" onclick="playWord('北大','Běidà')">
+              <div class="word-char">北大</div>
+              <div class="word-pinyin">Běi dà</div>
+              <div class="word-arti">Universitas Peking</div>
+            </div>
+            <div class="word-card" onclick="playWord('打车','dǎchē')">
+              <div class="word-char">打车</div>
+              <div class="word-pinyin">dǎ chē</div>
+              <div class="word-arti">naik / panggil taksi</div>
+            </div>
+            <div class="word-card" onclick="playWord('送','sòng')">
+              <div class="word-char">送</div>
+              <div class="word-pinyin">sòng</div>
+              <div class="word-arti">mengantar / menghadiahkan</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ══ TOGGLE CONTROLS (FLOATING BOTTOM DOCK) ══ -->
+  <div class="dialog-toolbar">
+    <div class="toolbar-title">
+      <span class="icon">⚙️</span>
+      <span>Bantuan:</span>
+    </div>
+    <div class="toolbar-buttons">
+      <button id="btnPinyin" class="toggle-switch-btn active" onclick="togglePinyin()" title="Tampilkan / Sembunyikan Pinyin">🔤</button>
+      <button id="btnArti" class="toggle-switch-btn active" onclick="toggleArti()" title="Tampilkan / Sembunyikan Arti Indonesia">🇮🇩</button>
+      <button id="btnVocab" class="toggle-switch-btn active" onclick="toggleVocab()" title="Tampilkan / Sembunyikan Pembahasan &amp; Kosakata">📖</button>
+      <button id="btnColor" class="toggle-switch-btn active" onclick="toggleColor()" title="Warna-warni Hanzi &amp; Pinyin">🎨</button>
+    </div>
+  </div>
+
+  <script>
+    const COLOR_PALETTE = [
+      '#e11d48', '#16a34a', '#2563eb', '#ea580c', '#7c3aed',
+      '#0891b2', '#c026d3', '#ca8a04', '#4f46e5', '#059669',
+      '#d97706', '#db2777', '#0284c7', '#9333ea', '#65a30d'
+    ];
+
+    const _A = '[aāáǎàĀÁǍÀɑ]', _O = '[oōóǒòŌÓǑÒ]', _E = '[eēéěèĒÉĚÈ]', _I = '[iīíǐìĪÍǏÌ]', _U = '[uūúǔùŪÚǓÙ]', _V = '[üǖǘǚǜǕǗǙǛv]';
+    const _VOWEL_LOOK = '(?![aāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv])';
+    const _NG = 'ng' + _VOWEL_LOOK;
+    const _N  = 'n' + _VOWEL_LOOK;
+    const _R  = 'r' + _VOWEL_LOOK;
+    const _finals = [
+      _I+_A+_NG, _I+_O+_NG, _U+_A+_NG, _U+_E+_NG,
+      _I+_A+_N, _I+_A+_O, _I+_NG, _U+_A+'i', _U+_A+_N, _U+_E+_N,
+      _A+_NG, _E+_NG, _O+_NG,
+      _A+'i', _E+'i', _A+_O, _O+_U, _A+_N, _E+_N,
+      _I+_A, _I+_E, _I+_N, _I+_U, _U+_A, _U+_O, _U+_E, _U+_I, _U+_N,
+      '[üÜv]'+_E, _E+_R,
+      _A, _O, _E, _I, _U, _V
+    ];
+    const PINYIN_SYLL_RE = new RegExp(
+      '^(?:zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?(?:' + _finals.join('|') + ')(?:' + _R + ')?',
+      'i'
+    );
+
+    function isHanziChar(ch) {
+      const code = ch.charCodeAt(0);
+      return code === 0x3007 || (code >= 0x4E00 && code <= 0x9FFF) || (code >= 0x3400 && code <= 0x4DBF);
+    }
+
+    function colorizePair(hanziText, pinyinText, charColorMap) {
+      if (!hanziText || !pinyinText) return { hanzi: hanziText, pinyin: pinyinText };
+
+      const cleanHanzi = hanziText.replace(/<[^>]+>/g, '');
+      const hzItems = [];
+      let prevColor = null;
+
+      for (const ch of cleanHanzi) {
+        if (isHanziChar(ch)) {
+          let chosenColor = charColorMap[ch];
+          if (!chosenColor || chosenColor === prevColor) {
+            let baseIdx = Object.keys(charColorMap).length;
+            let candidate = COLOR_PALETTE[baseIdx % COLOR_PALETTE.length];
+            let offset = 0;
+            while (candidate === prevColor && offset < COLOR_PALETTE.length) {
+              offset++;
+              candidate = COLOR_PALETTE[(baseIdx + offset) % COLOR_PALETTE.length];
+            }
+            chosenColor = candidate;
+            if (!charColorMap[ch]) {
+              charColorMap[ch] = chosenColor;
+            }
+          }
+          hzItems.push({ ch, color: chosenColor });
+          prevColor = chosenColor;
+        }
+      }
+
+      if (!hzItems.length) return { hanzi: hanziText, pinyin: pinyinText };
+
+      let outHz = '';
+      let hzAssignIdx = 0;
+      let remHz = hanziText;
+      while (remHz.length > 0) {
+        const tagM = remHz.match(/^<[^>]+>/);
+        if (tagM) {
+          outHz += tagM[0];
+          remHz = remHz.substring(tagM[0].length);
+          continue;
+        }
+        const ch = remHz[0];
+        if (isHanziChar(ch)) {
+          const item = hzItems[hzAssignIdx++];
+          outHz += '<span style="color:' + item.color + ';font-weight:700;">' + ch + '</span>';
+        } else {
+          outHz += ch;
+        }
+        remHz = remHz.substring(1);
+      }
+
+      let outPy = '';
+      let hzIdx = 0;
+      let remaining = pinyinText;
+
+      while (remaining.length > 0) {
+        const tagMatch = remaining.match(/^<[^>]+>/);
+        if (tagMatch) {
+          outPy += tagMatch[0];
+          remaining = remaining.substring(tagMatch[0].length);
+          continue;
+        }
+        const entityMatch = remaining.match(/^&[a-zA-Z0-9#]+;/);
+        if (entityMatch) {
+          outPy += entityMatch[0];
+          remaining = remaining.substring(entityMatch[0].length);
+          continue;
+        }
+        const nonLetterMatch = remaining.match(/^[^a-zA-ZāáǎàōóǒòēéěèīíǐìūúǔùüǖǘǚǜĀÁǍÀŌÓǑÒĒÉĚÈĪÍǏÌŪÚǓÙǕǗǙǛv<&]+/);
+        if (nonLetterMatch) {
+          outPy += nonLetterMatch[0];
+          remaining = remaining.substring(nonLetterMatch[0].length);
+          continue;
+        }
+        const match = remaining.match(PINYIN_SYLL_RE);
+        if (match) {
+          const syll = match[0];
+          const isErhua = /r$/i.test(syll) &&
+                          !/^[eēéěè]r$/i.test(syll) &&
+                          hzIdx + 1 < hzItems.length &&
+                          hzItems[hzIdx + 1].ch === '儿';
+          if (isErhua) {
+            const rootSyll = syll.slice(0, -1);
+            const rootItem = hzItems[hzIdx];
+            const erItem = hzItems[hzIdx + 1];
+            outPy += '<span style="color:' + rootItem.color + ';font-weight:700;">' + rootSyll + '</span>' +
+                     '<span style="color:' + erItem.color + ';font-weight:700;">r</span>';
+            hzIdx += 2;
+          } else {
+            const item = hzItems[hzIdx];
+            if (item) {
+              outPy += '<span style="color:' + item.color + ';font-weight:700;">' + syll + '</span>';
+            } else {
+              outPy += syll;
+            }
+            hzIdx++;
+          }
+          remaining = remaining.substring(syll.length);
+        } else {
+          outPy += remaining[0];
+          remaining = remaining.substring(1);
+        }
+      }
+
+      return { hanzi: outHz, pinyin: outPy };
+    }
+
+    function applyPairGroup(hzEl, pyEl, charColorMap) {
+      if (!hzEl || !pyEl) return;
+      if (!hzEl.dataset.origHtml) hzEl.dataset.origHtml = hzEl.innerHTML;
+      if (!pyEl.dataset.origHtml) pyEl.dataset.origHtml = pyEl.innerHTML;
+      const res = colorizePair(hzEl.dataset.origHtml, pyEl.dataset.origHtml, charColorMap);
+      hzEl.innerHTML = res.hanzi;
+      pyEl.innerHTML = res.pinyin;
+    }
+
+    function applyColors() {
+      const charColorMap = {};
+
+      document.querySelectorAll('.word-card').forEach(card => {
+        applyPairGroup(card.querySelector('.word-char'), card.querySelector('.word-pinyin'), charColorMap);
+      });
+
+      document.querySelectorAll('.q-prompt-box').forEach(box => {
+        applyPairGroup(box.querySelector('.bubble-hanzi'), box.querySelector('.bubble-pinyin'), charColorMap);
+      });
+
+      document.querySelectorAll('.obj-hz').forEach(hzEl => {
+        const parent = hzEl.closest('.color-pair') || hzEl.parentElement;
+        const pyEl = parent ? parent.querySelector('.obj-py') : null;
+        applyPairGroup(hzEl, pyEl, charColorMap);
+      });
+    }
+
+    function removeColors() {
+      const selector = '.word-char, .word-pinyin, .bubble-hanzi, .bubble-pinyin, .obj-hz, .obj-py';
+      document.querySelectorAll(selector).forEach(el => {
+        if (el.dataset.origHtml !== undefined) {
+          el.innerHTML = el.dataset.origHtml;
+        }
+        el.style.color = '';
+        el.style.fontWeight = '';
+      });
+    }
+
+    // === Quiz Interaction ===
+    const quizAnswers = {};
+    const TOTAL_Q = 15;
+
+    function updateScoreUI() {
+      const answered = Object.keys(quizAnswers).length;
+      const correct = Object.values(quizAnswers).filter(Boolean).length;
+      document.getElementById('scoreDisplay').textContent = correct + ' / ' + TOTAL_Q;
+      document.getElementById('answeredDisplay').textContent = '(' + answered + ' terjawab)';
+    }
+
+    function selectOption(btn) {
+      const card = btn.closest('.q-card');
+      const qid = card.dataset.qid;
+      const hz = btn.dataset.hz;
+      const py = btn.dataset.py;
+      if (hz) playWord(hz, py);
+
+      if (!card.classList.contains('revealed')) {
+        const isCorrect = btn.dataset.correct === 'true';
+        quizAnswers[qid] = isCorrect;
+        card.classList.add('revealed');
+        if (!isCorrect) {
+          btn.classList.add('user-wrong');
+        }
+        updateScoreUI();
+      }
+    }
+
+    function toggleShowAllAnswers() {
+      document.body.classList.toggle('show-all-answers');
+      const on = document.body.classList.contains('show-all-answers');
+      const btn = document.getElementById('btnModeAnswer');
+      if (btn) {
+        btn.classList.toggle('active', on);
+        btn.textContent = on ? '👁️ Kunci & Pembahasan: TAMPIL' : '🧪 Mode Uji Diri (Kunci Tersembunyi)';
+      }
+    }
+
+    function resetQuiz() {
+      for (const k of Object.keys(quizAnswers)) delete quizAnswers[k];
+      document.querySelectorAll('.q-card').forEach(card => {
+        card.classList.remove('revealed');
+      });
+      document.querySelectorAll('.k-opt').forEach(opt => {
+        opt.classList.remove('user-wrong');
+      });
+      document.body.classList.remove('show-all-answers');
+      const btn = document.getElementById('btnModeAnswer');
+      if (btn) {
+        btn.classList.remove('active');
+        btn.textContent = '🧪 Mode Uji Diri (Kunci Tersembunyi)';
+      }
+      updateScoreUI();
+    }
+
+    // === Toolbar Toggles ===
+    function updateToggleUI() {
+      const s = cl => document.body.classList.contains(cl);
+      const set = (id, cls) => {
+        const b = document.getElementById(id);
+        if (b) b.classList.toggle('active', s(cls));
+      };
+      set('btnPinyin', 'show-pinyin');
+      set('btnArti', 'show-arti');
+      set('btnVocab', 'show-vocab');
+      set('btnColor', 'show-color');
+    }
+
+    function togglePinyin() {
+      document.body.classList.toggle('show-pinyin');
+      localStorage.setItem('mandarin_show_pinyin', document.body.classList.contains('show-pinyin') ? '1' : '0');
+      updateToggleUI();
+    }
+
+    function toggleArti() {
+      document.body.classList.toggle('show-arti');
+      localStorage.setItem('mandarin_show_arti', document.body.classList.contains('show-arti') ? '1' : '0');
+      updateToggleUI();
+    }
+
+    function toggleVocab() {
+      const anchor = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 3);
+      const viewportOffset = anchor ? anchor.getBoundingClientRect().top : 0;
+      document.body.classList.toggle('show-vocab');
+      localStorage.setItem('mandarin_show_vocab', document.body.classList.contains('show-vocab') ? '1' : '0');
+      updateToggleUI();
+      if (anchor) {
+        const docOffsetAfter = anchor.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({ top: docOffsetAfter - viewportOffset, behavior: 'instant' });
+      }
+    }
+
+    function toggleColor() {
+      document.body.classList.toggle('show-color');
+      const on = document.body.classList.contains('show-color');
+      localStorage.setItem('mandarin_show_color', on ? '1' : '0');
+      on ? applyColors() : removeColors();
+      updateToggleUI();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (localStorage.getItem('mandarin_show_pinyin') === '1' || localStorage.getItem('mandarin_show_pinyin') === null) {
+        document.body.classList.add('show-pinyin');
+      } else {
+        document.body.classList.remove('show-pinyin');
+      }
+      if (localStorage.getItem('mandarin_show_arti') === '1' || localStorage.getItem('mandarin_show_arti') === null) {
+        document.body.classList.add('show-arti');
+      } else {
+        document.body.classList.remove('show-arti');
+      }
+      if (localStorage.getItem('mandarin_show_vocab') !== '0') {
+        document.body.classList.add('show-vocab');
+      } else {
+        document.body.classList.remove('show-vocab');
+      }
+      if (localStorage.getItem('mandarin_show_color') === '1' || localStorage.getItem('mandarin_show_color') === null) {
+        document.body.classList.add('show-color');
+        applyColors();
+      }
+      updateToggleUI();
+      updateScoreUI();
+    });
+
+    // === Unified Mandarin Neural Voice & Hanzi Audio Engine ===
+    let chineseVoice = null;
+    function getChineseVoice() {
+      if (!('speechSynthesis' in window)) return null;
+      if (chineseVoice) return chineseVoice;
+      const voices = window.speechSynthesis.getVoices();
+      const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
+      chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+                  || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
+                  || voices.find(v => isMainland(v))
+                  || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+      return chineseVoice;
+    }
+
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = () => {
+        chineseVoice = null;
+        getChineseVoice();
+      };
+    }
+
+    function playWord(hanzi, pinyin) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const textToSpeak = hanzi || pinyin;
+      if (!textToSpeak) return;
+      const u = new SpeechSynthesisUtterance(textToSpeak);
+      u.lang = 'zh-CN';
+      u.rate = 0.78;
+      const v = getChineseVoice();
+      if (v) u.voice = v;
+      window.speechSynthesis.speak(u);
+    }
+
+    function playPinyin(text) {
+      playWord(text, text);
+    }
+  </script>
+</body>
+</html>

@@ -5515,13 +5515,14 @@
   let chineseVoice = null;
   function getChineseVoice() {
     if (!('speechSynthesis' in window)) return null;
-    if (chineseVoice) return chineseVoice;
     const voices = window.speechSynthesis.getVoices();
+    if (!voices.length) return chineseVoice;
     const isMainland = v => /^(zh[-_]CN|cmn[-_]Hans[-_]CN)$/i.test(v.lang);
-    chineseVoice = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
-                || voices.find(v => isMainland(v) && /Google|Ting-?ting/i.test(v.name))
-                || voices.find(v => isMainland(v))
-                || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+    const best = voices.find(v => isMainland(v) && /Natural|Online|Xiaoxiao|Yunxi|Xiaoyi|Yunjian|Yunyang/i.test(v.name))
+              || voices.find(v => isMainland(v) && /Google|Ting-?ting|Mei-?Jia|Sin-?ji/i.test(v.name))
+              || voices.find(v => isMainland(v))
+              || voices.find(v => /^(zh|cmn)/i.test(v.lang));
+    if (best) chineseVoice = best;
     return chineseVoice;
   }
   if ('speechSynthesis' in window) {
@@ -5608,7 +5609,7 @@
     if (!textToSpeak) return;
     const u = new SpeechSynthesisUtterance(textToSpeak);
     u.lang = 'zh-CN';
-    u.rate = 0.75;
+    u.rate = 0.78;
     const v = getChineseVoice();
     if (v) u.voice = v;
     window.speechSynthesis.speak(u);
