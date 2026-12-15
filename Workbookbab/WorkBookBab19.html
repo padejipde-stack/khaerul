@@ -1367,6 +1367,145 @@
         grid-template-columns: 1fr !important;
       }
     }
+  
+    /* ── MOBILE-ONLY RESPONSIVENESS (DESKTOP UNTOUCHED) ── */
+    @media (max-width: 700px) {
+      .matching-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+    @media (max-width: 640px) {
+      html, body {
+        overflow-x: clip;
+        max-width: 100%;
+      }
+      img, svg, video {
+        max-width: 100%;
+        height: auto;
+      }
+      .wrap, .container, .dialog-box, .classroom-box, .classroom-item, .item-content,
+      .matching-item, .cloze-box-card, .pair-box-card, .dialog-box-card,
+      .bubble, .char-content, .character-box, .aturan-block {
+        min-width: 0;
+        max-width: 100%;
+        overflow-wrap: break-word;
+      }
+      .bubble-wrap {
+        min-width: 0;
+        max-width: 90%;
+      }
+      code, pre {
+        word-break: break-word;
+        overflow-wrap: break-word;
+        white-space: pre-wrap;
+      }
+      .quiz-option-btn, .cloze-pill, .matching-header, .match-item-card,
+      .char-header, .dialog-header, .classroom-header, .instruction-banner-top {
+        flex-wrap: wrap;
+        gap: 0.45rem;
+      }
+      .match-left-content {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      [style*="display:flex"][style*="space-between"]:not([style*="column"]),
+      [style*="display: flex"][style*="space-between"]:not([style*="column"]) {
+        flex-wrap: wrap !important;
+        gap: 0.45rem !important;
+      }
+      .nav {
+        padding: 0.45rem 0.6rem !important;
+        gap: 0.35rem !important;
+      }
+      .nav-home-btn {
+        padding: 0.38rem 0.65rem;
+        font-size: 0.75rem;
+      }
+      .nav-home-btn span.label {
+        display: none;
+      }
+      .nav-pager-btn {
+        padding: 0.38rem 0.65rem;
+        font-size: 0.75rem;
+        gap: 0.25rem;
+      }
+      header {
+        padding: 1.8rem 0.85rem 1.4rem;
+      }
+      header .bab {
+        max-width: 95%;
+        white-space: normal;
+        word-break: break-word;
+        line-height: 1.4;
+        font-size: 0.75rem;
+      }
+      .wrap {
+        padding: 0 0.75rem;
+        gap: 1.25rem;
+      }
+      .dialog-box, .classroom-box {
+        padding: 1rem 0.8rem;
+      }
+      .classroom-item, .matching-item, .cloze-box-card, .pair-box-card, .dialog-box-card {
+        padding: 0.8rem 0.75rem !important;
+      }
+      .bubble-hanzi, .dialog-hz, .cloze-hz, .pair-box-hz {
+        font-size: 1.12rem;
+        word-break: break-word;
+      }
+      .selection-grid, .pair-choice-grid, .cloze-option-grid,
+      .match-word-grid, .hanzi-struct-grid, .exp-formula-grid,
+      .tone-options-grid, .phonetic-container,
+      .listen-options, .pair-grid, .listen-grid, .guide-grid, .vocab-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .reading-pic-grid, .comp-pill-grid, .pair-badge-grid, .pic-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+      [style*="grid-template-columns"]:not(.reading-pic-grid):not(.comp-pill-grid):not(.pair-badge-grid):not(.pic-grid):not(.sandhi-grid) {
+        grid-template-columns: 1fr !important;
+      }
+      [style*="grid-template-columns"][style*="repeat(4"],
+      [style*="grid-template-columns"][style*="repeat(5"],
+      [style*="grid-template-columns"][style*="minmax(110px"],
+      [style*="grid-template-columns"][style*="minmax(120px"],
+      [style*="grid-template-columns"][style*="minmax(130px"],
+      [style*="grid-template-columns"][style*="minmax(135px"] {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+      table:not(.radical-table) {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+      .radical-table, .radical-table tbody, .radical-table tr, .radical-table td {
+        display: block;
+        width: 100%;
+      }
+      .radical-table thead {
+        display: none;
+      }
+      .radical-table tr {
+        border-top: 1.5px solid #e2e8f0;
+        padding: 0.55rem 0.25rem;
+      }
+      .radical-table tr:first-child {
+        border-top: none;
+      }
+      .radical-table td {
+        border-top: none;
+        padding: 0.35rem 0.5rem;
+        text-align: center;
+      }
+    }
+    @media (max-width: 520px) {
+      .reading-pic-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+
   </style>
 </head>
 <body class="show-pinyin show-arti show-vocab">
@@ -1511,6 +1650,11 @@
               </tr>
             </tbody>
           </table>
+          <div class="soal-pembahasan" style="margin-top:0.75rem;">
+            <strong>📝 Catatan Kelas (Hal. 031):</strong><br/>
+            • Kosakata tambahan: <span class="color-pair" style="cursor:pointer; font-weight:700;" onclick="playWord('页', 'yè')"><span class="color-hz">页</span> <span class="color-py">(yè)</span></span> = halaman (contoh: <em>第31页 dì sānshíyī yè</em>).<br/>
+            • <strong>Tips Goresan Radikal:</strong> Pada <strong>绞丝旁 (纟)</strong> dan <strong>提土旁 (土)</strong>, goresan ke-3 paling bawah ditulis miring naik ke kanan atas (<strong>提 tí ㇀</strong>), bukan garis datar.
+          </div>
         </div>
 
         <!-- 2. 摹写汉字、词语和句子 -->
@@ -1861,6 +2005,11 @@
             <span>✏️ Complete the sentences using the new expressions above</span>
           </div>
           <div style="display:flex; flex-direction:column; gap:0.75rem; margin-top:0.75rem;">
+            <div class="soal-pembahasan" style="margin-top:0;">
+              <strong>📝 Catatan Kelas (Hal. 032):</strong>
+              • Kata satuan ruangan adalah <span class="color-pair" style="cursor:pointer; font-weight:700;" onclick="playWord('一间', 'yì jiān')"><span class="color-hz">一间</span> <span class="color-py">(yì jiān)</span></span> (sebuah ruangan, contoh: <em>一间休息室</em>).<br/>
+              • Pengulangan kata kerja <span class="color-pair" style="cursor:pointer; font-weight:700;" onclick="playWord('休息休息', 'xiūxi xiūxi')"><span class="color-hz">休息休息</span> <span class="color-py">(xiūxi xiūxi)</span></span> memberi nuansa santai ("beristirahat sebentar").
+            </div>
             <div class="cloze-sentence-display" style="background:#fff1f2; border-color:#fecdd3;" onclick="playWord('我很喜欢吃你做的饭菜。', 'Wǒ hěn xǐhuan chī nǐ zuò de fàncài.')">
               <div><span style="font-weight:800; color:#be123c; margin-right:0.35rem;">(1)</span><span class="cloze-hz">我很喜欢吃你做的（ <span class="cloze-blank-tag">饭菜</span> ）。</span></div>
               <div class="cloze-py" style="color:#be123c;">Wǒ hěn xǐhuan chī nǐ zuò de fàncài.</div>
@@ -2041,6 +2190,14 @@
             </div>
             <div class="matching-explanation">
               <strong>Pembahasan Soal 2:</strong> Menggunakan bentuk negatif partikel pengalaman <strong>没去过北京</strong> (belum pernah ke Beijing). <strong>Gambar C</strong> menampilkan <em>Tiāntán</em> (Temple of Heaven), ikon Kota Beijing.
+              <div style="margin-top:0.45rem; padding-top:0.45rem; border-top:1px dashed #fda4af;">
+                <strong>📝 Catatan Kelas (Hal. 033):</strong> Ungkapan tanya lanjutan saat membahas wisata:
+                <span class="dialog-line-row" style="display:inline-flex; flex-wrap:wrap; gap:0.4rem; padding:0.25rem 0.6rem; margin-top:0.25rem; background:#fff; border-left:3px solid #e11d48;" onclick="playWord('中国好玩儿吗？', 'Zhōngguó hǎowánr ma?')">
+                  <span class="dialog-hz" style="font-size:0.95rem;">中国好玩儿吗？</span>
+                  <span class="dialog-py" style="font-size:0.82rem; color:#be123c;">Zhōngguó hǎowánr ma?</span>
+                  <span class="dialog-arti" style="font-size:0.8rem;">= China seru gak? (<em>好玩儿 hǎowánr</em> = seru / asyik)</span>
+                </span>
+              </div>
             </div>
           </div>
 
@@ -2346,24 +2503,24 @@
             <div class="item-number" style="background:#e11d48; font-size:0.85rem; width:28px; height:28px; border-radius:50%; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; flex-shrink:0;">7</div>
             <div class="item-content">
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
-                <span style="font-size:0.95rem; font-weight:700; color:#be123c;">Soal No. 7: Tempat Berada / Asal Buah (超市 / 家里 / 水果店)</span>
-                <button type="button" class="audio-btn-pill" onclick="playWord('我们去超市买点儿水果吧？不用去了，家里有很多苹果。他们现在在哪儿？', 'Wǒmen qù chāoshì mǎi diǎnr shuǐguǒ ba? Bú yòng qù le, jiā li yǒu hěn duō píngguǒ. Tāmen xiànzài zài nǎr?')">🔊 Putar Audio 7</button>
+                <span style="font-size:0.95rem; font-weight:700; color:#be123c;">Soal No. 7: Lokasi Pembicara (超市 / 家里 / 水果店)</span>
+                <button type="button" class="audio-btn-pill" onclick="playWord('桌子上的苹果都洗过了吧？没有，那是我新买的，你洗一下再吃。他们现在在哪儿？', 'Zhuōzi shàng de píngguǒ dōu xǐguo le ba? Méiyǒu, nà shì wǒ xīn mǎi de, nǐ xǐ yíxià zài chī. Tāmen xiànzài zài nǎr?')">🔊 Putar Audio 7</button>
               </div>
               <div style="display:flex; flex-direction:column; gap:0.45rem; margin-bottom:0.65rem;">
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #be123c;" onclick="playWord('我们去超市还是水果店买点儿苹果？', 'Wǒmen qù chāoshì háishi shuǐguǒdiàn mǎi diǎnr píngguǒ?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">我们去超市还是水果店买点儿苹果？</span></div>
-                  <div class="dialog-py" style="color:#be123c;">Wǒmen qù chāoshì háishi shuǐguǒdiàn mǎi diǎnr píngguǒ?</div>
-                  <div class="dialog-arti">Laki-laki: Kita pergi ke supermarket atau toko buah membeli sedikit apel?</div>
+                <div class="dialog-line-row" style="background:#fff1f2; border-left:4px solid #e11d48;" onclick="playWord('桌子上的苹果都洗过了吧？', 'Zhuōzi shàng de píngguǒ dōu xǐguo le ba?')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#ffe4e6; color:#be123c;">女:</span><span class="dialog-hz">桌子上的苹果都洗过了吧？</span></div>
+                  <div class="dialog-py" style="color:#be123c;">Zhuōzi shàng de píngguǒ dōu xǐguo le ba?</div>
+                  <div class="dialog-arti">Perempuan: Apel yang di atas meja sudah dicuci semua kan?</div>
                 </div>
-                <div class="dialog-line-row" style="background:#fff1f2; border-left:4px solid #e11d48;" onclick="playWord('不用去了，家里还有很多。', 'Bú yòng qù le, jiā li hái yǒu hěn duō.')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#ffe4e6; color:#be123c;">女:</span><span class="dialog-hz">不用去了，家里还有很多。</span></div>
-                  <div class="dialog-py" style="color:#be123c;">Bú yòng qù le, jiā li hái yǒu hěn duō.</div>
-                  <div class="dialog-arti">Perempuan: Tidak usah pergi lagi, di rumah masih ada banyak.</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #be123c;" onclick="playWord('没有，那是我新买的，你洗一下再吃。', 'Méiyǒu, nà shì wǒ xīn mǎi de, nǐ xǐ yíxià zài chī.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">没有，那是我新买的，你洗一下再吃。</span></div>
+                  <div class="dialog-py" style="color:#be123c;">Méiyǒu, nà shì wǒ xīn mǎi de, nǐ xǐ yíxià zài chī.</div>
+                  <div class="dialog-arti">Laki-laki: Belum, itu yang baru saya beli, kamu cuci dulu sebentar baru makan.</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('苹果在哪儿？', 'Píngguǒ zài nǎr?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">苹果在哪儿？</span></div>
-                  <div class="dialog-py" style="color:#be123c;">Píngguǒ zài nǎr?</div>
-                  <div class="dialog-arti">Pertanyaan: Di mana apel itu berada? *(Dialog latihan disusun sesuai kunci resmi buku: B. 家里)*</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('他们现在在哪儿？', 'Tāmen xiànzài zài nǎr?')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">他们现在在哪儿？</span></div>
+                  <div class="dialog-py" style="color:#be123c;">Tāmen xiànzài zài nǎr?</div>
+                  <div class="dialog-arti">Pertanyaan: Mereka sekarang berada di mana?</div>
                 </div>
               </div>
               <div class="quiz-options">
@@ -2378,7 +2535,7 @@
                 </span>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 7:</strong> Kunci jawaban resmi latihan adalah <strong>B. 家里 (jiā li)</strong> — di rumah masih tersedia buah sehingga tidak perlu membeli ke supermarket maupun toko buah.
+                <strong>Pembahasan Soal 7:</strong> Apel sudah berada di atas meja (<strong>桌子上的苹果</strong>) dan pria tersebut menyuruh pasangannya mencucinya dulu sebelum dimakan (<strong>你洗一下再吃</strong>), sehingga percakapan jelas terjadi di rumah → <strong>B. 家里 (jiā li)</strong>.
               </div>
             </div>
           </div>
@@ -2388,24 +2545,24 @@
             <div class="item-number" style="background:#e11d48; font-size:0.85rem; width:28px; height:28px; border-radius:50%; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; flex-shrink:0;">8</div>
             <div class="item-content">
               <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
-                <span style="font-size:0.95rem; font-weight:700; color:#be123c;">Soal No. 8: Alasan Tidak Membeli (很贵 / 很漂亮 / 颜色不好看)</span>
-                <button type="button" class="audio-btn-pill" onclick="playWord('这条裤子颜色很好看，你为什么不买？虽然很漂亮，但是太贵了。男的为什么不买？', 'Zhè tiáo kùzi yánsè hěn hǎokàn, nǐ wèi shénme bù mǎi? Suīrán hěn piàoliang, dànshì tài guì le. Nán de wèi shénme bù mǎi?')">🔊 Putar Audio 8</button>
+                <span style="font-size:0.95rem; font-weight:700; color:#be123c;">Soal No. 8: Pendapat Tentang Baju Merah (很贵 / 很漂亮 / 颜色不好看)</span>
+                <button type="button" class="audio-btn-pill" onclick="playWord('你穿红色的好看，我们过去看看那件红色的。这件吗？太贵了吧，三千八百多呢。女的觉得那件衣服怎么样？', 'Nǐ chuān hóngsè de hǎokàn, wǒmen guòqù kànkan nà jiàn hóngsè de. Zhè jiàn ma? Tài guì le ba, sānqiān bābǎi duō ne. Nǚ de juéde nà jiàn yīfu zěnmeyàng?')">🔊 Putar Audio 8</button>
               </div>
               <div style="display:flex; flex-direction:column; gap:0.45rem; margin-bottom:0.65rem;">
-                <div class="dialog-line-row" style="background:#fff1f2; border-left:4px solid #e11d48;" onclick="playWord('这件衣服很漂亮，你为什么不买？', 'Zhè jiàn yīfu hěn piàoliang, nǐ wèi shénme bù mǎi?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#ffe4e6; color:#be123c;">女:</span><span class="dialog-hz">这件衣服很漂亮，你为什么不买？</span></div>
-                  <div class="dialog-py" style="color:#be123c;">Zhè jiàn yīfu hěn piàoliang, nǐ wèi shénme bù mǎi?</div>
-                  <div class="dialog-arti">Perempuan: Baju ini sangat cantik, mengapa kamu tidak membelinya?</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #be123c;" onclick="playWord('你穿红色的好看，我们过去看看那件红色的。', 'Nǐ chuān hóngsè de hǎokàn, wǒmen guòqù kànkan nà jiàn hóngsè de.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">你穿红色的好看，我们过去看看那件红色的。</span></div>
+                  <div class="dialog-py" style="color:#be123c;">Nǐ chuān hóngsè de hǎokàn, wǒmen guòqù kànkan nà jiàn hóngsè de.</div>
+                  <div class="dialog-arti">Laki-laki: Kamu terlihat bagus memakai warna merah, ayo kita ke sana lihat-lihat baju merah itu.</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #be123c;" onclick="playWord('颜色也好看，但是太贵了。', 'Yánsè yě hǎokàn, dànshì tài guì le.')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">男:</span><span class="dialog-hz">颜色也好看，但是太贵了。</span></div>
-                  <div class="dialog-py" style="color:#be123c;">Yánsè yě hǎokàn, dànshì tài guì le.</div>
-                  <div class="dialog-arti">Laki-laki: Warnanya juga bagus, tetapi terlalu mahal.</div>
+                <div class="dialog-line-row" style="background:#fff1f2; border-left:4px solid #e11d48;" onclick="playWord('这件吗？太贵了吧，三千八百多呢。', 'Zhè jiàn ma? Tài guì le ba, sānqiān bābǎi duō ne.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#ffe4e6; color:#be123c;">女:</span><span class="dialog-hz">这件吗？太贵了吧，三千八百多呢。</span></div>
+                  <div class="dialog-py" style="color:#be123c;">Zhè jiàn ma? Tài guì le ba, sānqiān bābǎi duō ne.</div>
+                  <div class="dialog-arti">Perempuan: Yang ini? Terlalu mahal ah, harganya tiga ribu delapan ratusan lebih lho.</div>
                 </div>
-                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('男的觉得这件衣服怎么样？', 'Nán de juéde zhè jiàn yīfu zěnmeyàng?')">
-                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">男的觉得这件衣服怎么样？</span></div>
-                  <div class="dialog-py" style="color:#be123c;">Nán de juéde zhè jiàn yīfu zěnmeyàng?</div>
-                  <div class="dialog-arti">Pertanyaan: Bagaimana pendapat pria itu tentang baju ini? *(Dialog latihan disusun sesuai kunci resmi buku: A. 很贵)*</div>
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #94a3b8;" onclick="playWord('女的觉得那件衣服怎么样？', 'Nǚ de juéde nà jiàn yīfu zěnmeyàng?')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#cbd5e1; color:#1e293b;">问:</span><span class="dialog-hz">女的觉得那件衣服怎么样？</span></div>
+                  <div class="dialog-py" style="color:#be123c;">Nǚ de juéde nà jiàn yīfu zěnmeyàng?</div>
+                  <div class="dialog-arti">Pertanyaan: Bagaimana pendapat wanita itu tentang baju tersebut?</div>
                 </div>
               </div>
               <div class="quiz-options">
@@ -2420,7 +2577,7 @@
                 </span>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 8:</strong> Kunci jawaban resmi latihan adalah <strong>A. 很贵 (hěn guì)</strong> — walaupun model dan warnanya bagus, harganya terlalu mahal.
+                <strong>Pembahasan Soal 8:</strong> Wanita tersebut langsung berkomentar bahwa harganya terlalu mahal (<strong>太贵了吧，三千八百多呢</strong>) → <strong>A. 很贵 (hěn guì)</strong>.
               </div>
             </div>
           </div>
@@ -2781,7 +2938,8 @@
               <div class="cloze-arti">Di depan sana ada sebuah mal, ayo kita ke sana melihat-lihat sebentar.</div>
             </div>
             <div class="soal-pembahasan" style="background:#fff1f2; border-left-color:#e11d48;">
-              <strong>Pembahasan Soal 15:</strong> Mal berada di depan sana (<strong>前边</strong>), sehingga kita menuju ke arah sana menggunakan kata kerja <strong>过去</strong> → <strong>C. 过去 (guòqù)</strong>.
+              <strong>Pembahasan Soal 15:</strong> Mal berada di depan sana (<strong>前边</strong>), sehingga kita menuju ke arah sana menggunakan kata kerja <strong>过去</strong> → <strong>C. 过去 (guòqù)</strong>.<br/>
+              <strong>📝 Catatan Pelafalan (Hal. 037):</strong> Pada <em>有一家</em>, nada <strong>一 (yī)</strong> berubah menjadi nada 4 <strong>yì</strong> karena diikuti nada 1 (<em>家 jiā</em>) → dibaca <strong>yǒu yì jiā shāngchǎng</strong>; pada <em>看看</em>, suku kata kedua netral (<strong>kànkan</strong>).
             </div>
           </div>
 
@@ -2833,7 +2991,8 @@
               </div>
             </div>
             <div class="soal-pembahasan" style="background:#fff1f2; border-left-color:#e11d48;">
-              <strong>Pembahasan Soal 17:</strong> Menjelaskan alasan naik taksi (halte bus agak jauh) menggunakan konjungsi <strong>因为</strong> → <strong>B. 因为 (yīnwèi)</strong>.
+              <strong>Pembahasan Soal 17:</strong> Menjelaskan alasan naik taksi (halte bus agak jauh) menggunakan konjungsi <strong>因为</strong> → <strong>B. 因为 (yīnwèi)</strong>.<br/>
+              <strong>📝 Catatan Kosakata (Hal. 037):</strong> Jangan tertukar antara <span class="color-pair" style="cursor:pointer; font-weight:700;" onclick="playWord('打车', 'dǎchē')"><span class="color-hz">打车</span> <span class="color-py">(dǎchē)</span></span> = naik/pesan taksi dengan <span class="color-pair" style="cursor:pointer; font-weight:700;" onclick="playWord('开车', 'kāichē')"><span class="color-hz">开车</span> <span class="color-py">(kāichē)</span></span> = menyetir mobil sendiri!
             </div>
           </div>
         </div>
@@ -3074,7 +3233,8 @@
                 </span>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 22:</strong> Kalimat pertama secara jelas menyebutkan alasannya: <strong>因为饭店的菜很好吃，也很便宜</strong> (karena masakan restoran enak dan murah) → <strong>A. 饭菜好吃 (fàncài hǎochī)</strong>.
+                <strong>Pembahasan Soal 22:</strong> Kalimat pertama secara jelas menyebutkan alasannya: <strong>因为饭店的菜很好吃，也很便宜</strong> (karena masakan restoran enak dan murah) → <strong>A. 饭菜好吃 (fàncài hǎochī)</strong>.<br/>
+                <strong>📝 Catatan Kelas (Hal. 039):</strong> <strong>非常 (fēicháng)</strong> = sangat / luar biasa (<em>非常多</em> = sangat banyak); <span class="color-pair" style="cursor:pointer; font-weight:700;" onclick="playWord('不到', 'bú dào')"><span class="color-hz">不到</span> <span class="color-py">(bú dào)</span></span> = tidak sampai / kurang dari (<em>不到80块钱</em> = gak nyampe 80 kuai; perhatikan <em>不</em> dibaca nada 2 <em>bú</em> sebelum nada 4 <em>dào</em>).
               </div>
             </div>
           </div>
@@ -3109,7 +3269,7 @@
                 </span>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 23:</strong> Dalam bacaan disebutkan <strong>我们没去过她家</strong> (kami belum pernah ke rumahnya), menunjukkan tujuan menjenguk Guru Wang adalah rumahnya → <strong>C. 王老师家 (Wáng lǎoshī jiā)</strong>.
+                <strong>Pembahasan Soal 23:</strong> Dalam bacaan disebutkan <strong>我们没去过她家</strong> (kami belum pernah ke rumahnya), menunjukkan tujuan menjenguk Guru Wang adalah rumahnya → <strong>C. 王老师家 (Wáng lǎoshī jiā)</strong>. (<em>家月 Jiāyuè</em> = nama teman; <em>怎么坐车</em> = bagaimana cara naik kendaraan umum ke sana).
               </div>
             </div>
           </div>
@@ -3144,7 +3304,8 @@
                 </span>
               </div>
               <div class="soal-pembahasan" style="margin-top:0.65rem;">
-                <strong>Pembahasan Soal 24:</strong> Pembicara ingin merah, tetapi <strong>朋友说白色的好看</strong> (teman mengatakan yang warna putih bagus) → <strong>B. 白色 (báisè)</strong>.
+                <strong>Pembahasan Soal 24:</strong> Pembicara ingin merah, tetapi <strong>朋友说白色的好看</strong> (teman mengatakan yang warna putih bagus) → <strong>B. 白色 (báisè)</strong>.<br/>
+                <strong>📝 Catatan Penting <span class="color-pair" style="cursor:pointer;" onclick="playWord('卖', 'mài')"><span class="color-hz">卖</span> <span class="color-py">(mài)</span></span> vs <span class="color-pair" style="cursor:pointer;" onclick="playWord('买', 'mǎi')"><span class="color-hz">买</span> <span class="color-py">(mǎi)</span></span>:</strong> <strong>卖 (mài, nada 4)</strong> berarti <em>menjual</em> (memiliki komponen “十” di atas, mis. <em>商场里卖的</em>), sedangkan <strong>买 (mǎi, nada 3)</strong> berarti <em>membeli</em> (mis. <em>买了白色的</em>).
               </div>
             </div>
           </div>
@@ -3254,6 +3415,15 @@
           </div>
         </div>
 
+        <div class="soal-pembahasan" style="margin-top:0.25rem; margin-bottom:0.85rem;">
+          <strong>📝 Catatan Kelas Radikal 衤 vs 礻 &amp; Kosakata Baju (Hal. 040):</strong><br/>
+          • Bedakan <strong>衤 (衣字旁 yīzìpáng)</strong> yang memiliki <strong>2 goresan tambahan di sisi kanan</strong> (berkaitan dengan pakaian) dengan <strong>礻 (示字旁 shìzìpáng)</strong> yang hanya memiliki <strong>1 titik di sisi kanan</strong> (berkaitan dengan ritual/berkah).<br/>
+          • Kosakata pakaian ber-radikal 衤 dari catatan kelas:
+          <span class="color-pair" style="cursor:pointer; font-weight:700;" onclick="playWord('衬衫', 'chènshān')"><span class="color-hz">衬衫</span> <span class="color-py">(chènshān)</span></span> = kemeja,
+          <span class="color-pair" style="cursor:pointer; font-weight:700;" onclick="playWord('裙子', 'qúnzi')"><span class="color-hz">裙子</span> <span class="color-py">(qúnzi)</span></span> = rok / dress,
+          <span class="color-pair" style="cursor:pointer; font-weight:700;" onclick="playWord('裤子', 'kùzi')"><span class="color-hz">裤子</span> <span class="color-py">(kùzi)</span></span> = celana panjang.
+        </div>
+
         <!-- Part II: 根据拼音写汉字 -->
         <div class="aturan-block">
           <div class="aturan-block-title" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem;">
@@ -3291,6 +3461,93 @@
               <div><span style="font-weight:800; color:#be123c; margin-right:0.35rem;">30.</span><span class="cloze-hz">因为明天不上班，所（ <span class="cloze-blank-tag">以</span> ）今天可以晚点儿睡。</span></div>
               <div class="cloze-py" style="color:#be123c;">Yīnwèi míngtiān bú shàngbān, suǒyǐ jīntiān kěyǐ wǎn diǎnr shuì.</div>
               <div class="cloze-arti">Karena besok tidak masuk kerja, jadi hari ini boleh tidur agak malam. · Kunci: <strong>以 (yǐ → 所以)</strong></div>
+              <div class="soal-pembahasan" style="margin-top:0.45rem;">
+                <strong>📝 Catatan Kelas (Hal. 040):</strong> Kata kerja bentuk lengkap untuk tidur adalah <span class="color-pair" style="cursor:pointer; font-weight:700;" onclick="playWord('睡觉', 'shuìjiào')"><span class="color-hz">睡觉</span> <span class="color-py">(shuìjiào)</span></span> (<em>睡</em> = kata kerja + <em>觉</em> = objek tidur), sedangkan setelah keterangan seperti <em>晚点儿……</em> cukup gunakan kata kerjanya saja (<em>晚点儿睡</em>).
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════
+         BAGIAN 11: 口语与写作练习 · Speaking Practice (Topik 2)
+    ══════════════════════════════════════════════════ -->
+    <div>
+      <div class="section-title">📌 口语与写作练习 · Speaking &amp; Essay Practice (Topik 2)</div>
+      <div class="classroom-box" id="speaking-practice-section" style="border-left: 5px solid #e11d48;">
+        <div class="classroom-header">
+          <div class="avatar" style="background: linear-gradient(135deg, #e11d48, #be123c); font-size: 1.15rem; font-weight: 700; color: #fff;">说</div>
+          <div class="classroom-intro">
+            <div class="classroom-badge" style="background: #e11d48; color: #fff;">口语表达 · Latihan Berbicara &amp; Paragraf</div>
+            <div class="classroom-desc">Latihan menjawab pertanyaan terbuka tentang warna pakaian favorit dan alasannya. Klik kalimat mana saja untuk mendengarkan pelafalan Mandarin.</div>
+          </div>
+        </div>
+
+        <div class="classroom-list" style="display:flex; flex-direction:column; gap:1rem; margin-top:0.85rem;">
+          <!-- Pertanyaan Utama -->
+          <div class="classroom-item" style="background:#fff1f2; border:1.5px solid #fecdd3; border-radius:12px; padding:1.15rem;">
+            <div class="item-number" style="background:#e11d48; font-size:0.85rem; width:28px; height:28px; border-radius:50%; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; flex-shrink:0;">2</div>
+            <div class="item-content">
+              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.55rem;">
+                <span style="font-size:0.95rem; font-weight:700; color:#9f1239;">Pertanyaan Topik 2 · 问题二</span>
+                <button type="button" class="audio-btn-pill" style="background:#e11d48; color:#fff; border:none;" onclick="playWord('你喜欢穿什么颜色的衣服，为什么？', 'Nǐ xǐhuan chuān shénme yánsè de yīfu, wèishénme?')">🔊 Putar Pertanyaan</button>
+              </div>
+              <div class="dialog-line-row" style="background:#ffffff; border-left:4px solid #e11d48;" onclick="playWord('你喜欢穿什么颜色的衣服，为什么？', 'Nǐ xǐhuan chuān shénme yánsè de yīfu, wèishénme?')">
+                <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#ffe4e6; color:#be123c;">问:</span><span class="dialog-hz" style="font-size:1.16rem;">你喜欢穿什么颜色的衣服，为什么？</span></div>
+                <div class="dialog-py" style="color:#be123c;">Nǐ xǐhuan chuān shénme yánsè de yīfu, wèishénme?</div>
+                <div class="dialog-arti">Kamu suka memakai baju warna apa, dan mengapa?</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Paragraf Contoh Jawaban -->
+          <div class="classroom-item" style="background:#ffffff; border:1.5px solid #fecdd3; border-radius:12px; padding:1.15rem;">
+            <div class="item-number" style="background:#be123c; font-size:0.82rem; width:28px; height:28px; border-radius:50%; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; flex-shrink:0;">答</div>
+            <div class="item-content">
+              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
+                <span style="font-size:0.95rem; font-weight:700; color:#be123c;">Contoh Jawaban Lengkap · 口语参考答案</span>
+                <button type="button" class="audio-btn-pill" onclick="playWord('我非常喜欢穿白色和蓝色的衣服。因为我觉得白色和蓝色都很好看。周末我不工作的时候，我喜欢穿白色的衣服。我朋友也说我穿白色的衣服真好看。我也喜欢蓝色的衣服。星期天，我不工作，我喜欢和朋友一起去商店买东西。有时候，我买蓝色的衣服，因为蓝色的衣服不大不小，也不太贵，很不错。我不喜欢穿黑色的衣服，因为我觉得黑色有一点儿不好看，白天穿黑色的衣服也很热。我喜欢穿白色和蓝色的衣服，谢谢大家！', 'Wǒ fēicháng xǐhuan chuān báisè hé lánsè de yīfu.')">🔊 Putar Seluruh Teks</button>
+              </div>
+
+              <div style="display:flex; flex-direction:column; gap:0.5rem;">
+                <div class="dialog-line-row" style="background:#fff1f2; border-left:4px solid #e11d48;" onclick="playWord('我非常喜欢穿白色和蓝色的衣服。', 'Wǒ fēicháng xǐhuan chuān báisè hé lánsè de yīfu.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#ffe4e6; color:#be123c;">1</span><span class="dialog-hz">我非常喜欢穿白色和蓝色的衣服。</span></div>
+                  <div class="dialog-py" style="color:#be123c;">Wǒ fēicháng xǐhuan chuān báisè hé lánsè de yīfu.</div>
+                  <div class="dialog-arti">Saya sangat suka memakai baju berwarna putih dan biru.</div>
+                </div>
+
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #be123c;" onclick="playWord('因为我觉得白色和蓝色都很好看。周末我不工作的时候，我喜欢穿白色的衣服。我朋友也说我穿白色的衣服真好看。', 'Yīnwèi wǒ juéde báisè hé lánsè dōu hěn hǎokàn. Zhōumò wǒ bù gōngzuò de shíhou, wǒ xǐhuan chuān báisè de yīfu. Wǒ péngyou yě shuō wǒ chuān báisè de yīfu zhēn hǎokàn.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">2</span><span class="dialog-hz">因为我觉得白色和蓝色都很好看。周末我不工作的时候，我喜欢穿白色的衣服。我朋友也说我穿白色的衣服真好看。</span></div>
+                  <div class="dialog-py" style="color:#be123c;">Yīnwèi wǒ juéde báisè hé lánsè dōu hěn hǎokàn. Zhōumò wǒ bù gōngzuò de shíhou, wǒ xǐhuan chuān báisè de yīfu. Wǒ péngyou yě shuō wǒ chuān báisè de yīfu zhēn hǎokàn.</div>
+                  <div class="dialog-arti">Karena menurut saya warna putih dan biru sama-sama sangat bagus. Saat akhir pekan ketika saya tidak bekerja, saya suka memakai baju berwarna putih. Teman saya juga bilang saya memakai baju putih benar-benar terlihat bagus.</div>
+                </div>
+
+                <div class="dialog-line-row" style="background:#fff1f2; border-left:4px solid #e11d48;" onclick="playWord('我也喜欢蓝色的衣服。星期天，我不工作，我喜欢和朋友一起去商店买东西。有时候，我买蓝色的衣服，因为蓝色的衣服不大不小，也不太贵，很不错。', 'Wǒ yě xǐhuan lánsè de yīfu. Xīngqītiān, wǒ bù gōngzuò, wǒ xǐhuan hé péngyou yìqǐ qù shāngdiàn mǎi dōngxi. Yǒu shíhou, wǒ mǎi lánsè de yīfu, yīnwèi lánsè de yīfu bú dà bù xiǎo, yě bú tài guì, hěn búcuò.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#ffe4e6; color:#be123c;">3</span><span class="dialog-hz">我也喜欢蓝色的衣服。星期天，我不工作，我喜欢和朋友一起去商店买东西。有时候，我买蓝色的衣服，因为蓝色的衣服不大不小，也不太贵，很不错。</span></div>
+                  <div class="dialog-py" style="color:#be123c;">Wǒ yě xǐhuan lánsè de yīfu. Xīngqītiān, wǒ bù gōngzuò, wǒ xǐhuan hé péngyou yìqǐ qù shāngdiàn mǎi dōngxi. Yǒu shíhou, wǒ mǎi lánsè de yīfu, yīnwèi lánsè de yīfu bú dà bù xiǎo, yě bú tài guì, hěn búcuò.</div>
+                  <div class="dialog-arti">Saya juga suka baju warna biru. Hari Minggu, saya tidak bekerja, saya suka pergi ke toko belanja bersama teman. Terkadang, saya membeli baju biru, karena baju biru tidak terlalu besar dan tidak terlalu kecil (pas), juga tidak terlalu mahal, sangat bagus.</div>
+                </div>
+
+                <div class="dialog-line-row" style="background:#f8fafc; border-left:4px solid #475569;" onclick="playWord('我不喜欢穿黑色的衣服，因为我觉得黑色有一点儿不好看，白天穿黑色的衣服也很热。', 'Wǒ bù xǐhuan chuān hēisè de yīfu, yīnwèi wǒ juéde hēisè yǒu yìdiǎnr bù hǎokàn, báitiān chuān hēisè de yīfu yě hěn rè.')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#e2e8f0; color:#334155;">4</span><span class="dialog-hz">我不喜欢穿黑色的衣服，因为我觉得黑色有一点儿不好看，白天穿黑色的衣服也很热。</span></div>
+                  <div class="dialog-py" style="color:#be123c;">Wǒ bù xǐhuan chuān hēisè de yīfu, yīnwèi wǒ juéde hēisè yǒu yìdiǎnr bù hǎokàn, báitiān chuān hēisè de yīfu yě hěn rè.</div>
+                  <div class="dialog-arti">Saya tidak suka memakai baju berwarna hitam, karena menurut saya warna hitam agak kurang bagus, dan di siang hari memakai baju hitam juga sangat panas.</div>
+                </div>
+
+                <div class="dialog-line-row" style="background:#fff1f2; border-left:4px solid #e11d48;" onclick="playWord('我喜欢穿白色和蓝色的衣服，谢谢大家！', 'Wǒ xǐhuan chuān báisè hé lánsè de yīfu, xièxie dàjiā!')">
+                  <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;"><span class="dialog-role-badge" style="background:#ffe4e6; color:#be123c;">5</span><span class="dialog-hz">我喜欢穿白色和蓝色的衣服，谢谢大家！</span></div>
+                  <div class="dialog-py" style="color:#be123c;">Wǒ xǐhuan chuān báisè hé lánsè de yīfu, xièxie dàjiā!</div>
+                  <div class="dialog-arti">Saya suka memakai baju berwarna putih dan biru, terima kasih semuanya!</div>
+                </div>
+              </div>
+
+              <div class="soal-pembahasan" style="margin-top:0.75rem;">
+                <strong>Pola &amp; Kosakata Kunci:</strong>
+                <strong>……的时候</strong> (saat/ketika...),
+                <strong>不大不小</strong> (ukuran pas, tidak kebesaran/kekecilan),
+                <strong>有一点儿</strong> (agak/sedikit [kurang disukai]), serta alasan berpasangan dengan <strong>因为……</strong> (karena...).
+              </div>
             </div>
           </div>
         </div>
