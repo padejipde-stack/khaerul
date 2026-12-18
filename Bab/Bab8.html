@@ -3080,28 +3080,115 @@
     set('btnColor', 'show-color');
   }
 
-  function togglePinyin() {
-    document.body.classList.toggle('show-pinyin');
-    localStorage.setItem('mandarin_show_pinyin', document.body.classList.contains('show-pinyin') ? '1' : '0');
+  function findViewportAnchors() {
+    const wrap = document.querySelector('.wrap') || document.body;
+    const anchors = [];
+    const addAnchor = (el) => {
+      if (!el || el === document.body || el === document.documentElement || el === wrap) return;
+      if (el.closest('.dialog-toolbar, .nav-bar, header')) return;
+      for (let i = 0; i < anchors.length; i++) {
+        if (anchors[i].el === el) return;
+      }
+      const r = el.getBoundingClientRect();
+      if (r.height > 0 && r.width > 0 && el.getClientRects().length > 0) {
+        anchors.push({ el, top: r.top });
+      }
+    };
+    const maxProbeY = Math.max(120, window.innerHeight - 90);
+    const probeYs = [
+      Math.min(Math.round(window.innerHeight * 0.25), maxProbeY),
+      Math.min(Math.round(window.innerHeight * 0.42), maxProbeY),
+      Math.min(Math.round(window.innerHeight * 0.16), maxProbeY)
+    ];
+    const probeXs = [Math.round(window.innerWidth * 0.5), Math.round(window.innerWidth * 0.25)];
+    const largeFallbacks = [];
+    for (let yi = 0; yi < probeYs.length; yi++) {
+      for (let xi = 0; xi < probeXs.length; xi++) {
+        const hit = document.elementFromPoint(probeXs[xi], probeYs[yi]);
+        let cur = hit;
+        while (cur && cur !== wrap && cur !== document.body && cur !== document.documentElement) {
+          const r = cur.getBoundingClientRect();
+          if (r.height > 0 && r.height < window.innerHeight * 0.85 && r.top >= 45 && r.top < window.innerHeight - 60) {
+            addAnchor(cur);
+          } else if (r.height > 0) {
+            largeFallbacks.push(cur);
+          }
+          cur = cur.parentElement;
+        }
+      }
+    }
+    const cards = wrap.querySelectorAll('.bubble-hanzi, .dialog-hz, .cloze-hz, .pair-box-hz, .word-char, .dialog-line-row, .bubble, .classroom-item, .matching-item, .cloze-box-card, .pair-box-card, .dialog-box-card, .vocab-card, .word-card, .grammar-box, .de-box, .section-title, .dialog-box, .classroom-box, .aturan-block');
+    for (let i = 0; i < cards.length; i++) {
+      const r = cards[i].getBoundingClientRect();
+      if (r.height > 0 && r.top >= 48 && r.top < window.innerHeight - 65) {
+        addAnchor(cards[i]);
+        if (anchors.length >= 12) break;
+      }
+    }
+    for (let i = 0; i < cards.length; i++) {
+      const r = cards[i].getBoundingClientRect();
+      if (r.height > 0 && r.bottom > 80 && r.top < window.innerHeight - 65) {
+        addAnchor(cards[i]);
+        if (anchors.length >= 16) break;
+      }
+    }
+    for (let i = 0; i < largeFallbacks.length; i++) {
+      addAnchor(largeFallbacks[i]);
+    }
+    return anchors;
+  }
+
+  function toggleClassPreserveScroll(cls, storageKey) {
+    const active = document.activeElement;
+    if (active && active.closest && active.closest('.dialog-toolbar')) {
+      active.blur();
+    }
+    const scrollBefore = window.scrollY || document.documentElement.scrollTop || 0;
+    const anchors = scrollBefore > 8 ? findViewportAnchors() : [];
+    const rootStyle = document.documentElement.style;
+    const prevAnchor = rootStyle.overflowAnchor;
+    rootStyle.overflowAnchor = 'none';
+
+    document.body.classList.toggle(cls);
+    const isOn = document.body.classList.contains(cls);
+    localStorage.setItem(storageKey, isOn ? '1' : '0');
     updateToggleUI();
+
+    let chosen = null;
+    let expectedScroll = scrollBefore;
+    for (let i = 0; i < anchors.length; i++) {
+      const el = anchors[i].el;
+      const r = el.getBoundingClientRect();
+      if (r.height > 0 && r.width > 0 && el.getClientRects().length > 0) {
+        chosen = anchors[i];
+        const curY = window.scrollY || document.documentElement.scrollTop || 0;
+        expectedScroll = Math.max(0, curY + (r.top - chosen.top));
+        window.scrollTo(0, expectedScroll);
+        break;
+      }
+    }
+    requestAnimationFrame(() => {
+      if (chosen) {
+        const curY2 = window.scrollY || document.documentElement.scrollTop || 0;
+        const r2 = chosen.el.getBoundingClientRect();
+        if (r2.height > 0 && chosen.el.getClientRects().length > 0 && Math.abs(curY2 - expectedScroll) < 3 && Math.abs(r2.top - chosen.top) > 2) {
+          window.scrollTo(0, Math.max(0, curY2 + (r2.top - chosen.top)));
+        }
+      }
+      rootStyle.overflowAnchor = prevAnchor;
+    });
+  }
+
+  function togglePinyin() {
+    toggleClassPreserveScroll('show-pinyin', 'mandarin_show_pinyin');
   }
 
   function toggleArti() {
-    document.body.classList.toggle('show-arti');
-    localStorage.setItem('mandarin_show_arti', document.body.classList.contains('show-arti') ? '1' : '0');
-    updateToggleUI();
+    toggleClassPreserveScroll('show-arti', 'mandarin_show_arti');
   }
 
   function toggleVocab() {
-    const anchor = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 3);
-    const viewportOffset = anchor ? anchor.getBoundingClientRect().top : 0;
-    document.body.classList.toggle('show-vocab');
-    localStorage.setItem('mandarin_show_vocab', document.body.classList.contains('show-vocab') ? '1' : '0');
-    updateToggleUI();
-    if (anchor) {
-      const docOffsetAfter = anchor.getBoundingClientRect().top + window.scrollY;
-      window.scrollTo({ top: docOffsetAfter - viewportOffset, behavior: 'instant' });
-    }
+    toggleClassPreserveScroll('show-vocab', 'mandarin_show_vocab');
   }
 
   function toggleColor() {
