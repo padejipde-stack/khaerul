@@ -1922,6 +1922,23 @@
       if (v) u.voice = v;
       window.speechSynthesis.speak(u);
     }
+
+    // Shortcut keyboard: '.' untuk toggle Pinyin, '/' untuk toggle Arti
+    document.addEventListener('keydown', (e) => {
+      const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+      if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+      if (e.key === '.') {
+        const btn = document.getElementById('btnPinyin');
+        if (btn) btn.click();
+      } else if (e.key === '/') {
+        const btn = document.getElementById('btnArti');
+        if (btn) {
+          e.preventDefault();
+          btn.click();
+        }
+      }
+    });
   </script>
 </body>
 </html>

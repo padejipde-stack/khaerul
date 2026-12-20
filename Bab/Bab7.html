@@ -2013,13 +2013,13 @@
             
             <div class="quiz-options" style="margin-top:0.6rem;font-size:0.95rem;display:flex;gap:0.65rem;flex-wrap:wrap;">
               <span style="background:var(--bg);padding:0.3rem 0.75rem;border-radius:8px;border:1px solid var(--border);">
-                <strong>A. 超市</strong> <em>(chāoshì)</em>
+                <strong>A. 超市</strong> <em>(chāoshì)</em> <span class="opt-arti">= supermarket</span>
               </span>
               <span style="background:#ecfdf5;color:#059669;font-weight:700;padding:0.3rem 0.75rem;border-radius:8px;border:1.5px solid #059669;">
-                <strong>B. 看电影</strong> <em>(kàn diànyǐng)</em> ✓
+                <strong>B. 看电影</strong> <em>(kàn diànyǐng)</em> <span class="opt-arti">= menonton film</span> ✓
               </span>
               <span style="background:var(--bg);padding:0.3rem 0.75rem;border-radius:8px;border:1px solid var(--border);">
-                <strong>C. 西安饭店</strong> <em>(Xī'ān Fàndiàn)</em>
+                <strong>C. 西安饭店</strong> <em>(Xī'ān Fàndiàn)</em> <span class="opt-arti">= Restoran Xi'an</span>
               </span>
             </div>
           </div>
@@ -2041,13 +2041,13 @@
             
             <div class="quiz-options" style="margin-top:0.6rem;font-size:0.95rem;display:flex;gap:0.65rem;flex-wrap:wrap;">
               <span style="background:#ecfdf5;color:#059669;font-weight:700;padding:0.3rem 0.75rem;border-radius:8px;border:1.5px solid #059669;">
-                <strong>A. 上课</strong> <em>(shàngkè)</em> ✓
+                <strong>A. 上课</strong> <em>(shàngkè)</em> <span class="opt-arti">= masuk kelas</span> ✓
               </span>
               <span style="background:var(--bg);padding:0.3rem 0.75rem;border-radius:8px;border:1px solid var(--border);">
-                <strong>B. 有事</strong> <em>(yǒu shì)</em>
+                <strong>B. 有事</strong> <em>(yǒu shì)</em> <span class="opt-arti">= ada urusan</span>
               </span>
               <span style="background:var(--bg);padding:0.3rem 0.75rem;border-radius:8px;border:1px solid var(--border);">
-                <strong>C. 去超市</strong> <em>(qù chāoshì)</em>
+                <strong>C. 去超市</strong> <em>(qù chāoshì)</em> <span class="opt-arti">= pergi ke supermarket</span>
               </span>
             </div>
           </div>
@@ -3532,6 +3532,23 @@
       }
     });
   }
+
+  // Shortcut keyboard: '.' untuk toggle Pinyin, '/' untuk toggle Arti
+  document.addEventListener('keydown', (e) => {
+    const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+    if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+    if (e.key === '.') {
+      const btn = document.getElementById('btnPinyin');
+      if (btn) btn.click();
+    } else if (e.key === '/') {
+      const btn = document.getElementById('btnArti');
+      if (btn) {
+        e.preventDefault();
+        btn.click();
+      }
+    }
+  });
 </script>
 
 </body>

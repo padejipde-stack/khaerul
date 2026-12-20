@@ -319,7 +319,8 @@
 
     body.show-pinyin .bubble-pinyin { display: block; }
     body.show-arti   .bubble-arti   { display: block; }
-    .quiz-options em { display: none; }
+    .quiz-options em, .quiz-arti { display: none; }
+    body.show-arti .quiz-arti { display: inline; }
     body.show-pinyin .quiz-options em { display: inline; }
 
     /* ── SUB-BREAKDOWN ── */
@@ -1205,9 +1206,9 @@
             <div class="bubble-pinyin">Bái Jiāyuè míngtiān xiǎng qù chāoshì.</div>
             <div class="bubble-arti">Bai Jiayue besok ingin pergi ke supermarket.</div>
             <div class="quiz-options" style="margin-top:0.55rem;font-size:0.95rem;display:flex;gap:0.75rem;flex-wrap:wrap;">
-              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">A. 现在 <em>(xiànzài)</em></span>
-              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">B. 今天 <em>(jīntiān)</em></span>
-              <span style="background:#ecfdf5;color:var(--primary);font-weight:700;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--primary);">C. 明天 <em>(míngtiān)</em> ✓</span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">A. 现在 <em>(xiànzài)</em><span class="quiz-arti"> — sekarang</span></span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">B. 今天 <em>(jīntiān)</em><span class="quiz-arti"> — hari ini</span></span>
+              <span style="background:#ecfdf5;color:var(--primary);font-weight:700;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--primary);">C. 明天 <em>(míngtiān)</em><span class="quiz-arti"> — besok</span> ✓</span>
             </div>
           </div>
         </div>
@@ -1220,9 +1221,9 @@
             <div class="bubble-pinyin">Bái Jiāyuè xiǎng mǎi niúnǎi.</div>
             <div class="bubble-arti">Bai Jiayue ingin membeli susu.</div>
             <div class="quiz-options" style="margin-top:0.55rem;font-size:0.95rem;display:flex;gap:0.75rem;flex-wrap:wrap;">
-              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">A. 菜 <em>(cài)</em></span>
-              <span style="background:#ecfdf5;color:var(--primary);font-weight:700;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--primary);">B. 牛奶 <em>(niúnǎi)</em> ✓</span>
-              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">C. 面条儿和牛奶 <em>(miàntiáor hé niúnǎi)</em></span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">A. 菜 <em>(cài)</em><span class="quiz-arti"> — sayur / masakan</span></span>
+              <span style="background:#ecfdf5;color:var(--primary);font-weight:700;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--primary);">B. 牛奶 <em>(niúnǎi)</em><span class="quiz-arti"> — susu</span> ✓</span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">C. 面条儿和牛奶 <em>(miàntiáor hé niúnǎi)</em><span class="quiz-arti"> — mi dan susu</span></span>
             </div>
           </div>
         </div>
@@ -1622,9 +1623,9 @@
             <div class="bubble-pinyin">Wáng Yīxuě yī jiā rén xiǎng qù Xī'ān fàndiàn chī wǎnfàn.</div>
             <div class="bubble-arti">Keluarga Wang Yixue ingin pergi ke Restoran Xi'an untuk makan malam.</div>
             <div class="quiz-options" style="margin-top:0.55rem;font-size:0.95rem;display:flex;gap:0.75rem;flex-wrap:wrap;">
-              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">A. <strong style="color:#1e40af;">吃早饭</strong> <em style="color:#0284c7;">(chī zǎofàn)</em></span>
-              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">B. <strong style="color:#1e40af;">吃午饭</strong> <em style="color:#0284c7;">(chī wǔfàn)</em></span>
-              <span style="background:#ecfdf5;color:#047857;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid #10b981;">C. <strong style="color:#047857;">吃晚饭</strong> <em style="color:#059669;">(chī wǎnfàn)</em> <span style="color:#059669;font-weight:700;">✓</span></span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">A. <strong style="color:#1e40af;">吃早饭</strong> <em style="color:#0284c7;">(chī zǎofàn)</em><span class="quiz-arti"> — makan pagi / sarapan</span></span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">B. <strong style="color:#1e40af;">吃午饭</strong> <em style="color:#0284c7;">(chī wǔfàn)</em><span class="quiz-arti"> — makan siang</span></span>
+              <span style="background:#ecfdf5;color:#047857;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid #10b981;">C. <strong style="color:#047857;">吃晚饭</strong> <em style="color:#059669;">(chī wǎnfàn)</em><span class="quiz-arti"> — makan malam</span> <span style="color:#059669;font-weight:700;">✓</span></span>
             </div>
             <div class="char-breakdown">
               <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
@@ -1677,9 +1678,9 @@
             <div class="bubble-pinyin">Liú Xiǎomíng bù xiǎng chī bāozi.</div>
             <div class="bubble-arti">Liu Xiaoming tidak ingin makan bakpao.</div>
             <div class="quiz-options" style="margin-top:0.55rem;font-size:0.95rem;display:flex;gap:0.75rem;flex-wrap:wrap;">
-              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">A. <strong style="color:#1e40af;">想吃包子</strong> <em style="color:#0284c7;">(xiǎng chī bāozi)</em></span>
-              <span style="background:#ecfdf5;color:#047857;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid #10b981;">B. <strong style="color:#047857;">不想吃包子</strong> <em style="color:#059669;">(bù xiǎng chī bāozi)</em> <span style="color:#059669;font-weight:700;">✓</span></span>
-              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">C. <strong style="color:#1e40af;">想吃米饭</strong> <em style="color:#0284c7;">(xiǎng chī mǐfàn)</em></span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">A. <strong style="color:#1e40af;">想吃包子</strong> <em style="color:#0284c7;">(xiǎng chī bāozi)</em><span class="quiz-arti"> — ingin makan bakpao</span></span>
+              <span style="background:#ecfdf5;color:#047857;padding:0.25rem 0.65rem;border-radius:8px;border:1px solid #10b981;">B. <strong style="color:#047857;">不想吃包子</strong> <em style="color:#059669;">(bù xiǎng chī bāozi)</em><span class="quiz-arti"> — tidak ingin makan bakpao</span> <span style="color:#059669;font-weight:700;">✓</span></span>
+              <span style="background:var(--bg);padding:0.25rem 0.65rem;border-radius:8px;border:1px solid var(--border);">C. <strong style="color:#1e40af;">想吃米饭</strong> <em style="color:#0284c7;">(xiǎng chī mǐfàn)</em><span class="quiz-arti"> — ingin makan nasi</span></span>
             </div>
             <div class="char-breakdown">
               <div class="char-breakdown-title">📖 Arti per Kata · 词汇拆解</div>
@@ -3061,7 +3062,7 @@
     });
 
     // 6. Warnai quiz-options (pilihan ganda)
-    document.querySelectorAll('.quiz-options span').forEach(opt => {
+    document.querySelectorAll('.quiz-options > span').forEach(opt => {
       const em = opt.querySelector('em');
       if (!em) return;
       if (!opt.dataset.origHtml) opt.dataset.origHtml = opt.innerHTML;
@@ -3074,7 +3075,8 @@
 
       if (hz && py) {
         const res = colorizePair(hz, py, charColorMap);
-        opt.innerHTML = prefix + '<strong>' + res.hanzi + '</strong> <em>(' + res.pinyin + ')</em>' + check;
+        const suffixM = opt.dataset.origHtml.match(/<\/em>([\s\S]*)$/);
+        opt.innerHTML = prefix + '<strong>' + res.hanzi + '</strong> <em>(' + res.pinyin + ')</em>' + (suffixM ? suffixM[1] : check);
       }
     });
   }
@@ -3092,7 +3094,7 @@
       el.style.fontWeight = '';
     });
 
-    document.querySelectorAll('.quiz-options span').forEach(opt => {
+    document.querySelectorAll('.quiz-options > span').forEach(opt => {
       if (opt.dataset.origHtml) {
         opt.innerHTML = opt.dataset.origHtml;
       }
@@ -3322,6 +3324,23 @@
       }
     });
   }
+
+  // Shortcut keyboard: '.' untuk toggle Pinyin, '/' untuk toggle Arti
+  document.addEventListener('keydown', (e) => {
+    const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+    if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+    if (e.key === '.') {
+      const btn = document.getElementById('btnPinyin');
+      if (btn) btn.click();
+    } else if (e.key === '/') {
+      const btn = document.getElementById('btnArti');
+      if (btn) {
+        e.preventDefault();
+        btn.click();
+      }
+    }
+  });
 </script>
 
 </body>

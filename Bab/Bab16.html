@@ -1337,7 +1337,7 @@
               <!-- 4. 接 -->
               <div style="background:#f8fafc; border-radius:10px; padding:0.75rem 0.9rem; border:1px solid var(--border); border-left:4px solid #7c3aed; display:flex; flex-direction:column; gap:0.45rem;">
                 <div style="font-size:0.82rem; font-weight:700; color:#6d28d9;">
-                  ④ <span class="color-pair"><strong class="obj-hz">接</strong> <span class="obj-py">jiē</span></span> · <span style="background:#ede9fe; color:#5b21b6; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">jemput / angkat (tlp)</span>
+                  ④ <span class="color-pair"><strong class="obj-hz">接</strong> <span class="obj-py">jiē</span></span> · <span style="background:#ede9fe; color:#5b21b6; padding:0.1rem 0.45rem; border-radius:6px; font-size:0.75rem;">menjemput / mengangkat telepon</span>
                 </div>
                 <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('我要去学校接孩子。','Wǒ yào qù xuéxiào jiē háizi.')" title="Klik dengar: 我要去学校接孩子">
                   <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#6d28d9;">Wǒ yào qù xuéxiào jiē háizi.</div>
@@ -1347,7 +1347,7 @@
                 <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('接电话','jiē diànhuà')" title="Klik dengar: 接电话">
                   <div class="bubble-pinyin" style="margin-top:0; font-size:0.82rem; font-weight:600; color:#6d28d9;">jiē diànhuà</div>
                   <div class="bubble-hanzi" style="font-size:1.1rem; font-weight:700;">接电话</div>
-                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ <strong>Angkat (tlp):</strong> Angkat telepon.</div>
+                  <div class="bubble-arti" style="font-size:0.79rem; margin-top:0.25rem; padding-top:0.25rem;">→ <strong>Mengangkat telepon:</strong> Mengangkat telepon.</div>
                 </div>
               </div>
             </div>
@@ -2629,7 +2629,7 @@
                   <div style="background:#fff; border-radius:8px; padding:0.55rem 0.75rem; border:1px solid var(--border); cursor:pointer;" onclick="playWord('听不懂','tīng bu dǒng')" title="Klik dengar: 听不懂">
                     <div class="bubble-pinyin" style="margin-top:0; font-size:0.8rem; font-weight:600; color:#15803d;">tīng bu dǒng</div>
                     <div class="bubble-hanzi" style="font-size:1.05rem; font-weight:700;">听不懂</div>
-                    <div class="bubble-arti" style="font-size:0.78rem; margin-top:0.25rem; padding-top:0.25rem;">→ Gak ngerti (dengarnya).</div>
+                    <div class="bubble-arti" style="font-size:0.78rem; margin-top:0.25rem; padding-top:0.25rem;">→ Tidak mengerti (saat mendengarnya).</div>
                   </div>
                 </div>
               </div>
@@ -3384,6 +3384,23 @@
     function playSentence(text) {
       playPinyin(text);
     }
+
+    // Shortcut keyboard: '.' untuk toggle Pinyin, '/' untuk toggle Arti
+    document.addEventListener('keydown', (e) => {
+      const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+      if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+      if (e.key === '.') {
+        const btn = document.getElementById('btnPinyin');
+        if (btn) btn.click();
+      } else if (e.key === '/') {
+        const btn = document.getElementById('btnArti');
+        if (btn) {
+          e.preventDefault();
+          btn.click();
+        }
+      }
+    });
   </script>
 </body>
 </html>

@@ -1940,8 +1940,8 @@
             <div class="matching-item" style="background:#f8fafc;">
               <div class="matching-header">
                 <span class="matching-num" style="background:#64748b;">例</span>
-                <div style="flex:1; cursor:pointer;" onclick="playWord('我每天坐公共汽车去上班。', 'Wǒ měi tiān zuò gōngjiāochē qù shàngbān.')">
-                  <div class="dialog-hz" style="font-size:1.08rem;">我每天坐公共汽车去上班。</div>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('我每天坐公交车去上班。', 'Wǒ měi tiān zuò gōngjiāochē qù shàngbān.')">
+                  <div class="dialog-hz" style="font-size:1.08rem;">我每天坐公交车去上班。</div>
                   <div class="dialog-py">Wǒ měi tiān zuò gōng jiāo chē qù shàng bān.</div>
                   <div class="dialog-arti">Setiap hari saya naik bus umum pergi bekerja.</div>
                 </div>
@@ -1975,12 +1975,12 @@
                   <div class="match-py">yì jiā rén</div>
                   <div class="match-arti">Keluarga duduk bersantai di luar</div>
                 </div>
-                <div class="match-choice" onclick="playWord('下雨', 'xiàyǔ')">
+                <div class="match-choice" onclick="playWord('拿着大叶子', 'názhe dà yèzi')">
                   <span class="choice-badge-letter">C</span>
-                  <div class="match-icon">🌧️</div>
-                  <div class="match-hz">打叶遮雨</div>
-                  <div class="match-py">dǎ yè zhē yǔ</div>
-                  <div class="match-arti">Anak berteduh di bawah daun besar</div>
+                  <div class="match-icon">🪷☀️</div>
+                  <div class="match-hz">拿着大叶子</div>
+                  <div class="match-py">ná zhe dà yè zi</div>
+                  <div class="match-arti">Anak perempuan memegang daun teratai besar di bawah sinar matahari</div>
                 </div>
               </div>
             </div>
@@ -3144,6 +3144,23 @@
     function playPinyin(text) {
       playWord(text, text);
     }
+
+    // Shortcut keyboard: '.' untuk toggle Pinyin, '/' untuk toggle Arti
+    document.addEventListener('keydown', (e) => {
+      const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+      if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+      if (e.key === '.') {
+        const btn = document.getElementById('btnPinyin');
+        if (btn) btn.click();
+      } else if (e.key === '/') {
+        const btn = document.getElementById('btnArti');
+        if (btn) {
+          e.preventDefault();
+          btn.click();
+        }
+      }
+    });
   </script>
 </body>
 </html>

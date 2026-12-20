@@ -860,6 +860,13 @@ Toolbar melayang di bagian bawah layar (*fixed floating bottom dock*) berfungsi 
   </div>
 ```
 
+> [!IMPORTANT]
+> **Standar Shortcut Keyboard Toolbar (`btnPinyin` & `btnArti`)**:
+> Pada seluruh halaman Buku Teks (`BabN.html`), Workbook (`WorkBookBabN.html`), maupun file modul tambahan lainnya yang memiliki tombol `#btnPinyin` dan `#btnArti`:
+> - Tombol **`.` (titik)** → memicu klik pada `#btnPinyin` (`togglePinyin()` — tampilkan/sembunyikan Pinyin).
+> - Tombol **`/` (garis miring)** → memicu klik pada `#btnArti` (`toggleArti()` — tampilkan/sembunyikan Arti), dengan `e.preventDefault()` agar tidak memicu *Quick Find* bawaan browser (mis. Firefox).
+> - Event diabaikan saat pengguna fokus di `INPUT`, `TEXTAREA`, `SELECT`, `isContentEditable`, saat menekan modifier (`Ctrl`/`Alt`/`Meta`), atau saat tombol ditahan (`e.repeat`).
+
 #### B. Standar CSS (Dekstop, Mobile & Efek Aktif)
 Wajib menggunakan desain dock semi-transparan (*frosted glass* / `backdrop-filter: blur(14px)`) dengan tombol rounded berbentuk kapsul modern:
 ```css
@@ -1278,7 +1285,24 @@ window.addEventListener('DOMContentLoaded', () => {
   updateToggleUI();
 });
 
-// 5. Text-To-Speech (Web Speech API) - WAJIB disertakan pada setiap Bab
+// 5. Shortcut Keyboard Toggle Pinyin (.) & Arti (/) - WAJIB pada setiap halaman yang memiliki #btnPinyin / #btnArti
+document.addEventListener('keydown', (e) => {
+  const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+  if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+  if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+  if (e.key === '.') {
+    const btn = document.getElementById('btnPinyin');
+    if (btn) btn.click();
+  } else if (e.key === '/') {
+    const btn = document.getElementById('btnArti');
+    if (btn) {
+      e.preventDefault();
+      btn.click();
+    }
+  }
+});
+
+// 6. Text-To-Speech (Web Speech API) - WAJIB disertakan pada setiap Bab
 function playPinyin(text) {
   if (!('speechSynthesis' in window)) return;
   window.speechSynthesis.cancel();
@@ -1678,6 +1702,7 @@ Sebelum menyerahkan pekerjaan atau melakukan `git push`, lakukan langkah verifik
   Setelah menambahkan konten baru, jalankan skrip `deep_audit_v3.js` di folder scratch dan pastikan semua file menunjukkan "0 bug – colorizePair engine sinkron 100%".
 - [ ] **Tampilan Tidak Rusak**: Pastikan `.dialog-box` dan `.classroom-box` berada di dalam `.wrap` (tidak meluber ke tepi layar selebar 100vw).
 - [ ] **Margin `.wrap` Tanpa `margin-bottom`**: Pastikan `.wrap` menggunakan `margin: 1.5rem auto 0;` (mobile `1.2rem auto 0;`) tanpa `margin-bottom`, serta jarak bawah ke floating toolbar diatur lewat `body { padding-bottom: 5.5rem; }`.
+- [ ] **Verifikasi Shortcut Keyboard Toolbar (`.` & `/`)**: Pastikan seluruh halaman yang memiliki `#btnPinyin` dan `#btnArti` menyertakan listener `keydown` standar: tombol `.` menekan `#btnPinyin` dan tombol `/` menekan `#btnArti` (dengan `e.preventDefault()` serta pengecualian untuk `INPUT`, `TEXTAREA`, `SELECT`, `isContentEditable`, modifier `Ctrl`/`Alt`/`Meta`, dan `e.repeat`).
 - [ ] **Git Synchronization**:
   ```bash
   cd C:\laragon\www\Power\khaerul

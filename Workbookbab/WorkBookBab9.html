@@ -2851,7 +2851,7 @@
             </div>
 
             <!-- Baris B -->
-            <div class="dialog-line-row" style="border-left:4px solid #16a34a;" onclick="playWord('我和女儿去超市买东西。', 'Wǒ hé nǚ'ér qù chāoshì mǎi dōngxi.')" title="Klik dengar audio: 我和女儿去超市买东西。">
+            <div class="dialog-line-row" style="border-left:4px solid #16a34a;" onclick="playWord('我和女儿去超市买东西。', 'Wǒ hé nǚ\'ér qù chāoshì mǎi dōngxi.')" title="Klik dengar audio: 我和女儿去超市买东西。">
               <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
                 <span class="dialog-role-badge" style="background:#dcfce7; color:#166534;">B:</span>
                 <span class="dialog-hz">我和女儿去超市买东西。</span>
@@ -2947,7 +2947,7 @@
             <span style="font-size:1.15rem;">🎧</span>
             <span>Petunjuk Soal Listening Part 4 (Audio 9-5)</span>
           </div>
-          <button class="wb-audio-btn" onclick="playWord('听句子和问题，选择正确答案。每题听两次。', 'Tīng jùzi hé wèntí, xuǎnzé zhèngquè dá'àn. Měi tí tīng liǎng cì.')" style="background:#0d9488; color:#fff; border:none; padding:0.35rem 0.8rem; border-radius:16px; font-size:0.78rem; font-weight:600; cursor:pointer; display:inline-flex; align-items:center; gap:0.35rem;">
+          <button class="wb-audio-btn" onclick="playWord('听句子和问题，选择正确答案。每题听两次。', 'Tīng jùzi hé wèntí, xuǎnzé zhèngquè dá\'àn. Měi tí tīng liǎng cì.')" style="background:#0d9488; color:#fff; border:none; padding:0.35rem 0.8rem; border-radius:16px; font-size:0.78rem; font-weight:600; cursor:pointer; display:inline-flex; align-items:center; gap:0.35rem;">
             🔊 Putar Instruksi Audio
           </button>
         </div>
@@ -3866,7 +3866,7 @@
             <span style="font-size:1.15rem;">🎯</span>
             <span>Petunjuk Soal Reading Part 4</span>
           </div>
-          <button class="wb-audio-btn" onclick="playWord('选择正确答案。', 'Xuǎnzé zhèngquè dá'àn.')" style="background:#0d9488; color:#fff; border:none; padding:0.35rem 0.8rem; border-radius:16px; font-size:0.78rem; font-weight:600; cursor:pointer; display:inline-flex; align-items:center; gap:0.35rem;">
+          <button class="wb-audio-btn" onclick="playWord('选择正确答案。', 'Xuǎnzé zhèngquè dá\'àn.')" style="background:#0d9488; color:#fff; border:none; padding:0.35rem 0.8rem; border-radius:16px; font-size:0.78rem; font-weight:600; cursor:pointer; display:inline-flex; align-items:center; gap:0.35rem;">
             🔊 Putar Instruksi Audio
           </button>
         </div>
@@ -4680,6 +4680,23 @@
   function playSentence(text) {
     playPinyin(text);
   }
+
+  // Shortcut keyboard: '.' untuk toggle Pinyin, '/' untuk toggle Arti
+  document.addEventListener('keydown', (e) => {
+    const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+    if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+    if (e.key === '.') {
+      const btn = document.getElementById('btnPinyin');
+      if (btn) btn.click();
+    } else if (e.key === '/') {
+      const btn = document.getElementById('btnArti');
+      if (btn) {
+        e.preventDefault();
+        btn.click();
+      }
+    }
+  });
 </script>
 
 </body>

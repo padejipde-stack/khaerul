@@ -1700,7 +1700,7 @@
             <div class="pair-box-py">èr líng líng wǔ nián wǔ yuè sān rì</div>
           </div>
 
-          <div class="pair-box-card" onclick="playWord('二零二三年十二月二十五日', 'Èr líng èr sān nián shíèr yuè èrshíwǔ rì')">
+          <div class="pair-box-card" onclick="playWord('二零二三年十二月二十五日', 'Èr líng èr sān nián shí\'èr yuè èrshíwǔ rì')">
             <div class="pair-top-row">
               <span class="pair-prompt-badge">📆 25 Desember 2023</span>
               <span class="pair-ans-badge">Pasangan: ( E ) ✓</span>
@@ -1775,7 +1775,7 @@
 
           <div class="cloze-box-card">
             <div style="font-size:0.86rem; color:#475569; margin-bottom:0.45rem;"><strong>3. Kata Acak:</strong> 和朋友 － 我 － 去 － 吃饭 － 西安 － 饭店 － 吧</div>
-            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('我和朋友去西安饭店吃饭吧。', 'Wǒ hé péngyou qù Xiān Fàndiàn chīfàn ba.')">
+            <div class="cloze-sentence-display quiz-reveal-box" onclick="playWord('我和朋友去西安饭店吃饭吧。', 'Wǒ hé péngyou qù Xī\'ān Fàndiàn chīfàn ba.')">
               <div class="cloze-py">Wǒ hé péngyou qù Xī'ān Fàndiàn chīfàn ba.</div>
               <div class="cloze-hz">我和朋友去西安饭店吃饭吧。</div>
               <div class="cloze-arti">Saya dan teman pergi ke Restoran Xi'an makan yuk!</div>
@@ -1851,7 +1851,7 @@
           </div>
 
           <div class="cloze-box-card">
-            <div class="cloze-sentence-display" onclick="playWord('你们学校有多少学生？三十二个学生。', 'Nǐmen xuéxiào yǒu duōshao xuésheng? Sānshíèr gè xuésheng.')">
+            <div class="cloze-sentence-display" onclick="playWord('你们学校有多少学生？三十二个学生。', 'Nǐmen xuéxiào yǒu duōshao xuésheng? Sānshí\'èr gè xuésheng.')">
               <div class="cloze-py">3. A: Nǐmen xuéxiào yǒu duōshao xuésheng? · B: Sānshí'èr gè xuésheng.</div>
               <div class="cloze-hz">3. A: 你们学校有（<span class="cloze-blank-tag">多少</span>）学生？ B: 三十二个学生。</div>
               <div class="cloze-arti">A: Sekolah kalian ada <strong>berapa</strong> siswa? · B: Tiga puluh dua siswa.</div>
@@ -2042,7 +2042,7 @@
             <div class="pair-box-py">wǎnshang jiǔ diǎn sìshíwǔ fēn</div>
           </div>
 
-          <div class="pair-box-card" onclick="playWord('中午十二点零五分', 'zhōngwǔ shíèr diǎn líng wǔ fēn')">
+          <div class="pair-box-card" onclick="playWord('中午十二点零五分', 'zhōngwǔ shí\'èr diǎn líng wǔ fēn')">
             <div class="pair-top-row">
               <span class="pair-prompt-badge">🕛 12:05</span>
               <span class="pair-ans-badge">Pasangan: ( B ) ✓</span>
@@ -3215,6 +3215,23 @@
     function playPinyin(text) {
       playWord(text, text);
     }
+
+    // Shortcut keyboard: '.' untuk toggle Pinyin, '/' untuk toggle Arti
+    document.addEventListener('keydown', (e) => {
+      const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+      if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+      if (e.key === '.') {
+        const btn = document.getElementById('btnPinyin');
+        if (btn) btn.click();
+      } else if (e.key === '/') {
+        const btn = document.getElementById('btnArti');
+        if (btn) {
+          e.preventDefault();
+          btn.click();
+        }
+      }
+    });
   </script>
 </body>
 </html>

@@ -1985,12 +1985,12 @@
                   <div class="match-py">zuò fēi jī</div>
                   <div class="match-arti">Penumpang dilayani pramugari di pesawat</div>
                 </div>
-                <div class="match-choice" onclick="playWord('工作讨论', 'gōngzuò tǎolùn')">
+                <div class="match-choice" onclick="playWord('看病', 'kàn bìng')">
                   <span class="choice-badge-letter">B</span>
-                  <div class="match-icon">💼</div>
-                  <div class="match-hz">讨论工作</div>
-                  <div class="match-py">tǎo lùn gōng zuò</div>
-                  <div class="match-arti">Rekan kerja berdiskusi di kantor</div>
+                  <div class="match-icon">🩺</div>
+                  <div class="match-hz">看病</div>
+                  <div class="match-py">kàn bìng</div>
+                  <div class="match-arti">Pasien sakit berkonsultasi dengan dokter</div>
                 </div>
                 <div class="match-choice check-reference" onclick="playWord('夫妻做菜', 'fūqī zuò cài')">
                   <span class="choice-badge-letter">C ✓</span>
@@ -2453,10 +2453,10 @@
             <div class="matching-item">
               <div class="matching-header">
                 <span class="matching-num">23</span>
-                <div style="flex:1; cursor:pointer;" onclick="playWord('今天我是坐出租车去的公司，一个人坐在车上玩玩手机、听听歌，很快就到了。但是不能每天都坐出租车，因为坐出租车比坐公共汽车贵。他觉得坐出租车怎么样？', '')">
-                  <div class="dialog-hz" style="font-size:1.05rem;">今天我是坐出租车去的公司，一个人坐在车上玩玩手机、听听歌，很快就到了。但是不能每天都坐出租车，因为坐出租车比坐公共汽车贵。 ★ 他觉得坐出租车怎么样？</div>
+                <div style="flex:1; cursor:pointer;" onclick="playWord('今天我是坐出租车去的公司，一个人坐在车上玩玩手机、听听歌，很快就到了。但是不能每天都坐出租车，因为坐出租车比坐公交车贵。他觉得坐出租车怎么样？', '')">
+                  <div class="dialog-hz" style="font-size:1.05rem;">今天我是坐出租车去的公司，一个人坐在车上玩玩手机、听听歌，很快就到了。但是不能每天都坐出租车，因为坐出租车比坐公交车贵。 ★ 他觉得坐出租车怎么样？</div>
                   <div class="dialog-py">Jīn tiān wǒ shì zuò chū zū chē qù de gōng sī, yí gè rén zuò zài chē shang wán wan shǒu jī, tīng ting gē, hěn kuài jiù dào le. Dàn shì bù néng měi tiān dōu zuò chū zū chē, yīn wèi zuò chū zū chē bǐ zuò gōng jiāo chē guì. ★ Tā jué de zuò chū zū chē zěn me yàng?</div>
-                  <div class="dialog-arti">Hari ini naik taksi ke kantor memang cepat, tapi tidak bisa setiap hari karena naik taksi lebih mahal (比坐公共汽车贵) daripada bus.</div>
+                  <div class="dialog-arti">Hari ini naik taksi ke kantor memang cepat, tapi tidak bisa setiap hari karena naik taksi lebih mahal (比坐公交车贵) daripada bus.</div>
                 </div>
               </div>
               <div class="quiz-options">
@@ -3114,6 +3114,23 @@
     function playPinyin(text) {
       playWord(text, text);
     }
+
+    // Shortcut keyboard: '.' untuk toggle Pinyin, '/' untuk toggle Arti
+    document.addEventListener('keydown', (e) => {
+      const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+      if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+      if (e.key === '.') {
+        const btn = document.getElementById('btnPinyin');
+        if (btn) btn.click();
+      } else if (e.key === '/') {
+        const btn = document.getElementById('btnArti');
+        if (btn) {
+          e.preventDefault();
+          btn.click();
+        }
+      }
+    });
   </script>
 </body>
 </html>

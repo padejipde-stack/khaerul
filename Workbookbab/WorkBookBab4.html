@@ -2203,9 +2203,9 @@
                 A. 非常热 <em>(fēicháng rè)</em><span class="quiz-arti"> — very hot (sangat panas)</span> <span class="quiz-badge">✓</span>
               </span>
               <span class="quiz-option-btn" onclick="playPinyin('hěn hǎotīng')" title="Klik dengar hěn hǎotīng">
-                B. 很 好听 <em>(hěn hǎotīng)</em><span class="quiz-arti"> — sounds beautiful (sangat enak didengar)</span></span>
+                B. 很 好听 <em>(hěn hǎotīng)</em><span class="quiz-arti"> — sounds beautiful (sangat enak didengar)</span>
               <span class="quiz-option-btn" onclick="playPinyin('zài hē shuǐ')" title="Klik dengar zài hē shuǐ">
-                C. 在 喝 水 <em>(zài hē shuǐ)</em><span class="quiz-arti"> — drinking water (sedang minum air)</span></span>
+                C. 在 喝 水 <em>(zài hē shuǐ)</em><span class="quiz-arti"> — drinking water (sedang minum air)</span>
             </div>
           </div>
         </div>
@@ -2226,13 +2226,13 @@
             
             <div class="quiz-options">
               <span class="quiz-option-btn" onclick="playPinyin('shí rén')" title="Klik dengar shí rén">
-                A. 十人 <em>(shí rén)</em>
+                A. 十人 <em>(shí rén)</em><span class="quiz-arti"> — sepuluh orang</span>
               </span>
               <span class="quiz-option-btn correct" onclick="playPinyin('èrshí gè')" title="Klik dengar èrshí gè">
                 B. 20个 <em>(gè)</em><span class="quiz-arti"> — 20 orang</span> <span class="quiz-badge">✓</span>
               </span>
               <span class="quiz-option-btn" onclick="playPinyin('sān kǒu rén')" title="Klik dengar sān kǒu rén">
-                C. 三口人 <em>(sān kǒu rén)</em>
+                C. 三口人 <em>(sān kǒu rén)</em><span class="quiz-arti"> — 3 orang (anggota keluarga)</span>
               </span>
             </div>
           </div>
@@ -2254,13 +2254,13 @@
             
             <div class="quiz-options">
               <span class="quiz-option-btn" onclick="playPinyin('dà')" title="Klik dengar dà">
-                A. 大 <em>(dà)</em>
+                A. 大 <em>(dà)</em><span class="quiz-arti"> — besar</span>
               </span>
               <span class="quiz-option-btn correct" onclick="playPinyin('shí\'èr suì')" title="Klik dengar shí\'èr suì">
                 B. 12岁 <em>(suì)</em><span class="quiz-arti"> — 12 tahun</span> <span class="quiz-badge">✓</span>
               </span>
               <span class="quiz-option-btn" onclick="playPinyin('liǎng qiān')" title="Klik dengar liǎng qiān">
-                C. 两千 <em>(liǎngqiān)</em>
+                C. 两千 <em>(liǎngqiān)</em><span class="quiz-arti"> — dua ribu</span>
               </span>
             </div>
           </div>
@@ -3976,6 +3976,23 @@
   function playSentence(text) {
     playPinyin(text);
   }
+
+  // Shortcut keyboard: '.' untuk toggle Pinyin, '/' untuk toggle Arti
+  document.addEventListener('keydown', (e) => {
+    const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+    if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+    if (e.key === '.') {
+      const btn = document.getElementById('btnPinyin');
+      if (btn) btn.click();
+    } else if (e.key === '/') {
+      const btn = document.getElementById('btnArti');
+      if (btn) {
+        e.preventDefault();
+        btn.click();
+      }
+    }
+  });
 </script>
 </body>
 </html>

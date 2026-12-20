@@ -1150,7 +1150,7 @@
           { hz: '病', py: 'bìng', id: 'sakit', exHz: '医生，我病了。', exPy: 'Yīshēng, wǒ bìng le.', exId: 'Dokter, aku sakit.' },
           { hz: '一点儿', py: 'yìdiǎnr', id: 'sedikit/beberapa', exHz: '妈妈买了一点儿水果。', exPy: 'Māma mǎi le yìdiǎnr shuǐguǒ.', exId: 'Mama (sudah) membeli sedikit/beberapa buah.' },
           { hz: '药', py: 'yào', id: 'obat', exHz: '你吃药了吗？', exPy: 'Nǐ chī yào le ma?', exId: 'Kamu sudah minum obat kah?' },
-          { hz: '天', py: 'tiān', id: 'hari', exHz: '今天休息半天吧。', exPy: 'Jīntiān xiūxi bàn tiān ba.', exId: 'Hari ini istirahat setengah hari gih.' },
+          { hz: '天', py: 'tiān', id: 'hari', exHz: '今天休息半天吧。', exPy: 'Jīntiān xiūxi bàn tiān ba.', exId: 'Hari ini istirahat setengah hari saja ya.' },
           { hz: '回', py: 'huí', id: 'kembali', exHz: '爸爸还没回家。', exPy: 'Bàba hái méi huí jiā.', exId: 'Papa masih belum kembali (ke) rumah.' },
           { hz: '再', py: 'zài', id: 'lalu, kemudian baru', exHz: '吃饭后再学习吧。', exPy: 'Chīfàn hòu zài xuéxí ba.', exId: 'Setelah makan, kemudian baru belajar yah.' },
           { hz: '喝', py: 'hē', id: 'minum', exHz: '我想喝点儿水。', exPy: 'Wǒ xiǎng hē diǎnr shuǐ.', exId: 'Aku ingin meminum (sedikit) air.' },
@@ -1983,6 +1983,23 @@
       if (v) u.voice = v;
       window.speechSynthesis.speak(u);
     }
+
+    // Shortcut keyboard: '.' untuk toggle Pinyin, '/' untuk toggle Arti
+    document.addEventListener('keydown', (e) => {
+      const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+      if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+      if (e.key === '.') {
+        const btn = document.getElementById('btnPinyin');
+        if (btn) btn.click();
+      } else if (e.key === '/') {
+        const btn = document.getElementById('btnArti');
+        if (btn) {
+          e.preventDefault();
+          btn.click();
+        }
+      }
+    });
   </script>
 </body>
 </html>
